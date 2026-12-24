@@ -1,0 +1,53 @@
+{
+ "id": "ex3-030",
+ "format": "photo",
+ "customer_id": "C0010",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "cable-tie, 20\", black : 8 bag",
+   "qty": "8",
+   "uom": "BG",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "length_not_stocked",
+   "why": "no active item has this length"
+  },
+  {
+   "n": 2,
+   "buyer_text": "grinding wheels, 4 1/2\" ... 7 box",
+   "qty": "7",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10119",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "grinding disc, 7\" ... 3",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10120",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 4,
+   "buyer_text": "sanding blts, 6\" x 48\", 180 grit ... 10 nos",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "grit_not_stocked",
+   "why": "no active item has this grit"
+  }
+ ]
+}

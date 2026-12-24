@@ -1,0 +1,307 @@
+{
+  "request": {
+    "id": "ex3-009",
+    "sender": "Tarquin Hale <tarquin@maplewick-furniture.example>",
+    "subject": "Could you price these up",
+    "date": "Fri, 07 May 2027 16:26:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hallo,\n\nAttached is the list from our stores, please quote.\n\nPlease tell me what is in stock and what has to be ordered in.\n\nThanks and regards,\nTarquin Hale\nWorks Foreman\nMaplewick Furniture Mfg.\nPlease consider the environment before printing.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Requisition_stores_1293.pdf",
+        "text": "Maplewick Furniture Mfg.  PURCHASE ENQUIRY\nTel. +1 269 555 0185\nEnquiry no.: ENQ1293\nDate: 07/05/2027\nPlease quote your best price and delivery for the items below.\nItem  Item  Qty.  Unit m.\n1  WELDING LENSES SHADE NR. 10  10  PCS\n2  THRD. ROD M16X1M ZINC PLATED  35  PIECES\n3  HSS DRL. 3/4 IN.  3  PIECES\n4  CARRIAGE BLT. 1/4-20 X 1 IN.  8  BX\n5  COBALT DRLS 3/4 IN.  4  EA\n6  COBALT DRILL BITS 3/8 IN.  30\n7  SPLIT LOCK WASHERS M12  300  PCS\n8  FLAT WASHERS M16  600  PCS\n9  DRILLS, HSS JOBBER 1/2 IN.  5  EA\n10  FOIL TAPE, ALUMINIUM 2 IN.  2  PK\n11  ROD, THREADDED M12X1M  30  EA\nPrices to be held for 90 days.\nPlease quote our enquiry number in all correspondence.",
+        "other_order": "Maplewick Furniture Mfg.\nTel. +1 269 555 0185\nPURCHASE ENQUIRY\nEnquiry no.: ENQ1293\nDate: 07/05/2027\nPlease quote your best price and delivery for the items below.\nItem\nItem\nQty.\nUnit m.\n1\nWELDING LENSES SHADE NR. 10\n10\nPCS\n2\nTHRD. ROD M16X1M ZINC PLATED\n35\nPIECES\n3\nHSS DRL. 3/4 IN.\n3\nPIECES\n4\nCARRIAGE BLT. 1/4-20 X 1 IN.\n8\nBX\n5\nCOBALT DRLS 3/4 IN.\n4\nEA\n6\nCOBALT DRILL BITS 3/8 IN.\n30\n7\nSPLIT LOCK WASHERS M12\n300\nPCS\n8\nFLAT WASHERS M16\n600\nPCS\n9\nDRILLS, HSS JOBBER 1/2 IN.\n5\nEA\n10\nFOIL TAPE, ALUMINIUM 2 IN.\n2\nPK\n11\nROD, THREADDED M12X1M\n30\nEA\nPrices to be held for 90 days.\nPlease quote our enquiry number in all correspondence.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "79ecab9b358383c94882f285af23e94968b7acf21ecd5f042325e5ec51e72187",
+    "image_names": [
+      "Requisition_stores_1293.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Maplewick Furniture Mfg.",
+        "buyer_person": "Tarquin Hale",
+        "is_request": true,
+        "reference": "ENQ1293",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "WELDING LENSES SHADE NR. 10  10  PCS",
+            "context_text": null,
+            "item_text": "WELDING LENSES SHADE NR. 10",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "welding lenses shade number 10",
+            "word_meanings": [
+              {
+                "written": "NR.",
+                "meaning": "number"
+              }
+            ]
+          },
+          {
+            "source_text": "THRD. ROD M16X1M ZINC PLATED  35  PIECES",
+            "context_text": null,
+            "item_text": "THRD. ROD M16X1M ZINC PLATED",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "threaded rod M16x1m zinc plated",
+            "word_meanings": [
+              {
+                "written": "THRD.",
+                "meaning": "threaded"
+              }
+            ]
+          },
+          {
+            "source_text": "HSS DRL. 3/4 IN.  3  PIECES",
+            "context_text": null,
+            "item_text": "HSS DRL. 3/4 IN.",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "high speed steel drill 3/4 inch",
+            "word_meanings": [
+              {
+                "written": "HSS",
+                "meaning": "high speed steel"
+              },
+              {
+                "written": "DRL.",
+                "meaning": "drill"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "CARRIAGE BLT. 1/4-20 X 1 IN.  8  BX",
+            "context_text": null,
+            "item_text": "CARRIAGE BLT. 1/4-20 X 1 IN.",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "BX",
+            "other_text": null,
+            "plain_words": "carriage bolt 1/4-20 x 1 inch",
+            "word_meanings": [
+              {
+                "written": "BLT.",
+                "meaning": "bolt"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "COBALT DRLS 3/4 IN.  4  EA",
+            "context_text": null,
+            "item_text": "COBALT DRLS 3/4 IN.",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "cobalt drills 3/4 inch",
+            "word_meanings": [
+              {
+                "written": "DRLS",
+                "meaning": "drills"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "COBALT DRILL BITS 3/8 IN.  30",
+            "context_text": null,
+            "item_text": "COBALT DRILL BITS 3/8 IN.",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "cobalt drill bits 3/8 inch",
+            "word_meanings": [
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "SPLIT LOCK WASHERS M12  300  PCS",
+            "context_text": null,
+            "item_text": "SPLIT LOCK WASHERS M12",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "split lock washers M12",
+            "word_meanings": []
+          },
+          {
+            "source_text": "FLAT WASHERS M16  600  PCS",
+            "context_text": null,
+            "item_text": "FLAT WASHERS M16",
+            "part_no": null,
+            "qty_text": "600",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "flat washers M16",
+            "word_meanings": []
+          },
+          {
+            "source_text": "DRILLS, HSS JOBBER 1/2 IN.  5  EA",
+            "context_text": null,
+            "item_text": "DRILLS, HSS JOBBER 1/2 IN.",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "drills, high speed steel jobber 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "HSS",
+                "meaning": "high speed steel"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "FOIL TAPE, ALUMINIUM 2 IN.  2  PK",
+            "context_text": null,
+            "item_text": "FOIL TAPE, ALUMINIUM 2 IN.",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "PK",
+            "other_text": null,
+            "plain_words": "foil tape, aluminium 2 inch",
+            "word_meanings": [
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "ROD, THREADDED M12X1M  30  EA",
+            "context_text": null,
+            "item_text": "ROD, THREADDED M12X1M",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "rod, threaded M12x1m",
+            "word_meanings": [
+              {
+                "written": "THREADDED",
+                "meaning": "threaded"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hallo,",
+            "about_items": false
+          },
+          {
+            "text": "Attached is the list from our stores, please quote.",
+            "about_items": false
+          },
+          {
+            "text": "Please tell me what is in stock and what has to be ordered in.",
+            "about_items": true
+          },
+          {
+            "text": "Thanks and regards,",
+            "about_items": false
+          },
+          {
+            "text": "Tarquin Hale",
+            "about_items": false
+          },
+          {
+            "text": "Works Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Maplewick Furniture Mfg.",
+            "about_items": false
+          },
+          {
+            "text": "Please consider the environment before printing.",
+            "about_items": false
+          },
+          {
+            "text": "Maplewick Furniture Mfg.  PURCHASE ENQUIRY",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 269 555 0185",
+            "about_items": false
+          },
+          {
+            "text": "Enquiry no.: ENQ1293",
+            "about_items": false
+          },
+          {
+            "text": "Date: 07/05/2027",
+            "about_items": false
+          },
+          {
+            "text": "Please quote your best price and delivery for the items below.",
+            "about_items": false
+          },
+          {
+            "text": "Item  Item  Qty.  Unit m.",
+            "about_items": true
+          },
+          {
+            "text": "Prices to be held for 90 days.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote our enquiry number in all correspondence.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 36.8,
+        "cost_usd": 0.066636,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

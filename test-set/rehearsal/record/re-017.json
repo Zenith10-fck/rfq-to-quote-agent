@@ -1,0 +1,251 @@
+{
+ "id": "re-017",
+ "contact": "Kathy Wojcik",
+ "company": "Big Otter Paddle Company",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "polyurethane pneumatic tubing 3/8 in OD blue",
+    "100",
+    "foot"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "polyurethane pneumatic tubing",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": "3/8 in OD"
+    },
+    "color": {
+     "value": "blue",
+     "as": "blue"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "foot",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10257"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "UCP 204 pillow block bearing units",
+    "15",
+    "pcs"
+   ],
+   "families": [
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "pillow block bearing units",
+     "families": [
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "UCP204",
+     "as": "UCP 204"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10281"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "M12x50mm soc head cap scr",
+    "300",
+    "ea"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "soc head cap scr",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "50",
+     "as": "50mm"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10045"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "electrical tape rolls 3/4 in wht.",
+    "2",
+    "roll"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "electrical tape rolls",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3/4",
+     "as": "3/4 in"
+    },
+    "color": {
+     "value": "white",
+     "as": "wht."
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "49-3921",
+    "1/8 inx1 1/2 in cotter pns",
+    "3",
+    "each"
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "cotter pns",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8 in"
+    },
+    "length": {
+     "value": "1-1/2",
+     "as": "1 1/2 in"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "49-3921"
+   },
+   "qty_text": "3",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10062"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "",
+    "MIG welding nozzles 1/2 in",
+    "4",
+    "boxes of 100"
+   ],
+   "families": [
+    "mig_nozzle"
+   ],
+   "words": [
+    {
+     "as": "MIG welding nozzles",
+     "families": [
+      "mig_nozzle"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "boxes",
+   "pack": "100",
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10236"
+  }
+ ],
+ "drawn_text": null
+}

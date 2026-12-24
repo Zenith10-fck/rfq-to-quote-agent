@@ -1,0 +1,108 @@
+{
+ "id": "ex3-001",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "BOLTS, HEXAGON HEAD M8 X 25 ... 2000 PCS",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10005",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "M8 NUTS, HEXAGON ... 150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10017",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "75 PIECES, NUTS, HEXAGON M16",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10022",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "M8 FLAT WASHERS, ROUND INOX A2 ... 50 PCS",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10028",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "FLAT WASHERS, ROUND M12 A2 ... 1000",
+   "qty": "1000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10031",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "JIC FITTINGS DASH 10, PLS 16 PCS",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10082",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 7,
+   "buyer_text": "1/2\" QUICK COUPLER SOCKETS ... 35 NOS",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10089",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "TP-7233, 3/8\" QUICK COUP. SOCKETS ... 60",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10088",
+   "ask_for": [],
+   "case": "own_number_unknown",
+   "why": "their number is not on file, but the words describe one item"
+  },
+  {
+   "n": 9,
+   "buyer_text": "POLYURETH. TUBE 3/8\" OD BLUE ... 300 FT",
+   "qty": "300",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10257",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

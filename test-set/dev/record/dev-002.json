@@ -1,0 +1,161 @@
+{
+ "id": "dev-002",
+ "contact": "Raymond Pike",
+ "company": "Kessler Machine Works",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "40 bearings 6206 sealed"
+   ],
+   "families": [
+    "ball_bearing",
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "bearings",
+     "families": [
+      "ball_bearing",
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6206",
+     "as": "6206"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "sealed"
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10274"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "20 pcs of the 6200-2RS bearing"
+   ],
+   "families": [
+    "ball_bearing",
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "bearing",
+     "families": [
+      "ball_bearing",
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6200",
+     "as": "6200"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "the"
+   ],
+   "context": [],
+   "base": "IT-10268"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "bearing 6201, 6 pcs"
+   ],
+   "families": [
+    "ball_bearing",
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "bearing",
+     "families": [
+      "ball_bearing",
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6201",
+     "as": "6201"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10269"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "2 V-belts, size A48"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "V-belts",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A48",
+     "as": "A48"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "size"
+   ],
+   "context": [],
+   "base": "IT-10278"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,203 @@
+{
+ "id": "ex3-015",
+ "contact": "Finlay Drummond",
+ "company": "Copperline Electric",
+ "instructions": null,
+ "old_items": [
+  "m8 spring wshrs zinc plt. : 1000",
+  "2 carton of item no. IT-10164"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "1500 off of socket hd cap screws m8 x 25"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "socket hd cap screws",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    }
+   },
+   "number": null,
+   "qty_text": "1500",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10042"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "250 ea of m8 x 35 socket cap screws"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "socket cap screws",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "length": {
+     "value": "35",
+     "as": "35"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10043"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "8 pcs of lith grease crtr."
+   ],
+   "families": [
+    "lithium_grease"
+   ],
+   "words": [
+    {
+     "as": "lith grease crtr.",
+     "families": [
+      "lithium_grease"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10208"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "250 pcs of washer m12 bright zinc plated"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washer",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "bright zinc plated"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10036"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "5 pieces of drills 0.5\" - wanted for week 21"
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "drills",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "0.5\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- wanted for week 21"
+   ],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10182"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,187 @@
+{
+ "id": "ex3-016",
+ "contact": "Callum Strachan",
+ "company": "Halvorsen Marine Repair LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "IT-10178",
+    "drills, hss jobber 3/8\"",
+    "5",
+    "pcs"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "drills, hss jobber",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10178"
+   },
+   "qty_text": "5",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10181"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "flat washers, round m16 inox a2 penny size",
+    "5",
+    "box"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washers, round",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "m16"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "inox a2"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [
+    "penny size"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10032"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "pvc clear tubing",
+    "75",
+    "ft"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "pvc clear tubing",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10252"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "site fencing",
+    "16",
+    "pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "site fencing",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10290"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "",
+    "shaft collars with set screw 1\" balanced",
+    "20",
+    "off"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "shaft collars with set screw",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "1",
+     "as": "1\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [
+    "balanced"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10291"
+  }
+ ],
+ "drawn_text": null
+}

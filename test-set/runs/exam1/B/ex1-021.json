@@ -1,0 +1,411 @@
+{
+  "id": "ex1-021",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Paulette Greer <paulette.greer@postbox.example>",
+  "subject": "quote pls",
+  "date": "Mon, 18 Jan 2027 22:31:00 -0500",
+  "buyer_company": "Larkspur Food Machinery Ltd.",
+  "buyer_person": "Paulette Greer",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "60 EACH OF ANTI-SPATTER SPRAY",
+      "item_text": "ANTI-SPATTER SPRAY",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "EACH",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10240",
+      "unit_price": "5.94",
+      "line_total": "356.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Size not written. We stock 16 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10240",
+          "description": "Anti-spatter spray 16 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "16 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 16 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.94",
+          "line_total": "356.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "anti-spatter spray"
+    },
+    {
+      "n": 2,
+      "source_text": "2 BX OF TRASH LINERS 55 GAL",
+      "item_text": "TRASH LINERS 55 GAL",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "BX",
+      "qty": "2",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10296",
+      "unit_price": "8.47",
+      "line_total": "16.94",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10296",
+          "description": "Trash liner 55 gal (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "55 gal",
+              "ours": "55 gal",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 55 gal. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "8.47",
+          "line_total": "16.94",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "trash liners 55 gal"
+    },
+    {
+      "n": 3,
+      "source_text": "PILLOW BLOCKS UCP205 (20)",
+      "item_text": "PILLOW BLOCKS UCP205",
+      "context_text": null,
+      "part_no": "UCP205",
+      "qty_text": "20",
+      "uom_text": null,
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10282",
+      "unit_price": "16.68",
+      "line_total": "333.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10282",
+          "description": "Pillow block bearing UCP205",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "ucp205",
+              "ours": "UCP205",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number UCP205.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "16.68",
+          "line_total": "333.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pillow blocks ucp205 |  | UCP205"
+    },
+    {
+      "n": 4,
+      "source_text": "3 DOZEN OF PILLOW BLOCKS UCP 204",
+      "item_text": "PILLOW BLOCKS UCP 204",
+      "context_text": null,
+      "part_no": "UCP 204",
+      "qty_text": "3",
+      "uom_text": "DOZEN",
+      "qty": "3",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10281",
+      "unit_price": "16.29",
+      "line_total": "586.44",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10281",
+          "description": "Pillow block bearing UCP204",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "ucp 204",
+              "ours": "UCP204",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number UCP204.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "16.29",
+          "line_total": "586.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pillow blocks ucp 204 |  | UCP204"
+    },
+    {
+      "n": 5,
+      "source_text": "30 PCS OF WIRE CUP BRUSHES 3 IN",
+      "item_text": "WIRE CUP BRUSHES 3 IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "PCS",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10129",
+      "unit_price": "13.93",
+      "line_total": "417.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10129",
+          "description": "Wire cup brush 3 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3 in",
+              "ours": "3 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.93",
+          "line_total": "417.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire cup brushes 3 in"
+    },
+    {
+      "n": 6,
+      "source_text": "60 PCS OF GREASE NIPPLES 1/8 NPT 90 DEG",
+      "item_text": "GREASE NIPPLES 1/8 NPT 90 DEG",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "PCS",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Grease fitting 1/8 NPT 90 deg fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10105",
+          "description": "Grease fitting 1/8 NPT straight",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "90-deg",
+              "ours": "straight",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Different: angle (buyer wrote 90-deg, this is straight).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.27",
+          "line_total": "16.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10106",
+          "description": "Grease fitting 1/8 NPT 45 deg",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "90-deg",
+              "ours": "45 deg",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Different: angle (buyer wrote 90-deg, this is 45 deg).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.38",
+          "line_total": "22.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10104",
+          "description": "Grease fitting 1/4-28 straight",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/4-28",
+              "status": "disagree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "90-deg",
+              "ours": "straight",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote 1/8 npt, this is 1/4-28), angle (buyer wrote 90-deg, this is straight).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.49",
+          "line_total": "29.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease nipples 1/8 npt 90 deg"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1711.28",
+    "auto": 5,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey,\n\nUsing my private account because the office server is being replaced.\n\nWhat would these come to?\n\n  60 EACH OF ANTI-SPATTER SPRAY\n  2 BX OF TRASH LINERS 55 GAL\n  PILLOW BLOCKS UCP205 (20)\n  3 DOZEN OF PILLOW BLOCKS UCP 204\n  30 PCS OF WIRE CUP BRUSHES 3 IN\n  60 PCS OF GREASE NIPPLES 1/8 NPT 90 DEG\n\nPlease split the shipment if something is short.\n\nCheers,\nPaulette Greer\nLarkspur Food Machinery Ltd."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 30.5,
+    "cost_usd": 0.049778,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

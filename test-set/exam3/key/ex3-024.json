@@ -1,0 +1,46 @@
+{
+ "id": "ex3-024",
+ "format": "email",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "8 pieces of burrs in carbide 1/4\"",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "shape"
+   ],
+   "case": "missing_shape",
+   "why": "what decides the item is not written: shape"
+  },
+  {
+   "n": 2,
+   "buyer_text": "20 nos of carbide burs. 1/4\"",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "shape"
+   ],
+   "case": "missing_shape",
+   "why": "what decides the item is not written: shape"
+  },
+  {
+   "n": 3,
+   "buyer_text": "4 nos of hacksaw blades 24 TPI (no. 85-9530)",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  }
+ ]
+}

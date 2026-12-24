@@ -1,0 +1,243 @@
+{
+  "id": "re-006",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Jerome Baptiste <jerome@ironvale-welding-supply.example>",
+  "subject": "Spring turnaround items",
+  "date": "Thu, 08 Apr 2027 20:53:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Jerome Baptiste",
+  "reference": "90586",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "compression fitting 1/2 15 each",
+      "item_text": "compression fitting 1/2",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "each",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 4 kinds of product: Brass compression connector, Brass compression elbow, Brass compression tee and Brass compression union.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Brass compression elbow",
+          "Brass compression tee",
+          "Brass compression union",
+          "Brass compression connector"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.60",
+          "line_total": "114.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10070",
+          "description": "Brass compression tee 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.42",
+          "line_total": "111.30",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.06",
+          "line_total": "105.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fitting 1/2"
+    },
+    {
+      "n": 2,
+      "source_text": "padlocks 3 pcs",
+      "item_text": "padlocks",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "pcs",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "padlocks"
+    },
+    {
+      "n": 3,
+      "source_text": "IV9112 flt washers M8 18-8 stainless 150",
+      "item_text": "flt washers M8 18-8 stainless",
+      "context_text": null,
+      "part_no": "IV9112",
+      "qty_text": "150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10028",
+      "unit_price": "0.16",
+      "line_total": "24.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"flt\" as \"flat\".",
+        "Number IV9112 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "18-8 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "24.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flt washers m8 18-8 stainless |  | IV9112"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "24.00",
+    "auto": 1,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Afternoon,\n\nAttached is what we need for the next PM cycle.\n\nI will cut a PO as soon as I have your numbers.\n\nThanks so much,\nJerome Baptiste\nOffice Manager\nIronvale Welding Supply"
+    },
+    {
+      "kind": "pdf",
+      "name": "quote_request_90586.pdf",
+      "page": 1,
+      "text": "Ironvale Welding Supply  Purchase Requisition\n616-555-0140 cell\nReq #: 90586\nDate: April 08, 2027\nPrices should be good for 60 days.\nNo  P/N  Description  Qty\n1  compression fitting 1/2  15 each\n2  padlocks  3 pcs\n3  IV9112  flt washers M8 18-8 stainless  150\nDo not ship without a PO number.\nVendor must confirm receipt of this request."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 17.2,
+    "cost_usd": 0.045643,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

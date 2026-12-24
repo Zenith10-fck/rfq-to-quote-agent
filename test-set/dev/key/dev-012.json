@@ -1,0 +1,55 @@
+{
+ "id": "dev-012",
+ "format": "photo",
+ "customer_id": "C0005",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "100 hex bolt M6x30",
+   "qty": "100",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10003",
+   "ask_for": [],
+   "case": "context_in_body",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "50 SHCS M5x16 black",
+   "qty": "50",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10040",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "50 SHCS M5x20 black",
+   "qty": "50",
+   "uom": null,
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "M5 is stocked in 16 only"
+  },
+  {
+   "n": 4,
+   "buyer_text": "200 hex nut M6",
+   "qty": "200",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "zinc or stainless is not written"
+  }
+ ]
+}

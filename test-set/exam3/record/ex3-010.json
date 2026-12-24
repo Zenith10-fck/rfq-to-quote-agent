@@ -1,0 +1,269 @@
+{
+ "id": "ex3-010",
+ "contact": "Niamh Costigan",
+ "company": "Ironvale Welding",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "10",
+    "PAIR",
+    "GLOVES, WELDING, 14\" LARGE"
+   ],
+   "families": [
+    "welding_gloves"
+   ],
+   "words": [
+    {
+     "as": "GLOVES, WELDING",
+     "families": [
+      "welding_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "14",
+     "as": "14\""
+    },
+    "glove_size": {
+     "value": "L",
+     "as": "LARGE"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "PAIR",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10160"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "60",
+    "",
+    "V-BELTS, A60"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "V-BELTS",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A60",
+     "as": "A60"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10280"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "40",
+    "FT",
+    "TUBING, 3/8\""
+   ],
+   "families": [
+    "pu_tubing",
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "TUBING",
+     "families": [
+      "pu_tubing",
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner/outer": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": "FT",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10258"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "30",
+    "PCS",
+    "VBELTS, A54"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "VBELTS",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A54",
+     "as": "A54"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10279"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "8",
+    "PCS",
+    "GREASE CARTRIDGES, 14OZ"
+   ],
+   "families": [
+    "lithium_grease",
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "GREASE CARTRIDGES",
+     "families": [
+      "lithium_grease",
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "14 oz",
+     "as": "14OZ"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10208"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "4",
+    "PIECES",
+    "ROLLER CHAIN CON. LINKS, #50"
+   ],
+   "families": [
+    "chain_link"
+   ],
+   "words": [
+    {
+     "as": "ROLLER CHAIN CON. LINKS",
+     "families": [
+      "chain_link"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "50",
+     "as": "#50"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10286"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "4",
+    "BX",
+    "ROLLER CH., #50, 10 FT HALLBROOK MAKE"
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "ROLLER CH.",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "50",
+     "as": "#50"
+    },
+    "length": {
+     "value": "10",
+     "as": "10 FT"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "BX",
+   "pack": null,
+   "unknown": [
+    "HALLBROOK MAKE"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10284"
+  }
+ ],
+ "drawn_text": null
+}

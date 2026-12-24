@@ -1,0 +1,204 @@
+{
+  "request": {
+    "id": "ex3-010",
+    "sender": "Niamh Costigan <ncostigan@ironvale-welding-supply.example>",
+    "subject": "Supplies for site, prices please",
+    "date": "Mon, 10 May 2027 09:37:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello from the workshop,\n\nThe attached came from our planning department this morning.\n\nGive me a ring if you are not sure about anything.\n\nCheers mate,\nNiamh Costigan\nProject Engineer\nIronvale Welding\nTel. +1 269 555 0175",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Requisition_stores_16920.pdf",
+        "text": "Ironvale Welding  Request for Quotation\nTel. +1 269 555 0175\nEnquiry no.: ENQ16920\nDate: 10/05/2027\nPlease quote your best price and delivery for the items below.\nQty required  Unit m.  Article description\n10  PAIR  GLOVES, WELDING, 14\" LARGE\n60  V-BELTS, A60\n40  FT  TUBING, 3/8\"\n30  PCS  VBELTS, A54\n8  PCS  GREASE CARTRIDGES, 14OZ\n4  PIECES  ROLLER CHAIN CON. LINKS, #50\n4  BX  ROLLER CH., #50, 10 FT HALLBROOK MAKE\nPlease confirm receipt of this enquiry by email.\nPlease quote our enquiry number in all correspondence.",
+        "other_order": "Ironvale Welding\nTel. +1 269 555 0175\nRequest for Quotation\nEnquiry no.: ENQ16920\nDate: 10/05/2027\nPlease quote your best price and delivery for the items below.\nQty required\nUnit m.\nArticle description\n10\nPAIR\nGLOVES, WELDING, 14\" LARGE\n60\nV-BELTS, A60\n40\nFT\nTUBING, 3/8\"\n30\nPCS\nVBELTS, A54\n8\nPCS\nGREASE CARTRIDGES, 14OZ\n4\nPIECES\nROLLER CHAIN CON. LINKS, #50\n4\nBX\nROLLER CH., #50, 10 FT HALLBROOK MAKE\nPlease confirm receipt of this enquiry by email.\nPlease quote our enquiry number in all correspondence.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "22e57a4bec2f87aaeca30382bc44b87cc1f9c9689bbf36aa538ac46ded67e865",
+    "image_names": [
+      "Requisition_stores_16920.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding",
+        "buyer_person": "Niamh Costigan",
+        "reference": "ENQ16920",
+        "reply_by": null,
+        "is_request": true,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "10  PAIR  GLOVES, WELDING, 14\" LARGE",
+            "context_text": null,
+            "item_text": "GLOVES, WELDING, 14\" LARGE",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "PAIR",
+            "other_text": null,
+            "plain_words": "welding gloves, 14 inch, large",
+            "word_meanings": []
+          },
+          {
+            "source_text": "60  V-BELTS, A60",
+            "context_text": null,
+            "item_text": "V-BELTS, A60",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "V-belts, A60",
+            "word_meanings": []
+          },
+          {
+            "source_text": "40  FT  TUBING, 3/8\"",
+            "context_text": null,
+            "item_text": "TUBING, 3/8\"",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": "FT",
+            "other_text": null,
+            "plain_words": "tubing, 3/8 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "30  PCS  VBELTS, A54",
+            "context_text": null,
+            "item_text": "VBELTS, A54",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "V-belts, A54",
+            "word_meanings": []
+          },
+          {
+            "source_text": "8  PCS  GREASE CARTRIDGES, 14OZ",
+            "context_text": null,
+            "item_text": "GREASE CARTRIDGES, 14OZ",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "grease cartridges, 14 ounce",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4  PIECES  ROLLER CHAIN CON. LINKS, #50",
+            "context_text": null,
+            "item_text": "ROLLER CHAIN CON. LINKS, #50",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "roller chain connecting links, number 50",
+            "word_meanings": [
+              {
+                "written": "CON.",
+                "meaning": "CONNECTING"
+              }
+            ]
+          },
+          {
+            "source_text": "4  BX  ROLLER CH., #50, 10 FT HALLBROOK MAKE",
+            "context_text": null,
+            "item_text": "ROLLER CH., #50, 10 FT HALLBROOK MAKE",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "BX",
+            "other_text": null,
+            "plain_words": "roller chain, number 50, 10 foot, Hallbrook make",
+            "word_meanings": [
+              {
+                "written": "CH.",
+                "meaning": "CHAIN"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hello from the workshop,",
+            "about_items": false
+          },
+          {
+            "text": "The attached came from our planning department this morning.",
+            "about_items": false
+          },
+          {
+            "text": "Give me a ring if you are not sure about anything.",
+            "about_items": false
+          },
+          {
+            "text": "Cheers mate,",
+            "about_items": false
+          },
+          {
+            "text": "Niamh Costigan",
+            "about_items": false
+          },
+          {
+            "text": "Project Engineer",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 269 555 0175",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding  Request for Quotation",
+            "about_items": false
+          },
+          {
+            "text": "Enquiry no.: ENQ16920",
+            "about_items": false
+          },
+          {
+            "text": "Date: 10/05/2027",
+            "about_items": false
+          },
+          {
+            "text": "Please quote your best price and delivery for the items below.",
+            "about_items": false
+          },
+          {
+            "text": "Qty required  Unit m.  Article description",
+            "about_items": false
+          },
+          {
+            "text": "Please confirm receipt of this enquiry by email.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote our enquiry number in all correspondence.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 38.2,
+        "cost_usd": 0.063497,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

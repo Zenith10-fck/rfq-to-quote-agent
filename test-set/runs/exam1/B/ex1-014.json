@@ -1,0 +1,303 @@
+{
+  "id": "ex1-014",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Gideon Marsh-Lowe <gideon@redfern-packaging-systems.example>",
+  "subject": "Pricing request",
+  "date": "Wed, 13 Jan 2027 11:15:00 -0500",
+  "buyer_company": "Redfern Packaging",
+  "buyer_person": "Gideon Marsh-Lowe",
+  "reference": "6504",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 hex head bolts, M12x40 1,500",
+      "item_text": "hex head bolts, M12x40",
+      "context_text": "it is all stainless steel",
+      "part_no": null,
+      "qty_text": "1,500",
+      "uom_text": null,
+      "qty": "1500",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10012",
+          "description": "Hex bolt M12 x 40 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.33",
+          "line_total": "495.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex head bolts, m12x40 | it is all stainless steel"
+    },
+    {
+      "n": 2,
+      "source_text": "2 flat wash., M8 600 nos",
+      "item_text": "flat wash., M8",
+      "context_text": "it is all stainless steel",
+      "part_no": null,
+      "qty_text": "600",
+      "uom_text": "nos",
+      "qty": "600",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "flat",
+        "wash",
+        "m8",
+        "it",
+        "is",
+        "all",
+        "stainless steel"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "96.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat wash., m8 | it is all stainless steel"
+    },
+    {
+      "n": 3,
+      "source_text": "3 flat washers, M12 150",
+      "item_text": "flat washers, M12",
+      "context_text": "it is all stainless steel",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10031",
+          "description": "Flat washer M12 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers, m12 | it is all stainless steel"
+    },
+    {
+      "n": 4,
+      "source_text": "4 hex head bolts, M8x25 120 pc",
+      "item_text": "hex head bolts, M8x25",
+      "context_text": "it is all stainless steel",
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "pc",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10005",
+          "description": "Hex bolt M8 x 25 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.22",
+          "line_total": "26.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex head bolts, m8x25 | it is all stainless steel"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi all,\n\nRequirement attached. Kindly quote.\n\nWhat we forgot to print on it: it is all stainless steel.\n\nLead time would be good to know too.\n\nRgds,\nGideon Marsh-Lowe\nRedfern Packaging\n(608) 555-0153"
+    },
+    {
+      "kind": "pdf",
+      "name": "MRO_6504.pdf",
+      "page": 1,
+      "text": "Redfern Packaging  Enquiry form\n(608) 555-0153\nReq no: 6504\nDate: 01/13/2027\nKindly offer your net prices for the positions listed here.\nPos  Article  Requirement\n1  hex head bolts, M12x40  1,500\n2  flat wash., M8  600 nos\n3  flat washers, M12  150\n4  hex head bolts, M8x25  120 pc\nThis enquiry is not an order.\nPartial deliveries are accepted."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 21.6,
+    "cost_usd": 0.040454,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

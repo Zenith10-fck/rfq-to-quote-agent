@@ -1,0 +1,165 @@
+{
+ "id": "re-009",
+ "contact": "Denise Pohlman",
+ "company": "Larkspur Food Machinery Ltd.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "10 pieces brass compression union, 1/2 in"
+   ],
+   "families": [
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "brass compression union",
+     "families": [
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10074"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "self-drilling tek screws, no. 12, 75 ea"
+   ],
+   "families": [
+    "self_drilling_screw"
+   ],
+   "words": [
+    {
+     "as": "self-drilling tek screws",
+     "families": [
+      "self_drilling_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "12",
+     "as": "no. 12"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10050"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "tek scrws, no. 12 x 1 in, 75 each"
+   ],
+   "families": [
+    "self_drilling_screw"
+   ],
+   "words": [
+    {
+     "as": "tek scrws",
+     "families": [
+      "self_drilling_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "12",
+     "as": "no. 12"
+    },
+    "length": {
+     "value": "1",
+     "as": "1 in"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10049"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "hex cap bolts, m8 x 40mm, zinc plated, 1500 each"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex cap bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "length": {
+     "value": "40",
+     "as": "40mm"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated"
+    }
+   },
+   "number": null,
+   "qty_text": "1500",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10006"
+  }
+ ],
+ "drawn_text": [
+  "Truck 12",
+  "10 pieces brass compression union, 1/2 in",
+  "self-drilling tek screws, no. 12, 75 ea",
+  "tek scrws, no. 12 x 1 in, 75 each",
+  "hex cap bolts, m8 x 40mm, zinc plated, 1500 each",
+  "Thanks!"
+ ]
+}

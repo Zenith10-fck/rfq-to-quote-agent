@@ -1,0 +1,310 @@
+{
+  "id": "ex1-007",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "customer_unclear"
+  ],
+  "format": "email",
+  "sender": "Wendell Pryce <wendell@brightwater-tool-supply.example>",
+  "subject": "Requirement list",
+  "date": "Fri, 08 Jan 2027 01:50:00 -0500",
+  "buyer_company": "Brightwater Tool & Die LLC",
+  "buyer_person": "Wendell Pryce",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": [
+      {
+        "customer_id": "C0016",
+        "name": "Brightwater Tool & Die LLC"
+      },
+      {
+        "customer_id": "C0017",
+        "name": "Brightwater Tool & Supply LLC"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "code": "customer_unclear",
+      "quote": "Brightwater Tool & Die LLC",
+      "sentence": "The sender and the company name point to different customers."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "sanding belts, 6\"x48\", 120 grit, qty 10 - other supplier quotes 0.62",
+      "item_text": "sanding belts, 6\"x48\", 120 grit 0.62",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "qty 10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"0.62\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "0.62"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10125",
+          "description": "Sanding belt 6 x 48 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "120 grit",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.11",
+          "line_total": "71.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sanding belts, 6\"x48\", 120 grit 0.62"
+    },
+    {
+      "n": 2,
+      "source_text": "600nos 28-7986",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "28-7986",
+      "qty_text": "600",
+      "uom_text": "nos",
+      "qty": "600",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10032",
+      "unit_price": "0.16",
+      "line_total": "96.00",
+      "reasons": [],
+      "sentence": "Number 28-7986 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10032",
+          "description": "Flat washer M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M16",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M16), finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "96.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | 287986"
+    },
+    {
+      "n": 3,
+      "source_text": "sanding belts, 6\"x48\", grit 60, qty 15 each (target price 0.45)",
+      "item_text": "sanding belts, 6\"x48\", grit 60",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "qty 15",
+      "uom_text": "each",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10123",
+      "unit_price": "1.97",
+      "line_total": "29.55",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 60",
+              "ours": "60 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 60 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.97",
+          "line_total": "29.55",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sanding belts, 6\"x48\", grit 60"
+    },
+    {
+      "n": 4,
+      "source_text": "4pieces polyurethane tubing, .375\", blue",
+      "item_text": "polyurethane tubing, .375\", blue",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pieces",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a piece into our unit for this item. We sell it by the foot.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": ".375\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blue",
+              "ours": "blue",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour blue.",
+          "base_uom": "FT",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "3.10",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "polyurethane tubing, .375\", blue"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "125.55",
+    "auto": 2,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi folks,\n\nWriting for our sister shop today, please make the quote out to the company in my signature.\n\nWhat would these come to?\n\n  sanding belts, 6\"x48\", 120 grit, qty 10 - other supplier quotes 0.62\n  600nos 28-7986\n  sanding belts, 6\"x48\", grit 60, qty 15 each (target price 0.45)\n  4pieces polyurethane tubing, .375\", blue\n\nSnow is terrible here, hope you all stay warm!\n\nBest,\nWendell Pryce\nBrightwater Tool & Die LLC\n(419) 555-0147"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 37.2,
+    "cost_usd": 0.054449,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

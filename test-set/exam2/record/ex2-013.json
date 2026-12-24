@@ -1,0 +1,147 @@
+{
+ "id": "ex2-013",
+ "contact": "Gurpreet Sandhu",
+ "company": "Maplewick Furniture Mfg.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "COMPR. UNIONS 1/2\"",
+    "EA.",
+    "8"
+   ],
+   "families": [
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "COMPR. UNIONS",
+     "families": [
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "EA.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10074"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "GREASE",
+    "PIECE",
+    "60"
+   ],
+   "families": [
+    "lithium_grease",
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "GREASE",
+     "families": [
+      "lithium_grease",
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "PIECE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10209"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "HOSE CLIPS SIZE 80",
+    "NOS",
+    "16"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "HOSE CLIPS",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "80",
+     "as": "SIZE 80"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10099"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "HSS JOBBERS 3/8\"",
+    "",
+    "5"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS JOBBERS",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10181"
+  }
+ ],
+ "drawn_text": null
+}

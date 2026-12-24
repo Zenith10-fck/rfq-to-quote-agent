@@ -1,0 +1,319 @@
+{
+ "id": "ex2-014",
+ "format": "pdf",
+ "customer_id": "C0024",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "8 RLS P.U. TUBE, 3/8 O.D., BLUE",
+   "qty": "8",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10257",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "2 HOSE CLIPS, SIZE 48",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10099",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "15 WHEELS F. GRINDING, 4-1/2\"",
+   "qty": "15",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10119",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "3 NOS MIG TIPS, .045 IN",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10235",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "35 PLUGS, STEEL PIPE, 3/4",
+   "qty": "35",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10111",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "40 FOOT TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR",
+   "qty": "40",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10258",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "300 FEET TUBES, 3/8",
+   "qty": "300",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10257",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 8,
+   "buyer_text": "20 PUMICE HAND WASH",
+   "qty": "20",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10219",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 9,
+   "buyer_text": "5 EACH AIRLINE COUPLER SOCKETS, 1/2",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10089",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 10,
+   "buyer_text": "30 PIECE COMPRESSION FITTING, 3/4",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10077",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 11,
+   "buyer_text": "120 PIECE BOLTS, HEX HEAD, M8*40",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 12,
+   "buyer_text": "20 BAG TIES, CABLE, 14\", BLACK COLOUR",
+   "qty": "20",
+   "uom": "BG",
+   "decision": "auto",
+   "item_id": "IT-10243",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 13,
+   "buyer_text": "6 BX PLUGS FOR EARS, NON-CORDED",
+   "qty": "6",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10169",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 14,
+   "buyer_text": "20 EA. SET SCR. COLLARS, 1 7/16 BORE",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "bore_not_stocked",
+   "why": "no active item has this bore"
+  },
+  {
+   "n": 15,
+   "buyer_text": "2000 SELF-DRILL SCREWS, #12*1 1/2",
+   "qty": "2000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10050",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 16,
+   "buyer_text": "1000 EA. SPRING LOCK WASHERS, M12",
+   "qty": "1000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10036",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 17,
+   "buyer_text": "20 HV VESTS, L",
+   "qty": "20",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10173",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 18,
+   "buyer_text": "2000 SPLITLOCK WASHERS, M8",
+   "qty": "2000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10034",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 19,
+   "buyer_text": "250 EA. HX HD BOLTS, M8*25, BRIGHT ZINC",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10004",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 20,
+   "buyer_text": "15 NOZZLES FOR MIG GUN, 1/2",
+   "qty": "15",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10236",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 21,
+   "buyer_text": "400 PIECES HEX CAP SCREW, M12*40, ZINC PL.",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10011",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 22,
+   "buyer_text": "2 PIECE IT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10205",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 23,
+   "buyer_text": "75 FEET WIRE ROPE GALVD, 1/8",
+   "qty": "75",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10259",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 24,
+   "buyer_text": "7 BOX GRINING DISKS, 7\"",
+   "qty": "7",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10120",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 25,
+   "buyer_text": "12.5 LB SWEEPING COMPOUND",
+   "qty": "12.5",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10294",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 26,
+   "buyer_text": "5 RLS CLEAR PVC HOSE, 3/8",
+   "qty": "5",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10252",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 27,
+   "buyer_text": "60 BAGS CABLE-TIES, 14\", NATURAL COLOUR",
+   "qty": "60",
+   "uom": "BG",
+   "decision": "auto",
+   "item_id": "IT-10244",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 28,
+   "buyer_text": "15 OFF IT-10113",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10113",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  }
+ ]
+}

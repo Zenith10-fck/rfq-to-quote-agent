@@ -1,0 +1,58 @@
+{
+  "id": "ex2-029",
+  "status": "not_a_request",
+  "error": null,
+  "is_request": false,
+  "customer_id": "C0006",
+  "flag_codes": [
+    "not_a_request"
+  ],
+  "format": "email",
+  "sender": "Zoltan Farkas <zoltan@redfern-packaging-systems.example>",
+  "subject": "Closed for inventory",
+  "date": "Tue, 23 Mar 2027 06:10:00 -0500",
+  "buyer_company": "Redfern Packaging",
+  "buyer_person": "Zoltan Farkas",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "not_a_request",
+      "quote": null,
+      "sentence": "This email does not ask for a price."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear all,\n\nour receiving department counts stock during the last week of the month. Nobody can sign for deliveries then.\n\nWith thanks\nZoltan Farkas\nTool crib\nRedfern Packaging"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 6.3,
+    "cost_usd": 0.010304,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "id": "ex1-015",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Noemi Castel <noemi@ironvale-welding-supply.example>",
+  "subject": "Need a quote by Friday",
+  "date": "Thu, 14 Jan 2027 06:37:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Noemi Castel",
+  "reference": null,
+  "reply_by": "Friday",
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "traffic cones .... 13 pcs",
+      "item_text": "traffic cones",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "13",
+      "uom_text": "pcs",
+      "qty": "13",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "traffic cones"
+    },
+    {
+      "n": 2,
+      "source_text": "14-9872 flat washers, M8, zinc .... 75 nos",
+      "item_text": "flat washers, M8, zinc",
+      "context_text": null,
+      "part_no": "14-9872",
+      "qty_text": "75",
+      "uom_text": "nos",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number 14-9872 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number 14-9872 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "9.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers, m8, zinc |  | 149872"
+    },
+    {
+      "n": 3,
+      "source_text": "roller chain master links .... 60 pieces",
+      "item_text": "roller chain master links",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pieces",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Roller chain connecting link: the chain size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "chain"
+      ],
+      "ask_values": {
+        "chain": [
+          "40",
+          "50"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10285",
+          "description": "Roller chain connecting link #40",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "40",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: chain size (this is 40).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.72",
+          "line_total": "43.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10286",
+          "description": "Roller chain connecting link #50",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "50",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: chain size (this is 50).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.28",
+          "line_total": "76.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "roller chain master links"
+    },
+    {
+      "n": 4,
+      "source_text": "no. IV6243, qty 9 rolls",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "IV6243",
+      "qty_text": "9",
+      "uom_text": "rolls",
+      "qty": "9",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10142",
+      "unit_price": "5.67",
+      "line_total": "51.03",
+      "reasons": [],
+      "sentence": "Number IV6243 is on file and nothing else written disagrees.",
+      "notes": [
+        "Width not written. We stock 3/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10142",
+          "description": "Electrical tape 3/4 in green",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "green",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 3/4 in), colour (this is green).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.67",
+          "line_total": "51.03",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | IV6243"
+    },
+    {
+      "n": 5,
+      "source_text": "grindng discs, 7\" .... 15 pcs",
+      "item_text": "grindng discs, 7\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10120",
+      "unit_price": "4.44",
+      "line_total": "66.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"grindng\" as \"grinding\".",
+        "Thickness not written. We stock 1/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10120",
+          "description": "Grinding wheel 7 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "7\"",
+              "ours": "7 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 7 in. Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.44",
+          "line_total": "66.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grindng discs, 7\""
+    },
+    {
+      "n": 6,
+      "source_text": "step bits .... a few nos",
+      "item_text": "step bits",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "a few",
+      "uom_text": "nos",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute",
+        "quantity_unclear"
+      ],
+      "sentence": "Step drill bit: the size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size",
+        "quantity"
+      ],
+      "ask_values": {
+        "size": [
+          "1/8 to 1/2 in",
+          "1/4 to 3/4 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10201",
+          "description": "Step drill bit 1/8 to 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/8 to 1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/8 to 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.20",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"a few\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/4 to 3/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/4 to 3/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "20.06",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"a few\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "step bits"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "117.63",
+    "auto": 2,
+    "choose": 1,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "To whom it may concern,\n\nOur stock is running low on the following:\n\n1) traffic cones .... 13 pcs\n2) 14-9872 flat washers, M8, zinc .... 75 nos\n3) roller chain master links .... 60 pieces\n4) no. IV6243, qty 9 rolls\n5) grindng discs, 7\" .... 15 pcs\n6) step bits .... a few nos\n\nFreight to our dock, usual terms.\n\nThx,\nNoemi Castel\nIronvale Welding Supply\n(269) 555-0150"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 44.3,
+    "cost_usd": 0.069845,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

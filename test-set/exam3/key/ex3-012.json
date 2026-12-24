@@ -1,0 +1,71 @@
+{
+ "id": "ex3-012",
+ "format": "excel",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "5 OFF WELDG LENS SHADE NR. 10 TP-8080",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10237",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "8 PIECES MIG WIRE FOR WELDING ER70S-6",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "wire"
+   ],
+   "case": "missing_wire",
+   "why": "what decides the item is not written: wire"
+  },
+  {
+   "n": 3,
+   "buyer_text": "A COUPLE OF ROLLS ELECTRICAL TAPE",
+   "qty": null,
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "color",
+    "quantity"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: color, quantity"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 PCS 5/16-18 X 2\" CARRIEGE BLT.",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10053",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "50 STICK ELECTR. 3/32\" E7018",
+   "qty": "50",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_none",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+  "id": "ex2-003",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Agnieszka Wrobel <agnieszka.wrobel@copperline-electric-contractors.example>",
+  "subject": "Tender for consumables",
+  "date": "Tue, 02 Mar 2027 17:34:00 -0500",
+  "buyer_company": null,
+  "buyer_person": "Agnieszka Wrobel",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "hi-vis waistcoats sz 2xl qty: 60 nos",
+      "item_text": "hi-vis waistcoats sz 2xl qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "nos",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10175",
+      "unit_price": "5.31",
+      "line_total": "318.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10175",
+          "description": "Hi-vis safety vest size 2XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "2xl",
+              "ours": "2XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size 2XL.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.31",
+          "line_total": "318.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hi-vis waistcoats sz 2xl qty"
+    },
+    {
+      "n": 2,
+      "source_text": "extra large hi vis waistcoats qty: 5 dz",
+      "item_text": "extra large hi vis waistcoats qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "dz",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10174",
+      "unit_price": "7.89",
+      "line_total": "473.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10174",
+          "description": "Hi-vis safety vest size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size XL.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "7.89",
+          "line_total": "473.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "extra large hi vis waistcoats qty"
+    },
+    {
+      "n": 3,
+      "source_text": "s/drilling screws no 12 x 1in qty: 250 pieces",
+      "item_text": "s/drilling screws no 12 x 1in qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "pieces",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"s\" against the catalogue.",
+      "notes": [
+        "Head not written. We stock hex washer head only."
+      ],
+      "unknown_words": [
+        "s"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10049",
+          "description": "Self-drilling screw #12 x 1 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no 12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1in",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12, length 1 in. Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "32.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "s/drilling screws no 12 x 1in qty"
+    },
+    {
+      "n": 4,
+      "source_text": "wdg anchors 1/2in x 5 1/2in eta approved qty: 5 nos",
+      "item_text": "wdg anchors 1/2in x 5 1/2in eta approved qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "nos",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"eta\" and \"approved\" against the catalogue.",
+      "notes": [
+        "Read \"wdg\" as \"wedge\".",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [
+        "eta",
+        "approved"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2in",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "5 1/2in",
+              "ours": "5-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 5-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.95",
+          "line_total": "9.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wdg anchors 1/2in x 5 1/2in eta approved qty"
+    },
+    {
+      "n": 5,
+      "source_text": "split cotters 5/32in x 2in qty: 4 piece",
+      "item_text": "split cotters 5/32in x 2in qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "piece",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"split\" against the catalogue.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [
+        "split"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10063",
+          "description": "Cotter pin 5/32 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32in",
+              "ours": "5/32 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 5/32 in, length 2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.05",
+          "line_total": "0.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split cotters 5/32in x 2in qty"
+    },
+    {
+      "n": 6,
+      "source_text": "pins, cotter 3/16in x 2 1/2in qty: 5 off",
+      "item_text": "pins, cotter 3/16in x 2 1/2in qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "off",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10064",
+      "unit_price": "0.09",
+      "line_total": "0.45",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10064",
+          "description": "Cotter pin 3/16 x 2-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16in",
+              "ours": "3/16 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2 1/2in",
+              "ours": "2-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 3/16 in, length 2-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "0.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pins, cotter 3/16in x 2 1/2in qty"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "792.45",
+    "auto": 3,
+    "choose": 3,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good evening,\n\nI help out at another firm this month, the paperwork should carry the name you see at the end.\n\nWe are comparing three suppliers. Our wants are:\n\nhi-vis waistcoats sz 2xl\n    qty: 60 nos\n\nextra large hi vis waistcoats\n    qty: 5 dz\n\ns/drilling screws no 12 x 1in\n    qty: 250 pieces\n\nwdg anchors 1/2in x 5 1/2in eta approved\n    qty: 5 nos\n\nsplit cotters 5/32in x 2in\n    qty: 4 piece\n\npins, cotter 3/16in x 2 1/2in\n    qty: 5 off\n\nThe kids have the flu, so forgive any mistakes!\n\nWarm regards\nAgnieszka Wrobel\nFennimore Auto Body Supply\nPh. 812.555.0129"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 17.4,
+    "cost_usd": 0.025461,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

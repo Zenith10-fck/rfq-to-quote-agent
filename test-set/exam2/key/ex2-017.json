@@ -1,0 +1,57 @@
+{
+ "id": "ex2-017",
+ "format": "photo",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "concrete mixer; 10 pcs",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "Tape; 4 rolls",
+   "qty": "4",
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  },
+  {
+   "n": 3,
+   "buyer_text": "72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot",
+   "qty": "120",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10253",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "chop saw whls, 14\"; 3 pcs",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10118",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

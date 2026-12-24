@@ -1,0 +1,136 @@
+{
+  "request": {
+    "id": "ex1-020",
+    "sender": "Magnus Ehrling <magnus.ehrling@stonebridge-elevator-service.example>",
+    "subject": "Items for the workshop",
+    "date": "Mon, 18 Jan 2027 09:05:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey,\n\nThe enquiry underneath is history, we bought those elsewhere. What we need today is this:\n\n- STICK WELDING ELECTRODES 1/8\" E7018, QTY 12.5 POUNDS\n- 5/32\" STICK ELECTRODES E7018, QTY 12.5 LB\n- 3/32\" STICK ROD 7018: 6 BOXES\n- 2\" FOIL TAPE / 9 RL\n- SPRAY BTLS 32OZ, QTY 30 PCS\n- 200 FEET POLYURETHANE TUBING 3/8\" BLACK (63-2141)\n- BRASS PIPE NIPPLES 3/8\" X 2\" / 30 NOS\n- FLAP DSCS 4-1/2\" 40 GRIT CERAMIC, QTY 6 CASES\n- 20PCS FLAP DSCS 4-1/2\" GRIT 120\n\nHoping for a quick turnaround on this one.\n\nMany thanks in advance,\nMagnus Ehrling\nStonebridge Elevator Service\n\n> -----Original Message-----\n> From: Magnus Ehrling\n> Sent: Wed, 04 Nov 2026 09:05:00 -0500\n> Hi, please let me have a price for:\n> NITRILE DISPOSABLE GLOVES X-LARGE / 7 BX\n> NO. 48 WORM DRIVE CLAMPS: 4 PC",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "40858846656fdc312a67894b3499c9fe7a6f9cd190a44d23a46da45d224310e6",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Stonebridge Elevator Service",
+        "buyer_person": "Magnus Ehrling",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "STICK WELDING ELECTRODES 1/8\" E7018, QTY 12.5 POUNDS",
+            "context_text": null,
+            "item_text": "STICK WELDING ELECTRODES 1/8\" E7018",
+            "part_no": null,
+            "qty_text": "12.5",
+            "uom_text": "POUNDS",
+            "other_text": "QTY",
+            "plain_words": "Stick welding electrodes 1/8 inch E7018"
+          },
+          {
+            "source_text": "5/32\" STICK ELECTRODES E7018, QTY 12.5 LB",
+            "context_text": null,
+            "item_text": "5/32\" STICK ELECTRODES E7018",
+            "part_no": null,
+            "qty_text": "12.5",
+            "uom_text": "LB",
+            "other_text": "QTY",
+            "plain_words": "Stick electrodes 5/32 inch E7018"
+          },
+          {
+            "source_text": "3/32\" STICK ROD 7018: 6 BOXES",
+            "context_text": null,
+            "item_text": "3/32\" STICK ROD 7018",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "BOXES",
+            "other_text": null,
+            "plain_words": "Stick rod 3/32 inch 7018"
+          },
+          {
+            "source_text": "2\" FOIL TAPE / 9 RL",
+            "context_text": null,
+            "item_text": "2\" FOIL TAPE",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "RL",
+            "other_text": null,
+            "plain_words": "Foil tape 2 inch"
+          },
+          {
+            "source_text": "SPRAY BTLS 32OZ, QTY 30 PCS",
+            "context_text": null,
+            "item_text": "SPRAY BTLS 32OZ",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "PCS",
+            "other_text": "QTY",
+            "plain_words": "Spray bottles 32 oz"
+          },
+          {
+            "source_text": "200 FEET POLYURETHANE TUBING 3/8\" BLACK (63-2141)",
+            "context_text": null,
+            "item_text": "POLYURETHANE TUBING 3/8\" BLACK",
+            "part_no": "63-2141",
+            "qty_text": "200",
+            "uom_text": "FEET",
+            "other_text": null,
+            "plain_words": "Polyurethane tubing 3/8 inch black"
+          },
+          {
+            "source_text": "BRASS PIPE NIPPLES 3/8\" X 2\" / 30 NOS",
+            "context_text": null,
+            "item_text": "BRASS PIPE NIPPLES 3/8\" X 2\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "NOS",
+            "other_text": null,
+            "plain_words": "Brass pipe nipples 3/8 inch x 2 inch"
+          },
+          {
+            "source_text": "FLAP DSCS 4-1/2\" 40 GRIT CERAMIC, QTY 6 CASES",
+            "context_text": null,
+            "item_text": "FLAP DSCS 4-1/2\" 40 GRIT CERAMIC",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "CASES",
+            "other_text": "QTY",
+            "plain_words": "Flap discs 4-1/2 inch 40 grit ceramic"
+          },
+          {
+            "source_text": "20PCS FLAP DSCS 4-1/2\" GRIT 120",
+            "context_text": null,
+            "item_text": "FLAP DSCS 4-1/2\" GRIT 120",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Flap discs 4-1/2 inch grit 120"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 25.3,
+        "cost_usd": 0.038779,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

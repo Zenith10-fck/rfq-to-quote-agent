@@ -1,0 +1,88 @@
+{
+ "id": "ex2-010",
+ "format": "pdf",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "4 chain, roller No.50 10 feet box",
+   "qty": "4",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10284",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "18 work gloves, nitrile coated large size pair",
+   "qty": "18",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10152",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "3 belts, V type A60 ea. RP-7981",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10280",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "40 SAE R2 hydraul. hose 1/2\" mtr",
+   "qty": "40",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_metres",
+   "why": "the amount cannot be turned into the unit we sell"
+  },
+  {
+   "n": 5,
+   "buyer_text": "35 A54 V-belt each",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10279",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "30 cup brushes, wire 4\" ea.",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10130",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "120 M12 hexagon nut zinc pieces",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "ex1-018",
+ "contact": "Farrah Dunne",
+ "company": "Sablewood Cabinet Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "roller chain #40 10 inch / 9 box"
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "roller chain",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "40",
+     "as": "#40"
+    },
+    "length": {
+     "value": "10",
+     "as": "10 inch"
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10283"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "leather drivers gloves lg / 18 pr"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "leather drivers gloves",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "lg"
+    }
+   },
+   "number": null,
+   "qty_text": "18",
+   "uom_text": "pr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10155"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "rlr chain #50 10 inch / 3 cs"
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "rlr chain",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "50",
+     "as": "#50"
+    },
+    "length": {
+     "value": "10",
+     "as": "10 inch"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10284"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "leather driver gloves medium / 6 pr"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "leather driver gloves",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "M",
+     "as": "medium"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "pr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10154"
+  }
+ ],
+ "drawn_text": [
+  "for Monday",
+  "roller chain #40 10 inch / 9 box",
+  "leather drivers gloves lg / 18 pr",
+  "rlr chain #50 10 inch / 3 cs",
+  "leather driver gloves medium / 6 pr",
+  "ask for discount"
+ ]
+}

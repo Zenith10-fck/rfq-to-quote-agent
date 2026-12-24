@@ -1,0 +1,77 @@
+{
+ "id": "ex2-004",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "ref 89-7413; 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10282",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "36-4976: plummer blocks, ucp 204 -- 4 doz",
+   "qty": "4",
+   "uom": "DZ",
+   "decision": "choose",
+   "item_id": "IT-10281",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "skt cap screws, m8 by 25; 1500 pieces",
+   "qty": "1500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10042",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "part no. 84-5677; 4 ea.",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10286",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "threaded bars, m12; 2 nos",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "length"
+   ],
+   "case": "missing_length",
+   "why": "what decides the item is not written: length"
+  },
+  {
+   "n": 6,
+   "buyer_text": "TP-5030: compression tee fittings, .5\"; 5 pieces",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10070",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  }
+ ]
+}

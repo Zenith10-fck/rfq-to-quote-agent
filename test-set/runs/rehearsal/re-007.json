@@ -1,0 +1,432 @@
+{
+  "id": "re-007",
+  "status": "ready",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Tina Bergeron <tbergeron@ironvale-welding-supply.example>",
+  "subject": "Spring turnaround items",
+  "date": "Fri, 09 Apr 2027 03:41:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Tina Bergeron",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "bi-metal hole saw 2.5\" - 30 pc",
+      "item_text": "bi-metal hole saw 2.5\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pc",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10194",
+      "unit_price": "8.93",
+      "line_total": "267.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10194",
+          "description": "Bi-metal hole saw 2-1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "2.5\"",
+              "ours": "2-1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 2-1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.93",
+          "line_total": "267.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bi-metal hole saw 2.5\""
+    },
+    {
+      "n": 2,
+      "source_text": "ball bearing 6205-2RS - 10 pieces",
+      "item_text": "ball bearing",
+      "context_text": null,
+      "part_no": "6205-2RS",
+      "qty_text": "10",
+      "uom_text": "pieces",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10273",
+      "unit_price": "7.92",
+      "line_total": "79.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10273",
+          "description": "Ball bearing 6205-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6205",
+              "ours": "6205",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6205, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.92",
+          "line_total": "79.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball bearing |  | 62052RS"
+    },
+    {
+      "n": 3,
+      "source_text": "hi-vis safety vest lrg - 10",
+      "item_text": "hi-vis safety vest lrg",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10173",
+      "unit_price": "6.39",
+      "line_total": "63.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10173",
+          "description": "Hi-vis safety vest size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "lrg",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size L.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.39",
+          "line_total": "63.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hi-vis safety vest lrg"
+    },
+    {
+      "n": 4,
+      "source_text": "all-thread rod M12 X 1m - 10 pc",
+      "item_text": "all-thread rod M12 X 1m",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pc",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10056",
+      "unit_price": "7.73",
+      "line_total": "77.30",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10056",
+          "description": "Threaded rod M12 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.73",
+          "line_total": "77.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "all-thread rod m12 x 1m"
+    },
+    {
+      "n": 5,
+      "source_text": "ball bearings 6202-2RS - 20 pcs",
+      "item_text": "ball bearings",
+      "context_text": null,
+      "part_no": "6202-2RS",
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10270",
+      "unit_price": "4.42",
+      "line_total": "88.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10270",
+          "description": "Ball bearing 6202-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6202",
+              "ours": "6202",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6202, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.42",
+          "line_total": "88.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball bearings |  | 62022RS"
+    },
+    {
+      "n": 6,
+      "source_text": "tape for masking 2\" - 9 rolls",
+      "item_text": "tape for masking 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "rolls",
+      "qty": "9",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10137",
+      "unit_price": "9.44",
+      "line_total": "84.96",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Roll length not written. We stock 60 yd only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "84.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape for masking 2\""
+    },
+    {
+      "n": 7,
+      "source_text": "silicone sealer gray 10 oz - 60 pcs",
+      "item_text": "silicone sealer gray 10 oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pcs",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10216",
+      "unit_price": "21.34",
+      "line_total": "1280.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10216",
+          "description": "Silicone sealant grey 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "gray",
+              "ours": "grey",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10 oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour grey, size 10 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "21.34",
+          "line_total": "1280.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "silicone sealer gray 10 oz"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1942.06",
+    "auto": 7,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Howdy,\n\nHere is a picture of the list from the shop floor. Can you quote it?\n\nLet me know the lead time and what shipping would run us.\n\nThank you,\nTina Bergeron\nPlant Engineer\nIronvale Welding Supply"
+    },
+    {
+      "kind": "image",
+      "name": "shoplist7827.jpeg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 55.6,
+    "cost_usd": 0.094095,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

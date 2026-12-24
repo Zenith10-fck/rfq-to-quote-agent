@@ -1,0 +1,358 @@
+{
+  "id": "ex3-018",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0017",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Devika Menon <dmenon@brightwater-tool-supply.example>",
+  "subject": "Price enquiry - consumables",
+  "date": "Mon, 17 May 2027 06:53:00 -0500",
+  "buyer_company": "BTS",
+  "buyer_person": "Devika Menon",
+  "reference": "52262/SK",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0017",
+    "name": "Brightwater Tool & Supply LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "10 pcs IT-10068",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "IT-10068",
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10068",
+      "unit_price": "7.84",
+      "line_total": "78.40",
+      "reasons": [],
+      "sentence": "Number IT-10068 is on file and nothing else written disagrees.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.84",
+          "line_total": "78.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | IT10068"
+    },
+    {
+      "n": 2,
+      "source_text": "wire rope, galvanised, 3/16 inch 150 ft",
+      "item_text": "wire rope, galvanised, 3/16 inch",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "ft",
+      "qty": "150",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10260",
+      "unit_price": "0.84",
+      "line_total": "126.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10260",
+          "description": "Wire rope galvanized 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16 inch",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.84",
+          "line_total": "126.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire rope, galvanised, 3/16 inch"
+    },
+    {
+      "n": 3,
+      "source_text": "instant coffee 4 pcs",
+      "item_text": "instant coffee",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "instant coffee"
+    },
+    {
+      "n": 4,
+      "source_text": "hi-vis safety vests, large 35 pcs",
+      "item_text": "hi-vis safety vests, large",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "pcs",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10173",
+      "unit_price": "6.59",
+      "line_total": "230.65",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10173",
+          "description": "Hi-vis safety vest size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size L.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.59",
+          "line_total": "230.65",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hi-vis safety vests, large"
+    },
+    {
+      "n": 5,
+      "source_text": "nylon insert lock nuts, M12, stainless 150 nos",
+      "item_text": "nylon insert lock nuts, M12, stainless",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "nos",
+      "qty": "150",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: finish or material stainless.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10038",
+          "description": "Nylon insert lock nut M12 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M12. Different: finish or material (buyer wrote stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.31",
+          "line_total": "46.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10037",
+          "description": "Nylon insert lock nut M10 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m12, this is M10), finish or material (buyer wrote stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "21.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nylon insert lock nuts, m12, stainless"
+    },
+    {
+      "n": 6,
+      "source_text": "wire rope, galv, 1/8 inch 100 foot",
+      "item_text": "wire rope, galv, 1/8 inch",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "foot",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10259",
+      "unit_price": "3.37",
+      "line_total": "337.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10259",
+          "description": "Wire rope galvanized 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 inch",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.37",
+          "line_total": "337.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire rope, galv, 1/8 inch"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "772.05",
+    "auto": 4,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day to you,\n\nEnclosed is our enquiry for the coming month.\n\nGive me a ring if you are not sure about anything.\n\nMany thanks,\nDevika Menon\nWorks Foreman\nBTS\nTel. +1 330 555 0113"
+    },
+    {
+      "kind": "pdf",
+      "name": "material_request_52262.pdf",
+      "page": 1,
+      "text": "BTS  PURCHASE ENQUIRY\nTel. +1 330 555 0113\nOur reference: 52262/SK\nDate: 17/05/2027\nPos.  Description of item  Qty required  Item no.\n1  10 pcs  IT-10068\n2  wire rope, galvanised, 3/16 inch  150 ft\n3  instant coffee  4 pcs\n4  hi-vis safety vests, large  35 pcs\n5  nylon insert lock nuts, M12, stainless  150 nos\n6  wire rope, galv, 1/8 inch  100 foot\nAuthorised by the stores manager.\nPlease quote our enquiry number in all correspondence."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 34.5,
+    "cost_usd": 0.056655,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

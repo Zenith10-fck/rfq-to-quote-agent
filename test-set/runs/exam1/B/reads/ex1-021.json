@@ -1,0 +1,106 @@
+{
+  "request": {
+    "id": "ex1-021",
+    "sender": "Paulette Greer <paulette.greer@postbox.example>",
+    "subject": "quote pls",
+    "date": "Mon, 18 Jan 2027 22:31:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey,\n\nUsing my private account because the office server is being replaced.\n\nWhat would these come to?\n\n  60 EACH OF ANTI-SPATTER SPRAY\n  2 BX OF TRASH LINERS 55 GAL\n  PILLOW BLOCKS UCP205 (20)\n  3 DOZEN OF PILLOW BLOCKS UCP 204\n  30 PCS OF WIRE CUP BRUSHES 3 IN\n  60 PCS OF GREASE NIPPLES 1/8 NPT 90 DEG\n\nPlease split the shipment if something is short.\n\nCheers,\nPaulette Greer\nLarkspur Food Machinery Ltd.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "acc89e90f1b4331c8f62c52a6606bc38edeadb20e82d502ac9f832ad2695c52e",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Larkspur Food Machinery Ltd.",
+        "buyer_person": "Paulette Greer",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "60 EACH OF ANTI-SPATTER SPRAY",
+            "context_text": null,
+            "item_text": "ANTI-SPATTER SPRAY",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "EACH",
+            "other_text": "OF",
+            "plain_words": "Anti-spatter spray"
+          },
+          {
+            "source_text": "2 BX OF TRASH LINERS 55 GAL",
+            "context_text": null,
+            "item_text": "TRASH LINERS 55 GAL",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "BX",
+            "other_text": "OF",
+            "plain_words": "Trash liners 55 gallon"
+          },
+          {
+            "source_text": "PILLOW BLOCKS UCP205 (20)",
+            "context_text": null,
+            "item_text": "PILLOW BLOCKS UCP205",
+            "part_no": "UCP205",
+            "qty_text": "20",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Pillow block bearing UCP205"
+          },
+          {
+            "source_text": "3 DOZEN OF PILLOW BLOCKS UCP 204",
+            "context_text": null,
+            "item_text": "PILLOW BLOCKS UCP 204",
+            "part_no": "UCP 204",
+            "qty_text": "3",
+            "uom_text": "DOZEN",
+            "other_text": "OF",
+            "plain_words": "Pillow block bearing UCP204"
+          },
+          {
+            "source_text": "30 PCS OF WIRE CUP BRUSHES 3 IN",
+            "context_text": null,
+            "item_text": "WIRE CUP BRUSHES 3 IN",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "PCS",
+            "other_text": "OF",
+            "plain_words": "Wire cup brush 3 inch"
+          },
+          {
+            "source_text": "60 PCS OF GREASE NIPPLES 1/8 NPT 90 DEG",
+            "context_text": null,
+            "item_text": "GREASE NIPPLES 1/8 NPT 90 DEG",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "PCS",
+            "other_text": "OF",
+            "plain_words": "Grease nipple 1/8 NPT 90 degree"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 30.5,
+        "cost_usd": 0.049778,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

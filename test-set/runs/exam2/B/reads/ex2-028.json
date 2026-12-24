@@ -1,0 +1,86 @@
+{
+  "request": {
+    "id": "ex2-028",
+    "sender": "Nilufar Rahimi <nilufar.rahimi@larkspur-food-machinery.example>",
+    "subject": "Need your rates",
+    "date": "Tue, 23 Mar 2027 00:04:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Morning all,\n\nCould I trouble you for a quotation on the items here:\n\nQty + unit  Wares\n=================\n10 off    wheel brushes, wire 6\"\n20 off    welding lens shade no. 10\n4 piece   valves, ball 1-1/4\"\n5 cs      valves, ball 3/4\" brass\n\nAwaiting your prompt response.\n\nWith thanks\nNilufar Rahimi\nLarkspur Food Machinery Ltd.\nPh. 608.555.0158",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "6b41ad0be71e30f08062ef163bd9aaa26e1aed065c7a16aede5d10c423237624",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "{\"value\": \"Larkspur Food Machinery Ltd.\"}",
+        "buyer_person": "Nilufar Rahimi",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "10 off    wheel brushes, wire 6\"",
+            "context_text": null,
+            "item_text": "wheel brushes, wire 6\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "wheel brushes, wire, 6 inch"
+          },
+          {
+            "source_text": "20 off    welding lens shade no. 10",
+            "context_text": null,
+            "item_text": "welding lens shade no. 10",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "welding lens shade number 10"
+          },
+          {
+            "source_text": "4 piece   valves, ball 1-1/4\"",
+            "context_text": null,
+            "item_text": "valves, ball 1-1/4\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "ball valves, 1-1/4 inch"
+          },
+          {
+            "source_text": "5 cs      valves, ball 3/4\" brass",
+            "context_text": null,
+            "item_text": "valves, ball 3/4\" brass",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "cs",
+            "other_text": null,
+            "plain_words": "ball valves, 3/4 inch, brass"
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 12.6,
+        "cost_usd": 0.017657,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

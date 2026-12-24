@@ -1,0 +1,248 @@
+{
+ "id": "re-023",
+ "contact": "Rusty Ferrell",
+ "company": "Halvorsen Marine",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "SHAFT COLLAR 1\" BORE",
+    "10 PC"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "SHAFT COLLAR",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "1",
+     "as": "1\" BORE"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "PC",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10291"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "SPACE HEATERS",
+    "9 PCS"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "SPACE HEATERS",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10048"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "MASKING TAPE ROLLS 1.5\"",
+    "2"
+   ],
+   "families": [
+    "masking_tape"
+   ],
+   "words": [
+    {
+     "as": "MASKING TAPE ROLLS",
+     "families": [
+      "masking_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "1-1/2",
+     "as": "1.5\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10136"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "SHAFT COLLAR 0.75\"",
+    "4 DOZEN"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "SHAFT COLLAR",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "3/4",
+     "as": "0.75\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "DOZEN",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10290"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "HM4329",
+    "",
+    "20 PCS"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "HM4329"
+   },
+   "qty_text": "20",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10052"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "",
+    "CARRIAGE BOLT 5/16-18 X 2\"",
+    "5 PC"
+   ],
+   "families": [
+    "carriage_bolt"
+   ],
+   "words": [
+    {
+     "as": "CARRIAGE BOLT",
+     "families": [
+      "carriage_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "5/16-18",
+     "as": "5/16-18"
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "PC",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10053"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "HM7153",
+    "FLAP DISC 4.5\" 120-GRIT",
+    "6 CASE"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "FLAP DISC",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4.5\""
+    },
+    "grit": {
+     "value": "120",
+     "as": "120-GRIT"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "HM7153"
+   },
+   "qty_text": "6",
+   "uom_text": "CASE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10114"
+  }
+ ],
+ "drawn_text": null
+}

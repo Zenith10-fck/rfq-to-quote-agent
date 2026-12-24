@@ -1,0 +1,53 @@
+{
+ "id": "re-013",
+ "format": "pdf",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "HEX BTS, M8 X 25 2,000 PIECES",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10005",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "HEX CAP BOLTS, M12 X 40 2,000",
+   "qty": "2000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10012",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "HEX NUT, M8 150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10017",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "FLT WASHERS, M16 400 PC",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10032",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  }
+ ]
+}

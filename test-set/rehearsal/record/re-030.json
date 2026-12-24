@@ -1,0 +1,947 @@
+{
+ "id": "re-030",
+ "contact": "Shelby Nordquist",
+ "company": "Sablewood Cabinet Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "HOSE CLMP NO. 48 EPDM LINED",
+    "35",
+    "PCS"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "HOSE CLMP",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "48",
+     "as": "NO. 48"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [
+    "EPDM LINED"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10099"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "GEAR CLAMPS SIZE #24 EPDM LINED",
+    "60",
+    ""
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "GEAR CLAMPS",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "24",
+     "as": "SIZE #24"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [
+    "EPDM LINED"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10098"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "100 GRT SANDING BELTS FOR BELT SANDER 6\" X 48\"",
+    "2",
+    "PC"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "SANDING BELTS FOR BELT SANDER",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "grit": {
+     "value": "100",
+     "as": "100 GRT"
+    },
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "PC",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10125"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "GEAR TYPE HOSE CLAMPS NO. 16",
+    "10",
+    "PCS"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "GEAR TYPE HOSE CLAMPS",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "16",
+     "as": "NO. 16"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10097"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "",
+    "GRIND WHLS 7\"",
+    "4",
+    ""
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "GRIND WHLS",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "7",
+     "as": "7\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10120"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "",
+    "BENCH GRINDER WIRE WHEELS 6\"",
+    "10",
+    ""
+   ],
+   "families": [
+    "wire_wheel"
+   ],
+   "words": [
+    {
+     "as": "BENCH GRINDER WIRE WHEELS",
+     "families": [
+      "wire_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "6",
+     "as": "6\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10131"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "",
+    "2X-LARGE HI VIS VSTS",
+    "10",
+    "EA"
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "HI VIS VSTS",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "2XL",
+     "as": "2X-LARGE"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10175"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "",
+    "OPEN TYPE BALL BRNGS 6203",
+    "20",
+    "PCS"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "BALL BRNGS",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "seal": {
+     "value": "open",
+     "as": "OPEN TYPE"
+    },
+    "number": {
+     "value": "6203",
+     "as": "6203"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10271"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "",
+    "PALLET TRUCKS",
+    "11",
+    "PCS"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "PALLET TRUCKS",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "11",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10300"
+  },
+  {
+   "n": 10,
+   "cells": [
+    "IT-10777",
+    "NYL INSERT LOCK NUTS M12",
+    "120",
+    "PIECES"
+   ],
+   "families": [
+    "nylon_lock_nut"
+   ],
+   "words": [
+    {
+     "as": "NYL INSERT LOCK NUTS",
+     "families": [
+      "nylon_lock_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "IT-10777"
+   },
+   "qty_text": "120",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10038"
+  },
+  {
+   "n": 11,
+   "cells": [
+    "",
+    "BALL BRNG 6208-2RS",
+    "20",
+    "EACH"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "BALL BRNG",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6208",
+     "as": "6208"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "EACH",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10275"
+  },
+  {
+   "n": 12,
+   "cells": [
+    "",
+    "V-BELTS A54",
+    "20",
+    "PC"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "V-BELTS",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A54",
+     "as": "A54"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "PC",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10279"
+  },
+  {
+   "n": 13,
+   "cells": [
+    "",
+    "HYD. HOSE LINE 3/8\" 100-R2 WITH CRIMPED ENDS",
+    "75",
+    "FOOT"
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "HYD. HOSE LINE",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    },
+    "grade": {
+     "value": "100R2",
+     "as": "100-R2"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "FOOT",
+   "pack": null,
+   "unknown": [
+    "WITH CRIMPED ENDS"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10266"
+  },
+  {
+   "n": 14,
+   "cells": [
+    "",
+    "HYDRAULIC PRESSURE HOSE 1/2\" 100R2 5000 PSI",
+    "100",
+    "FOOT"
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "HYDRAULIC PRESSURE HOSE",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    },
+    "grade": {
+     "value": "100R2",
+     "as": "100R2"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "FOOT",
+   "pack": null,
+   "unknown": [
+    "5000 PSI"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10267"
+  },
+  {
+   "n": 15,
+   "cells": [
+    "IT-10897",
+    "BALL BEARINGS 6203-2RS",
+    "35",
+    "EA"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "BALL BEARINGS",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6203",
+     "as": "6203"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "IT-10897"
+   },
+   "qty_text": "35",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10271"
+  },
+  {
+   "n": 16,
+   "cells": [
+    "",
+    "HEX NUT M8",
+    "120",
+    "PCS"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "HEX NUT",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10017"
+  },
+  {
+   "n": 17,
+   "cells": [
+    "",
+    "LARGE NITRILE COATED GLVS",
+    "2",
+    "DOZEN"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "NITRILE COATED GLVS",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "LARGE"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "DOZEN",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10152"
+  },
+  {
+   "n": 18,
+   "cells": [
+    "",
+    "WORK GLOVES WITH NITRILE COATING X-LG",
+    "18",
+    "PAIRS"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "WORK GLOVES WITH NITRILE COATING",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "X-LG"
+    }
+   },
+   "number": null,
+   "qty_text": "18",
+   "uom_text": "PAIRS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10153"
+  },
+  {
+   "n": 19,
+   "cells": [
+    "",
+    "COMP ELBOWS 1\"",
+    "8",
+    "PCS"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "COMP ELBOWS",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1",
+     "as": "1\""
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 20,
+   "cells": [
+    "",
+    "WIRE CUP BRSH 3\"",
+    "5",
+    "PCS"
+   ],
+   "families": [
+    "wire_cup_brush"
+   ],
+   "words": [
+    {
+     "as": "WIRE CUP BRSH",
+     "families": [
+      "wire_cup_brush"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3",
+     "as": "3\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10129"
+  },
+  {
+   "n": 21,
+   "cells": [
+    "",
+    "45 DEG. ZERK FTG",
+    "SOME",
+    "PC"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "ZERK FTG",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "angle": {
+     "value": "45 deg",
+     "as": "45 DEG."
+    }
+   },
+   "number": null,
+   "qty_text": "SOME",
+   "uom_text": "PC",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10106"
+  },
+  {
+   "n": 22,
+   "cells": [
+    "",
+    "COMPRESSION ELBOW, BRASS 1\"",
+    "16",
+    "EA"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "COMPRESSION ELBOW, BRASS",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1",
+     "as": "1\""
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 23,
+   "cells": [
+    "",
+    "COBALT DRILL BIT 3/8\" 135 DEGREE POINT",
+    "30",
+    "EACH"
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "COBALT DRILL BIT",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "EACH",
+   "pack": null,
+   "unknown": [
+    "135 DEGREE POINT"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10185"
+  },
+  {
+   "n": 24,
+   "cells": [
+    "",
+    "BALL TYPE VALVES STAINLESS",
+    "16",
+    "EA"
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "BALL TYPE VALVES",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "material": {
+     "value": "stainless",
+     "as": "STAINLESS"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10094"
+  },
+  {
+   "n": 25,
+   "cells": [
+    "",
+    "TRASH LNRS 55 GAL",
+    "150",
+    "PCS"
+   ],
+   "families": [
+    "trash_liner"
+   ],
+   "words": [
+    {
+     "as": "TRASH LNRS",
+     "families": [
+      "trash_liner"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "55 gal",
+     "as": "55 GAL"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10296"
+  }
+ ],
+ "drawn_text": null
+}

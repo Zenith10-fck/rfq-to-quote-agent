@@ -1,0 +1,181 @@
+{
+ "id": "dev-012",
+ "contact": "Gus Lindqvist",
+ "company": "KMW East",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "100 hex bolt M6x30"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex bolt",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "Hex bolts in zinc"
+   ],
+   "base": "IT-10003"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "50 SHCS M5x16 black"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "SHCS",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M5",
+     "as": "M5"
+    },
+    "length": {
+     "value": "16",
+     "as": "16"
+    },
+    "finish": {
+     "value": "black oxide",
+     "as": "black"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10040"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "50 SHCS M5x20 black"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "SHCS",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M5",
+     "as": "M5"
+    },
+    "length": {
+     "value": "20",
+     "as": "20"
+    },
+    "finish": {
+     "value": "black oxide",
+     "as": "black"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10040"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "200 hex nut M6"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nut",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10015"
+  }
+ ],
+ "drawn_text": [
+  "ORDER FOR ASSEMBLY",
+  "100 hex bolt M6x30",
+  "50 SHCS M5x16 black",
+  "50 SHCS M5x20 black",
+  "200 hex nut M6"
+ ]
+}

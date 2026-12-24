@@ -1,0 +1,83 @@
+{
+  "request": {
+    "id": "ex1-025",
+    "sender": "Lucinda Barr <lucinda@sablewood-cabinet.example>",
+    "subject": "Parts for site",
+    "date": "Wed, 20 Jan 2027 15:16:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good day,\n\nFile attached, same procedure as last year.\n\nLead time would be good to know too.\n\nCheers,\nLucinda Barr\nSablewood Cabinet Co.\n(815) 555-0166",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "Book36931.xlsx, sheet Tabelle1",
+        "text": "[Tabelle1 row 1]  | Enquiry list\n[Tabelle1 row 2]  | please complete the price column\n[Tabelle1 row 3]  | Seq | Order qty | Per | Goods\n[Tabelle1 row 4]  | group A\n[Tabelle1 row 5]  | 1 | 15 | pcs | pallet jack\n[Tabelle1 row 7]  | group B\n[Tabelle1 row 8]  | 2 | 10 |  | comp. tees 3/4\n[Tabelle1 row 9]  | 3 | 2 | dozen | set screw shaft collars 1",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "7497084367241c9869809d7b93b048d11aeceed8f0cf21136c465bb774f16ba2",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Lucinda Barr",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 | 15 | pcs | pallet jack",
+            "context_text": "group A",
+            "item_text": "pallet jack",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": "1",
+            "plain_words": "pallet jack"
+          },
+          {
+            "source_text": "2 | 10 |  | comp. tees 3/4",
+            "context_text": "group B",
+            "item_text": "comp. tees 3/4",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "2",
+            "plain_words": "compression tees 3/4"
+          },
+          {
+            "source_text": "3 | 2 | dozen | set screw shaft collars 1",
+            "context_text": "group B",
+            "item_text": "set screw shaft collars 1",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "dozen",
+            "other_text": "3",
+            "plain_words": "set screw shaft collars 1"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 13.9,
+        "cost_usd": 0.019763,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

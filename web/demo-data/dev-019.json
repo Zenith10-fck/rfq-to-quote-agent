@@ -1,0 +1,558 @@
+{
+  "id": "dev-019",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0007",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Ingrid Falk <ingrid.falk@oakhaven-conveyor.example>",
+  "subject": "tubing and ties",
+  "date": "Thu, 10 Dec 2026 11:27:00 -0500",
+  "buyer_company": "Oakhaven Conveyor Co.",
+  "buyer_person": "Ingrid Falk",
+  "reference": null,
+  "reply_by": "needed before Christmas shutdown",
+  "customer": {
+    "customer_id": "C0007",
+    "name": "Oakhaven Conveyor Co.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "cable ties | 4 in | black | 2 | cs",
+      "item_text": "cable ties | 4 in | black",
+      "context_text": "kind | size | colour | no. | per",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "cs",
+      "qty": "2",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10241",
+      "unit_price": "1.31",
+      "line_total": "26.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10241",
+          "description": "Cable tie 4 in black (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4 in",
+              "ours": "4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 4 in, colour black. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 10,
+          "unit_price": "1.31",
+          "line_total": "26.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cable ties | 4 in | black | kind | size | colour | no. | per"
+    },
+    {
+      "n": 2,
+      "source_text": "cable ties | 11 in | natural | 2 | cs",
+      "item_text": "cable ties | 11 in | natural",
+      "context_text": "kind | size | colour | no. | per",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "cs",
+      "qty": "2",
+      "uom": "CS",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: colour natural.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10242",
+          "description": "Cable tie 11 in black (bag of 100)",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "11 in",
+              "ours": "11 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "natural",
+              "ours": "black",
+              "status": "disagree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 11 in. Different: colour (buyer wrote natural, this is black). Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 50,
+          "unit_price": "5.84",
+          "line_total": "584.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10244",
+          "description": "Cable tie 14 in natural (bag of 100)",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "11 in",
+              "ours": "14 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "natural",
+              "ours": "natural",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour natural. Different: length (buyer wrote 11 in, this is 14 in). Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 20,
+          "unit_price": "3.14",
+          "line_total": "125.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10243",
+          "description": "Cable tie 14 in black (bag of 100)",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "11 in",
+              "ours": "14 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "natural",
+              "ours": "black",
+              "status": "disagree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: length (buyer wrote 11 in, this is 14 in), colour (buyer wrote natural, this is black). Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 10,
+          "unit_price": "6.76",
+          "line_total": "135.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cable ties | 11 in | natural | kind | size | colour | no. | per"
+    },
+    {
+      "n": 3,
+      "source_text": "clear hose | 3/4\" | | 100 | ft",
+      "item_text": "clear hose | 3/4\"",
+      "context_text": "kind | size | colour | no. | per",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "ft",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10254",
+      "unit_price": "3.03",
+      "line_total": "303.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10254",
+          "description": "PVC clear tubing 3/4 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/4 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.03",
+          "line_total": "303.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "clear hose | 3/4\" | kind | size | colour | no. | per"
+    },
+    {
+      "n": 4,
+      "source_text": "polyurethane tubing | 1/4\" OD | blue | 1 | roll",
+      "item_text": "polyurethane tubing | 1/4\" OD | blue",
+      "context_text": "kind | size | colour | no. | per",
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "roll",
+      "qty": "1",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10255",
+      "unit_price": "1.76",
+      "line_total": "880.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10255",
+          "description": "Polyurethane tubing 1/4 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "1/4\" od",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blue",
+              "ours": "blue",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 1/4 in, colour blue.",
+          "base_uom": "FT",
+          "uom": "RL",
+          "factor": 500,
+          "unit_price": "1.76",
+          "line_total": "880.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "polyurethane tubing | 1/4\" od | blue | kind | size | colour | no. | per"
+    },
+    {
+      "n": 5,
+      "source_text": "polyurethane tubing | 1/4\" OD | | 50 | ft",
+      "item_text": "polyurethane tubing | 1/4\" OD",
+      "context_text": "kind | size | colour | no. | per",
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "ft",
+      "qty": "50",
+      "uom": "FT",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Polyurethane tubing: the colour is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "color"
+      ],
+      "ask_values": {
+        "color": [
+          "blue",
+          "black"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10255",
+          "description": "Polyurethane tubing 1/4 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "1/4\" od",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 1/4 in. Not written: colour (this is blue).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.76",
+          "line_total": "88.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10256",
+          "description": "Polyurethane tubing 1/4 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "1/4\" od",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 1/4 in. Not written: colour (this is black).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.73",
+          "line_total": "86.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "polyurethane tubing | 1/4\" od | kind | size | colour | no. | per"
+    },
+    {
+      "n": 6,
+      "source_text": "tubing | 1/4\" | | 60 | ft",
+      "item_text": "tubing | 1/4\"",
+      "context_text": "kind | size | colour | no. | per",
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "ft",
+      "qty": "60",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Polyurethane tubing and PVC clear tubing. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10251",
+          "description": "PVC clear tubing 1/4 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 1/4 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.50",
+          "line_total": "30.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10255",
+          "description": "Polyurethane tubing 1/4 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 1/4 in. Not written: colour (this is blue).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.76",
+          "line_total": "105.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10256",
+          "description": "Polyurethane tubing 1/4 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 1/4 in. Not written: colour (this is black).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.73",
+          "line_total": "103.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tubing | 1/4\" | kind | size | colour | no. | per"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1209.20",
+    "auto": 3,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi, list attached. We paid less last year, so sharpen your pencil :)\n\nIngrid Falk\nOakhaven Conveyor Co."
+    },
+    {
+      "kind": "excel",
+      "name": "ties+tubing.xlsx, sheet Sheet1",
+      "page": null,
+      "text": "[Sheet1 row 1]  | Request for prices\n[Sheet1 row 3]  | THING |  |  | AMOUNT\n[Sheet1 row 4]  | kind | size | colour | no. | per\n[Sheet1 row 5]  | cable ties | 4 in | black | 2 | cs\n[Sheet1 row 6]  | cable ties | 11 in | natural | 2 | cs\n[Sheet1 row 8]  | clear hose | 3/4\" |  | 100 | ft\n[Sheet1 row 9]  | polyurethane tubing | 1/4\" OD | blue | 1 | roll\n[Sheet1 row 10]  | polyurethane tubing | 1/4\" OD |  | 50 | ft\n[Sheet1 row 11]  | tubing | 1/4\" |  | 60 | ft\n[Sheet1 row 13]  | needed before Christmas shutdown"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 48.9,
+    "cost_usd": 0.059985,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

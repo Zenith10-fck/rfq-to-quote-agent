@@ -1,0 +1,289 @@
+{
+ "id": "re-011",
+ "contact": "Duane Kittredge",
+ "company": "Three Forks Creamery",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "4 lithiun grease cartridge (quoted 2.40 by another house)"
+   ],
+   "families": [
+    "lithium_grease"
+   ],
+   "words": [
+    {
+     "as": "lithiun grease cartridge",
+     "families": [
+      "lithium_grease"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "4",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(quoted 2.40 by another house)"
+   ],
+   "typos": [
+    [
+     "lithiun",
+     "lithium"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10208"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "35 pcs vee belt"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "vee belt",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10279"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "v drive belts a60, 30 - can you beat 0.55?"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "v drive belts",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A60",
+     "as": "a60"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- can you beat 0.55?"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10280"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "35 mig weld. wire 0.045\""
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "mig weld. wire",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".045",
+     "as": "0.045\""
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10228"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "4 ea mig wire spools 0.030\" er70s-6"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "mig wire spools",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".030",
+     "as": "0.030\""
+    },
+    "wire_type": {
+     "value": "ER70S-6",
+     "as": "er70s-6"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10226"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "2,000 pc hx nuts m16 304 ss, your # 77-1458 - for the peoria job"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hx nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "m16"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "304 ss"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "77-1458"
+   },
+   "qty_text": "2,000",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- for the peoria job"
+   ],
+   "typos": [],
+   "other": [
+    "your"
+   ],
+   "context": [],
+   "base": "IT-10022"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "12.5 pounds floor sweeping powder - for the peoria job"
+   ],
+   "families": [
+    "floor_sweep"
+   ],
+   "words": [
+    {
+     "as": "floor sweeping powder",
+     "families": [
+      "floor_sweep"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "12.5",
+   "uom_text": "pounds",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- for the peoria job"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10294"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "1,500 ea hex nuts m16 zinc"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "m16"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "1,500",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10021"
+  }
+ ],
+ "drawn_text": null
+}

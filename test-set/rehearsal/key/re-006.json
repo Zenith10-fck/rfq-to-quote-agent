@@ -1,0 +1,44 @@
+{
+ "id": "re-006",
+ "format": "pdf",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "compression fitting 1/2 15 each",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  },
+  {
+   "n": 2,
+   "buyer_text": "padlocks 3 pcs",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "IV9112 flt washers M8 18-8 stainless 150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10028",
+   "ask_for": [],
+   "case": "own_number_unknown",
+   "why": "their number is not on file, but the words describe one item"
+  }
+ ]
+}

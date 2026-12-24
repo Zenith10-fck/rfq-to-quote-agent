@@ -1,0 +1,169 @@
+{
+ "id": "ex3-025",
+ "contact": "Brigitte Oosterhuis",
+ "company": "Stonebridge Elevator Service",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "20 lb of 5/32\" stick electrodes E7018"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "stick electrodes",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/32",
+     "as": "5/32\""
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E7018"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "lb",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10232"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "16 ea of burrs in carbide 1/4\" tree form"
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "burrs in carbide",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    },
+    "shape": {
+     "value": "tree",
+     "as": "tree form"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10205"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "7 cartons of brass ball valves, lever operated 3/4\""
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "ball valves, lever operated",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "material": {
+     "value": "brass",
+     "as": "brass"
+    },
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "cartons",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10091"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "5 off of grinding disc 5\""
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "grinding disc",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5",
+     "as": "5\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10119"
+  }
+ ],
+ "drawn_text": [
+  "Needed in workshop",
+  "20 lb of 5/32\" stick electrodes E7018",
+  "16 ea of burrs in carbide 1/4\" tree form",
+  "7 cartons of brass ball valves, lever operated 3/4\"",
+  "5 off of grinding disc 5\"",
+  "wanted next week"
+ ]
+}

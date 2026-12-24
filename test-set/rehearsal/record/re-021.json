@@ -1,0 +1,80 @@
+{
+ "id": "re-021",
+ "contact": "Patti Schreiber",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "25 or 30",
+    "pcs",
+    "JIC male straight adapter # 12"
+   ],
+   "families": [
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "JIC male straight adapter",
+     "families": [
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "12",
+     "as": "# 12"
+    }
+   },
+   "number": null,
+   "qty_text": "25 or 30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10083"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "6",
+    "",
+    "lthr drivers XL"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "lthr drivers",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "XL"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10156"
+  }
+ ],
+ "drawn_text": null
+}

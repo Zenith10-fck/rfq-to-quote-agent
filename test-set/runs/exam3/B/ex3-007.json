@@ -1,0 +1,424 @@
+{
+  "id": "ex3-007",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0024",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Lachlan Whitford <lwhitford@quillfeather-printing-works.example>",
+  "subject": "Supplies for site, prices please",
+  "date": "Thu, 06 May 2027 20:59:00 -0500",
+  "buyer_company": "Quillfeather Printing Works",
+  "buyer_person": "Lachlan Whitford",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0024",
+    "name": "Quillfeather Printing Works",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | 400 | pieces | washers, M8, BZP",
+      "item_text": "washers, M8, BZP",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "pieces",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bzp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "48.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bzp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "36.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washers, m8, bzp"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | 35 | ea | 61-2776",
+      "item_text": "61-2776",
+      "context_text": null,
+      "part_no": "61-2776",
+      "qty_text": "35",
+      "uom_text": "ea",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10220",
+      "unit_price": "14.81",
+      "line_total": "518.35",
+      "reasons": [],
+      "sentence": "Number 61-2776 is on file and nothing else written disagrees.",
+      "notes": [
+        "Size not written. We stock 17 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10220",
+          "description": "Marking paint white 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "white",
+              "status": "not_written"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "17 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is white), size (this is 17 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.81",
+          "line_total": "518.35",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "61-2776 |  | 612776"
+    },
+    {
+      "n": 3,
+      "source_text": "3 | 5 | pieces | 59-8613 MIG wire for welding, .035, 33 lbs spool",
+      "item_text": "MIG wire for welding, .035, 33 lbs spool",
+      "context_text": null,
+      "part_no": "59-8613",
+      "qty_text": "5",
+      "uom_text": "pieces",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 59-8613 is MIG wire ER70S-6 .045 in 33 lb spool, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".035",
+              "ours": ".045 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lbs",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: spool size 33 lb. Different: wire size (buyer wrote .035, this is .045 in). Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "75.40",
+          "line_total": "377.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".035",
+              "ours": ".035 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lbs",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .035 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "74.09",
+          "line_total": "370.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig wire for welding, .035, 33 lbs spool |  | 598613"
+    },
+    {
+      "n": 4,
+      "source_text": "4 | 100 | mtr | PU pneumatic tubing, 0.375\" OD, black",
+      "item_text": "PU pneumatic tubing, 0.375\" OD, black",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "mtr",
+      "qty": "100",
+      "uom": "M",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a metre into our unit for this item. We sell it by the foot.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "0.375\" od",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour black.",
+          "base_uom": "FT",
+          "uom": "M",
+          "factor": null,
+          "unit_price": "4.75",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a metre into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "pu pneumatic tubing, 0.375\" od, black"
+    },
+    {
+      "n": 5,
+      "source_text": "5 | 4 | ea | MIG wire, 0.030\", 33 lbs spool",
+      "item_text": "MIG wire, 0.030\", 33 lbs spool",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "ea",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10226",
+      "unit_price": "69.51",
+      "line_total": "278.04",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Wire type not written. We stock ER70S-6 only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "0.030\"",
+              "ours": ".030 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lbs",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .030 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "69.51",
+          "line_total": "278.04",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig wire, 0.030\", 33 lbs spool"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "796.39",
+    "auto": 2,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi guys,\n\nEnclosed is our enquiry for the coming month.\n\nWas good to meet your driver last time.\n\nThank you and best regards,\nLachlan Whitford\nQuillfeather Printing Works\nPlease consider the environment before printing."
+    },
+    {
+      "kind": "excel",
+      "name": "consumables_May_3368.xlsx, sheet Enquiry list",
+      "page": null,
+      "text": "[Enquiry list row 1] ENQUIRY FOR CONSUMABLES\n[Enquiry list row 2] Prepared by stores\n[Enquiry list row 4] Item | Quantity req | UoM | Material\n[Enquiry list row 5] Workshop\n[Enquiry list row 6] 1 | 400 | pieces | washers, M8, BZP\n[Enquiry list row 7] 2 | 35 | ea | 61-2776\n[Enquiry list row 9] Stores\n[Enquiry list row 10] 3 | 5 | pieces | 59-8613 MIG wire for welding, .035, 33 lbs spool\n[Enquiry list row 11] 4 | 100 | mtr | PU pneumatic tubing, 0.375\" OD, black\n[Enquiry list row 12] 5 | 4 | ea | MIG wire, 0.030\", 33 lbs spool\n[Enquiry list row 14] Please return by email"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 46.2,
+    "cost_usd": 0.080376,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

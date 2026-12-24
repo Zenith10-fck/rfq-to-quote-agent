@@ -1,0 +1,404 @@
+{
+  "request": {
+    "id": "re-010",
+    "sender": "Rosa Villalobos <rvillalobos@brightwater-tool-supply.example>",
+    "subject": "pricing on a few things",
+    "date": "Tue, 13 Apr 2027 13:01:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey there,\n\nThis was taped to my door this morning. What would it cost?\n\nWill call is fine too, one of us is in town every Thursday.\n\nAppreciate it,\nRosa Villalobos\nPurchasing\nBrightwater Tool & Supply LLC\n616-555-0184 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "photo-5733.jpeg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "8ab3cdf6ead4a00ad55e42d587a97f25c989874c023af8ebdb8056e3bec41815",
+    "image_names": [
+      "photo-5733.jpeg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Supply LLC",
+        "buyer_person": "Rosa Villalobos",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "Need by Thurs",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "3/16\" HSS jobber length drill bits - 2 pk",
+            "context_text": null,
+            "item_text": "3/16\" HSS jobber length drill bits",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pk",
+            "other_text": null,
+            "plain_words": "3/16 inch high speed steel jobber length drill bits",
+            "word_meanings": [
+              {
+                "written": "HSS",
+                "meaning": "High Speed Steel"
+              }
+            ]
+          },
+          {
+            "source_text": "6 dz 1 gal way oil jugs",
+            "context_text": null,
+            "item_text": "1 gal way oil jugs",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "1 gallon way oil jugs",
+            "word_meanings": [
+              {
+                "written": "gal",
+                "meaning": "gallon"
+              }
+            ]
+          },
+          {
+            "source_text": "1/2\" clear PVC tube - 200 foot",
+            "context_text": null,
+            "item_text": "1/2\" clear PVC tube",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "foot",
+            "other_text": null,
+            "plain_words": "1/2 inch clear polyvinyl chloride tube",
+            "word_meanings": [
+              {
+                "written": "PVC",
+                "meaning": "Polyvinyl Chloride"
+              }
+            ]
+          },
+          {
+            "source_text": "all-thread rod M16 x 1 m - 2",
+            "context_text": null,
+            "item_text": "all-thread rod M16 x 1 m",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "all-thread rod M16 x 1 meter",
+            "word_meanings": [
+              {
+                "written": "m",
+                "meaning": "meter"
+              }
+            ]
+          },
+          {
+            "source_text": "moly grease crtg 14oz - 30 pcs",
+            "context_text": null,
+            "item_text": "moly grease crtg 14oz",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "molybdenum grease cartridge 14 ounce",
+            "word_meanings": [
+              {
+                "written": "moly",
+                "meaning": "molybdenum"
+              },
+              {
+                "written": "crtg",
+                "meaning": "cartridge"
+              },
+              {
+                "written": "oz",
+                "meaning": "ounce"
+              }
+            ]
+          },
+          {
+            "source_text": "air couplers 3/8\" - 3 pcs",
+            "context_text": null,
+            "item_text": "air couplers 3/8\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "air couplers 3/8 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "HSS jobber drill bit 3/8\" - 30",
+            "context_text": null,
+            "item_text": "HSS jobber drill bit 3/8\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "high speed steel jobber drill bit 3/8 inch",
+            "word_meanings": [
+              {
+                "written": "HSS",
+                "meaning": "High Speed Steel"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Shop list",
+            "about_items": false
+          },
+          {
+            "text": "Need by Thurs",
+            "about_items": false
+          },
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "This was taped to my door this morning. What would it cost?",
+            "about_items": false
+          },
+          {
+            "text": "Will call is fine too, one of us is in town every Thursday.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Rosa Villalobos",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing",
+            "about_items": false
+          },
+          {
+            "text": "Brightwater Tool & Supply LLC",
+            "about_items": false
+          },
+          {
+            "text": "616-555-0184 cell",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 58.8,
+        "cost_usd": 0.081478,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Brightwater Tool &amp; Supply LLC",
+        "buyer_person": "Rosa Villalobos",
+        "reference": null,
+        "reply_by": null,
+        "lines": [
+          {
+            "source_text": "3/16\" HSS jobber length drill bits - 2 pk",
+            "context_text": null,
+            "item_text": "3/16\" HSS jobber length drill bits",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pk",
+            "other_text": null,
+            "plain_words": "3/16 inch HSS jobber length drill bits",
+            "word_meanings": [
+              {
+                "written": "HSS",
+                "meaning": "High Speed Steel"
+              },
+              {
+                "written": "pk",
+                "meaning": "pack"
+              }
+            ]
+          },
+          {
+            "source_text": "6 dz 1 gal way oil jugs",
+            "context_text": null,
+            "item_text": "1 gal way oil jugs",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "1 gallon way oil jugs",
+            "word_meanings": [
+              {
+                "written": "dz",
+                "meaning": "dozen"
+              },
+              {
+                "written": "gal",
+                "meaning": "gallon"
+              }
+            ]
+          },
+          {
+            "source_text": "1/2\" clear PVC tube - 200 foot",
+            "context_text": null,
+            "item_text": "1/2\" clear PVC tube",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "foot",
+            "other_text": null,
+            "plain_words": "1/2 inch clear PVC tube",
+            "word_meanings": [
+              {
+                "written": "PVC",
+                "meaning": "polyvinyl chloride"
+              }
+            ]
+          },
+          {
+            "source_text": "all-thread rod M16 x 1 m - 2",
+            "context_text": null,
+            "item_text": "all-thread rod M16 x 1 m",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "all-thread rod M16 x 1 meter",
+            "word_meanings": [
+              {
+                "written": "m",
+                "meaning": "meter"
+              }
+            ]
+          },
+          {
+            "source_text": "moly grease crtg 14oz - 30 pcs",
+            "context_text": null,
+            "item_text": "moly grease crtg 14oz",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "molybdenum grease cartridge 14 ounce",
+            "word_meanings": [
+              {
+                "written": "moly",
+                "meaning": "molybdenum"
+              },
+              {
+                "written": "crtg",
+                "meaning": "cartridge"
+              },
+              {
+                "written": "oz",
+                "meaning": "ounce"
+              }
+            ]
+          },
+          {
+            "source_text": "air couplers 3/8\" - 3 pcs",
+            "context_text": null,
+            "item_text": "air couplers 3/8\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "air couplers 3/8 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "HSS jobber drill bit 3/8\" - 30",
+            "context_text": null,
+            "item_text": "HSS jobber drill bit 3/8\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "HSS jobber drill bit 3/8 inch",
+            "word_meanings": [
+              {
+                "written": "HSS",
+                "meaning": "High Speed Steel"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "This was taped to my door this morning.",
+            "about_items": false
+          },
+          {
+            "text": "What would it cost?",
+            "about_items": false
+          },
+          {
+            "text": "Will call is fine too, one of us is in town every Thursday.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Rosa Villalobos",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing",
+            "about_items": false
+          },
+          {
+            "text": "Brightwater Tool & Supply LLC",
+            "about_items": false
+          },
+          {
+            "text": "616-555-0184 cell",
+            "about_items": false
+          },
+          {
+            "text": "Shop list",
+            "about_items": false
+          },
+          {
+            "text": "Need by Thurs",
+            "about_items": false
+          }
+        ],
+        "instructions_quote": null,
+        "legibility": "clear"
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 40.9,
+        "cost_usd": 0.064962,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

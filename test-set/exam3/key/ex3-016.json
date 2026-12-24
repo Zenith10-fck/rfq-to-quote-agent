@@ -1,0 +1,66 @@
+{
+ "id": "ex3-016",
+ "format": "pdf",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "IT-10178 drills, hss jobber 3/8\" 5 pcs",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 2,
+   "buyer_text": "flat washers, round m16 inox a2 penny size 5 box",
+   "qty": "5",
+   "uom": "BX",
+   "decision": "choose",
+   "item_id": "IT-10032",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 3,
+   "buyer_text": "pvc clear tubing 75 ft",
+   "qty": "75",
+   "uom": "FT",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "inner"
+   ],
+   "case": "missing_inner",
+   "why": "what decides the item is not written: inner"
+  },
+  {
+   "n": 4,
+   "buyer_text": "site fencing 16 pcs",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "shaft collars with set screw 1\" balanced 20 off",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10291",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  }
+ ]
+}

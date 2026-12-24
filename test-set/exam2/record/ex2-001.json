@@ -1,0 +1,139 @@
+{
+ "id": "ex2-001",
+ "contact": "Ignacio Belmonte",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "6 bx chain, roller"
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "chain, roller",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10284"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "7 bx chain, roller, size 40"
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "chain, roller",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "40",
+     "as": "size 40"
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10283"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "30 nos JIC fitting, -10"
+   ],
+   "families": [
+    "jic_elbow",
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "JIC fitting",
+     "families": [
+      "jic_elbow",
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "-10"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10082"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "6 pkg leather driving gloves, L"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "leather driving gloves",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "L"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "pkg",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10155"
+  }
+ ],
+ "drawn_text": null
+}

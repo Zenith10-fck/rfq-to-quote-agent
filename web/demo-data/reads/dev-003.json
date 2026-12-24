@@ -1,0 +1,195 @@
+{
+  "request": {
+    "id": "dev-003",
+    "sender": "Granite Peak Purchasing <purchasing@granite-peak-mining-services.example>",
+    "subject": "RFQ GP-20817",
+    "date": "Tue, 17 Nov 2026 14:05:00 -0600",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good afternoon,\n\nOur request is attached. Please quote each line.\n\nDenise Okafor\nGranite Peak Mining Services",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "RFQ_GP-20817.pdf",
+        "text": "Granite Peak Mining Services  REQUEST FOR QUOTATION\nDuluth, Minnesota\nRFQ no: GP-20817\nDate: 17 Nov 2026\nReply by: 24 Nov 2026\nLn  Qty  Unit  Description\n1  40  EA  JIC ADAPTER MALE STRAIGHT -6\n2  12  EA  JIC ADAPTER MALE 90 DEG ELBOW -8\n3  10  EA  JIC FITTING -6\n4  250  FT  HYD HOSE 100R2 1/4\"\n5  60  FT  HYDRAULIC HOSE 1/4 IN\n6  6  EA  BALL VALVE 1/2\" S/S\nDeliver to: Warehouse 2, Duluth.\nRequested by: Denise Okafor",
+        "other_order": "Granite Peak Mining Services\nDuluth, Minnesota\nREQUEST FOR QUOTATION\nRFQ no: GP-20817\nDate: 17 Nov 2026\nReply by: 24 Nov 2026\nLn\nQty\nUnit\nDescription\n1\n40\nEA\nJIC ADAPTER MALE STRAIGHT -6\n2\n12\nEA\nJIC ADAPTER MALE 90 DEG ELBOW -8\n3\n10\nEA\nJIC FITTING -6\n4\n250\nFT\nHYD HOSE 100R2 1/4\"\n5\n60\nFT\nHYDRAULIC HOSE 1/4 IN\n6\n6\nEA\nBALL VALVE 1/2\" S/S\nDeliver to: Warehouse 2, Duluth.\nRequested by: Denise Okafor",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "6911d418baad6613adcf474faa4bf2be7e0f492a15f9d95b7a6e4042efc2215f",
+    "image_names": [
+      "RFQ_GP-20817.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Granite Peak Mining Services",
+        "buyer_person": "Denise Okafor",
+        "reference": "GP-20817",
+        "reply_by": "24 Nov 2026",
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "1  40  EA  JIC ADAPTER MALE STRAIGHT -6",
+            "context_text": null,
+            "item_text": "JIC ADAPTER MALE STRAIGHT -6",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": "EA",
+            "other_text": "1",
+            "plain_words": "JIC adapter male straight -6",
+            "word_meanings": []
+          },
+          {
+            "source_text": "2  12  EA  JIC ADAPTER MALE 90 DEG ELBOW -8",
+            "context_text": null,
+            "item_text": "JIC ADAPTER MALE 90 DEG ELBOW -8",
+            "part_no": null,
+            "qty_text": "12",
+            "uom_text": "EA",
+            "other_text": "2",
+            "plain_words": "JIC adapter male 90 degree elbow -8",
+            "word_meanings": [
+              {
+                "written": "DEG",
+                "meaning": "degree"
+              }
+            ]
+          },
+          {
+            "source_text": "3  10  EA  JIC FITTING -6",
+            "context_text": null,
+            "item_text": "JIC FITTING -6",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "EA",
+            "other_text": "3",
+            "plain_words": "JIC fitting -6",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4  250  FT  HYD HOSE 100R2 1/4\"",
+            "context_text": null,
+            "item_text": "HYD HOSE 100R2 1/4\"",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "FT",
+            "other_text": "4",
+            "plain_words": "Hydraulic hose 100R2 1/4 inch",
+            "word_meanings": [
+              {
+                "written": "HYD",
+                "meaning": "Hydraulic"
+              }
+            ]
+          },
+          {
+            "source_text": "5  60  FT  HYDRAULIC HOSE 1/4 IN",
+            "context_text": null,
+            "item_text": "HYDRAULIC HOSE 1/4 IN",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "FT",
+            "other_text": "5",
+            "plain_words": "Hydraulic hose 1/4 inch",
+            "word_meanings": [
+              {
+                "written": "IN",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "6  6  EA  BALL VALVE 1/2\" S/S",
+            "context_text": null,
+            "item_text": "BALL VALVE 1/2\" S/S",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "EA",
+            "other_text": "6",
+            "plain_words": "Ball valve 1/2 inch stainless steel",
+            "word_meanings": [
+              {
+                "written": "S/S",
+                "meaning": "stainless steel"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good afternoon,",
+            "about_items": false
+          },
+          {
+            "text": "Our request is attached.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote each line.",
+            "about_items": false
+          },
+          {
+            "text": "Denise Okafor",
+            "about_items": false
+          },
+          {
+            "text": "Granite Peak Mining Services",
+            "about_items": false
+          },
+          {
+            "text": "Duluth, Minnesota",
+            "about_items": false
+          },
+          {
+            "text": "REQUEST FOR QUOTATION",
+            "about_items": false
+          },
+          {
+            "text": "RFQ no: GP-20817",
+            "about_items": false
+          },
+          {
+            "text": "Date: 17 Nov 2026",
+            "about_items": false
+          },
+          {
+            "text": "Reply by: 24 Nov 2026",
+            "about_items": false
+          },
+          {
+            "text": "Ln  Qty  Unit  Description",
+            "about_items": false
+          },
+          {
+            "text": "Deliver to: Warehouse 2, Duluth.",
+            "about_items": false
+          },
+          {
+            "text": "Requested by: Denise Okafor",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 42.3,
+        "cost_usd": 0.076682,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

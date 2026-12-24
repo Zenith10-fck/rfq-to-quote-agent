@@ -1,0 +1,668 @@
+{
+  "id": "ex2-027",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Wiremu Parata <wparata@maplewick-furniture.example>",
+  "subject": "Spares - please advise",
+  "date": "Mon, 22 Mar 2027 17:38:00 -0500",
+  "buyer_company": "Maplewick Furniture",
+  "buyer_person": "Wiremu Parata",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "wdg anchors .5\"x7\" Qty: 35 off",
+      "item_text": "wdg anchors .5\"x7\" qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "off",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 7\".",
+      "notes": [
+        "Read \"wdg\" as \"wedge\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "7\"",
+              "ours": "5-1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Different: length (buyer wrote 7\", this is 5-1/2 in). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.89",
+          "line_total": "66.15",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "7\"",
+              "ours": "4 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Different: length (buyer wrote 7\", this is 4 in). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.19",
+          "line_total": "41.65",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10061",
+          "description": "Wedge anchor 5/8 x 6 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "5/8 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "7\"",
+              "ours": "6 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote .5\", this is 5/8 in), length (buyer wrote 7\", this is 6 in). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.46",
+          "line_total": "51.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wdg anchors .5\"x7\" qty"
+    },
+    {
+      "n": 2,
+      "source_text": "bearing 6204 sealed Qty: 60 pieces",
+      "item_text": "bearing 6204 sealed qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pieces",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10272",
+      "unit_price": "3.28",
+      "line_total": "196.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10272",
+          "description": "Ball bearing 6204-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6204",
+              "ours": "6204",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "sealed",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6204, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.28",
+          "line_total": "196.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearing 6204 sealed qty"
+    },
+    {
+      "n": 3,
+      "source_text": "work gloves, nitrile coated Qty: 24 pairs - urgent, line is down",
+      "item_text": "work gloves, nitrile coated qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "24",
+      "uom_text": "pairs",
+      "qty": "24",
+      "uom": "PR",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Nitrile coated work gloves: the glove size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "glove_size"
+      ],
+      "ask_values": {
+        "glove_size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10150",
+          "description": "Nitrile coated work gloves size S",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "S",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is S).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.26",
+          "line_total": "54.24",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10151",
+          "description": "Nitrile coated work gloves size M",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "M",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is M).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.84",
+          "line_total": "68.16",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "L",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is L).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.35",
+          "line_total": "56.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "work gloves, nitrile coated qty"
+    },
+    {
+      "n": 4,
+      "source_text": "ball bearing 6208-2RS Qty: 35",
+      "item_text": "ball bearing 6208-2RS qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10275",
+      "unit_price": "9.44",
+      "line_total": "330.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10275",
+          "description": "Ball bearing 6208-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6208",
+              "ours": "6208",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6208, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "330.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball bearing 6208-2rs qty"
+    },
+    {
+      "n": 5,
+      "source_text": "ball-brgs 6202-2RS Qty: 20 off",
+      "item_text": "ball-brgs 6202-2RS qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "off",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10270",
+      "unit_price": "4.42",
+      "line_total": "88.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10270",
+          "description": "Ball bearing 6202-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6202",
+              "ours": "6202",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6202, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.42",
+          "line_total": "88.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball-brgs 6202-2rs qty"
+    },
+    {
+      "n": 6,
+      "source_text": "set scr. collars 1\" Qty: 2 off",
+      "item_text": "set scr. collars 1\" qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "off",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10291",
+      "unit_price": "1.32",
+      "line_total": "2.64",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10291",
+          "description": "Shaft collar set screw 1 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "1\"",
+              "ours": "1 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: bore size 1 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.32",
+          "line_total": "2.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "set scr. collars 1\" qty"
+    },
+    {
+      "n": 7,
+      "source_text": "1/8 NPT lubrication nipples Qty: 60 ea. (for machine 4)",
+      "item_text": "1/8 NPT lubrication nipples qty 4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "ea.",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Grease fitting: the angle is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "angle"
+      ],
+      "ask_values": {
+        "angle": [
+          "straight",
+          "45 deg"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10105",
+          "description": "Grease fitting 1/8 NPT straight",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": null,
+              "ours": "straight",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Not written: angle (this is straight).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.27",
+          "line_total": "16.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10106",
+          "description": "Grease fitting 1/8 NPT 45 deg",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": null,
+              "ours": "45 deg",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Not written: angle (this is 45 deg).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.38",
+          "line_total": "22.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/8 npt lubrication nipples qty 4"
+    },
+    {
+      "n": 8,
+      "source_text": "IT-10185: cobalt twist drills .5\" Qty: 35 pcs",
+      "item_text": "cobalt twist drills .5\" qty",
+      "context_text": null,
+      "part_no": "IT-10185",
+      "qty_text": "35",
+      "uom_text": "pcs",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10185 is Cobalt drill bit 3/8 in, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote .5\", this is 3/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.66",
+          "line_total": "198.10",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.98",
+          "line_total": "419.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt twist drills .5\" qty |  | IT10185"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "618.24",
+    "auto": 4,
+    "choose": 1,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Salutations from the shop floor,\n\nPlease revert with your best rates for the undermentioned goods:\n\nwdg anchors .5\"x7\"\n    Qty: 35 off\n\nbearing 6204 sealed\n    Qty: 60 pieces\n\nwork gloves, nitrile coated\n    Qty: 24 pairs - urgent, line is down\n\nball bearing 6208-2RS\n    Qty: 35\n\nball-brgs 6202-2RS\n    Qty: 20 off\n\nset scr. collars 1\"\n    Qty: 2 off\n\n1/8 NPT lubrication nipples\n    Qty: 60 ea. (for machine 4)\n\nIT-10185: cobalt twist drills .5\"\n    Qty: 35 pcs\n\nCollection by our own driver is possible.\n\nKind rgds\nWiremu Parata\nSite foreman\nMaplewick Furniture\nPh. 419.555.0130"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 32.7,
+    "cost_usd": 0.058208,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

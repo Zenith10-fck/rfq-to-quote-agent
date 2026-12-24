@@ -1,0 +1,99 @@
+{
+ "id": "ex1-009",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "ptfe tape 1/2\", qty 7 rolls",
+   "qty": "7",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10143",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "allen bolts m12 x 50, qty 250 ea",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10045",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 3,
+   "buyer_text": "welding filter lenses shade 10 (TP-8080), qty 3 pieces",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10237",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "250nos black oxide flat wash. m8",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "finish_not_stocked",
+   "why": "no active item has this finish"
+  },
+  {
+   "n": 5,
+   "buyer_text": "cobalt drills 1/2, qty 4 pc",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10186",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "cobalt drills 3/8, qty 5 dz",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10185",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "grease 14 oz, qty 35 pc",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 8,
+   "buyer_text": "zerks straight, qty 60 nos",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "thread"
+   ],
+   "case": "missing_thread",
+   "why": "what decides the item is not written: thread"
+  }
+ ]
+}

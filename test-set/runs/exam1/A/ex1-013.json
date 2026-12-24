@@ -1,0 +1,306 @@
+{
+  "id": "ex1-013",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Conrad Yeo <conrad.yeo@halvorsen-marine-repair.example>",
+  "subject": "Pricing request",
+  "date": "Tue, 12 Jan 2027 17:50:00 -0500",
+  "buyer_company": "Halvorsen Marine Repair LLC",
+  "buyer_person": "Conrad Yeo",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | | 48 | pairs | lthr driver gloves, size XL",
+      "item_text": "lthr driver gloves, size XL",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "48",
+      "uom_text": "pairs",
+      "qty": "48",
+      "uom": "PR",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"lthr\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "lthr"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10156",
+          "description": "Leather driver gloves size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size XL.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "11.80",
+          "line_total": "566.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "lthr driver gloves, size xl"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | IT-10260 | 25 | feet | galv wire rope, 1/8 in",
+      "item_text": "galv wire rope, 1/8 in",
+      "context_text": null,
+      "part_no": "IT-10260",
+      "qty_text": "25",
+      "uom_text": "feet",
+      "qty": "25",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10260 is Wire rope galvanized 3/16 in, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10260",
+          "description": "Wire rope galvanized 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "3/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 1/8 in, this is 3/16 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.87",
+          "line_total": "21.75",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10259",
+          "description": "Wire rope galvanized 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.50",
+          "line_total": "87.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galv wire rope, 1/8 in |  | IT10260"
+    },
+    {
+      "n": 3,
+      "source_text": "3 | | 100 | feet | galvanized wire rope, 1/4 in",
+      "item_text": "galvanized wire rope, 1/4 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "feet",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10261",
+      "unit_price": "2.76",
+      "line_total": "276.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10261",
+          "description": "Wire rope galvanized 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4 in",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "2.76",
+          "line_total": "276.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galvanized wire rope, 1/4 in"
+    },
+    {
+      "n": 4,
+      "source_text": "4 | | 5 | pc | bimetal holesaws",
+      "item_text": "bimetal holesaws",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pc",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Bi-metal hole saw: the size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size"
+      ],
+      "ask_values": {
+        "size": [
+          "1 in",
+          "2-1/2 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10192",
+          "description": "Bi-metal hole saw 1 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.96",
+          "line_total": "39.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10194",
+          "description": "Bi-metal hole saw 2-1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "2-1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 2-1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.58",
+          "line_total": "47.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bimetal holesaws"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "276.00",
+    "auto": 1,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Greetings,\n\nYou will find the list enclosed, let me know what it costs.\n\nLead time would be good to know too.\n\nRegards,\nConrad Yeo\nHalvorsen Marine Repair LLC"
+    },
+    {
+      "kind": "excel",
+      "name": "Book58642.xlsx, sheet stock",
+      "page": null,
+      "text": "[stock row 1] Shop supplies Q1\n[stock row 3] status: open\n[stock row 4] Pos | Item code | Volume | Per | Article\n[stock row 5] 1 |  | 48 | pairs | lthr driver gloves, size XL\n[stock row 6] 2 | IT-10260 | 25 | feet | galv wire rope, 1/8 in\n[stock row 7] 3 |  | 100 | feet | galvanized wire rope, 1/4 in\n[stock row 8] 4 |  | 5 | pc | bimetal holesaws"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 16.1,
+    "cost_usd": 0.022023,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

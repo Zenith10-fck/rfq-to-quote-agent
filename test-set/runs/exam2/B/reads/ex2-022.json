@@ -1,0 +1,123 @@
+{
+  "request": {
+    "id": "ex2-022",
+    "sender": "Mateus Carvalho <mateus.carvalho@brightwater-tool-die.example>",
+    "subject": "Spares - please advise",
+    "date": "Wed, 17 Mar 2027 19:04:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "G'day,\n\nMy colleague typed the document, I only forward it. We need a quotation.\n\nAwaiting your prompt response.\n\nTa\nMateus Carvalho\nTool crib\nBrightwater Tool & Die LLC\nPh. 330.555.0172",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "consumables 5908.xlsx, sheet wants",
+        "text": "[wants row 1]  | Planner export\n[wants row 3]  | do not sort this sheet\n[wants row 4]  | Nos. | Item and size | Unit | Code\n[wants row 5]  | Department 1\n[wants row 6]  | 6 | pipe plgs, 1/2\" | boxes\n[wants row 7]  | 5 | HSS twist drills, 1/2\" | piece\n[wants row 8]  | 60 | straight male JIC adaptor, -10 | nos\n[wants row 9]  | 6 |  | pkg | 23-9539\n[wants row 10]  | 5-8 | lubrication nipples, 1/8 NPT | ea.\n[wants row 11]  | 2 | bi-metal h/saws | off\n[wants row 13]  | Department 2\n[wants row 14]  | 20 | HSS jobbers, 5/16\" | piece",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "52b43d97abf5fd255cc32e20302b80ab55c19512148830c72c74d181c23dab79",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Die LLC",
+        "buyer_person": "Mateus Carvalho",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": "do not sort this sheet",
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "6 | pipe plgs, 1/2\" | boxes",
+            "context_text": "Department 1",
+            "item_text": "pipe plgs, 1/2\"",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "pipe plugs, 1/2 inch"
+          },
+          {
+            "source_text": "5 | HSS twist drills, 1/2\" | piece",
+            "context_text": "Department 1",
+            "item_text": "HSS twist drills, 1/2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "HSS twist drills, 1/2 inch"
+          },
+          {
+            "source_text": "60 | straight male JIC adaptor, -10 | nos",
+            "context_text": "Department 1",
+            "item_text": "straight male JIC adaptor, -10",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "straight male JIC adaptor, size -10"
+          },
+          {
+            "source_text": "6 |  | pkg | 23-9539",
+            "context_text": "Department 1",
+            "item_text": "",
+            "part_no": "23-9539",
+            "qty_text": "6",
+            "uom_text": "pkg",
+            "other_text": null,
+            "plain_words": null
+          },
+          {
+            "source_text": "5-8 | lubrication nipples, 1/8 NPT | ea.",
+            "context_text": "Department 1",
+            "item_text": "lubrication nipples, 1/8 NPT",
+            "part_no": null,
+            "qty_text": "5-8",
+            "uom_text": "ea.",
+            "other_text": null,
+            "plain_words": "lubrication nipples, 1/8 inch NPT"
+          },
+          {
+            "source_text": "2 | bi-metal h/saws | off",
+            "context_text": "Department 1",
+            "item_text": "bi-metal h/saws",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "bi-metal hacksaws"
+          },
+          {
+            "source_text": "20 | HSS jobbers, 5/16\" | piece",
+            "context_text": "Department 2",
+            "item_text": "HSS jobbers, 5/16\"",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "HSS jobber drills, 5/16 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 31.5,
+        "cost_usd": 0.054522,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

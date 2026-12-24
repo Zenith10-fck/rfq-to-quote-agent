@@ -1,0 +1,407 @@
+{
+  "id": "re-020",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Vince Pagliaro <vince@thornbury-steel-erectors.example>",
+  "subject": "MRO quote for April",
+  "date": "Wed, 21 Apr 2027 00:17:00 -0500",
+  "buyer_company": "Thornbury Steel Erectors",
+  "buyer_person": "Vince Pagliaro",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "I am also looking for 120 ft tubing, 3/8 in.",
+      "item_text": "tubing, 3/8 in.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "ft",
+      "qty": "120",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Polyurethane tubing and PVC clear tubing. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8 in.",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.71",
+          "line_total": "565.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8 in.",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is blue).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.22",
+          "line_total": "386.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8 in.",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is black).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.75",
+          "line_total": "570.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tubing, 3/8 in"
+    },
+    {
+      "n": 2,
+      "source_text": "Go ahead and add 5 box your # TP-5819 too.",
+      "item_text": "your # TP-5819",
+      "context_text": null,
+      "part_no": "TP-5819",
+      "qty_text": "5",
+      "uom_text": "box",
+      "qty": "5",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10283",
+      "unit_price": "33.57",
+      "line_total": "167.85",
+      "reasons": [],
+      "sentence": "Number TP-5819 is on file and nothing else written disagrees.",
+      "notes": [
+        "Length not written. We stock 10 ft only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10283",
+          "description": "Roller chain #40 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "40",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "10 ft",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: chain size (this is 40), length (this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "33.57",
+          "line_total": "167.85",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "your # tp-5819 |  | TP5819"
+    },
+    {
+      "n": 3,
+      "source_text": "Then please quote me 5 dz of wedge ancs, 1/2 inx4 in.",
+      "item_text": "wedge ancs, 1/2 inx4 in.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "dz",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10059",
+      "unit_price": "1.28",
+      "line_total": "76.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"ancs\" as \"anchors\".",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4 in.",
+              "ours": "4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 4 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "1.28",
+          "line_total": "76.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge ancs, 1/2 inx4 in"
+    },
+    {
+      "n": 4,
+      "source_text": "The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and 300 pieces of soket head cap bolts, M8x25mm.",
+      "item_text": "wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "each",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10060",
+      "unit_price": "2.03",
+      "line_total": "10.15",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "5-1/2 in",
+              "ours": "5-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc pltd",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 5-1/2 in, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.03",
+          "line_total": "10.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd"
+    },
+    {
+      "n": 5,
+      "source_text": "The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and 300 pieces of soket head cap bolts, M8x25mm.",
+      "item_text": "soket head cap bolts, M8x25mm",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "pieces",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"wedge anchors for concrete 1/2 inx 5 1/2 in zinc pltd\". It is not clear if that belongs to this line.",
+      "notes": [
+        "Read \"soket\" as \"socket\".",
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10042",
+          "description": "Socket head cap screw M8 x 25 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25mm",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.87",
+          "line_total": "261.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "soket head cap bolts, m8x25mm"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "254.80",
+    "auto": 3,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey there,\n\nI am also looking for 120 ft tubing, 3/8 in. Go ahead and add 5 box your # TP-5819 too. Then please quote me 5 dz of wedge ancs, 1/2 inx4 in. The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and 300 pieces of soket head cap bolts, M8x25mm.\n\nWe take deliveries until 3:30, dock is around back.\n\nThanks so much,\nVince Pagliaro\nPlant Engineer\nThornbury Steel Erectors"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 53.4,
+    "cost_usd": 0.087676,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

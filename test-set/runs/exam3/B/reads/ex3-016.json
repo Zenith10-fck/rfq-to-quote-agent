@@ -1,0 +1,183 @@
+{
+  "request": {
+    "id": "ex3-016",
+    "sender": "Callum Strachan <callum@halvorsen-marine-repair.example>",
+    "subject": "Material for the slipway",
+    "date": "Thu, 13 May 2027 15:56:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello from the workshop,\n\nCan you price the attached for us?\n\nPlease send it as a PDF, my manager has to sign it.\n\nAll the best,\nCallum Strachan\nHalvorsen Marine Repair LLC",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Requisition_stores_36625.pdf",
+        "text": "Halvorsen Marine Repair LLC  Request for Quotation\nTel. +1 814 555 0172\nOur reference: 36625/SK\nDate: 13/05/2027\nPlease quote your best price and delivery for the items below.\nNo.  Article no.  Item  Qty required  Unit m.\n1  IT-10178  drills, hss jobber 3/8\"  5  pcs\n2  flat washers, round m16 inox a2 penny size  5  box\n3  pvc clear tubing  75  ft\n4  site fencing  16  pcs\n5  shaft collars with set screw 1\" balanced  20  off\nPlease confirm receipt of this enquiry by email.\nPrices to be held for 90 days.",
+        "other_order": "Halvorsen Marine Repair LLC\nTel. +1 814 555 0172\nRequest for Quotation\nOur reference: 36625/SK\nDate: 13/05/2027\nPlease quote your best price and delivery for the items below.\nNo.\nArticle no.\nItem\nQty required\nUnit m.\n1\nIT-10178\ndrills, hss jobber 3/8\"\n5\npcs\n2\nflat washers, round m16 inox a2 penny size\n5\nbox\n3\npvc clear tubing\n75\nft\n4\nsite fencing\n16\npcs\n5\nshaft collars with set screw 1\" balanced\n20\noff\nPlease confirm receipt of this enquiry by email.\nPrices to be held for 90 days.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "750737277c2ec30463d0601865053955834726c00d7e0263380e1faddae9ed97",
+    "image_names": [
+      "Requisition_stores_36625.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine Repair LLC",
+        "buyer_person": "Callum Strachan",
+        "is_request": true,
+        "reference": "36625/SK",
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "1  IT-10178  drills, hss jobber 3/8\"  5  pcs",
+            "context_text": null,
+            "item_text": "drills, hss jobber 3/8\"",
+            "part_no": "IT-10178",
+            "qty_text": "5",
+            "uom_text": "pcs",
+            "other_text": "1",
+            "plain_words": "high-speed steel jobber drills, 3/8 inch",
+            "word_meanings": [
+              {
+                "written": "hss",
+                "meaning": "high-speed steel"
+              }
+            ]
+          },
+          {
+            "source_text": "2  flat washers, round m16 inox a2 penny size  5  box",
+            "context_text": null,
+            "item_text": "flat washers, round m16 inox a2 penny size",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "box",
+            "other_text": "2",
+            "plain_words": "flat washers, round, m16, stainless steel a2, penny size",
+            "word_meanings": [
+              {
+                "written": "inox",
+                "meaning": "stainless steel"
+              }
+            ]
+          },
+          {
+            "source_text": "3  pvc clear tubing  75  ft",
+            "context_text": null,
+            "item_text": "pvc clear tubing",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "ft",
+            "other_text": "3",
+            "plain_words": "polyvinyl chloride clear tubing",
+            "word_meanings": [
+              {
+                "written": "pvc",
+                "meaning": "polyvinyl chloride"
+              }
+            ]
+          },
+          {
+            "source_text": "4  site fencing  16  pcs",
+            "context_text": null,
+            "item_text": "site fencing",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "pcs",
+            "other_text": "4",
+            "plain_words": "site fencing",
+            "word_meanings": []
+          },
+          {
+            "source_text": "5  shaft collars with set screw 1\" balanced  20  off",
+            "context_text": null,
+            "item_text": "shaft collars with set screw 1\" balanced",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "off",
+            "other_text": "5",
+            "plain_words": "shaft collars with set screw, 1 inch, balanced",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hello from the workshop,",
+            "about_items": false
+          },
+          {
+            "text": "Can you price the attached for us?",
+            "about_items": false
+          },
+          {
+            "text": "Please send it as a PDF, my manager has to sign it.",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Callum Strachan",
+            "about_items": false
+          },
+          {
+            "text": "Halvorsen Marine Repair LLC",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 814 555 0172",
+            "about_items": false
+          },
+          {
+            "text": "Request for Quotation",
+            "about_items": false
+          },
+          {
+            "text": "Our reference: 36625/SK",
+            "about_items": false
+          },
+          {
+            "text": "Date: 13/05/2027",
+            "about_items": false
+          },
+          {
+            "text": "Please quote your best price and delivery for the items below.",
+            "about_items": false
+          },
+          {
+            "text": "No.  Article no.  Item  Qty required  Unit m.",
+            "about_items": false
+          },
+          {
+            "text": "Please confirm receipt of this enquiry by email.",
+            "about_items": false
+          },
+          {
+            "text": "Prices to be held for 90 days.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 25.0,
+        "cost_usd": 0.046121,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

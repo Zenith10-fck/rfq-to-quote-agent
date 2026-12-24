@@ -1,0 +1,193 @@
+{
+ "id": "ex1-015",
+ "contact": "Noemi Castel",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "traffic cones .... 13 pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "traffic cones",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "13",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10270"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "14-9872 flat washers, M8, zinc .... 75 nos"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "14-9872"
+   },
+   "qty_text": "75",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10027"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "roller chain master links .... 60 pieces"
+   ],
+   "families": [
+    "chain_link"
+   ],
+   "words": [
+    {
+     "as": "roller chain master links",
+     "families": [
+      "chain_link"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10286"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "no. IV6243, qty 9 rolls"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "IV6243"
+   },
+   "qty_text": "9",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "no",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10142"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "grindng discs, 7\" .... 15 pcs"
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "grindng discs",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "7",
+     "as": "7\""
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "grindng",
+     "grinding"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10120"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "step bits .... a few nos"
+   ],
+   "families": [
+    "step_drill"
+   ],
+   "words": [
+    {
+     "as": "step bits",
+     "families": [
+      "step_drill"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "a few",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10202"
+  }
+ ],
+ "drawn_text": null
+}

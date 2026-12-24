@@ -1,0 +1,917 @@
+{
+  "id": "ex2-002",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Esra Yildirim <esra@ironvale-welding-supply.example>",
+  "subject": "Offerte / quotation please",
+  "date": "Mon, 01 Mar 2027 21:06:00 -0500",
+  "buyer_company": "Ironvale Welding",
+  "buyer_person": "Esra Yildirim",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "flower seeds | pcs | 2",
+      "item_text": "flower seeds",
+      "context_text": "Department 1",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "pcs",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "flower seeds | department 1"
+    },
+    {
+      "n": 2,
+      "source_text": "clamps, hose No.80 | nos | 3",
+      "item_text": "clamps, hose No.80",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "nos",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: number no.80.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10099",
+          "description": "Hose clamp worm drive #48 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no.80",
+              "ours": "48",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote no.80, this is 48). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.71",
+          "line_total": "2.13",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10098",
+          "description": "Hose clamp worm drive #24 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no.80",
+              "ours": "24",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote no.80, this is 24). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.66",
+          "line_total": "1.98",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10097",
+          "description": "Hose clamp worm drive #16 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no.80",
+              "ours": "16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote no.80, this is 16). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.30",
+          "line_total": "3.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "clamps, hose no.80 | department 2"
+    },
+    {
+      "n": 3,
+      "source_text": "size 24 worm drive clamps for hose | dozen | 7",
+      "item_text": "size 24 worm drive clamps for hose",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "dozen",
+      "qty": "7",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"2\" against the catalogue.",
+      "notes": [
+        "Material not written. We stock stainless only."
+      ],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10098",
+          "description": "Hose clamp worm drive #24 stainless",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "24",
+              "ours": "24",
+              "status": "agree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 24. Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.66",
+          "line_total": "55.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "size 24 worm drive clamps for hose | department 2"
+    },
+    {
+      "n": 4,
+      "source_text": "washer M8 Zn | pcs | 50",
+      "item_text": "washer M8 Zn",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "pcs",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose. We could not check \"2\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "6.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "4.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washer m8 zn | department 2"
+    },
+    {
+      "n": 5,
+      "source_text": "compression fitting 1/2\" | piece | 16",
+      "item_text": "compression fitting 1/2\"",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "piece",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 4 kinds of product: Brass compression connector, Brass compression elbow, Brass compression tee and Brass compression union.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Brass compression elbow",
+          "Brass compression tee",
+          "Brass compression union",
+          "Brass compression connector"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.60",
+          "line_total": "121.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10070",
+          "description": "Brass compression tee 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.42",
+          "line_total": "118.72",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.06",
+          "line_total": "112.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fitting 1/2\" | department 2"
+    },
+    {
+      "n": 6,
+      "source_text": "snow shovels | pcs | 17",
+      "item_text": "snow shovels",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "17",
+      "uom_text": "pcs",
+      "qty": "17",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10297",
+          "description": "Push broom 24 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2",
+              "ours": "24 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: width (buyer wrote 2, this is 24 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.02",
+          "line_total": "102.34",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "snow shovels | department 2"
+    },
+    {
+      "n": 7,
+      "source_text": "1/2\" twist drill | each | 16",
+      "item_text": "1/2\" twist drill",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "each",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose. We could not check \"2\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.48",
+          "line_total": "119.68",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.98",
+          "line_total": "191.68",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/2\" twist drill | department 2"
+    },
+    {
+      "n": 8,
+      "source_text": "tees, compression 1/2\" | off | 3",
+      "item_text": "tees, compression 1/2\"",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "off",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"2\" against the catalogue.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10070",
+          "description": "Brass compression tee 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.42",
+          "line_total": "22.26",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tees, compression 1/2\" | department 2"
+    },
+    {
+      "n": 9,
+      "source_text": "No.16 clamps, hose | bx | 8",
+      "item_text": "No.16 clamps, hose",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "bx",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"2\" against the catalogue.",
+      "notes": [
+        "Material not written. We stock stainless only."
+      ],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10097",
+          "description": "Hose clamp worm drive #16 stainless",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no.16",
+              "ours": "16",
+              "status": "agree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 16. Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 10,
+          "unit_price": "1.30",
+          "line_total": "104.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "no.16 clamps, hose | department 2"
+    },
+    {
+      "n": 10,
+      "source_text": "Washers M12 | pieces | 120",
+      "item_text": "Washers M12",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "pieces",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose. We could not check \"2\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10031",
+          "description": "Flat washer M12 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "14.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "15.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washers m12 | department 2"
+    },
+    {
+      "n": 11,
+      "source_text": "Tape 2\" | roll | 5",
+      "item_text": "Tape 2\"",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "roll",
+      "qty": "5",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 5 kinds of product: Anti-slip tape, Duct tape, Aluminum foil tape, Masking tape and Packing tape.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.17",
+          "line_total": "45.85",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.88",
+          "line_total": "29.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "47.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape 2\" | department 2"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 6,
+    "ask": 2,
+    "not_found": 3
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning all,\n\nDetails are in the file, prices back to me please.\n\nAwaiting your prompt response.\n\nYours truly\nEsra Yildirim\nProcurement executive\nIronvale Welding\nPh. 608.555.0115"
+    },
+    {
+      "kind": "excel",
+      "name": "consumables 40058.xlsx, sheet wants",
+      "page": null,
+      "text": "[wants row 1] INDENT\n[wants row 2] raised by stores\n[wants row 4]  | Demand\n[wants row 5] Product | Unit | Count\n[wants row 6] Department 1\n[wants row 7] flower seeds | pcs | 2\n[wants row 9] Department 2\n[wants row 10] clamps, hose No.80 | nos | 3\n[wants row 11] size 24 worm drive clamps for hose | dozen | 7\n[wants row 12] washer M8 Zn | pcs | 50\n[wants row 13] compression fitting 1/2\" | piece | 16\n[wants row 14] snow shovels | pcs | 17\n[wants row 15] 1/2\" twist drill | each | 16\n[wants row 16] tees, compression 1/2\" | off | 3\n[wants row 17] No.16 clamps, hose | bx | 8\n[wants row 18] Washers M12 | pieces | 120\n[wants row 19] Tape 2\" | roll | 5\n[wants row 21] end of list"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 26.7,
+    "cost_usd": 0.037239,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "id": "dev-001",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0003",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Carol Whitten <carol.whitten@dunmore-fabrication.example>",
+  "subject": "need prices",
+  "date": "Mon, 16 Nov 2026 08:12:00 -0500",
+  "buyer_company": "Dunmore Fabrication Co.",
+  "buyer_person": "Carol Whitten",
+  "reference": null,
+  "reply_by": "end of the week",
+  "customer": {
+    "customer_id": "C0003",
+    "name": "Dunmore Fabrication Co.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "100 pcs hex blt m6x20 SS",
+      "item_text": "hex blt m6x20 SS",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "pcs",
+      "qty": "100",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10002",
+      "unit_price": "0.92",
+      "line_total": "92.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10002",
+          "description": "Hex bolt M6 x 20 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "20 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "ss",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, length 20 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.92",
+          "line_total": "92.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex blt m6x20 ss"
+    },
+    {
+      "n": 2,
+      "source_text": "200 pcs M10 washers zinc",
+      "item_text": "M10 washers zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "pcs",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10029",
+          "description": "Flat washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "34.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10035",
+          "description": "Split lock washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.11",
+          "line_total": "22.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m10 washers zinc"
+    },
+    {
+      "n": 3,
+      "source_text": "gloves cut lvl A4, large, 12 pair",
+      "item_text": "gloves cut lvl A4, large",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "12",
+      "uom_text": "pair",
+      "qty": "12",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10158",
+      "unit_price": "7.58",
+      "line_total": "90.96",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10158",
+          "description": "Cut-resistant gloves A4 size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cut_level",
+              "label": "cut level",
+              "written": "a4",
+              "ours": "A4",
+              "status": "agree"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: cut level A4, glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "7.58",
+          "line_total": "90.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "gloves cut lvl a4, large"
+    },
+    {
+      "n": 4,
+      "source_text": "25 ea DF8648",
+      "item_text": "DF8648",
+      "context_text": null,
+      "part_no": "DF8648",
+      "qty_text": "25",
+      "uom_text": "ea",
+      "qty": "25",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10287",
+      "unit_price": "0.23",
+      "line_total": "5.75",
+      "reasons": [],
+      "sentence": "Number DF8648 is on file and nothing else written disagrees.",
+      "notes": [
+        "Material not written. We stock Buna-N only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10287",
+          "description": "O-ring Buna-N dash 214",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "Buna-N",
+              "status": "not_written"
+            },
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": null,
+              "ours": "214",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: material (this is Buna-N), dash size (this is 214).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.23",
+          "line_total": "5.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "df8648 |  | DF8648"
+    },
+    {
+      "n": 5,
+      "source_text": "hex nuts M6, stainless, 300 (last time we paid 0.11)",
+      "item_text": "hex nuts M6, stainless",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": null,
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10016",
+      "unit_price": "0.22",
+      "line_total": "66.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10016",
+          "description": "Hex nut M6 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.22",
+          "line_total": "66.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nuts m6, stainless"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "254.71",
+    "auto": 4,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning,\n\ncan you give me a price on these please\n\n- 100 pcs hex blt m6x20 SS\n- 200 pcs M10 washers zinc\n- gloves cut lvl A4, large, 12 pair\n- 25 ea DF8648\n- hex nuts M6, stainless, 300 (last time we paid 0.11)\n\nNo rush, end of the week is fine.\n\nCarol Whitten\nDunmore Fabrication Co.\nTel 260-555-0142"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 20.3,
+    "cost_usd": 0.028663,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

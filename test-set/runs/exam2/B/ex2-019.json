@@ -1,0 +1,558 @@
+{
+  "id": "ex2-019",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Jarmila Novotna <jarmila.novotna@larkspur-food-machinery.example>",
+  "subject": "Your best offer",
+  "date": "Mon, 15 Mar 2027 17:00:00 -0500",
+  "buyer_company": "Larkspur Food Machinery Ltd.",
+  "buyer_person": "Jarmila Novotna",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "qty 1000 pieces: flat w/shers M16 AISI 304",
+      "item_text": "flat w/shers M16 AISI 304 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1000",
+      "uom_text": "pieces",
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [
+        "Read \"shers\" as \"shear\"."
+      ],
+      "unknown_words": [
+        "flat",
+        "with",
+        "shers",
+        "m16",
+        "aisi",
+        "304",
+        "qty"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10032",
+          "description": "Flat washer M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "304",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "160.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat w/shers m16 aisi 304 qty"
+    },
+    {
+      "n": 2,
+      "source_text": "qty 8 dozen: bolts, cariage 1/4-20 x 1\" zinc plated",
+      "item_text": "bolts, cariage 1/4-20 x 1\" zinc plated qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "dozen",
+      "qty": "8",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10051",
+      "unit_price": "0.61",
+      "line_total": "58.56",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"cariage\" as \"carriage\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10051",
+          "description": "Carriage bolt 1/4-20 x 1 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1\"",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 1 in, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.61",
+          "line_total": "58.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bolts, cariage 1/4-20 x 1\" zinc plated qty"
+    },
+    {
+      "n": 3,
+      "source_text": "qty 16 pieces: twist drill 3/8",
+      "item_text": "twist drill 3/8 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "pieces",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.92",
+          "line_total": "78.72",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.66",
+          "line_total": "90.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "twist drill 3/8 qty"
+    },
+    {
+      "n": 4,
+      "source_text": "qty 75 piece: hex socket head cap screws M8x35 blackened quality 10.9",
+      "item_text": "hex socket head cap screws M8x35 blackened quality 10.9 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "piece",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"10.9\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "10.9"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35",
+              "ours": "35 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "blackened",
+              "ours": "black oxide",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 35 mm, finish or material black oxide.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.48",
+          "line_total": "36.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex socket head cap screws m8x35 blackened quality 10.9 qty"
+    },
+    {
+      "n": 5,
+      "source_text": "qty 60 nos: carr bolts 1/4-20 x 2\" bright zinc",
+      "item_text": "carr bolts 1/4-20 x 2\" bright zinc qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "nos",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10052",
+      "unit_price": "0.49",
+      "line_total": "29.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10052",
+          "description": "Carriage bolt 1/4-20 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bright zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 2 in, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.49",
+          "line_total": "29.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carr bolts 1/4-20 x 2\" bright zinc qty"
+    },
+    {
+      "n": 6,
+      "source_text": "qty 16 off: flap sanding discs 4-1/2 40-grit",
+      "item_text": "flap sanding discs 4-1/2 40-grit qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "off",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10112",
+          "description": "Flap disc 4-1/2 in 40 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40-grit",
+              "ours": "40 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 40 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.73",
+          "line_total": "75.68",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10113",
+          "description": "Flap disc 4-1/2 in 60 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40-grit",
+              "ours": "60 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Different: grit (buyer wrote 40-grit, this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.27",
+          "line_total": "84.32",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10114",
+          "description": "Flap disc 4-1/2 in 120 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40-grit",
+              "ours": "120 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Different: grit (buyer wrote 40-grit, this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.87",
+          "line_total": "61.92",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap sanding discs 4-1/2 40-grit qty"
+    },
+    {
+      "n": 7,
+      "source_text": "qty 7 pcs: 3/8 hydraul. hose 100 R2",
+      "item_text": "3/8 hydraul. hose 100 R2 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "pcs",
+      "qty": "7",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a piece into our unit for this item. We sell it by the foot.",
+      "notes": [
+        "Read \"hydraul\" as \"hydraulic\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10266",
+          "description": "Hydraulic hose 100R2 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100 r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 100R2, size 3/8 in.",
+          "base_uom": "FT",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "3.12",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "3/8 hydraul. hose 100 r2 qty"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "87.96",
+    "auto": 2,
+    "choose": 3,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Northgate colleagues,\n\nThe tool crib asks me to order, but first I need your prices:\n\n• qty 1000 pieces: flat w/shers M16 AISI 304\n• qty 8 dozen: bolts, cariage 1/4-20 x 1\" zinc plated\n• qty 16 pieces: twist drill 3/8\n• qty 75 piece: hex socket head cap screws M8x35 blackened quality 10.9\n• qty 60 nos: carr bolts 1/4-20 x 2\" bright zinc\n• qty 16 off: flap sanding discs 4-1/2 40-grit\n• qty 7 pcs: 3/8 hydraul. hose 100 R2\n\nI am on site until noon, afterwards only by mail.\n\nTa\nJarmila Novotna\nBuyer\nLarkspur Food Machinery Ltd.\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 17.3,
+    "cost_usd": 0.026057,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,546 @@
+{
+  "id": "re-011",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "email",
+  "sender": "Duane Kittredge <dkittredge@three-forks-creamery.example>",
+  "subject": "RFQ 4471",
+  "date": "Tue, 13 Apr 2027 19:28:00 -0500",
+  "buyer_company": "Three Forks Creamery",
+  "buyer_person": "Duane Kittredge",
+  "reference": "RFQ 4471",
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Three Forks Creamery",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "4 lithiun grease cartridge (quoted 2.40 by another house)",
+      "item_text": "lithiun grease",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "cartridge",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10208",
+      "unit_price": "18.53",
+      "line_total": "74.12",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"lithiun\" as \"lithium\".",
+        "Size not written. We stock 14 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.53",
+          "line_total": "74.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "lithiun grease"
+    },
+    {
+      "n": 2,
+      "source_text": "35 pcs vee belt",
+      "item_text": "vee belt",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "pcs",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "V-belt: the belt number is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "belt"
+      ],
+      "ask_values": {
+        "belt": [
+          "A30",
+          "A36",
+          "A54",
+          "A60"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10276",
+          "description": "V-belt A30",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": null,
+              "ours": "A30",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: belt number (this is A30).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.53",
+          "line_total": "263.55",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10277",
+          "description": "V-belt A36",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": null,
+              "ours": "A36",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: belt number (this is A36).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.79",
+          "line_total": "202.65",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10279",
+          "description": "V-belt A54",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": null,
+              "ours": "A54",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: belt number (this is A54).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.47",
+          "line_total": "226.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "vee belt"
+    },
+    {
+      "n": 3,
+      "source_text": "v drive belts a60, 30 - can you beat 0.55?",
+      "item_text": "v drive belts a60 0.55",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "can or pieces",
+      "qty": "30",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word",
+        "unit_unclear"
+      ],
+      "sentence": "We could not check \"0.55\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "0.55"
+      ],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10280",
+          "description": "V-belt A60",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a60",
+              "ours": "A60",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A60.",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "8.46",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We do not know the unit \"can or pieces\" for this item. We sell it by the piece."
+          ]
+        }
+      ],
+      "memory_key": "v drive belts a60 0.55"
+    },
+    {
+      "n": 4,
+      "source_text": "35 mig weld. wire 0.045\"",
+      "item_text": "mig weld. wire 0.045\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10228",
+      "unit_price": "72.50",
+      "line_total": "2537.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"weld\" as \"welding\".",
+        "Wire type not written. We stock ER70S-6 only.",
+        "Spool size not written. We stock 33 lb only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "0.045\"",
+              "ours": ".045 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire size .045 in. Not written: wire type (this is ER70S-6), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "72.50",
+          "line_total": "2537.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig weld. wire 0.045\""
+    },
+    {
+      "n": 5,
+      "source_text": "4 ea mig wire spools 0.030\" er70s-6",
+      "item_text": "mig wire spools 0.030\" er70s-6",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "ea",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10226",
+      "unit_price": "66.84",
+      "line_total": "267.36",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Spool size not written. We stock 33 lb only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "0.030\"",
+              "ours": ".030 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6, wire size .030 in. Not written: spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "66.84",
+          "line_total": "267.36",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig wire spools 0.030\" er70s-6"
+    },
+    {
+      "n": 6,
+      "source_text": "2,000 pc hx nuts m16 304 ss, your # 77-1458 - for the peoria job",
+      "item_text": "hx nuts m16 304 ss",
+      "context_text": null,
+      "part_no": "77-1458",
+      "qty_text": "2,000",
+      "uom_text": "pc",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10022",
+      "unit_price": "0.08",
+      "line_total": "160.00",
+      "reasons": [],
+      "sentence": "Number 77-1458 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "304 ss",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "160.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hx nuts m16 304 ss |  | 771458"
+    },
+    {
+      "n": 7,
+      "source_text": "12.5 pounds floor sweeping powder - for the peoria job",
+      "item_text": "floor sweeping powder",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "12.5",
+      "uom_text": "pounds",
+      "qty": "12.5",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10294",
+      "unit_price": "1.44",
+      "line_total": "18.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10294",
+          "description": "Floor sweep compound",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "1.44",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "floor sweeping powder"
+    },
+    {
+      "n": 8,
+      "source_text": "1,500 ea hex nuts m16 zinc",
+      "item_text": "hex nuts m16 zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1,500",
+      "uom_text": "ea",
+      "qty": "1500",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10021",
+      "unit_price": "0.20",
+      "line_total": "300.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "300.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nuts m16 zinc"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "3356.98",
+    "auto": 6,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi y'all,\n\nWe are new to you. A buddy at another shop said you have good stock. What do you need from us to set up an account?\n\nPlease work up a quote for the shop on these:\n\n- 4 lithiun grease cartridge (quoted 2.40 by another house)\n- 35 pcs vee belt\n- v drive belts a60, 30 - can you beat 0.55?\n- 35 mig weld. wire 0.045\"\n- 4 ea mig wire spools 0.030\" er70s-6\n- 2,000 pc hx nuts m16 304 ss, your # 77-1458 - for the peoria job\n- 12.5 pounds floor sweeping powder - for the peoria job\n- 1,500 ea hex nuts m16 zinc\n\nWe take deliveries until 3:30, dock is around back.\n\nAppreciate it,\nDuane Kittredge\nShop Foreman\nThree Forks Creamery"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 56.4,
+    "cost_usd": 0.070336,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

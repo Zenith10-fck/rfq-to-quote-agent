@@ -1,0 +1,762 @@
+{
+  "id": "ex3-009",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "pdf",
+  "sender": "Tarquin Hale <tarquin@maplewick-furniture.example>",
+  "subject": "Could you price these up",
+  "date": "Fri, 07 May 2027 16:26:00 -0500",
+  "buyer_company": "Maplewick Furniture Mfg.",
+  "buyer_person": "Tarquin Hale",
+  "reference": "ENQ1293",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "Please tell me what is in stock and what has to be ordered in / Unit m",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "Please tell me what is in stock and what has to be ordered in",
+        "Unit m"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 WELDING LENSES SHADE NR. 10 10 PCS",
+      "item_text": "WELDING LENSES SHADE NR. 10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "PCS",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10237",
+      "unit_price": "3.06",
+      "line_total": "30.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10237",
+          "description": "Welding lens shade 10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "shade",
+              "label": "shade",
+              "written": "nr. 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: shade 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.06",
+          "line_total": "30.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "welding lenses shade nr. 10"
+    },
+    {
+      "n": 2,
+      "source_text": "2 THRD. ROD M16X1M ZINC PLATED 35 PIECES",
+      "item_text": "THRD. ROD M16X1M ZINC PLATED",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "PIECES",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10057",
+      "unit_price": "7.97",
+      "line_total": "278.95",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10057",
+          "description": "Threaded rod M16 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, length 1 m, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.97",
+          "line_total": "278.95",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "thrd. rod m16x1m zinc plated"
+    },
+    {
+      "n": 3,
+      "source_text": "3 HSS DRL. 3/4 IN. 3 PIECES",
+      "item_text": "HSS DRL. 3/4 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "PIECES",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size 3/4 in..",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4 in., this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.48",
+          "line_total": "22.44",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4 in., this is 3/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.92",
+          "line_total": "14.76",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10180",
+          "description": "HSS jobber drill bit 5/16 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "5/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4 in., this is 5/16 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.65",
+          "line_total": "25.95",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss drl. 3/4 in"
+    },
+    {
+      "n": 4,
+      "source_text": "4 CARRIAGE BLT. 1/4-20 X 1 IN. 8 BX",
+      "item_text": "CARRIAGE BLT. 1/4-20 X 1 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "BX",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10051",
+      "unit_price": "0.61",
+      "line_total": "488.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10051",
+          "description": "Carriage bolt 1/4-20 x 1 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 in.",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 1 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 100,
+          "unit_price": "0.61",
+          "line_total": "488.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carriage blt. 1/4-20 x 1 in"
+    },
+    {
+      "n": 5,
+      "source_text": "5 COBALT DRLS 3/4 IN. 4 EA",
+      "item_text": "COBALT DRLS 3/4 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "EA",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size 3/4 in..",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4 in., this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.98",
+          "line_total": "47.92",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4 in., this is 3/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.66",
+          "line_total": "22.64",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10184",
+          "description": "Cobalt drill bit 1/4 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "1/4 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4 in., this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.74",
+          "line_total": "30.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt drls 3/4 in"
+    },
+    {
+      "n": 6,
+      "source_text": "6 COBALT DRILL BITS 3/8 IN. 30",
+      "item_text": "COBALT DRILL BITS 3/8 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10185",
+      "unit_price": "5.66",
+      "line_total": "169.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8 in.",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.66",
+          "line_total": "169.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt drill bits 3/8 in"
+    },
+    {
+      "n": 7,
+      "source_text": "7 SPLIT LOCK WASHERS M12 300 PCS",
+      "item_text": "SPLIT LOCK WASHERS M12",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "PCS",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10036",
+      "unit_price": "0.13",
+      "line_total": "39.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "39.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split lock washers m12"
+    },
+    {
+      "n": 8,
+      "source_text": "8 FLAT WASHERS M16 600 PCS",
+      "item_text": "FLAT WASHERS M16",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "600",
+      "uom_text": "PCS",
+      "qty": "600",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Flat washer: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10032",
+          "description": "Flat washer M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "96.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers m16"
+    },
+    {
+      "n": 9,
+      "source_text": "9 DRILLS, HSS JOBBER 1/2 IN. 5 EA",
+      "item_text": "DRILLS, HSS JOBBER 1/2 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "EA",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10182",
+      "unit_price": "7.48",
+      "line_total": "37.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in.",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.48",
+          "line_total": "37.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drills, hss jobber 1/2 in"
+    },
+    {
+      "n": 10,
+      "source_text": "10 FOIL TAPE, ALUMINIUM 2 IN. 2 PK",
+      "item_text": "FOIL TAPE, ALUMINIUM 2 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "PK",
+      "qty": "2",
+      "uom": "PK",
+      "decision": "auto",
+      "item_id": "IT-10147",
+      "unit_price": "6.33",
+      "line_total": "75.96",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Roll length not written. We stock 50 yd only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10147",
+          "description": "Aluminum foil tape 2 in x 50 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2 in.",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "50 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 50 yd).",
+          "base_uom": "RL",
+          "uom": "PK",
+          "factor": 6,
+          "unit_price": "6.33",
+          "line_total": "75.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "foil tape, aluminium 2 in"
+    },
+    {
+      "n": 11,
+      "source_text": "11 ROD, THREADDED M12X1M 30 EA",
+      "item_text": "ROD, THREADDED M12X1M",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "EA",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10056",
+      "unit_price": "7.73",
+      "line_total": "231.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"threadded\" as \"threaded\".",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10056",
+          "description": "Threaded rod M12 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.73",
+          "line_total": "231.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "rod, threadded m12x1m"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1351.61",
+    "auto": 8,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hallo,\n\nAttached is the list from our stores, please quote.\n\nPlease tell me what is in stock and what has to be ordered in.\n\nThanks and regards,\nTarquin Hale\nWorks Foreman\nMaplewick Furniture Mfg.\nPlease consider the environment before printing."
+    },
+    {
+      "kind": "pdf",
+      "name": "Requisition_stores_1293.pdf",
+      "page": 1,
+      "text": "Maplewick Furniture Mfg.  PURCHASE ENQUIRY\nTel. +1 269 555 0185\nEnquiry no.: ENQ1293\nDate: 07/05/2027\nPlease quote your best price and delivery for the items below.\nItem  Item  Qty.  Unit m.\n1  WELDING LENSES SHADE NR. 10  10  PCS\n2  THRD. ROD M16X1M ZINC PLATED  35  PIECES\n3  HSS DRL. 3/4 IN.  3  PIECES\n4  CARRIAGE BLT. 1/4-20 X 1 IN.  8  BX\n5  COBALT DRLS 3/4 IN.  4  EA\n6  COBALT DRILL BITS 3/8 IN.  30\n7  SPLIT LOCK WASHERS M12  300  PCS\n8  FLAT WASHERS M16  600  PCS\n9  DRILLS, HSS JOBBER 1/2 IN.  5  EA\n10  FOIL TAPE, ALUMINIUM 2 IN.  2  PK\n11  ROD, THREADDED M12X1M  30  EA\nPrices to be held for 90 days.\nPlease quote our enquiry number in all correspondence."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 53.8,
+    "cost_usd": 0.086164,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

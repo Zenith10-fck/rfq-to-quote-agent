@@ -1,0 +1,190 @@
+{
+ "id": "ex2-020",
+ "contact": "Cosimo Ferrante",
+ "company": "Brightwater Tool & Supply LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "NUTS, HEX M16",
+    "",
+    "120"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "NUTS, HEX",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "Note for all positions of the enclosure: stainless steel."
+   ],
+   "base": "IT-10022"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "M12 X 40 HEX CAP SCREW",
+    "",
+    "400"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX CAP SCREW",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [
+    "Note for all positions of the enclosure: stainless steel."
+   ],
+   "base": "IT-10012"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "HEX CAP SCREW M8 X 25",
+    "",
+    "2000"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX CAP SCREW",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "2000",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [
+    "Note for all positions of the enclosure: stainless steel."
+   ],
+   "base": "IT-10005"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "WASHERS, FLAT M16",
+    "PIECES",
+    "600"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "WASHERS, FLAT",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "600",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "Note for all positions of the enclosure: stainless steel."
+   ],
+   "base": "IT-10032"
+  }
+ ],
+ "drawn_text": null
+}

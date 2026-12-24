@@ -1,0 +1,188 @@
+{
+  "request": {
+    "id": "re-025",
+    "sender": "Connie Labarge <clabarge@maplewick-furniture.example>",
+    "subject": "pricing on a few things",
+    "date": "Mon, 26 Apr 2027 02:42:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good morning team,\n\nAttached you will find our request. Please include lead times.\n\nI will cut a PO as soon as I have your numbers.\n\nTalk soon,\nConnie Labarge\nShop Foreman\nMaplewick Furniture Mfg.\n608-555-0132 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Quotation request 72240.pdf",
+        "text": "Maplewick Furniture Mfg.\n608-555-0132 cell\nMonday, April 26, 2027\nRe: Quotation request\nDear Sales Department,\nwe are updating our vendor list for this year and would like to include your company. Please send us a\nwritten quotation.\nGo ahead and add 60 pcs of recipricating saw blade 9\" for metal cutting too. Then please quote me 120\npcs of hex nuts M16. I am also looking for 75 foot polyurethane pneumatic tubing .375\" blk. Last thing is\n8 pieces 78-3067 / recip. blades 9\" wood.\nPlease also send us your terms and your current freight schedule.\nSincerely yours,\nConnie Labarge",
+        "other_order": "Maplewick Furniture Mfg.\n608-555-0132 cell\nMonday, April 26, 2027\nRe: Quotation request\nDear Sales Department,\nwe are updating our vendor list for this year and would like to include your company. Please send us a\nwritten quotation.\nGo ahead and add 60 pcs of recipricating saw blade 9\" for metal cutting too. Then please quote me 120\npcs of hex nuts M16. I am also looking for 75 foot polyurethane pneumatic tubing .375\" blk. Last thing is\n8 pieces 78-3067 / recip. blades 9\" wood.\nPlease also send us your terms and your current freight schedule.\nSincerely yours,\nConnie Labarge",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "fe89ed6da0d3921445e8fd2cfbb7001b991125ee8daf560e4e19d10c62e099f7",
+    "image_names": [
+      "Quotation request 72240.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Maplewick Furniture Mfg.",
+        "buyer_person": "Connie Labarge",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "Go ahead and add 60 pcs of recipricating saw blade 9\" for metal cutting too.",
+            "context_text": null,
+            "item_text": "recipricating saw blade 9\" for metal cutting",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": "Go ahead and add of too.",
+            "plain_words": "reciprocating saw blade 9 inch for metal cutting",
+            "word_meanings": [
+              {
+                "written": "recipricating",
+                "meaning": "reciprocating"
+              }
+            ]
+          },
+          {
+            "source_text": "Then please quote me 120 pcs of hex nuts M16.",
+            "context_text": null,
+            "item_text": "hex nuts M16",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "pcs",
+            "other_text": "Then please quote me of.",
+            "plain_words": "hex nuts M16",
+            "word_meanings": []
+          },
+          {
+            "source_text": "I am also looking for 75 foot polyurethane pneumatic tubing .375\" blk.",
+            "context_text": null,
+            "item_text": "polyurethane pneumatic tubing .375\" blk",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "foot",
+            "other_text": "I am also looking for.",
+            "plain_words": "polyurethane pneumatic tubing 0.375 inch black",
+            "word_meanings": [
+              {
+                "written": "blk",
+                "meaning": "black"
+              }
+            ]
+          },
+          {
+            "source_text": "Last thing is 8 pieces 78-3067 / recip. blades 9\" wood.",
+            "context_text": null,
+            "item_text": "recip. blades 9\" wood",
+            "part_no": "78-3067",
+            "qty_text": "8",
+            "uom_text": "pieces",
+            "other_text": "Last thing is /.",
+            "plain_words": "reciprocating blades 9 inch wood",
+            "word_meanings": [
+              {
+                "written": "recip.",
+                "meaning": "reciprocating"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "pricing on a few things",
+            "about_items": false
+          },
+          {
+            "text": "Please include lead times.",
+            "about_items": false
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Connie Labarge",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Maplewick Furniture Mfg.",
+            "about_items": false
+          },
+          {
+            "text": "608-555-0132 cell",
+            "about_items": false
+          },
+          {
+            "text": "Maplewick Furniture Mfg.",
+            "about_items": false
+          },
+          {
+            "text": "608-555-0132 cell",
+            "about_items": false
+          },
+          {
+            "text": "Monday, April 26, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Re: Quotation request",
+            "about_items": false
+          },
+          {
+            "text": "Dear Sales Department,",
+            "about_items": false
+          },
+          {
+            "text": "we are updating our vendor list for this year and would like to include your company.",
+            "about_items": false
+          },
+          {
+            "text": "Please send us a written quotation.",
+            "about_items": false
+          },
+          {
+            "text": "Please also send us your terms and your current freight schedule.",
+            "about_items": false
+          },
+          {
+            "text": "Sincerely yours,",
+            "about_items": false
+          },
+          {
+            "text": "Connie Labarge",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 48.2,
+        "cost_usd": 0.073325,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "request": {
+    "id": "ex3-013",
+    "sender": "Oskar Bergstrand <oskar@old-quay-shipwrights.example>",
+    "subject": "Enquiry 27/0611",
+    "date": "Tue, 11 May 2027 18:08:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hallo,\n\nWe have not dealt with you before. We found your company through a trade directory and would like to open an account.\n\nPlease find our enquiry attached. We look forward to your quotation.\n\nWas good to meet your driver last time.\n\nAll the best,\nOskar Bergstrand\nYard Manager\nOld Quay Shipwrights\nSent from Outlook for Android",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "SR_91354.pdf",
+        "text": "Old Quay Shipwrights  Stores Requisition\nTel. +1 814 555 0152\nEnquiry no.: ENQ91354\nDate: 11/05/2027\nKindly quote in US dollars, delivered to our address.\nPos.  Qty required  Unit  Item\n1  5  roll  ptfe tpe 1/2\"\n2  7  roll  IT-10144\n3  200  ft  galvanized wire rope 1/4\n4  75  ft  wire rope, galv 3/8\n5  120  pcs  hex hd bolt M16 x 60 zinc plated\n6  30  BZP bolts, carriage type 1/4-20 x 2\"\n7  5  dz  bolts, hexagon head M12 x 40 bright zinc plated\nPlease quote our enquiry number in all correspondence.\nPrices to be held for 90 days.",
+        "other_order": "Old Quay Shipwrights\nTel. +1 814 555 0152\nStores Requisition\nEnquiry no.: ENQ91354\nDate: 11/05/2027\nKindly quote in US dollars, delivered to our address.\nPos.\nQty required\nUnit\nItem\n1\n5\nroll\nptfe tpe 1/2\"\n2\n7\nroll\nIT-10144\n3\n200\nft\ngalvanized wire rope 1/4\n4\n75\nft\nwire rope, galv 3/8\n5\n120\npcs\nhex hd bolt M16 x 60 zinc plated\n6\n30\nBZP bolts, carriage type 1/4-20 x 2\"\n7\n5\ndz\nbolts, hexagon head M12 x 40 bright zinc plated\nPlease quote our enquiry number in all correspondence.\nPrices to be held for 90 days.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "fc15ea3db26b32a03eaa0318084d6e08191927d3f95a695f031e9be35f41565a",
+    "image_names": [
+      "SR_91354.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Old Quay Shipwrights",
+        "buyer_person": "Oskar Bergstrand",
+        "is_request": true,
+        "reference": "ENQ91354",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1  5  roll  ptfe tpe 1/2\"",
+            "context_text": null,
+            "item_text": "ptfe tpe 1/2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "roll",
+            "other_text": "1",
+            "plain_words": "PTFE tape 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "tpe",
+                "meaning": "tape"
+              }
+            ]
+          },
+          {
+            "source_text": "2  7  roll  IT-10144",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "IT-10144",
+            "qty_text": "7",
+            "uom_text": "roll",
+            "other_text": "2",
+            "plain_words": "IT-10144",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3  200  ft  galvanized wire rope 1/4",
+            "context_text": null,
+            "item_text": "galvanized wire rope 1/4",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "ft",
+            "other_text": "3",
+            "plain_words": "galvanized wire rope 1/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4  75  ft  wire rope, galv 3/8",
+            "context_text": null,
+            "item_text": "wire rope, galv 3/8",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "ft",
+            "other_text": "4",
+            "plain_words": "galvanized wire rope 3/8 inch",
+            "word_meanings": [
+              {
+                "written": "galv",
+                "meaning": "galvanized"
+              }
+            ]
+          },
+          {
+            "source_text": "5  120  pcs  hex hd bolt M16 x 60 zinc plated",
+            "context_text": null,
+            "item_text": "hex hd bolt M16 x 60 zinc plated",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "pcs",
+            "other_text": "5",
+            "plain_words": "hexagon head bolt M16 x 60 zinc plated",
+            "word_meanings": [
+              {
+                "written": "hex",
+                "meaning": "hexagon"
+              },
+              {
+                "written": "hd",
+                "meaning": "head"
+              }
+            ]
+          },
+          {
+            "source_text": "6  30  BZP bolts, carriage type 1/4-20 x 2\"",
+            "context_text": null,
+            "item_text": "BZP bolts, carriage type 1/4-20 x 2\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": "6",
+            "plain_words": "bright zinc plated carriage bolts 1/4-20 x 2 inch",
+            "word_meanings": [
+              {
+                "written": "BZP",
+                "meaning": "bright zinc plated"
+              }
+            ]
+          },
+          {
+            "source_text": "7  5  dz  bolts, hexagon head M12 x 40 bright zinc plated",
+            "context_text": null,
+            "item_text": "bolts, hexagon head M12 x 40 bright zinc plated",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": "7",
+            "plain_words": "hexagon head bolts M12 x 40 bright zinc plated",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hallo,",
+            "about_items": false
+          },
+          {
+            "text": "We have not dealt with you before. We found your company through a trade directory and would like to open an account.",
+            "about_items": false
+          },
+          {
+            "text": "Please find our enquiry attached. We look forward to your quotation.",
+            "about_items": false
+          },
+          {
+            "text": "Was good to meet your driver last time.",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Oskar Bergstrand",
+            "about_items": false
+          },
+          {
+            "text": "Yard Manager",
+            "about_items": false
+          },
+          {
+            "text": "Old Quay Shipwrights",
+            "about_items": false
+          },
+          {
+            "text": "Sent from Outlook for Android",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 814 555 0152",
+            "about_items": false
+          },
+          {
+            "text": "Stores Requisition",
+            "about_items": false
+          },
+          {
+            "text": "Enquiry no.: ENQ91354",
+            "about_items": false
+          },
+          {
+            "text": "Date: 11/05/2027",
+            "about_items": false
+          },
+          {
+            "text": "Kindly quote in US dollars, delivered to our address.",
+            "about_items": false
+          },
+          {
+            "text": "Pos.  Qty required  Unit  Item",
+            "about_items": false
+          },
+          {
+            "text": "Please quote our enquiry number in all correspondence.",
+            "about_items": false
+          },
+          {
+            "text": "Prices to be held for 90 days.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 58.5,
+        "cost_usd": 0.111284,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

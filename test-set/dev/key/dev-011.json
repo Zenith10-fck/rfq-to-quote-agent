@@ -1,0 +1,288 @@
+{
+ "id": "dev-011",
+ "format": "excel",
+ "customer_id": "C0002",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "HEX BOLT M6 X 20 ZINC 500 PCS",
+   "qty": "500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10001",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "HEX BOLT M6 X 20 STAINLESS 200 PCS",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10002",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "HEX BOLT M6 X 30 ZINC 1 CS",
+   "qty": "1",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10003",
+   "ask_for": [],
+   "case": "case",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "HEX BOLT M6 X 25 ZINC 200 PCS",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "M6 is stocked in 20 and 30, not in 25"
+  },
+  {
+   "n": 5,
+   "buyer_text": "HEX BOLT M10 X 50 A2 100 PCS",
+   "qty": "100",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10010",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "HEX BOLT M10 X 30 200 PCS",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "zinc or stainless is not written"
+  },
+  {
+   "n": 7,
+   "buyer_text": "HEX NUT M6 ZINC 1000 PCS",
+   "qty": "1000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10015",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "NUT M10 ZINC 400 PCS",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10018",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "hex nut and nylon insert lock nut both exist in M10 zinc"
+  },
+  {
+   "n": 9,
+   "buyer_text": "FLAT WASHER M5 ZINC 500 PCS",
+   "qty": "500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10023",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 10,
+   "buyer_text": "SPLIT LOCK WASHER M6 500 PCS",
+   "qty": "500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10033",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "finish not written, zinc is the only one stocked"
+  },
+  {
+   "n": 11,
+   "buyer_text": "SPLIT LOCK WASHER M10 STAINLESS 100 PCS",
+   "qty": "100",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "finish_not_stocked",
+   "why": "lock washers are stocked in zinc only"
+  },
+  {
+   "n": 12,
+   "buyer_text": "SOCKET HEAD CAP SCREW M4 X 12 200 PCS",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10039",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "finish not written, black oxide is the only one stocked"
+  },
+  {
+   "n": 13,
+   "buyer_text": "SANDPAPER 9 X 11 120 GRIT 1 PK",
+   "qty": "1",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10127",
+   "ask_for": [],
+   "case": "pack",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 14,
+   "buyer_text": "SANDPAPER 9 X 11 80 GRIT 100 EA",
+   "qty": "100",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10126",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 15,
+   "buyer_text": "SURFACE CONDITIONING DISC 2\" COARSE 25 EA",
+   "qty": "25",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10132",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 16,
+   "buyer_text": "ELECTRICAL TAPE BLUE 10 RL",
+   "qty": "10",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10140",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 17,
+   "buyer_text": "ANTI-SLIP TAPE 2 IN BLACK 6 RL",
+   "qty": "6",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10149",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 18,
+   "buyer_text": "CUT RESISTANT GLOVES A4 SIZE M 24 PR",
+   "qty": "24",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10157",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 19,
+   "buyer_text": "CUT RESISTANT GLOVES A4 SIZE XL 1 CS",
+   "qty": "1",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10159",
+   "ask_for": [],
+   "case": "case",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 20,
+   "buyer_text": "COBALT DRILL BIT 1/8 IN 12 EA",
+   "qty": "12",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10183",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 21,
+   "buyer_text": "DRILL BIT 1/8 IN 12 EA",
+   "qty": "12",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10177",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "1/8 in exists in HSS and in cobalt"
+  },
+  {
+   "n": 22,
+   "buyer_text": "PUSH BROOM 24 IN 4 EA",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10297",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 23,
+   "buyer_text": "TWO PART EPOXY 50 ML 6 EA",
+   "qty": "6",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10223",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 24,
+   "buyer_text": "ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE 6 EA",
+   "qty": "6",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10213",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "nickel is not something the catalogue records"
+  },
+  {
+   "n": 25,
+   "buyer_text": "EAR PLUGS 10 BOX",
+   "qty": "10",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "cords"
+   ],
+   "case": "missing_cords",
+   "why": "corded or uncorded is not written"
+  }
+ ]
+}

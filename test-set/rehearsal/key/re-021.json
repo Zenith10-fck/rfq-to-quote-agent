@@ -1,0 +1,35 @@
+{
+ "id": "re-021",
+ "format": "pdf",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "25 or 30 pcs JIC male straight adapter # 12",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 2,
+   "buyer_text": "6 lthr drivers XL",
+   "qty": "6",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_none",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

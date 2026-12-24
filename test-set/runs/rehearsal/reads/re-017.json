@@ -1,0 +1,244 @@
+{
+  "request": {
+    "id": "re-017",
+    "sender": "Kathy Wojcik <kwojcik@big-otter-paddle-company.example>",
+    "subject": "request for pricing",
+    "date": "Mon, 19 Apr 2027 05:16:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello,\n\nWe are new to you. A buddy at another shop said you have good stock. What do you need from us to set up an account?\n\nList is attached, please quote when you get a chance.\n\nIf something is back ordered just tell me.\n\nAppreciate it,\nKathy Wojcik\nShop Foreman\nBig Otter Paddle Company\n269-555-0168 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "quote_request_34339.pdf",
+        "text": "Big Otter Paddle Company  Purchase Requisition\n269-555-0168 cell\nWork Order: WO34339\nDate: April 19, 2027\nPlease provide pricing and lead time for the items listed below.\nLn #  P/N  Item Description  QTY  UOM\n1  polyurethane pneumatic tubing 3/8 in OD blue  100  foot\n2  UCP 204 pillow block bearing units  15  pcs\n3  M12x50mm soc head cap scr  300  ea\n4  electrical tape rolls 3/4 in wht.  2  roll\n5  49-3921  1/8 inx1 1/2 in cotter pns  3  each\n6  MIG welding nozzles 1/2 in  4  boxes of\n100\nDo not ship without a PO number.\nEmail quotes to the buyer listed above.",
+        "other_order": "Big Otter Paddle Company\n269-555-0168 cell\nPurchase Requisition\nWork Order: WO34339\nDate: April 19, 2027\nPlease provide pricing and lead time for the items listed below.\nLn #\nP/N\nItem Description\nQTY\nUOM\n1\npolyurethane pneumatic tubing 3/8 in OD blue\n100\nfoot\n2\nUCP 204 pillow block bearing units\n15\npcs\n3\nM12x50mm soc head cap scr\n300\nea\n4\nelectrical tape rolls 3/4 in wht.\n2\nroll\n5\n49-3921\n1/8 inx1 1/2 in cotter pns\n3\neach\n6\nMIG welding nozzles 1/2 in\n4\nboxes of\n100\nDo not ship without a PO number.\nEmail quotes to the buyer listed above.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e1a51d0369e7c4f3d742e09a6dfc6253f5c568f0c66fc71a3629d2889ab019fc",
+    "image_names": [
+      "quote_request_34339.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Big Otter Paddle Company",
+        "buyer_person": "Kathy Wojcik",
+        "is_request": true,
+        "reference": "WO34339",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1  polyurethane pneumatic tubing 3/8 in OD blue  100  foot",
+            "context_text": null,
+            "item_text": "polyurethane pneumatic tubing 3/8 in OD blue",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "foot",
+            "other_text": "1",
+            "plain_words": "Polyurethane pneumatic tubing, 3/8 inch outer diameter, blue",
+            "word_meanings": [
+              {
+                "written": "OD",
+                "meaning": "outer diameter"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "2  UCP 204 pillow block bearing units  15  pcs",
+            "context_text": null,
+            "item_text": "UCP 204 pillow block bearing units",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": "2",
+            "plain_words": "UCP 204 pillow block bearing units",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3  M12x50mm soc head cap scr  300  ea",
+            "context_text": null,
+            "item_text": "M12x50mm soc head cap scr",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "ea",
+            "other_text": "3",
+            "plain_words": "M12 x 50mm socket head cap screw",
+            "word_meanings": [
+              {
+                "written": "soc",
+                "meaning": "socket"
+              },
+              {
+                "written": "scr",
+                "meaning": "screw"
+              }
+            ]
+          },
+          {
+            "source_text": "4  electrical tape rolls 3/4 in wht.  2  roll",
+            "context_text": null,
+            "item_text": "electrical tape rolls 3/4 in wht.",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "roll",
+            "other_text": "4",
+            "plain_words": "Electrical tape rolls, 3/4 inch, white",
+            "word_meanings": [
+              {
+                "written": "wht.",
+                "meaning": "white"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "5  49-3921  1/8 inx1 1/2 in cotter pns  3  each",
+            "context_text": null,
+            "item_text": "1/8 inx1 1/2 in cotter pns",
+            "part_no": "49-3921",
+            "qty_text": "3",
+            "uom_text": "each",
+            "other_text": "5",
+            "plain_words": "1/8 inch x 1 1/2 inch cotter pins",
+            "word_meanings": [
+              {
+                "written": "pns",
+                "meaning": "pins"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "6  MIG welding nozzles 1/2 in  4  boxes of 100",
+            "context_text": null,
+            "item_text": "MIG welding nozzles 1/2 in",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "boxes of 100",
+            "other_text": "6",
+            "plain_words": "MIG welding nozzles, 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "metal inert gas"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hello,",
+            "about_items": false
+          },
+          {
+            "text": "We are new to you.",
+            "about_items": false
+          },
+          {
+            "text": "A buddy at another shop said you have good stock.",
+            "about_items": false
+          },
+          {
+            "text": "What do you need from us to set up an account?",
+            "about_items": false
+          },
+          {
+            "text": "List is attached, please quote when you get a chance.",
+            "about_items": false
+          },
+          {
+            "text": "If something is back ordered just tell me.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Kathy Wojcik",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Big Otter Paddle Company",
+            "about_items": false
+          },
+          {
+            "text": "269-555-0168 cell",
+            "about_items": false
+          },
+          {
+            "text": "Big Otter Paddle Company  Purchase Requisition",
+            "about_items": false
+          },
+          {
+            "text": "269-555-0168 cell",
+            "about_items": false
+          },
+          {
+            "text": "Work Order: WO34339",
+            "about_items": false
+          },
+          {
+            "text": "Date: April 19, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Please provide pricing and lead time for the items listed below.",
+            "about_items": false
+          },
+          {
+            "text": "Ln #  P/N  Item Description  QTY  UOM",
+            "about_items": false
+          },
+          {
+            "text": "Do not ship without a PO number.",
+            "about_items": false
+          },
+          {
+            "text": "Email quotes to the buyer listed above.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 43.4,
+        "cost_usd": 0.068599,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

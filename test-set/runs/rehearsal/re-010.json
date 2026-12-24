@@ -1,0 +1,406 @@
+{
+  "id": "re-010",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0017",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Rosa Villalobos <rvillalobos@brightwater-tool-supply.example>",
+  "subject": "pricing on a few things",
+  "date": "Tue, 13 Apr 2027 13:01:00 -0500",
+  "buyer_company": "Brightwater Tool & Supply LLC",
+  "buyer_person": "Rosa Villalobos",
+  "reference": null,
+  "reply_by": "Need by Thurs",
+  "customer": {
+    "customer_id": "C0017",
+    "name": "Brightwater Tool & Supply LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "3/16\" HSS jobber length drill bits - 2 pk",
+      "item_text": "3/16\" HSS jobber length drill bits",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "pk",
+      "qty": "2",
+      "uom": "PK",
+      "decision": "auto",
+      "item_id": "IT-10178",
+      "unit_price": "6.86",
+      "line_total": "137.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10178",
+          "description": "HSS jobber drill bit 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16\"",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 10,
+          "unit_price": "6.86",
+          "line_total": "137.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "3/16\" hss jobber length drill bits"
+    },
+    {
+      "n": 2,
+      "source_text": "6 dz 1 gal way oil jugs",
+      "item_text": "1 gal way oil jugs",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "dz",
+      "qty": "6",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10218",
+      "unit_price": "27.29",
+      "line_total": "1964.88",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10218",
+          "description": "Way oil 1 gal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "1 gal",
+              "ours": "1 gal",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1 gal.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "27.29",
+          "line_total": "1964.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1 gal way oil jugs"
+    },
+    {
+      "n": 3,
+      "source_text": "1/2\" clear PVC tube - 200 foot",
+      "item_text": "1/2\" clear PVC tube",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "foot",
+      "qty": "200",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10253",
+      "unit_price": "1.28",
+      "line_total": "256.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10253",
+          "description": "PVC clear tubing 1/2 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 1/2 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.28",
+          "line_total": "256.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/2\" clear pvc tube"
+    },
+    {
+      "n": 4,
+      "source_text": "all-thread rod M16 x 1 m - 2",
+      "item_text": "all-thread rod M16 x 1 m",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10057",
+      "unit_price": "8.22",
+      "line_total": "16.44",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10057",
+          "description": "Threaded rod M16 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.22",
+          "line_total": "16.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "all-thread rod m16 x 1 m"
+    },
+    {
+      "n": 5,
+      "source_text": "moly grease crtg 14oz - 30 pcs",
+      "item_text": "moly grease crtg 14oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10209",
+      "unit_price": "18.60",
+      "line_total": "558.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"crtg\" as \"cartridge\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "14oz",
+              "ours": "14 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 14 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.60",
+          "line_total": "558.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "moly grease crtg 14oz"
+    },
+    {
+      "n": 6,
+      "source_text": "air couplers 3/8\" - 3 pcs",
+      "item_text": "air couplers 3/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "pcs",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can also mean Pneumatic quick coupler plug. With these details we only stock Pneumatic quick coupler socket. Please check.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10088",
+          "description": "Pneumatic quick coupler socket 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.01",
+          "line_total": "24.03",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "air couplers 3/8\""
+    },
+    {
+      "n": 7,
+      "source_text": "HSS jobber drill bit 3/8\" - 30",
+      "item_text": "HSS jobber drill bit 3/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10181",
+      "unit_price": "5.07",
+      "line_total": "152.10",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.07",
+          "line_total": "152.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss jobber drill bit 3/8\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "3084.62",
+    "auto": 6,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey there,\n\nThis was taped to my door this morning. What would it cost?\n\nWill call is fine too, one of us is in town every Thursday.\n\nAppreciate it,\nRosa Villalobos\nPurchasing\nBrightwater Tool & Supply LLC\n616-555-0184 cell"
+    },
+    {
+      "kind": "image",
+      "name": "photo-5733.jpeg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 99.7,
+    "cost_usd": 0.14644,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

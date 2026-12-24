@@ -1,0 +1,190 @@
+{
+ "id": "ex1-016",
+ "contact": "Oren Whitlock",
+ "company": "Maplewick Furniture Mfg.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "8 bx shaft collars, 3/4 bore, two-piece"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "shaft collars",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "3/4",
+     "as": "3/4 bore"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [
+    "two-piece"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10290"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "4 pcs flap dscs, 4-1/2, grit 80"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "flap dscs",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4-1/2"
+    },
+    "grit": {
+     "value": "80",
+     "as": "grit 80"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10112"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "15 nos of flap disks, 4-1/2, grit 60"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "flap disks",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4-1/2"
+    },
+    "grit": {
+     "value": "60",
+     "as": "grit 60"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10113"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "60 pcs bearings, 6208-2RS1"
+   ],
+   "families": [
+    "ball_bearing",
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "bearings",
+     "families": [
+      "ball_bearing",
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6208",
+     "as": "6208"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS1"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10275"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "2 ctn of oil dry"
+   ],
+   "families": [
+    "oil_dry"
+   ],
+   "words": [
+    {
+     "as": "oil dry",
+     "families": [
+      "oil_dry"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "ctn",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10295"
+  }
+ ],
+ "drawn_text": null
+}

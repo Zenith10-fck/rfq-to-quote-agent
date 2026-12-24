@@ -1,0 +1,42 @@
+{
+ "id": "ex3-029",
+ "format": "email",
+ "customer_id": "C0024",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "tee compression fitting, 3/4 inch : 5",
+   "qty": "5",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10071",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "ball valv., 1-1/4 inch, brass full port : 4",
+   "qty": "4",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10092",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "30 pcs, shaft collr, 3/4 inch",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10290",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

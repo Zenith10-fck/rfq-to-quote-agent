@@ -1,0 +1,64 @@
+{
+ "id": "ex3-027",
+ "format": "email",
+ "customer_id": "C0016",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "16 pieces, MIG nozzles, 1/2\"",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10236",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "pipe nipples in brass, 1/2\" x 2\" : 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10079",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "brass pipe nipps, 3/8\" x 2\" (no. IT-10078) ... 30 nos",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10078",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "step dr. bits, 1/8-1/2\" : 16",
+   "qty": "16",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10201",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "self-drilling screws, #10 x 4\" : 1000 off",
+   "qty": "1000",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "length_not_stocked",
+   "why": "no active item has this length"
+  }
+ ]
+}

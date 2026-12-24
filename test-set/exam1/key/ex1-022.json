@@ -1,0 +1,53 @@
+{
+ "id": "ex1-022",
+ "format": "email",
+ "customer_id": "C0015",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "stl pipe plugs 1/2\", qty 10 (needed by the 21st)",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10110",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "4pcs hi-vis safety vests size XL",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10174",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "male 90 deg elbow JIC adapters -10, qty 2 (target price 0.45)",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10086",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "30nos IT-10102 brass hose barbs 5/8\" x 1/4 NPT",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10103",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  }
+ ]
+}

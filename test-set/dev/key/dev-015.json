@@ -1,0 +1,55 @@
+{
+ "id": "dev-015",
+ "format": "email",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "customer_unclear"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "400 flat washr M6 stainless",
+   "qty": "400",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10026",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "10 compresion elbow 3/8",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10067",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "10 compression fitting 3/8",
+   "qty": "10",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10073",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "elbow and union both exist in 3/8"
+  },
+  {
+   "n": 4,
+   "buyer_text": "10pcs compression union 1/4 - needed before the 18th",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10072",
+   "ask_for": [],
+   "case": "no_spaces",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

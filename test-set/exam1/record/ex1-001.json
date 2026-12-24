@@ -1,0 +1,159 @@
+{
+ "id": "ex1-001",
+ "contact": "Emmett Okoro",
+ "company": "Quillfeather Printing Works",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "200 ft galvanzed wire rope 3/16\""
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "galvanzed wire rope",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "galvanzed",
+     "galvanized"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10260"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "100 feet tubing 3/8\""
+   ],
+   "families": [
+    "pu_tubing",
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "tubing",
+     "families": [
+      "pu_tubing",
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner/outer": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10258"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "600 each hexagon nuts M12 ZP (78-9635)"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hexagon nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZP"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "78-9635"
+   },
+   "qty_text": "600",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10020"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "150 feet clear hose 1/2\" ID (72-2550)"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "clear hose",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "1/2",
+     "as": "1/2\" ID"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "72-2550"
+   },
+   "qty_text": "150",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10253"
+  }
+ ],
+ "drawn_text": null
+}

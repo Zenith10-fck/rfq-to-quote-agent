@@ -1,0 +1,178 @@
+{
+  "request": {
+    "id": "re-022",
+    "sender": "Brent Sizemore <brent.sizemore@thornbury-steel-erectors.example>",
+    "subject": "MRO quote for April",
+    "date": "Thu, 22 Apr 2027 15:53:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey there,\n\nHoping you can help me out with a quote on this stuff:\n\n    4boxes nitrile gloves disposable\n    20pcs jic male 90 elbow # 10\n    3pcs barb ftgs 5/8x1/4 npt\n    60pieces v drive belts a42\n    (19 pcs) desk calendars\n    part # IT-10102, 3 (quoted 2.40 by another house)\n    part # TP-7889, 600\n    120 zinc plated hex bolts m12x60\n\nWill call is fine too, one of us is in town every Thursday.\n\nTake care,\nBrent Sizemore\nOffice Manager\nThornbury Steel Erectors",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "fb8c76d821f76ff2b1d06f726e495a1ce24fa0c432004b4764b7809b69f952c7",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel Erectors",
+        "buyer_person": "Brent Sizemore",
+        "reference": null,
+        "reply_by": null,
+        "is_request": true,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "4boxes nitrile gloves disposable",
+            "context_text": null,
+            "item_text": "nitrile gloves disposable",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "4 boxes of disposable nitrile gloves",
+            "word_meanings": []
+          },
+          {
+            "source_text": "20pcs jic male 90 elbow # 10",
+            "context_text": null,
+            "item_text": "jic male 90 elbow # 10",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "20 pieces of JIC male 90 degree elbow, size 10",
+            "word_meanings": [
+              {
+                "written": "jic",
+                "meaning": "Joint Industry Council"
+              }
+            ]
+          },
+          {
+            "source_text": "3pcs barb ftgs 5/8x1/4 npt",
+            "context_text": null,
+            "item_text": "barb ftgs 5/8x1/4 npt",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "3 pieces of barbed fittings, 5/8 x 1/4 NPT",
+            "word_meanings": [
+              {
+                "written": "ftgs",
+                "meaning": "fittings"
+              },
+              {
+                "written": "npt",
+                "meaning": "National Pipe Thread"
+              }
+            ]
+          },
+          {
+            "source_text": "60pieces v drive belts a42",
+            "context_text": null,
+            "item_text": "v drive belts a42",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "60 pieces of V drive belts, A42",
+            "word_meanings": []
+          },
+          {
+            "source_text": "(19 pcs) desk calendars",
+            "context_text": null,
+            "item_text": "desk calendars",
+            "part_no": null,
+            "qty_text": "19",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "19 pieces of desk calendars",
+            "word_meanings": []
+          },
+          {
+            "source_text": "part # IT-10102, 3 (quoted 2.40 by another house)",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "IT-10102",
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": "(quoted 2.40 by another house)",
+            "plain_words": "3 of part number IT-10102",
+            "word_meanings": []
+          },
+          {
+            "source_text": "part # TP-7889, 600",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "TP-7889",
+            "qty_text": "600",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "600 of part number TP-7889",
+            "word_meanings": []
+          },
+          {
+            "source_text": "120 zinc plated hex bolts m12x60",
+            "context_text": null,
+            "item_text": "zinc plated hex bolts m12x60",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "120 zinc plated hex bolts, M12x60",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "Hoping you can help me out with a quote on this stuff:",
+            "about_items": false
+          },
+          {
+            "text": "Will call is fine too, one of us is in town every Thursday.",
+            "about_items": false
+          },
+          {
+            "text": "Take care,",
+            "about_items": false
+          },
+          {
+            "text": "Brent Sizemore",
+            "about_items": false
+          },
+          {
+            "text": "Office Manager",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel Erectors",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 35.6,
+        "cost_usd": 0.044486,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

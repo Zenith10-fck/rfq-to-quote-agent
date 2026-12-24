@@ -1,0 +1,57 @@
+{
+ "id": "ex1-007",
+ "format": "email",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "customer_unclear"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "sanding belts, 6\"x48\", 120 grit, qty 10 - other supplier quotes 0.62",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10125",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "600nos 28-7986",
+   "qty": "600",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10032",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "sanding belts, 6\"x48\", grit 60, qty 15 each (target price 0.45)",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10123",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "4pieces polyurethane tubing, .375\", blue",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

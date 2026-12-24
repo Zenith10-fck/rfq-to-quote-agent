@@ -1,0 +1,168 @@
+{
+  "request": {
+    "id": "re-026",
+    "sender": "Marlene Stutz <marlene@ironvale-welding-supply.example>",
+    "subject": "Quote for PM work",
+    "date": "Mon, 26 Apr 2027 22:35:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good morning team,\n\nThat order below came in last month so you can close it. Here is what we need now:\n\nneed 10 ea hi vis vsts XL\nneed 400 pcs socket head cap bolts M10 X 55\n(60) part # IV8720\nneed 400 pieces flat wash M8\n5 dozen cobalt jobber drill bits 0.5\" 135 degree point\nneed 5 roll foam tape double-sided 0.75\"\n\nI will cut a PO as soon as I have your numbers.\n\nThanks in advance,\nMarlene Stutz\nShop Foreman\nIronvale Welding\n330-555-0173 cell\n\n> ---------- Forwarded message ---------\n> From: Marlene Stutz\n> Sent: Wed, 10 Feb 2027 22:35:00 -0500\n> Can you quote these for us?\n> need 6 pkg spiral point tap M6 X 1.0\n> need 8 brass compression connector .5\"",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "1a13a65448732cdd0359f438d24f828649610f84a939829bf9ac05fd411a390c",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding",
+        "buyer_person": "Marlene Stutz",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "need 10 ea hi vis vsts XL",
+            "context_text": null,
+            "item_text": "hi vis vsts XL",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": "need",
+            "plain_words": "high visibility vests, size XL",
+            "word_meanings": [
+              {
+                "written": "hi",
+                "meaning": "high"
+              },
+              {
+                "written": "vis",
+                "meaning": "visibility"
+              },
+              {
+                "written": "vsts",
+                "meaning": "vests"
+              }
+            ]
+          },
+          {
+            "source_text": "need 400 pcs socket head cap bolts M10 X 55",
+            "context_text": null,
+            "item_text": "socket head cap bolts M10 X 55",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "pcs",
+            "other_text": "need",
+            "plain_words": "socket head cap bolts M10 x 55",
+            "word_meanings": []
+          },
+          {
+            "source_text": "(60) part # IV8720",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "IV8720",
+            "qty_text": "(60)",
+            "uom_text": null,
+            "other_text": "part #",
+            "plain_words": "part number IV8720",
+            "word_meanings": []
+          },
+          {
+            "source_text": "need 400 pieces flat wash M8",
+            "context_text": null,
+            "item_text": "flat wash M8",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "pieces",
+            "other_text": "need",
+            "plain_words": "flat washers M8",
+            "word_meanings": [
+              {
+                "written": "wash",
+                "meaning": "washer"
+              }
+            ]
+          },
+          {
+            "source_text": "5 dozen cobalt jobber drill bits 0.5\" 135 degree point",
+            "context_text": null,
+            "item_text": "cobalt jobber drill bits 0.5\" 135 degree point",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dozen",
+            "other_text": null,
+            "plain_words": "cobalt jobber drill bits 0.5 inch, 135 degree point",
+            "word_meanings": []
+          },
+          {
+            "source_text": "need 5 roll foam tape double-sided 0.75\"",
+            "context_text": null,
+            "item_text": "foam tape double-sided 0.75\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "roll",
+            "other_text": "need",
+            "plain_words": "foam tape, double-sided, 0.75 inch",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good morning team,",
+            "about_items": false
+          },
+          {
+            "text": "That order below came in last month so you can close it.",
+            "about_items": true
+          },
+          {
+            "text": "Here is what we need now:",
+            "about_items": false
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks in advance,",
+            "about_items": false
+          },
+          {
+            "text": "Marlene Stutz",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding",
+            "about_items": false
+          },
+          {
+            "text": "330-555-0173 cell",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 52.1,
+        "cost_usd": 0.082389,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

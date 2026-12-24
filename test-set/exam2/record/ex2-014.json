@@ -1,0 +1,1006 @@
+{
+ "id": "ex2-014",
+ "contact": "Rajesh Iyengar",
+ "company": "Quillfeather Printing",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "8 RLS",
+    "P.U. TUBE, 3/8 O.D., BLUE"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "P.U. TUBE",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": "3/8 O.D."
+    },
+    "color": {
+     "value": "blue",
+     "as": "BLUE"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "RLS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10257"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "2",
+    "HOSE CLIPS, SIZE 48"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "HOSE CLIPS",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "48",
+     "as": "SIZE 48"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10099"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "15",
+    "WHEELS F. GRINDING, 4-1/2\""
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "WHEELS F. GRINDING",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4-1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10119"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "3 NOS",
+    "MIG TIPS, .045 IN"
+   ],
+   "families": [
+    "mig_tip"
+   ],
+   "words": [
+    {
+     "as": "MIG TIPS",
+     "families": [
+      "mig_tip"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".045",
+     "as": ".045 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10235"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "35",
+    "PLUGS, STEEL PIPE, 3/4"
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "PLUGS, STEEL PIPE",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10111"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "40 FOOT",
+    "TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "TUBING, POLYURETHENE",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": "3/8 O.D."
+    },
+    "color": {
+     "value": "black",
+     "as": "BLACK COLOUR"
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": "FOOT",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "POLYURETHENE",
+     "POLYURETHANE"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10258"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "300 FEET",
+    "TUBES, 3/8"
+   ],
+   "families": [
+    "pu_tubing",
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "TUBES",
+     "families": [
+      "pu_tubing",
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner/outer": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "FEET",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10257"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "20",
+    "PUMICE HAND WASH"
+   ],
+   "families": [
+    "hand_cleaner"
+   ],
+   "words": [
+    {
+     "as": "PUMICE HAND WASH",
+     "families": [
+      "hand_cleaner"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "20",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10219"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "5 EACH",
+    "AIRLINE COUPLER SOCKETS, 1/2"
+   ],
+   "families": [
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "AIRLINE COUPLER SOCKETS",
+     "families": [
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "EACH",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10089"
+  },
+  {
+   "n": 10,
+   "cells": [
+    "30 PIECE",
+    "COMPRESSION FITTING, 3/4"
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "COMPRESSION FITTING",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "PIECE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10077"
+  },
+  {
+   "n": 11,
+   "cells": [
+    "120 PIECE",
+    "BOLTS, HEX HEAD, M8*40"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "BOLTS, HEX HEAD",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "PIECE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10006"
+  },
+  {
+   "n": 12,
+   "cells": [
+    "20 BAG",
+    "TIES, CABLE, 14\", BLACK COLOUR"
+   ],
+   "families": [
+    "cable_tie"
+   ],
+   "words": [
+    {
+     "as": "TIES, CABLE",
+     "families": [
+      "cable_tie"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "14",
+     "as": "14\""
+    },
+    "color": {
+     "value": "black",
+     "as": "BLACK COLOUR"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "BAG",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10243"
+  },
+  {
+   "n": 13,
+   "cells": [
+    "6 BX",
+    "PLUGS FOR EARS, NON-CORDED"
+   ],
+   "families": [
+    "ear_plugs"
+   ],
+   "words": [
+    {
+     "as": "PLUGS FOR EARS",
+     "families": [
+      "ear_plugs"
+     ]
+    }
+   ],
+   "attrs": {
+    "cords": {
+     "value": "uncorded",
+     "as": "NON-CORDED"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "BX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10169"
+  },
+  {
+   "n": 14,
+   "cells": [
+    "20 EA.",
+    "SET SCR. COLLARS, 1 7/16 BORE"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "SET SCR. COLLARS",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "1-7/16",
+     "as": "1 7/16 BORE"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "EA.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10290"
+  },
+  {
+   "n": 15,
+   "cells": [
+    "2000",
+    "SELF-DRILL SCREWS, #12*1 1/2"
+   ],
+   "families": [
+    "self_drilling_screw"
+   ],
+   "words": [
+    {
+     "as": "SELF-DRILL SCREWS",
+     "families": [
+      "self_drilling_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "12",
+     "as": "#12"
+    },
+    "length": {
+     "value": "1-1/2",
+     "as": "1 1/2"
+    }
+   },
+   "number": null,
+   "qty_text": "2000",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10050"
+  },
+  {
+   "n": 16,
+   "cells": [
+    "1000 EA.",
+    "SPRING LOCK WASHERS, M12"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "SPRING LOCK WASHERS",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    }
+   },
+   "number": null,
+   "qty_text": "1000",
+   "uom_text": "EA.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10036"
+  },
+  {
+   "n": 17,
+   "cells": [
+    "20",
+    "HV VESTS, L"
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "HV VESTS",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "L",
+     "as": "L"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10173"
+  },
+  {
+   "n": 18,
+   "cells": [
+    "2000",
+    "SPLITLOCK WASHERS, M8"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "SPLITLOCK WASHERS",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "2000",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10034"
+  },
+  {
+   "n": 19,
+   "cells": [
+    "250 EA.",
+    "HX HD BOLTS, M8*25, BRIGHT ZINC"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HX HD BOLTS",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "BRIGHT ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "EA.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10004"
+  },
+  {
+   "n": 20,
+   "cells": [
+    "15",
+    "NOZZLES FOR MIG GUN, 1/2"
+   ],
+   "families": [
+    "mig_nozzle"
+   ],
+   "words": [
+    {
+     "as": "NOZZLES FOR MIG GUN",
+     "families": [
+      "mig_nozzle"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10236"
+  },
+  {
+   "n": 21,
+   "cells": [
+    "400 PIECES",
+    "HEX CAP SCREW, M12*40, ZINC PL."
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX CAP SCREW",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC PL."
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10011"
+  },
+  {
+   "n": 22,
+   "cells": [
+    "2 PIECE",
+    "IT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED"
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "CARBIDE ROTARY FILES",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4"
+    },
+    "shape": {
+     "value": "tree",
+     "as": "TREE-SHAPED"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10203"
+   },
+   "qty_text": "2",
+   "uom_text": "PIECE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10205"
+  },
+  {
+   "n": 23,
+   "cells": [
+    "75 FEET",
+    "WIRE ROPE GALVD, 1/8"
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "WIRE ROPE GALVD",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "FEET",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10259"
+  },
+  {
+   "n": 24,
+   "cells": [
+    "7 BOX",
+    "GRINING DISKS, 7\""
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "GRINING DISKS",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "7",
+     "as": "7\""
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "BOX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "GRINING",
+     "GRINDING"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10120"
+  },
+  {
+   "n": 25,
+   "cells": [
+    "12.5 LB",
+    "SWEEPING COMPOUND"
+   ],
+   "families": [
+    "floor_sweep"
+   ],
+   "words": [
+    {
+     "as": "SWEEPING COMPOUND",
+     "families": [
+      "floor_sweep"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "12.5",
+   "uom_text": "LB",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10294"
+  },
+  {
+   "n": 26,
+   "cells": [
+    "5 RLS",
+    "CLEAR PVC HOSE, 3/8"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "CLEAR PVC HOSE",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "RLS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10252"
+  },
+  {
+   "n": 27,
+   "cells": [
+    "60 BAGS",
+    "CABLE-TIES, 14\", NATURAL COLOUR"
+   ],
+   "families": [
+    "cable_tie"
+   ],
+   "words": [
+    {
+     "as": "CABLE-TIES",
+     "families": [
+      "cable_tie"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "14",
+     "as": "14\""
+    },
+    "color": {
+     "value": "natural",
+     "as": "NATURAL COLOUR"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "BAGS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10244"
+  },
+  {
+   "n": 28,
+   "cells": [
+    "15 OFF",
+    "IT-10113"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10113"
+   },
+   "qty_text": "15",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10113"
+  }
+ ],
+ "drawn_text": null
+}

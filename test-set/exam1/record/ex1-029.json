@@ -1,0 +1,217 @@
+{
+ "id": "ex1-029",
+ "contact": "Gregor Haas",
+ "company": "Aldermoor Robotics",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "nitrile coated gloves, lg / 10 to 15 pr"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile coated gloves",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "lg"
+    }
+   },
+   "number": null,
+   "qty_text": "10 to 15",
+   "uom_text": "pr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10152"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "nitrile coated work gloves, XL (50-4416) / 5 dz"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile coated work gloves",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "XL"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "50-4416"
+   },
+   "qty_text": "5",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10153"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "laser printer toner / 4 pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "laser printer toner",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10123"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "way lube, 1gal / 4 ea"
+   ],
+   "families": [
+    "way_oil"
+   ],
+   "words": [
+    {
+     "as": "way lube",
+     "families": [
+      "way_oil"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "1 gal",
+     "as": "1gal"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10218"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "grease fittings, 1/8 NPT straight / 15 ea"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "grease fittings",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    },
+    "angle": {
+     "value": "straight",
+     "as": "straight"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10105"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "connecting links for roller chain, #40 (84-5677) / 20 nos"
+   ],
+   "families": [
+    "chain_link"
+   ],
+   "words": [
+    {
+     "as": "connecting links for roller chain",
+     "families": [
+      "chain_link"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "40",
+     "as": "#40"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "84-5677"
+   },
+   "qty_text": "20",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10285"
+  }
+ ],
+ "drawn_text": [
+  "for Monday",
+  "nitrile coated gloves, lg / 10 to 15 pr",
+  "nitrile coated work gloves, XL (50-4416) / 5 dz",
+  "laser printer toner / 4 pcs",
+  "way lube, 1gal / 4 ea",
+  "grease fittings, 1/8 NPT straight / 15 ea",
+  "connecting links for roller chain, #40 (84-5677) / 20 nos"
+ ]
+}

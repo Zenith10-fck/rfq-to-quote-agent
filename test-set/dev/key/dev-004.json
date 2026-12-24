@@ -1,0 +1,53 @@
+{
+ "id": "dev-004",
+ "format": "photo",
+ "customer_id": "C0013",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "2 boxes hex bolts M10 x 30 zinc",
+   "qty": "2",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10007",
+   "ask_for": [],
+   "case": "box",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "1 dz cobalt drill bits 1/4\"",
+   "qty": "1",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10184",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "steel pipe plug 3/8 - 10 pcs",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10109",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "6 drill bits 1/4\"",
+   "qty": "6",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10179",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "1/4 in exists in HSS and in cobalt"
+  }
+ ]
+}

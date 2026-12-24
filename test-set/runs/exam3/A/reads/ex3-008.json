@@ -1,0 +1,185 @@
+{
+  "request": {
+    "id": "ex3-008",
+    "sender": "Elspeth Rennie <elspeth@ironvale-welding-supply.example>",
+    "subject": "Request for offer",
+    "date": "Fri, 07 May 2027 11:35:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear sales office,\n\nAttached is the list from our stores, please quote.\n\nGive me a ring if you are not sure about anything.\n\nCheers mate,\nElspeth Rennie\nWorks Foreman\nIronvale Welding Supply\nThis email may contain confidential information.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Enquiry letter 17054.pdf",
+        "text": "Ironvale Welding Supply\nTel. +1 419 555 0146\n07/05/2027\nSubject: Enquiry for workshop consumables\nDear Sir or Madam of the sales department,\nwith reference to our telephone conversation we kindly ask you to submit a quotation.\nWe are looking for 2 rolls of tape. Could you include 5 electrical tape green as well? Our fitters have\nasked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz. Please also quote for 4 dz of\nwedge anchors .625\"X6\" (no. IV6041).\nPlease state your terms of payment and the earliest date of delivery.\nYours sincerely,\nElspeth Rennie",
+        "other_order": "Ironvale Welding Supply\nTel. +1 419 555 0146\n07/05/2027\nSubject: Enquiry for workshop consumables\nDear Sir or Madam of the sales department,\nwith reference to our telephone conversation we kindly ask you to submit a quotation.\nWe are looking for 2 rolls of tape. Could you include 5 electrical tape green as well? Our fitters have\nasked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz. Please also quote for 4 dz of\nwedge anchors .625\"X6\" (no. IV6041).\nPlease state your terms of payment and the earliest date of delivery.\nYours sincerely,\nElspeth Rennie",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e94792c03a03dfb8f166401ca7e342d1fc96eb7053f5263c23f66a9ee9abeecb",
+    "image_names": [
+      "Enquiry letter 17054.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Elspeth Rennie",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "We are looking for 2 rolls of tape.",
+            "context_text": null,
+            "item_text": "tape",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "rolls",
+            "other_text": "We are looking for of.",
+            "plain_words": "tape",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Could you include 5 electrical tape green as well?",
+            "context_text": null,
+            "item_text": "electrical tape green",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": null,
+            "other_text": "Could you include as well?",
+            "plain_words": "green electrical tape",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Our fitters have asked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz.",
+            "context_text": null,
+            "item_text": "compression fittings 0.75\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "off",
+            "other_text": "Our fitters have asked for and 10 dry film lubric. 11oz.",
+            "plain_words": "compression fittings 0.75 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Our fitters have asked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz.",
+            "context_text": null,
+            "item_text": "dry film lubric. 11oz.",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "Our fitters have asked for 4 off compression fittings 0.75\" and",
+            "plain_words": "dry film lubricant 11oz",
+            "word_meanings": [
+              {
+                "written": "lubric.",
+                "meaning": "lubricant"
+              }
+            ]
+          },
+          {
+            "source_text": "Please also quote for 4 dz of wedge anchors .625\"X6\" (no. IV6041).",
+            "context_text": null,
+            "item_text": "wedge anchors .625\"X6\"",
+            "part_no": "IV6041",
+            "qty_text": "4",
+            "uom_text": "dz",
+            "other_text": "Please also quote for of (no. ).",
+            "plain_words": "wedge anchors 0.625 inch x 6 inch",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Dear sales office,",
+            "about_items": false
+          },
+          {
+            "text": "Attached is the list from our stores, please quote.",
+            "about_items": false
+          },
+          {
+            "text": "Give me a ring if you are not sure about anything.",
+            "about_items": false
+          },
+          {
+            "text": "Cheers mate,",
+            "about_items": false
+          },
+          {
+            "text": "Elspeth Rennie",
+            "about_items": false
+          },
+          {
+            "text": "Works Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "This email may contain confidential information.",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 419 555 0146",
+            "about_items": false
+          },
+          {
+            "text": "07/05/2027",
+            "about_items": false
+          },
+          {
+            "text": "Subject: Enquiry for workshop consumables",
+            "about_items": false
+          },
+          {
+            "text": "Dear Sir or Madam of the sales department,",
+            "about_items": false
+          },
+          {
+            "text": "with reference to our telephone conversation we kindly ask you to submit a quotation.",
+            "about_items": false
+          },
+          {
+            "text": "Please state your terms of payment and the earliest date of delivery.",
+            "about_items": false
+          },
+          {
+            "text": "Yours sincerely,",
+            "about_items": false
+          },
+          {
+            "text": "Elspeth Rennie",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 58.9,
+        "cost_usd": 0.085407,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

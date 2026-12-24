@@ -1,0 +1,156 @@
+{
+  "request": {
+    "id": "re-021",
+    "sender": "Patti Schreiber <patti@thornbury-steel-erectors.example>",
+    "subject": "Can I get a price on these",
+    "date": "Wed, 21 Apr 2027 21:05:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi Northgate,\n\nSee attached for the quote request from our storeroom. Our PO goes out Friday.\n\nThanks in advance,\nPatti Schreiber\nMaintenance Supervisor\nThornbury Steel Erectors\nCONFIDENTIAL: intended only for the person named above.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Requisition_25400.pdf",
+        "text": "Thornbury Steel Erectors  MAINTENANCE PARTS REQUEST\n616-555-0142 cell\nRef: 25400-26\nDate: April 21, 2027\nPlease provide pricing and lead time for the items listed below.\nQty Needed  UOM  Part Description\n25 or 30  pcs  JIC male straight adapter # 12\n6  lthr drivers XL\nAll shipments must include a packing slip.\nVendor must confirm receipt of this request.",
+        "other_order": "Thornbury Steel Erectors\n616-555-0142 cell\nMAINTENANCE PARTS REQUEST\nRef: 25400-26\nDate: April 21, 2027\nPlease provide pricing and lead time for the items listed below.\nQty Needed\nUOM\nPart Description\n25 or 30\npcs\nJIC male straight adapter # 12\n6\nlthr drivers XL\nAll shipments must include a packing slip.\nVendor must confirm receipt of this request.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "fdf72409bf9981df153f6a4e7132131be498b15c9e3a5e051e97bd07725c9bc3",
+    "image_names": [
+      "Requisition_25400.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel Erectors",
+        "buyer_person": "Patti Schreiber",
+        "is_request": true,
+        "reference": "25400-26",
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "25 or 30  pcs  JIC male straight adapter # 12",
+            "context_text": null,
+            "item_text": "JIC male straight adapter # 12",
+            "part_no": null,
+            "qty_text": "25 or 30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "JIC male straight adapter, size 12",
+            "word_meanings": []
+          },
+          {
+            "source_text": "6  lthr drivers XL",
+            "context_text": null,
+            "item_text": "lthr drivers XL",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "leather driver gloves, extra large",
+            "word_meanings": [
+              {
+                "written": "lthr",
+                "meaning": "leather"
+              },
+              {
+                "written": "XL",
+                "meaning": "extra large"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi Northgate,",
+            "about_items": false
+          },
+          {
+            "text": "See attached for the quote request from our storeroom.",
+            "about_items": false
+          },
+          {
+            "text": "Our PO goes out Friday.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks in advance,",
+            "about_items": false
+          },
+          {
+            "text": "Patti Schreiber",
+            "about_items": false
+          },
+          {
+            "text": "Maintenance Supervisor",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel Erectors",
+            "about_items": false
+          },
+          {
+            "text": "CONFIDENTIAL: intended only for the person named above.",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel Erectors",
+            "about_items": false
+          },
+          {
+            "text": "MAINTENANCE PARTS REQUEST",
+            "about_items": false
+          },
+          {
+            "text": "616-555-0142 cell",
+            "about_items": false
+          },
+          {
+            "text": "Ref: 25400-26",
+            "about_items": false
+          },
+          {
+            "text": "Date: April 21, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Please provide pricing and lead time for the items listed below.",
+            "about_items": false
+          },
+          {
+            "text": "Qty Needed  UOM  Part Description",
+            "about_items": false
+          },
+          {
+            "text": "All shipments must include a packing slip.",
+            "about_items": false
+          },
+          {
+            "text": "Vendor must confirm receipt of this request.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 45.3,
+        "cost_usd": 0.0654,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

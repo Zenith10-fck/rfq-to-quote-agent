@@ -1,0 +1,106 @@
+{
+  "request": {
+    "id": "ex1-015",
+    "sender": "Noemi Castel <noemi@ironvale-welding-supply.example>",
+    "subject": "Need a quote by Friday",
+    "date": "Thu, 14 Jan 2027 06:37:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "To whom it may concern,\n\nOur stock is running low on the following:\n\n1) traffic cones .... 13 pcs\n2) 14-9872 flat washers, M8, zinc .... 75 nos\n3) roller chain master links .... 60 pieces\n4) no. IV6243, qty 9 rolls\n5) grindng discs, 7\" .... 15 pcs\n6) step bits .... a few nos\n\nFreight to our dock, usual terms.\n\nThx,\nNoemi Castel\nIronvale Welding Supply\n(269) 555-0150",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "380bb0e2f45d78e5322cea76dbced452c1d362d7433c22782074f685176319f5",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Noemi Castel",
+        "reference": null,
+        "reply_by": "Friday",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "traffic cones .... 13 pcs",
+            "context_text": null,
+            "item_text": "traffic cones",
+            "part_no": null,
+            "qty_text": "13",
+            "uom_text": "pcs",
+            "other_text": "....",
+            "plain_words": "Traffic cones"
+          },
+          {
+            "source_text": "14-9872 flat washers, M8, zinc .... 75 nos",
+            "context_text": null,
+            "item_text": "flat washers, M8, zinc",
+            "part_no": "14-9872",
+            "qty_text": "75",
+            "uom_text": "nos",
+            "other_text": "....",
+            "plain_words": "Flat washers, M8, zinc"
+          },
+          {
+            "source_text": "roller chain master links .... 60 pieces",
+            "context_text": null,
+            "item_text": "roller chain master links",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pieces",
+            "other_text": "....",
+            "plain_words": "Roller chain master links"
+          },
+          {
+            "source_text": "no. IV6243, qty 9 rolls",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "IV6243",
+            "qty_text": "9",
+            "uom_text": "rolls",
+            "other_text": "no., qty",
+            "plain_words": "IV6243"
+          },
+          {
+            "source_text": "grindng discs, 7\" .... 15 pcs",
+            "context_text": null,
+            "item_text": "grindng discs, 7\"",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": "....",
+            "plain_words": "Grinding discs, 7 inch"
+          },
+          {
+            "source_text": "step bits .... a few nos",
+            "context_text": null,
+            "item_text": "step bits",
+            "part_no": null,
+            "qty_text": "a few",
+            "uom_text": "nos",
+            "other_text": "....",
+            "plain_words": "Step bits"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 44.3,
+        "cost_usd": 0.069845,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

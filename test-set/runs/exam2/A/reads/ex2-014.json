@@ -1,0 +1,335 @@
+{
+  "request": {
+    "id": "ex2-014",
+    "sender": "Rajesh Iyengar <rajesh.iyengar@quillfeather-printing-works.example>",
+    "subject": "for the spring shutdown",
+    "date": "Thu, 11 Mar 2027 12:13:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Salutations from the shop floor,\n\nHere comes the monthly file.\n\nIf you cannot make the date, say so please.\n\nYours truly\nRajesh Iyengar\nBuyer\nQuillfeather Printing",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "wants_45273.pdf",
+        "text": "Quillfeather Printing  TENDER SCHEDULE\nPh. 269.555.0133\nIndent: I/45273\nDated: 11.03.2027\nPlease insert your rate and return the sheet to us.\nWanted  Product\n8 RLS  P.U. TUBE, 3/8 O.D., BLUE\n2  HOSE CLIPS, SIZE 48\n15  WHEELS F. GRINDING, 4-1/2\"\n3 NOS  MIG TIPS, .045 IN\n35  PLUGS, STEEL PIPE, 3/4\n40 FOOT  TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR\n300 FEET  TUBES, 3/8\n20  PUMICE HAND WASH\n5 EACH  AIRLINE COUPLER SOCKETS, 1/2\n30 PIECE  COMPRESSION FITTING, 3/4\n120 PIECE  BOLTS, HEX HEAD, M8*40\n20 BAG  TIES, CABLE, 14\", BLACK COLOUR\n6 BX  PLUGS FOR EARS, NON-CORDED\n20 EA.  SET SCR. COLLARS, 1 7/16 BORE\n2000  SELF-DRILL SCREWS, #12*1 1/2\n1000 EA.  SPRING LOCK WASHERS, M12\n20  HV VESTS, L\n2000  SPLITLOCK WASHERS, M8\n250 EA.  HX HD BOLTS, M8*25, BRIGHT ZINC\n15  NOZZLES FOR MIG GUN, 1/2\n400 PIECES  HEX CAP SCREW, M12*40, ZINC PL.\n2 PIECE  IT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED\n75 FEET  WIRE ROPE GALVD, 1/8\n7 BOX  GRINING DISKS, 7\"\n12.5 LB  SWEEPING COMPOUND\n5 RLS  CLEAR PVC HOSE, 3/8\n60 BAGS  CABLE-TIES, 14\", NATURAL COLOUR\n15 OFF  IT-10113\nSigned: stores department.\nLate offers are not opened.",
+        "other_order": "Quillfeather Printing\nPh. 269.555.0133\nTENDER SCHEDULE\nIndent: I/45273\nDated: 11.03.2027\nPlease insert your rate and return the sheet to us.\nWanted\nProduct\n8 RLS\nP.U. TUBE, 3/8 O.D., BLUE\n2\nHOSE CLIPS, SIZE 48\n15\nWHEELS F. GRINDING, 4-1/2\"\n3 NOS\nMIG TIPS, .045 IN\n35\nPLUGS, STEEL PIPE, 3/4\n40 FOOT\nTUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR\n300 FEET\nTUBES, 3/8\n20\nPUMICE HAND WASH\n5 EACH\nAIRLINE COUPLER SOCKETS, 1/2\n30 PIECE\nCOMPRESSION FITTING, 3/4\n120 PIECE\nBOLTS, HEX HEAD, M8*40\n20 BAG\nTIES, CABLE, 14\", BLACK COLOUR\n6 BX\nPLUGS FOR EARS, NON-CORDED\n20 EA.\nSET SCR. COLLARS, 1 7/16 BORE\n2000\nSELF-DRILL SCREWS, #12*1 1/2\n1000 EA.\nSPRING LOCK WASHERS, M12\n20\nHV VESTS, L\n2000\nSPLITLOCK WASHERS, M8\n250 EA.\nHX HD BOLTS, M8*25, BRIGHT ZINC\n15\nNOZZLES FOR MIG GUN, 1/2\n400 PIECES\nHEX CAP SCREW, M12*40, ZINC PL.\n2 PIECE\nIT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED\n75 FEET\nWIRE ROPE GALVD, 1/8\n7 BOX\nGRINING DISKS, 7\"\n12.5 LB\nSWEEPING COMPOUND\n5 RLS\nCLEAR PVC HOSE, 3/8\n60 BAGS\nCABLE-TIES, 14\", NATURAL COLOUR\n15 OFF\nIT-10113\nSigned: stores department.\nLate offers are not opened.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e7689eff7a6c3473c9fbd12a845b335417f2d1d38f2848580babf165d5bdc74f",
+    "image_names": [
+      "wants_45273.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Quillfeather Printing",
+        "buyer_person": "Rajesh Iyengar",
+        "is_request": true,
+        "reference": "I/45273",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "8 RLS  P.U. TUBE, 3/8 O.D., BLUE",
+            "context_text": null,
+            "item_text": "P.U. TUBE, 3/8 O.D., BLUE",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "RLS",
+            "other_text": null,
+            "plain_words": "Polyurethane tube, 3/8 inch outer diameter, blue"
+          },
+          {
+            "source_text": "2  HOSE CLIPS, SIZE 48",
+            "context_text": null,
+            "item_text": "HOSE CLIPS, SIZE 48",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hose clips, size 48"
+          },
+          {
+            "source_text": "15  WHEELS F. GRINDING, 4-1/2\"",
+            "context_text": null,
+            "item_text": "WHEELS F. GRINDING, 4-1/2\"",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Wheels for grinding, 4-1/2 inch"
+          },
+          {
+            "source_text": "3 NOS  MIG TIPS, .045 IN",
+            "context_text": null,
+            "item_text": "MIG TIPS, .045 IN",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "NOS",
+            "other_text": null,
+            "plain_words": "MIG tips, .045 inch"
+          },
+          {
+            "source_text": "35  PLUGS, STEEL PIPE, 3/4",
+            "context_text": null,
+            "item_text": "PLUGS, STEEL PIPE, 3/4",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Steel pipe plugs, 3/4 inch"
+          },
+          {
+            "source_text": "40 FOOT  TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR",
+            "context_text": null,
+            "item_text": "TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": "FOOT",
+            "other_text": null,
+            "plain_words": "Polyurethane tubing, 3/8 inch outer diameter, black colour"
+          },
+          {
+            "source_text": "300 FEET  TUBES, 3/8",
+            "context_text": null,
+            "item_text": "TUBES, 3/8",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "FEET",
+            "other_text": null,
+            "plain_words": "Tubes, 3/8 inch"
+          },
+          {
+            "source_text": "20  PUMICE HAND WASH",
+            "context_text": null,
+            "item_text": "PUMICE HAND WASH",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Pumice hand wash"
+          },
+          {
+            "source_text": "5 EACH  AIRLINE COUPLER SOCKETS, 1/2",
+            "context_text": null,
+            "item_text": "AIRLINE COUPLER SOCKETS, 1/2",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "EACH",
+            "other_text": null,
+            "plain_words": "Airline coupler sockets, 1/2 inch"
+          },
+          {
+            "source_text": "30 PIECE  COMPRESSION FITTING, 3/4",
+            "context_text": null,
+            "item_text": "COMPRESSION FITTING, 3/4",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "PIECE",
+            "other_text": null,
+            "plain_words": "Compression fitting, 3/4 inch"
+          },
+          {
+            "source_text": "120 PIECE  BOLTS, HEX HEAD, M8*40",
+            "context_text": null,
+            "item_text": "BOLTS, HEX HEAD, M8*40",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "PIECE",
+            "other_text": null,
+            "plain_words": "Hex head bolts, M8x40"
+          },
+          {
+            "source_text": "20 BAG  TIES, CABLE, 14\", BLACK COLOUR",
+            "context_text": null,
+            "item_text": "TIES, CABLE, 14\", BLACK COLOUR",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "BAG",
+            "other_text": null,
+            "plain_words": "Cable ties, 14 inch, black colour"
+          },
+          {
+            "source_text": "6 BX  PLUGS FOR EARS, NON-CORDED",
+            "context_text": null,
+            "item_text": "PLUGS FOR EARS, NON-CORDED",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "BX",
+            "other_text": null,
+            "plain_words": "Ear plugs, non-corded"
+          },
+          {
+            "source_text": "20 EA.  SET SCR. COLLARS, 1 7/16 BORE",
+            "context_text": null,
+            "item_text": "SET SCR. COLLARS, 1 7/16 BORE",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "EA.",
+            "other_text": null,
+            "plain_words": "Set screw collars, 1 7/16 inch bore"
+          },
+          {
+            "source_text": "2000  SELF-DRILL SCREWS, #12*1 1/2",
+            "context_text": null,
+            "item_text": "SELF-DRILL SCREWS, #12*1 1/2",
+            "part_no": null,
+            "qty_text": "2000",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Self-drill screws, #12x1 1/2"
+          },
+          {
+            "source_text": "1000 EA.  SPRING LOCK WASHERS, M12",
+            "context_text": null,
+            "item_text": "SPRING LOCK WASHERS, M12",
+            "part_no": null,
+            "qty_text": "1000",
+            "uom_text": "EA.",
+            "other_text": null,
+            "plain_words": "Spring lock washers, M12"
+          },
+          {
+            "source_text": "20  HV VESTS, L",
+            "context_text": null,
+            "item_text": "HV VESTS, L",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "High-visibility vests, size L"
+          },
+          {
+            "source_text": "2000  SPLITLOCK WASHERS, M8",
+            "context_text": null,
+            "item_text": "SPLITLOCK WASHERS, M8",
+            "part_no": null,
+            "qty_text": "2000",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Splitlock washers, M8"
+          },
+          {
+            "source_text": "250 EA.  HX HD BOLTS, M8*25, BRIGHT ZINC",
+            "context_text": null,
+            "item_text": "HX HD BOLTS, M8*25, BRIGHT ZINC",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "EA.",
+            "other_text": null,
+            "plain_words": "Hex head bolts, M8x25, bright zinc"
+          },
+          {
+            "source_text": "15  NOZZLES FOR MIG GUN, 1/2",
+            "context_text": null,
+            "item_text": "NOZZLES FOR MIG GUN, 1/2",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "MIG gun nozzles, 1/2 inch"
+          },
+          {
+            "source_text": "400 PIECES  HEX CAP SCREW, M12*40, ZINC PL.",
+            "context_text": null,
+            "item_text": "HEX CAP SCREW, M12*40, ZINC PL.",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "Hex cap screws, M12x40, zinc plated"
+          },
+          {
+            "source_text": "2 PIECE  IT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED",
+            "context_text": null,
+            "item_text": "CARBIDE ROTARY FILES, 1/4, TREE-SHAPED",
+            "part_no": "IT-10203",
+            "qty_text": "2",
+            "uom_text": "PIECE",
+            "other_text": null,
+            "plain_words": "Carbide rotary files, 1/4 inch, tree-shaped"
+          },
+          {
+            "source_text": "75 FEET  WIRE ROPE GALVD, 1/8",
+            "context_text": null,
+            "item_text": "WIRE ROPE GALVD, 1/8",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "FEET",
+            "other_text": null,
+            "plain_words": "Galvanized wire rope, 1/8 inch"
+          },
+          {
+            "source_text": "7 BOX  GRINING DISKS, 7\"",
+            "context_text": null,
+            "item_text": "GRINING DISKS, 7\"",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "BOX",
+            "other_text": null,
+            "plain_words": "Grinding disks, 7 inch"
+          },
+          {
+            "source_text": "12.5 LB  SWEEPING COMPOUND",
+            "context_text": null,
+            "item_text": "SWEEPING COMPOUND",
+            "part_no": null,
+            "qty_text": "12.5",
+            "uom_text": "LB",
+            "other_text": null,
+            "plain_words": "Sweeping compound"
+          },
+          {
+            "source_text": "5 RLS  CLEAR PVC HOSE, 3/8",
+            "context_text": null,
+            "item_text": "CLEAR PVC HOSE, 3/8",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "RLS",
+            "other_text": null,
+            "plain_words": "Clear PVC hose, 3/8 inch"
+          },
+          {
+            "source_text": "60 BAGS  CABLE-TIES, 14\", NATURAL COLOUR",
+            "context_text": null,
+            "item_text": "CABLE-TIES, 14\", NATURAL COLOUR",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "BAGS",
+            "other_text": null,
+            "plain_words": "Cable ties, 14 inch, natural colour"
+          },
+          {
+            "source_text": "15 OFF  IT-10113",
+            "context_text": null,
+            "item_text": "IT-10113",
+            "part_no": "IT-10113",
+            "qty_text": "15",
+            "uom_text": "OFF",
+            "other_text": null,
+            "plain_words": "IT-10113"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 79.9,
+        "cost_usd": 0.154273,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

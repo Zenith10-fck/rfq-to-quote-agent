@@ -1,0 +1,58 @@
+{
+  "id": "ex1-017",
+  "status": "not_a_request",
+  "error": null,
+  "is_request": false,
+  "customer_id": "C0018",
+  "flag_codes": [
+    "not_a_request"
+  ],
+  "format": "email",
+  "sender": "Ulrich Benn <ubenn@thornbury-steel-erectors.example>",
+  "subject": "New delivery address",
+  "date": "Thu, 14 Jan 2027 22:33:00 -0500",
+  "buyer_company": "Thornbury Steel Erectors",
+  "buyer_person": "Ulrich Benn",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "not_a_request",
+      "quote": null,
+      "sentence": "This email does not ask for a price."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello,\n\nplease note that our loading dock has moved to the north side of the building. Drivers should use the gate next to the water tower.\n\nNothing else changes.\n\nRegards,\nUlrich Benn\nThornbury Steel Erectors\n(330) 555-0128"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 4.2,
+    "cost_usd": 0.006753,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

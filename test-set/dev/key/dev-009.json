@@ -1,0 +1,68 @@
+{
+ "id": "dev-009",
+ "format": "pdf",
+ "customer_id": "C0020",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "50 lb of E6011 stick electrodes in 1/8\"",
+   "qty": "50",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10229",
+   "ask_for": [],
+   "case": "prose",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "10 pounds of ER70S-2 TIG rod, 1/16\"",
+   "qty": "10",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10233",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "10 of the same TIG rod in 3/32\"",
+   "qty": "10",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "missing_unit",
+   "why": "TIG rod is sold by the pound, no unit is written"
+  },
+  {
+   "n": 4,
+   "buyer_text": "3 chipping hammers",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10238",
+   "ask_for": [],
+   "case": "prose",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "a few tip cleaner sets",
+   "qty": null,
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "a few is not a number"
+  }
+ ]
+}

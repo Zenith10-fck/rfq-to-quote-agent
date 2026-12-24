@@ -1,0 +1,86 @@
+{
+ "id": "re-010",
+ "format": "photo",
+ "customer_id": "C0017",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "3/16\" HSS jobber length drill bits - 2 pk",
+   "qty": "2",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10178",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "6 dz 1 gal way oil jugs",
+   "qty": "6",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10218",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "1/2\" clear PVC tube - 200 foot",
+   "qty": "200",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10253",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "all-thread rod M16 x 1 m - 2",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10057",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 5,
+   "buyer_text": "moly grease crtg 14oz - 30 pcs",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10209",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "air couplers 3/8\" - 3 pcs",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10088",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 7,
+   "buyer_text": "HSS jobber drill bit 3/8\" - 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

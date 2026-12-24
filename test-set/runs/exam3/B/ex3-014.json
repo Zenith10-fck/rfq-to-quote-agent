@@ -1,0 +1,476 @@
+{
+  "id": "ex3-014",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Anders Fjeldstad <anders.fjeldstad@privatpost.example>",
+  "subject": "Request for offer",
+  "date": "Wed, 12 May 2027 06:03:00 -0500",
+  "buyer_company": "Larkspur Food Machinery Ltd.",
+  "buyer_person": "Anders Fjeldstad",
+  "reference": null,
+  "reply_by": "before the end of the week",
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "drills 3/8\" ... 5 off (we were quoted 4.10 elsewhere)",
+      "item_text": "drills 3/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "off",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.92",
+          "line_total": "24.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.66",
+          "line_total": "28.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drills 3/8\""
+    },
+    {
+      "n": 2,
+      "source_text": "large nitrile coated work gloves : 10 pr",
+      "item_text": "large nitrile coated work gloves",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pr",
+      "qty": "10",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10152",
+      "unit_price": "2.35",
+      "line_total": "23.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.35",
+          "line_total": "23.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "large nitrile coated work gloves"
+    },
+    {
+      "n": 3,
+      "source_text": "2 pcs, item no. 58-6820 - job no. 60721",
+      "item_text": "item no.",
+      "context_text": null,
+      "part_no": "58-6820",
+      "qty_text": "2",
+      "uom_text": "pcs",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10180",
+      "unit_price": "8.65",
+      "line_total": "17.30",
+      "reasons": [],
+      "sentence": "Number 58-6820 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10180",
+          "description": "HSS jobber drill bit 5/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "5/16 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 5/16 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.65",
+          "line_total": "17.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "item no |  | 586820"
+    },
+    {
+      "n": 4,
+      "source_text": "air couplers 1/2\" : 3 off",
+      "item_text": "air couplers 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "off",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can also mean Pneumatic quick coupler plug. With these details we only stock Pneumatic quick coupler socket. Please check.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10089",
+          "description": "Pneumatic quick coupler socket 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.08",
+          "line_total": "15.24",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "air couplers 1/2\""
+    },
+    {
+      "n": 5,
+      "source_text": "nitrile coated work gloves size xl ... 30 pairs",
+      "item_text": "nitrile coated work gloves size xl",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pairs",
+      "qty": "30",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10153",
+      "unit_price": "2.82",
+      "line_total": "84.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10153",
+          "description": "Nitrile coated work gloves size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size XL.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.82",
+          "line_total": "84.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nitrile coated work gloves size xl"
+    },
+    {
+      "n": 6,
+      "source_text": "hss drill bits 3/16\" ... 20 pcs (we were quoted 4.10 elsewhere)",
+      "item_text": "hss drill bits 3/16\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10178",
+      "unit_price": "6.65",
+      "line_total": "133.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10178",
+          "description": "HSS jobber drill bit 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16\"",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.65",
+          "line_total": "133.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss drill bits 3/16\""
+    },
+    {
+      "n": 7,
+      "source_text": "nuts, hexagon m12 zn plated ... 2000 off",
+      "item_text": "nuts, hexagon m12 zn plated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2000",
+      "uom_text": "off",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Hex nut M12 zinc fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10018",
+          "description": "Hex nut M10 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M10).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.37",
+          "line_total": "740.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M16).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "380.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10015",
+          "description": "Hex nut M6 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M6",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.32",
+          "line_total": "640.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nuts, hexagon m12 zn plated"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "258.40",
+    "auto": 4,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hallo,\n\nI am writing from my private email because I have no access to the company network this week.\n\nI need a cost for these before the end of the week:\n\n1) drills 3/8\" ... 5 off (we were quoted 4.10 elsewhere)\n2) large nitrile coated work gloves : 10 pr\n3) 2 pcs, item no. 58-6820 - job no. 60721\n4) air couplers 1/2\" : 3 off\n5) nitrile coated work gloves size xl ... 30 pairs\n6) hss drill bits 3/16\" ... 20 pcs (we were quoted 4.10 elsewhere)\n7) nuts, hexagon m12 zn plated ... 2000 off\n\nWas good to meet your driver last time.\n\nThanks and regards,\nAnders Fjeldstad\nWorkshop Manager\nLarkspur Food Machinery Ltd.\nTel. +1 814 555 0190\nPlease consider the environment before printing."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 48.3,
+    "cost_usd": 0.081421,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

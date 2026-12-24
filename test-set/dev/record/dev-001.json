@@ -1,0 +1,190 @@
+{
+ "id": "dev-001",
+ "contact": "Carol Whitten",
+ "company": "Dunmore Fabrication Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "100 pcs hex blt m6x20 SS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex blt",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "m6"
+    },
+    "length": {
+     "value": "20",
+     "as": "20"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "SS"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10002"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "200 pcs M10 washers zinc"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washers",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10029"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "gloves cut lvl A4, large, 12 pair"
+   ],
+   "families": [
+    "cut_gloves"
+   ],
+   "words": [
+    {
+     "as": "gloves cut",
+     "families": [
+      "cut_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "cut_level": {
+     "value": "A4",
+     "as": "lvl A4"
+    },
+    "glove_size": {
+     "value": "L",
+     "as": "large"
+    }
+   },
+   "number": null,
+   "qty_text": "12",
+   "uom_text": "pair",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10158"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "25 ea DF8648"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "DF8648"
+   },
+   "qty_text": "25",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10287"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "hex nuts M6, stainless, 300 (last time we paid 0.11)"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(last time we paid 0.11)"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10016"
+  }
+ ],
+ "drawn_text": null
+}

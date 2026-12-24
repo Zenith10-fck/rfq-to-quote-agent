@@ -1,0 +1,142 @@
+{
+  "request": {
+    "id": "re-002",
+    "sender": "Gloria Esquivel <gloria.esquivel@brightwater-tool-die.example>",
+    "subject": "Can I get a price on these",
+    "date": "Tue, 06 Apr 2027 13:04:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Howdy,\n\nI am covering for the buyer at our other location, so please put the quote in their name.\n\nOur storeroom is getting low, please quote these for me:\n\n- (60 ea) IT-10069 / brass compression elbow 3/4-inch\n- 2,000pc washer M8 zn plated (last invoice said 1.35)\n- (10 each) flap dcs 4 1/2-inch 60 grit\n- (4 pcs) 4 1/2-inch flap disc 40-grit\n\nIf something is back ordered just tell me.\n\nTake care,\nGloria Esquivel\nParts Manager\nCopperline Electric Contractors\n269-555-0142 cell\nCONFIDENTIAL: intended only for the person named above.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "52726d661806bd0b968665b234ca54ee17b345aa06fb1894706bc364c9d79738",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric Contractors",
+        "buyer_person": "Gloria Esquivel",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "(60 ea) IT-10069 / brass compression elbow 3/4-inch",
+            "context_text": null,
+            "item_text": "brass compression elbow 3/4-inch",
+            "part_no": "IT-10069",
+            "qty_text": "60",
+            "uom_text": "ea",
+            "other_text": "/",
+            "plain_words": "brass compression elbow 3/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "2,000pc washer M8 zn plated (last invoice said 1.35)",
+            "context_text": null,
+            "item_text": "washer M8 zn plated",
+            "part_no": null,
+            "qty_text": "2,000",
+            "uom_text": "pc",
+            "other_text": "(last invoice said 1.35)",
+            "plain_words": "washer M8 zinc plated",
+            "word_meanings": [
+              {
+                "written": "zn",
+                "meaning": "zinc"
+              }
+            ]
+          },
+          {
+            "source_text": "(10 each) flap dcs 4 1/2-inch 60 grit",
+            "context_text": null,
+            "item_text": "flap dcs 4 1/2-inch 60 grit",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "flap disc 4 1/2 inch 60 grit",
+            "word_meanings": [
+              {
+                "written": "dcs",
+                "meaning": "disc"
+              }
+            ]
+          },
+          {
+            "source_text": "(4 pcs) 4 1/2-inch flap disc 40-grit",
+            "context_text": null,
+            "item_text": "4 1/2-inch flap disc 40-grit",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "4 1/2 inch flap disc 40 grit",
+            "word_meanings": []
+          }
+        ],
+        "reference": null,
+        "remarks": [
+          {
+            "text": "Howdy,",
+            "about_items": false
+          },
+          {
+            "text": "I am covering for the buyer at our other location, so please put the quote in their name.",
+            "about_items": false
+          },
+          {
+            "text": "Our storeroom is getting low, please quote these for me:",
+            "about_items": false
+          },
+          {
+            "text": "If something is back ordered just tell me.",
+            "about_items": false
+          },
+          {
+            "text": "Take care,",
+            "about_items": false
+          },
+          {
+            "text": "Gloria Esquivel",
+            "about_items": false
+          },
+          {
+            "text": "Parts Manager",
+            "about_items": false
+          },
+          {
+            "text": "Copperline Electric Contractors",
+            "about_items": false
+          },
+          {
+            "text": "269-555-0142 cell",
+            "about_items": false
+          },
+          {
+            "text": "CONFIDENTIAL: intended only for the person named above.",
+            "about_items": false
+          }
+        ],
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 23.0,
+        "cost_usd": 0.038728,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

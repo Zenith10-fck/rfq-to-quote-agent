@@ -1,0 +1,435 @@
+{
+  "id": "re-026",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "email",
+  "sender": "Marlene Stutz <marlene@ironvale-welding-supply.example>",
+  "subject": "Quote for PM work",
+  "date": "Mon, 26 Apr 2027 22:35:00 -0500",
+  "buyer_company": "Ironvale Welding",
+  "buyer_person": "Marlene Stutz",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "That order below came in last month so you can close it",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "That order below came in last month so you can close it"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "need 10 ea hi vis vsts XL",
+      "item_text": "hi vis vsts XL",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10174",
+      "unit_price": "7.65",
+      "line_total": "76.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"vsts\" as \"vest\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10174",
+          "description": "Hi-vis safety vest size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size XL.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.65",
+          "line_total": "76.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hi vis vsts xl"
+    },
+    {
+      "n": 2,
+      "source_text": "need 400 pcs socket head cap bolts M10 X 55",
+      "item_text": "socket head cap bolts M10 X 55",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "pcs",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 55.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10044",
+          "description": "Socket head cap screw M10 x 40 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "55",
+              "ours": "40 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M10. Different: length (buyer wrote 55, this is 40 mm). Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.54",
+          "line_total": "216.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10045",
+          "description": "Socket head cap screw M12 x 50 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "55",
+              "ours": "50 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m10, this is M12), length (buyer wrote 55, this is 50 mm). Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.36",
+          "line_total": "144.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M8",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "55",
+              "ours": "35 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m10, this is M8), length (buyer wrote 55, this is 35 mm). Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.48",
+          "line_total": "192.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "socket head cap bolts m10 x 55"
+    },
+    {
+      "n": 3,
+      "source_text": "(60) part # IV8720",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "IV8720",
+      "qty_text": "(60)",
+      "uom_text": null,
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10062",
+      "unit_price": "0.09",
+      "line_total": "5.40",
+      "reasons": [],
+      "sentence": "Number IV8720 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10062",
+          "description": "Cotter pin 1/8 x 1-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/8 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "1-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/8 in), length (this is 1-1/2 in), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "5.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | IV8720"
+    },
+    {
+      "n": 4,
+      "source_text": "need 400 pieces flat wash M8",
+      "item_text": "flat wash M8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "pieces",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The word \"wash\" can mean more than one thing.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "flat wash m8"
+    },
+    {
+      "n": 5,
+      "source_text": "5 dozen cobalt jobber drill bits 0.5\" 135 degree point",
+      "item_text": "cobalt jobber drill bits 0.5\" 135 degree point",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "dozen",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"point\" and \"135 degree\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "point",
+        "135 degree"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "11.98",
+          "line_total": "718.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt jobber drill bits 0.5\" 135 degree point"
+    },
+    {
+      "n": 6,
+      "source_text": "need 5 roll foam tape double-sided 0.75\"",
+      "item_text": "foam tape double-sided 0.75\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "roll",
+      "qty": "5",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10148",
+      "unit_price": "6.50",
+      "line_total": "32.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10148",
+          "description": "Double-sided foam tape 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "0.75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3/4 in.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.50",
+          "line_total": "32.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "foam tape double-sided 0.75\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "114.40",
+    "auto": 3,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good morning team,\n\nThat order below came in last month so you can close it. Here is what we need now:\n\nneed 10 ea hi vis vsts XL\nneed 400 pcs socket head cap bolts M10 X 55\n(60) part # IV8720\nneed 400 pieces flat wash M8\n5 dozen cobalt jobber drill bits 0.5\" 135 degree point\nneed 5 roll foam tape double-sided 0.75\"\n\nI will cut a PO as soon as I have your numbers.\n\nThanks in advance,\nMarlene Stutz\nShop Foreman\nIronvale Welding\n330-555-0173 cell\n\n> ---------- Forwarded message ---------\n> From: Marlene Stutz\n> Sent: Wed, 10 Feb 2027 22:35:00 -0500\n> Can you quote these for us?\n> need 6 pkg spiral point tap M6 X 1.0\n> need 8 brass compression connector .5\""
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 52.1,
+    "cost_usd": 0.082389,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

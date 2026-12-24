@@ -1,0 +1,213 @@
+{
+ "id": "ex1-030",
+ "contact": "Yusuf Adair",
+ "company": "Maplewick Furniture Mfg.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "office desks: 13 pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "office desks",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "13",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10237"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "mig wire .030 .... 15 ea"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "mig wire",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".030",
+     "as": ".030"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10226"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "52-8500 spiral pt taps M6 x 1.0: 4 pcs"
+   ],
+   "families": [
+    "spiral_tap"
+   ],
+   "words": [
+    {
+     "as": "spiral pt taps",
+     "families": [
+      "spiral_tap"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "pitch": {
+     "value": "1.0",
+     "as": "1.0"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "52-8500"
+   },
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10187"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "cup brushes 4\""
+   ],
+   "families": [
+    "wire_cup_brush"
+   ],
+   "words": [
+    {
+     "as": "cup brushes",
+     "families": [
+      "wire_cup_brush"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4",
+     "as": "4\""
+    }
+   },
+   "number": null,
+   "qty_text": null,
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10130"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "floor sweep compound: 11 ea"
+   ],
+   "families": [
+    "floor_sweep"
+   ],
+   "words": [
+    {
+     "as": "floor sweep compound",
+     "families": [
+      "floor_sweep"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "11",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10294"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "wedge anch. 5/8\" x 6\" seismic rated (7 doz) (target price 0.45)"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge anch.",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/8",
+     "as": "5/8\""
+    },
+    "length": {
+     "value": "6",
+     "as": "6\""
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "doz",
+   "pack": null,
+   "unknown": [
+    "seismic rated"
+   ],
+   "notes": [
+    "(target price 0.45)"
+   ],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10061"
+  }
+ ],
+ "drawn_text": null
+}

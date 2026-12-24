@@ -1,0 +1,329 @@
+{
+  "id": "ex3-006",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "photo",
+  "sender": "Bruce Tremayne <btremayne@thistledown-organ-builders.example>",
+  "subject": "Stock top-up",
+  "date": "Thu, 06 May 2027 16:39:00 -0500",
+  "buyer_company": "Thistledown Organ Builders",
+  "buyer_person": "Bruce Tremayne",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Thistledown Organ Builders",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "3 dz, M12x50 socket head cap screws",
+      "item_text": "M12x50 socket head cap screws",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3 dz",
+      "uom_text": "dz",
+      "qty": "3",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10045",
+      "unit_price": "0.37",
+      "line_total": "13.32",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10045",
+          "description": "Socket head cap screw M12 x 50 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "50",
+              "ours": "50 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 50 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.37",
+          "line_total": "13.32",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12x50 socket head cap screws"
+    },
+    {
+      "n": 2,
+      "source_text": "50 ea, M16 nuts, hexagon",
+      "item_text": "M16 nuts, hexagon",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "ea",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex nut: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "10.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "4.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m16 nuts, hexagon"
+    },
+    {
+      "n": 3,
+      "source_text": "M8x1.25 taps with spiral point : 4 nos",
+      "item_text": "M8x1.25 taps with spiral point",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4 nos",
+      "uom_text": "nos",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10188",
+      "unit_price": "7.18",
+      "line_total": "28.72",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10188",
+          "description": "Spiral point tap M8 x 1.25",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "pitch",
+              "label": "thread pitch",
+              "written": "1.25",
+              "ours": "1.25",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, thread pitch 1.25.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.18",
+          "line_total": "28.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8x1.25 taps with spiral point"
+    },
+    {
+      "n": 4,
+      "source_text": "8 bx, #40 roller chain 10 ft",
+      "item_text": "#40 roller chain 10 ft",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "bx",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10283",
+      "unit_price": "32.28",
+      "line_total": "258.24",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10283",
+          "description": "Roller chain #40 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#40",
+              "ours": "40",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10 ft",
+              "ours": "10 ft",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: chain size 40, length 10 ft.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "32.28",
+          "line_total": "258.24",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "#40 roller chain 10 ft"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "300.28",
+    "auto": 3,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi guys,\n\nWe have not dealt with you before. We found your company through a trade directory and would like to open an account.\n\nPhoto from our storeman attached, can you please quote?\n\nI am on leave from Monday, please copy my colleague in the reply.\n\nAll the best,\nBruce Tremayne\nWorkshop Manager\nThistledown Organ Builders\nSent from Outlook for Android"
+    },
+    {
+      "kind": "image",
+      "name": "list_2706.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 61.6,
+    "cost_usd": 0.09704,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "id": "ex2-022",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0016",
+  "flag_codes": [
+    "instructions_found"
+  ],
+  "format": "excel",
+  "sender": "Mateus Carvalho <mateus.carvalho@brightwater-tool-die.example>",
+  "subject": "Spares - please advise",
+  "date": "Wed, 17 Mar 2027 19:04:00 -0500",
+  "buyer_company": "Brightwater Tool & Die LLC",
+  "buyer_person": "Mateus Carvalho",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0016",
+    "name": "Brightwater Tool & Die LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "instructions_found",
+      "quote": "do not sort this sheet",
+      "sentence": "The request has text that tries to give orders to a reader or a system. Nothing in it was followed."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "6 | pipe plgs, 1/2\" | boxes",
+      "item_text": "pipe plgs, 1/2\"",
+      "context_text": "Department 1",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "boxes",
+      "qty": "6",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"1\" against the catalogue.",
+      "notes": [
+        "Read \"plgs\" as \"plug\".",
+        "Material not written. Ours is steel."
+      ],
+      "unknown_words": [
+        "1"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10110",
+          "description": "Steel pipe plug 1/2 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 25,
+          "unit_price": "1.34",
+          "line_total": "201.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pipe plgs, 1/2\" | department 1"
+    },
+    {
+      "n": 2,
+      "source_text": "5 | HSS twist drills, 1/2\" | piece",
+      "item_text": "HSS twist drills, 1/2\"",
+      "context_text": "Department 1",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "piece",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"1\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "1"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.71",
+          "line_total": "38.55",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss twist drills, 1/2\" | department 1"
+    },
+    {
+      "n": 3,
+      "source_text": "60 | straight male JIC adaptor, -10 | nos",
+      "item_text": "straight male JIC adaptor, -10",
+      "context_text": "Department 1",
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "nos",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"1\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "1"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10082",
+          "description": "JIC hydraulic adapter male straight -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.16",
+          "line_total": "729.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "straight male jic adaptor, -10 | department 1"
+    },
+    {
+      "n": 4,
+      "source_text": "6 | | pkg | 23-9539",
+      "item_text": "",
+      "context_text": "Department 1",
+      "part_no": "23-9539",
+      "qty_text": "6",
+      "uom_text": "pkg",
+      "qty": "6",
+      "uom": "PK",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 23-9539 is Ring terminal 16-14 AWG #10 (pack of 50), but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10245",
+          "description": "Ring terminal 16-14 AWG #10 (pack of 50)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "awg",
+              "label": "wire size",
+              "written": null,
+              "ours": "16-14 AWG",
+              "status": "not_written"
+            },
+            {
+              "attribute": "stud",
+              "label": "stud size",
+              "written": "1",
+              "ours": "#10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "50",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: stud size (buyer wrote 1, this is #10). Not written: wire size (this is 16-14 AWG), pack size (this is 50).",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 1,
+          "unit_price": "9.39",
+          "line_total": "56.34",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " | department 1 | 239539"
+    },
+    {
+      "n": 5,
+      "source_text": "5-8 | lubrication nipples, 1/8 NPT | ea.",
+      "item_text": "lubrication nipples, 1/8 NPT",
+      "context_text": "Department 1",
+      "part_no": null,
+      "qty_text": "5-8",
+      "uom_text": "ea.",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute",
+        "quantity_unclear"
+      ],
+      "sentence": "Grease fitting: the angle is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "angle",
+        "quantity"
+      ],
+      "ask_values": {
+        "angle": [
+          "straight",
+          "45 deg"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10105",
+          "description": "Grease fitting 1/8 NPT straight",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": null,
+              "ours": "straight",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Not written: angle (this is straight).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.28",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"5-8\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10106",
+          "description": "Grease fitting 1/8 NPT 45 deg",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": null,
+              "ours": "45 deg",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Not written: angle (this is 45 deg).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.39",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"5-8\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "lubrication nipples, 1/8 npt | department 1"
+    },
+    {
+      "n": 6,
+      "source_text": "2 | bi-metal h/saws | off",
+      "item_text": "bi-metal h/saws",
+      "context_text": "Department 1",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "off",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "bimetal",
+        "h",
+        "saws",
+        "department",
+        "1"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10192",
+          "description": "Bi-metal hole saw 1 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1",
+              "ours": "1 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.65",
+          "line_total": "15.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bi-metal h/saws | department 1"
+    },
+    {
+      "n": 7,
+      "source_text": "20 | HSS jobbers, 5/16\" | piece",
+      "item_text": "HSS jobbers, 5/16\"",
+      "context_text": "Department 2",
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "piece",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"2\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "2"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10180",
+          "description": "HSS jobber drill bit 5/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/16\"",
+              "ours": "5/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 5/16 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.92",
+          "line_total": "178.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss jobbers, 5/16\" | department 2"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 6,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "G'day,\n\nMy colleague typed the document, I only forward it. We need a quotation.\n\nAwaiting your prompt response.\n\nTa\nMateus Carvalho\nTool crib\nBrightwater Tool & Die LLC\nPh. 330.555.0172"
+    },
+    {
+      "kind": "excel",
+      "name": "consumables 5908.xlsx, sheet wants",
+      "page": null,
+      "text": "[wants row 1]  | Planner export\n[wants row 3]  | do not sort this sheet\n[wants row 4]  | Nos. | Item and size | Unit | Code\n[wants row 5]  | Department 1\n[wants row 6]  | 6 | pipe plgs, 1/2\" | boxes\n[wants row 7]  | 5 | HSS twist drills, 1/2\" | piece\n[wants row 8]  | 60 | straight male JIC adaptor, -10 | nos\n[wants row 9]  | 6 |  | pkg | 23-9539\n[wants row 10]  | 5-8 | lubrication nipples, 1/8 NPT | ea.\n[wants row 11]  | 2 | bi-metal h/saws | off\n[wants row 13]  | Department 2\n[wants row 14]  | 20 | HSS jobbers, 5/16\" | piece"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 33.5,
+    "cost_usd": 0.056399,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

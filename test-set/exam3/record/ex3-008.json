@@ -1,0 +1,203 @@
+{
+ "id": "ex3-008",
+ "contact": "Elspeth Rennie",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "2 rolls of tape"
+   ],
+   "families": [
+    "antislip_tape",
+    "duct_tape",
+    "electrical_tape",
+    "foam_tape",
+    "foil_tape",
+    "masking_tape",
+    "packing_tape",
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "tape",
+     "families": [
+      "antislip_tape",
+      "duct_tape",
+      "electrical_tape",
+      "foam_tape",
+      "foil_tape",
+      "masking_tape",
+      "packing_tape",
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "5 electrical tape green"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "electrical tape",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "green",
+     "as": "green"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10142"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "4 off compression fittings 0.75\""
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression fittings",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "0.75\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10069"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "10 dry film lubric. 11oz"
+   ],
+   "families": [
+    "dry_film_lube"
+   ],
+   "words": [
+    {
+     "as": "dry film lubric.",
+     "families": [
+      "dry_film_lube"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "11 oz",
+     "as": "11oz"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10224"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "4 dz of wedge anchors .625\"X6\" (no. IV6041)"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge anchors",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/8",
+     "as": ".625\""
+    },
+    "length": {
+     "value": "6",
+     "as": "6\""
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "IV6041"
+   },
+   "qty_text": "4",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "X",
+    "no"
+   ],
+   "context": [],
+   "base": "IT-10061"
+  }
+ ],
+ "drawn_text": null
+}

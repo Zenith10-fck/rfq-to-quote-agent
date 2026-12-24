@@ -1,0 +1,96 @@
+{
+  "request": {
+    "id": "ex2-025",
+    "sender": "Olumide Bakare <olumide@halvorsen-marine-repair.example>",
+    "subject": "Your best offer",
+    "date": "Fri, 19 Mar 2027 19:21:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Morning all,\n\nWe are comparing three suppliers. Our wants are:\n\n• 6PACK - LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING\n• 18PAIRS - REF 55-1772\n• 60 -> LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA\n• 50 PCS - HEXBOLTS, M12 X 60MM\n• 35PCS - SPLIT COTTERS, 1/8IN X 1-1/2IN\n\nWarm regards\nOlumide Bakare\nHalvorsen Marine\nPh. 608.555.0196\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "acd63c0b534403ffd64b3ed89f140b9bf42f38fdef1770e2e96a9d8a41fa8d06",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Olumide Bakare",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "6PACK - LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING",
+            "context_text": null,
+            "item_text": "LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "PACK",
+            "other_text": null,
+            "plain_words": "6 pack of leather driving gloves, extra large, winter lining"
+          },
+          {
+            "source_text": "18PAIRS - REF 55-1772",
+            "context_text": null,
+            "item_text": "REF 55-1772",
+            "part_no": "55-1772",
+            "qty_text": "18",
+            "uom_text": "PAIRS",
+            "other_text": null,
+            "plain_words": "18 pairs of item ref 55-1772"
+          },
+          {
+            "source_text": "60 -> LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA",
+            "context_text": null,
+            "item_text": "LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": "->",
+            "plain_words": "60 linisher belts, 6 inch x 48 inch, 60 grit alumina"
+          },
+          {
+            "source_text": "50 PCS - HEXBOLTS, M12 X 60MM",
+            "context_text": null,
+            "item_text": "HEXBOLTS, M12 X 60MM",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "50 hex bolts, M12 x 60mm"
+          },
+          {
+            "source_text": "35PCS - SPLIT COTTERS, 1/8IN X 1-1/2IN",
+            "context_text": null,
+            "item_text": "SPLIT COTTERS, 1/8IN X 1-1/2IN",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "35 split cotters, 1/8 inch x 1-1/2 inch"
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 17.8,
+        "cost_usd": 0.025363,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

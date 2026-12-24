@@ -1,0 +1,180 @@
+{
+ "id": "ex3-026",
+ "contact": "Else Sorensen",
+ "company": "Redfern Packaging Systems LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "5",
+    "dz",
+    "hard ht orange ventilated"
+   ],
+   "families": [
+    "hard_hat"
+   ],
+   "words": [
+    {
+     "as": "hard ht",
+     "families": [
+      "hard_hat"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "orange",
+     "as": "orange"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [
+    "ventilated"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10172"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "150",
+    "pcs",
+    "flat washrs. M8"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washrs.",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10028"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "4",
+    "pcs",
+    "IT-10171"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10171"
+   },
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10171"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "2,000",
+    "nos",
+    "flat washers, round M8"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washers, round",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "2,000",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10028"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "8",
+    "pcs",
+    "zerk grease nipples 1/8 NPT 90 deg"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "zerk grease nipples",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    },
+    "angle": {
+     "value": "90 deg",
+     "as": "90 deg"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10107"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,378 @@
+{
+  "id": "ex1-016",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Oren Whitlock <oren@maplewick-furniture.example>",
+  "subject": "Inquiry MRO parts",
+  "date": "Thu, 14 Jan 2027 10:03:00 -0500",
+  "buyer_company": "Maplewick Furniture Mfg.",
+  "buyer_person": "Oren Whitlock",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "First of all we need 8 bx shaft collars, 3/4 bore, two-piece.",
+      "item_text": "shaft collars, 3/4 bore, two-piece",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "bx",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"two\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "two"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10290",
+          "description": "Shaft collar set screw 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "3/4 bore",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: bore size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 10,
+          "unit_price": "2.36",
+          "line_total": "188.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "shaft collars, 3/4 bore, two-piece"
+    },
+    {
+      "n": 2,
+      "source_text": "Could you check 4 pcs flap dscs, 4-1/2, grit 80 for me?",
+      "item_text": "flap dscs, 4-1/2, grit 80",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "flap",
+        "dscs",
+        "4-1/2",
+        "grit 80"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10112",
+          "description": "Flap disc 4-1/2 in 40 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 80",
+              "ours": "40 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Different: grit (buyer wrote grit 80, this is 40 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.73",
+          "line_total": "18.92",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10113",
+          "description": "Flap disc 4-1/2 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 80",
+              "ours": "60 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Different: grit (buyer wrote grit 80, this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.27",
+          "line_total": "21.08",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10114",
+          "description": "Flap disc 4-1/2 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 80",
+              "ours": "120 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Different: grit (buyer wrote grit 80, this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.87",
+          "line_total": "15.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap dscs, 4-1/2, grit 80"
+    },
+    {
+      "n": 3,
+      "source_text": "For the new line we are missing 15 nos of flap disks, 4-1/2, grit 60;",
+      "item_text": "flap disks, 4-1/2, grit 60",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "nos",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10113",
+      "unit_price": "5.27",
+      "line_total": "79.05",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10113",
+          "description": "Flap disc 4-1/2 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 60",
+              "ours": "60 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 60 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.27",
+          "line_total": "79.05",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap disks, 4-1/2, grit 60"
+    },
+    {
+      "n": 4,
+      "source_text": "also 60 pcs bearings, 6208-2RS1.",
+      "item_text": "bearings,",
+      "context_text": null,
+      "part_no": "6208-2RS1",
+      "qty_text": "60",
+      "uom_text": "pcs",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10275",
+      "unit_price": "9.44",
+      "line_total": "566.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10275",
+          "description": "Ball bearing 6208-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6208",
+              "ours": "6208",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6208, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "566.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearings |  | 62082RS1"
+    },
+    {
+      "n": 5,
+      "source_text": "And finally 2 ctn of oil dry.",
+      "item_text": "oil dry",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "ctn",
+      "qty": "2",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10295",
+      "unit_price": "9.44",
+      "line_total": "75.52",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10295",
+          "description": "Oil-dry absorbent 40 lb bag",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "40 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: pack size (this is 40 lb).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 4,
+          "unit_price": "9.44",
+          "line_total": "75.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "oil dry"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "720.97",
+    "auto": 3,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi folks,\n\nFirst of all we need 8 bx shaft collars, 3/4 bore, two-piece. Could you check 4 pcs flap dscs, 4-1/2, grit 80 for me? For the new line we are missing 15 nos of flap disks, 4-1/2, grit 60; also 60 pcs bearings, 6208-2RS1. And finally 2 ctn of oil dry.\n\nIf anything is unclear just call me.\n\nRegards,\nOren Whitlock\nMaplewick Furniture Mfg.\n(419) 555-0165"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 17.8,
+    "cost_usd": 0.025399,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

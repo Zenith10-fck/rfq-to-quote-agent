@@ -1,0 +1,166 @@
+{
+ "id": "re-025",
+ "contact": "Connie Labarge",
+ "company": "Maplewick Furniture Mfg.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "60 pcs of recipricating saw blade 9\" for metal cutting"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "recipricating saw blade",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "9",
+     "as": "9\""
+    },
+    "for_material": {
+     "value": "metal",
+     "as": "for metal cutting"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "recipricating",
+     "reciprocating"
+    ]
+   ],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10198"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "120 pcs of hex nuts M16"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10021"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "75 foot polyurethane pneumatic tubing .375\" blk"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "polyurethane pneumatic tubing",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": ".375\""
+    },
+    "color": {
+     "value": "black",
+     "as": "blk"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "foot",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10258"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "8 pieces 78-3067 / recip. blades 9\" wood"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "recip. blades",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "9",
+     "as": "9\""
+    },
+    "for_material": {
+     "value": "wood",
+     "as": "wood"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "78-3067"
+   },
+   "qty_text": "8",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10199"
+  }
+ ],
+ "drawn_text": null
+}

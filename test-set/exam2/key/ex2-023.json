@@ -1,0 +1,88 @@
+{
+ "id": "ex2-023",
+ "format": "email",
+ "customer_id": "C0010",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "75 NOS - WASHERS, FLAT M8",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10027",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "1000 NOS - HEXBOLTS M8*40",
+   "qty": "1000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10006",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "250 PIECE - HEXNUTS M16",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10021",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "3 EACH - .75\" CMP TEES",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10071",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": ".5\"*2\" BRASS PIPE NIPS -- 35",
+   "qty": "35",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10079",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "9 DOZEN - HSS BITS 3/16\"",
+   "qty": "9",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10178",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": ".125\" ARC WELDING ELECTRODES E-7018; 5 PIECES",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "id": "ex3-001",
+ "contact": "Catriona Muir",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "BOLTS, HEXAGON HEAD M8 X 25 ... 2000 PCS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "BOLTS, HEXAGON HEAD",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "A2 stainless",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "2000",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [
+    "The following all in A2 stainless:"
+   ],
+   "base": "IT-10005"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "M8 NUTS, HEXAGON ... 150"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "NUTS, HEXAGON",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "A2 stainless",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "The following all in A2 stainless:"
+   ],
+   "base": "IT-10017"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "75 PIECES, NUTS, HEXAGON M16"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "NUTS, HEXAGON",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "A2 stainless",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "The following all in A2 stainless:"
+   ],
+   "base": "IT-10022"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "M8 FLAT WASHERS, ROUND INOX A2 ... 50 PCS"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "FLAT WASHERS, ROUND",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "INOX A2"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10028"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "FLAT WASHERS, ROUND M12 A2 ... 1000"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "FLAT WASHERS, ROUND",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "A2"
+    }
+   },
+   "number": null,
+   "qty_text": "1000",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10031"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "JIC FITTINGS DASH 10, PLS 16 PCS"
+   ],
+   "families": [
+    "jic_elbow",
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "JIC FITTINGS",
+     "families": [
+      "jic_elbow",
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "DASH 10"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "PLS"
+   ],
+   "context": [],
+   "base": "IT-10082"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "1/2\" QUICK COUPLER SOCKETS ... 35 NOS"
+   ],
+   "families": [
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "QUICK COUPLER SOCKETS",
+     "families": [
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10089"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "TP-7233, 3/8\" QUICK COUP. SOCKETS ... 60"
+   ],
+   "families": [
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "QUICK COUP. SOCKETS",
+     "families": [
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": {
+    "kind": "badown",
+    "as": "TP-7233"
+   },
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10088"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "POLYURETH. TUBE 3/8\" OD BLUE ... 300 FT"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "POLYURETH. TUBE",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": "3/8\" OD"
+    },
+    "color": {
+     "value": "blue",
+     "as": "BLUE"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "FT",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10257"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,277 @@
+{
+ "id": "ex2-010",
+ "contact": "Dilnoza Karimova",
+ "company": "Redfern Packaging Systems LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "4",
+    "chain, roller No.50 10 feet",
+    "box",
+    ""
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "chain, roller",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "50",
+     "as": "No.50"
+    },
+    "length": {
+     "value": "10",
+     "as": "10 feet"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10284"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "18",
+    "work gloves, nitrile coated large size",
+    "pair",
+    ""
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "work gloves, nitrile coated",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "large size"
+    }
+   },
+   "number": null,
+   "qty_text": "18",
+   "uom_text": "pair",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10152"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "3",
+    "belts, V type A60",
+    "ea.",
+    "RP-7981"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "belts, V type",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A60",
+     "as": "A60"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "RP-7981"
+   },
+   "qty_text": "3",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10280"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "40",
+    "SAE R2 hydraul. hose 1/2\"",
+    "mtr",
+    ""
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "hydraul. hose",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "grade": {
+     "value": "100R2",
+     "as": "SAE R2"
+    },
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": "mtr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10267"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "35",
+    "A54 V-belt",
+    "each",
+    ""
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "V-belt",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A54",
+     "as": "A54"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10279"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "30",
+    "cup brushes, wire 4\"",
+    "ea.",
+    ""
+   ],
+   "families": [
+    "wire_cup_brush"
+   ],
+   "words": [
+    {
+     "as": "cup brushes, wire",
+     "families": [
+      "wire_cup_brush"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4",
+     "as": "4\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10130"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "120",
+    "M12 hexagon nut zinc",
+    "pieces",
+    ""
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hexagon nut",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10020"
+  }
+ ],
+ "drawn_text": null
+}

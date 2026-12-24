@@ -1,0 +1,167 @@
+{
+  "request": {
+    "id": "ex3-023",
+    "sender": "Kirsty Abercrombie <kirsty.abercrombie@ironvale-welding-supply.example>",
+    "subject": "Offer wanted",
+    "date": "Thu, 20 May 2027 17:29:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear team,\n\nEnclosed is our enquiry for the coming month.\n\nPlease tell me what is in stock and what has to be ordered in.\n\nThanks and regards,\nKirsty Abercrombie\nPurchasing Officer\nIronvale Welding Supply\nThis email may contain confidential information.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "Copy of list 73534.xlsx, sheet May",
+        "text": "[May row 1]  | Refit material list\n[May row 3]  | Slipway 2\n[May row 4]  | Item no. | Description of item | Qty required\n[May row 5]  | IV2463 | wedge anchors 1/2 in.x5 1/2 in. bright zinc plated | 3 pieces\n[May row 6]  |  | 1-1/2 in. masking tape | 7 rls\n[May row 7]  |  | paint markr white | 5 off\n[May row 8]  |  | 40 grit sanding belts 6 in.x48 in. | 2 ea\n[May row 10]  | Prices in US dollars please",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "523d56fce373995e1c8ff2194e0f4a2b521b37060cdbe4de7a8af654547e35ea",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Kirsty Abercrombie",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "IV2463 | wedge anchors 1/2 in.x5 1/2 in. bright zinc plated | 3 pieces",
+            "context_text": null,
+            "item_text": "wedge anchors 1/2 in.x5 1/2 in. bright zinc plated",
+            "part_no": "IV2463",
+            "qty_text": "3",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "wedge anchors 1/2 inch x 5 1/2 inch bright zinc plated",
+            "word_meanings": [
+              {
+                "written": "in.",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "1-1/2 in. masking tape | 7 rls",
+            "context_text": null,
+            "item_text": "1-1/2 in. masking tape",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "rls",
+            "other_text": null,
+            "plain_words": "1-1/2 inch masking tape",
+            "word_meanings": [
+              {
+                "written": "in.",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "paint markr white | 5 off",
+            "context_text": null,
+            "item_text": "paint markr white",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "paint marker white",
+            "word_meanings": [
+              {
+                "written": "markr",
+                "meaning": "marker"
+              }
+            ]
+          },
+          {
+            "source_text": "40 grit sanding belts 6 in.x48 in. | 2 ea",
+            "context_text": null,
+            "item_text": "40 grit sanding belts 6 in.x48 in.",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "40 grit sanding belts 6 inch x 48 inch",
+            "word_meanings": [
+              {
+                "written": "in.",
+                "meaning": "inches"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Refit material list",
+            "about_items": false
+          },
+          {
+            "text": "Slipway 2",
+            "about_items": false
+          },
+          {
+            "text": "Item no. | Description of item | Qty required",
+            "about_items": false
+          },
+          {
+            "text": "Prices in US dollars please",
+            "about_items": false
+          },
+          {
+            "text": "Dear team,",
+            "about_items": false
+          },
+          {
+            "text": "Enclosed is our enquiry for the coming month.",
+            "about_items": false
+          },
+          {
+            "text": "Please tell me what is in stock and what has to be ordered in.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks and regards,",
+            "about_items": false
+          },
+          {
+            "text": "Kirsty Abercrombie",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing Officer",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "This email may contain confidential information.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 32.6,
+        "cost_usd": 0.040167,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

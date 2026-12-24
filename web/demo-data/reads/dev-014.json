@@ -1,0 +1,190 @@
+{
+  "request": {
+    "id": "dev-014",
+    "sender": "Elliot Crane <elliot@foxglove-millwork.example>",
+    "subject": "First order with you?",
+    "date": "Thu, 03 Dec 2026 14:44:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi,\n\nwe have not bought from you before, a friend gave me your address. Our list is in the PDF. Do you need anything to open an account?\n\nElliot Crane\nFoxglove Millwork",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "foxglove-list.pdf",
+        "text": "Foxglove Millwork  Material list\nAsheville, North Carolina\nDate: December 3, 2026\nItem  Quantity\nHole saw bi-metal, 1 in  4\nHole saw bi-metal, 2 in  4\nCarbide end mill, 4 flute, .25\"  5\nCarbide end mill, 4 flute, 3/4\", TiAlN coated  2\nRubber air hose, 1/2 in ID  100 feet\nCut-off wheels  50\nPlease quote delivery time as well.",
+        "other_order": "Foxglove Millwork\nAsheville, North Carolina\nMaterial list\nDate: December 3, 2026\nItem\nQuantity\nHole saw bi-metal, 1 in\n4\nHole saw bi-metal, 2 in\n4\nCarbide end mill, 4 flute, .25\"\n5\nCarbide end mill, 4 flute, 3/4\", TiAlN coated\n2\nRubber air hose, 1/2 in ID\n100 feet\nCut-off wheels\n50\nPlease quote delivery time as well.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "b3eebf20eb5ccccec70ee3447dc9b975a1a3a4ff82e82546adfbd110a0b253c7",
+    "image_names": [
+      "foxglove-list.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Foxglove Millwork",
+        "buyer_person": "Elliot Crane",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "Hole saw bi-metal, 1 in  4",
+            "context_text": null,
+            "item_text": "Hole saw bi-metal, 1 in",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hole saw, bi-metal, 1 inch",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "Hole saw bi-metal, 2 in  4",
+            "context_text": null,
+            "item_text": "Hole saw bi-metal, 2 in",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hole saw, bi-metal, 2 inch",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "Carbide end mill, 4 flute, .25\"  5",
+            "context_text": null,
+            "item_text": "Carbide end mill, 4 flute, .25\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Carbide end mill, 4 flute, 0.25 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Carbide end mill, 4 flute, 3/4\", TiAlN coated  2",
+            "context_text": null,
+            "item_text": "Carbide end mill, 4 flute, 3/4\", TiAlN coated",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Carbide end mill, 4 flute, 3/4 inch, TiAlN coated",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Rubber air hose, 1/2 in ID  100 feet",
+            "context_text": null,
+            "item_text": "Rubber air hose, 1/2 in ID",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "feet",
+            "other_text": null,
+            "plain_words": "Rubber air hose, 1/2 inch inside diameter",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inches"
+              },
+              {
+                "written": "ID",
+                "meaning": "inside diameter"
+              }
+            ]
+          },
+          {
+            "source_text": "Cut-off wheels  50",
+            "context_text": null,
+            "item_text": "Cut-off wheels",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Cut-off wheels",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Foxglove Millwork",
+            "about_items": false
+          },
+          {
+            "text": "Material list",
+            "about_items": false
+          },
+          {
+            "text": "Asheville, North Carolina",
+            "about_items": false
+          },
+          {
+            "text": "Date: December 3, 2026",
+            "about_items": false
+          },
+          {
+            "text": "Item  Quantity",
+            "about_items": true
+          },
+          {
+            "text": "Please quote delivery time as well.",
+            "about_items": false
+          },
+          {
+            "text": "Hi,",
+            "about_items": false
+          },
+          {
+            "text": "we have not bought from you before, a friend gave me your address.",
+            "about_items": false
+          },
+          {
+            "text": "Our list is in the PDF.",
+            "about_items": false
+          },
+          {
+            "text": "Do you need anything to open an account?",
+            "about_items": false
+          },
+          {
+            "text": "Elliot Crane",
+            "about_items": false
+          },
+          {
+            "text": "Foxglove Millwork",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 45.7,
+        "cost_usd": 0.066202,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

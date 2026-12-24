@@ -1,0 +1,79 @@
+{
+ "id": "ex1-029",
+ "format": "photo",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "nitrile coated gloves, lg / 10 to 15 pr",
+   "qty": null,
+   "uom": "PR",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 2,
+   "buyer_text": "nitrile coated work gloves, XL (50-4416) / 5 dz",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "choose",
+   "item_id": "IT-10153",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "laser printer toner / 4 pcs",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 4,
+   "buyer_text": "way lube, 1gal / 4 ea",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10218",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "grease fittings, 1/8 NPT straight / 15 ea",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10105",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "connecting links for roller chain, #40 (84-5677) / 20 nos",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10285",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  }
+ ]
+}

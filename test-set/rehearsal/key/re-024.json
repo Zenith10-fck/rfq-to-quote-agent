@@ -1,0 +1,77 @@
+{
+ "id": "re-024",
+ "format": "email",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "15 pcs drill bit 3/8 in",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "8 pcs LED light bulbs",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "mkg paint 17 oz., 3 ea",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "color"
+   ],
+   "case": "missing_color",
+   "why": "what decides the item is not written: color"
+  },
+  {
+   "n": 4,
+   "buyer_text": "30 pc marking pt yllw 17 oz",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10221",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "8 cotter pin 3/16 in x 2-1/2 in",
+   "qty": "8",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10064",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 6,
+   "buyer_text": "35 pc brass ball vlvs. 3/4 in, your # 15-6082 - can you beat 0.55?",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10091",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  }
+ ]
+}

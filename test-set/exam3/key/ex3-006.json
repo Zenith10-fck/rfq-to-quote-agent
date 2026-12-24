@@ -1,0 +1,57 @@
+{
+ "id": "ex3-006",
+ "format": "photo",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "3 dz, M12x50 socket head cap screws",
+   "qty": "3",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10045",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "50 ea, M16 nuts, hexagon",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 3,
+   "buyer_text": "M8x1.25 taps with spiral point : 4 nos",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10188",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "8 bx, #40 roller chain 10 ft",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10283",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

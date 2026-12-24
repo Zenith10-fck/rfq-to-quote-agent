@@ -1,0 +1,162 @@
+{
+  "request": {
+    "id": "dev-009",
+    "sender": "Cinderford Foundry Office <office@cinderford-foundry.example>",
+    "subject": "Letter: welding supplies",
+    "date": "Wed, 25 Nov 2026 15:30:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear all,\n\nour letter is attached.\n\nCinderford Foundry Co.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "letter_welding.pdf",
+        "text": "Cinderford Foundry Co.\nCanton, Ohio\n25 November 2026\nNorthgate Supply, Sales Department\nDear Sir or Madam,\nFor our repair shop we would like to receive your best price for 50 lb of E6011 stick electrodes in 1/8\".\nWe also need 10 pounds of ER70S-2 TIG rod, 1/16\", and 10 of the same TIG rod in 3/32\".\nFurther, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the\nshelf.\nWe thank you in advance and look forward to your offer.\nYours faithfully,\nLeonard Voss",
+        "other_order": "Cinderford Foundry Co.\nCanton, Ohio\n25 November 2026\nNorthgate Supply, Sales Department\nDear Sir or Madam,\nFor our repair shop we would like to receive your best price for 50 lb of E6011 stick electrodes in 1/8\".\nWe also need 10 pounds of ER70S-2 TIG rod, 1/16\", and 10 of the same TIG rod in 3/32\".\nFurther, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the\nshelf.\nWe thank you in advance and look forward to your offer.\nYours faithfully,\nLeonard Voss",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "60796855835a5bf4e4410f024fc32a36afd96040176348c365488011d495a09b",
+    "image_names": [
+      "letter_welding.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Cinderford Foundry Co.",
+        "buyer_person": "Leonard Voss",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "50 lb of E6011 stick electrodes in 1/8\".",
+            "context_text": null,
+            "item_text": "E6011 stick electrodes in 1/8\"",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "lb",
+            "other_text": "of",
+            "plain_words": "E6011 stick electrodes, 1/8 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "10 pounds of ER70S-2 TIG rod, 1/16\",",
+            "context_text": null,
+            "item_text": "ER70S-2 TIG rod, 1/16\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pounds",
+            "other_text": "of",
+            "plain_words": "ER70S-2 TIG rod, 1/16 inch",
+            "word_meanings": [
+              {
+                "written": "TIG",
+                "meaning": "Tungsten Inert Gas"
+              }
+            ]
+          },
+          {
+            "source_text": "10 of the same TIG rod in 3/32\".",
+            "context_text": "ER70S-2 TIG rod",
+            "item_text": "the same TIG rod in 3/32\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "of",
+            "plain_words": "same TIG rod, 3/32 inch",
+            "word_meanings": [
+              {
+                "written": "TIG",
+                "meaning": "Tungsten Inert Gas"
+              }
+            ]
+          },
+          {
+            "source_text": "Further, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the shelf.",
+            "context_text": null,
+            "item_text": "chipping hammers",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": "Further, please include and a few tip cleaner sets, whatever you usually have on the shelf.",
+            "plain_words": "chipping hammers",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Further, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the shelf.",
+            "context_text": null,
+            "item_text": "tip cleaner sets, whatever you usually have on the shelf",
+            "part_no": null,
+            "qty_text": "a few",
+            "uom_text": null,
+            "other_text": "Further, please include 3 chipping hammers and",
+            "plain_words": "tip cleaner sets",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Dear all,",
+            "about_items": false
+          },
+          {
+            "text": "our letter is attached.",
+            "about_items": false
+          },
+          {
+            "text": "Cinderford Foundry Co.",
+            "about_items": false
+          },
+          {
+            "text": "Canton, Ohio",
+            "about_items": false
+          },
+          {
+            "text": "25 November 2026",
+            "about_items": false
+          },
+          {
+            "text": "Northgate Supply, Sales Department",
+            "about_items": false
+          },
+          {
+            "text": "Dear Sir or Madam,",
+            "about_items": false
+          },
+          {
+            "text": "We thank you in advance and look forward to your offer.",
+            "about_items": false
+          },
+          {
+            "text": "Yours faithfully,",
+            "about_items": false
+          },
+          {
+            "text": "Leonard Voss",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 57.5,
+        "cost_usd": 0.081729,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+ "id": "dev-005",
+ "contact": "Nora Petrakis",
+ "company": "Harlow Fastener Supply Inc.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "hex bolts M10 x 30 - 150"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "All stainless"
+   ],
+   "base": "IT-10008"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "hex nuts M10 - 150"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "All stainless"
+   ],
+   "base": "IT-10019"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "flat washers M10 - 300"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "All stainless"
+   ],
+   "base": "IT-10030"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "hex bolts M10 x 30 - 100"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "All zinc"
+   ],
+   "base": "IT-10007"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "split lock washers M10 - 100"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "split lock washers",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "All zinc"
+   ],
+   "base": "IT-10035"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "flat washers M6 - 100"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "All zinc"
+   ],
+   "base": "IT-10025"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,325 @@
+{
+ "id": "ex1-008",
+ "contact": "Kofi Mensah",
+ "company": "Tinsel & Vane Stage Works",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "compression fittings 3/4\"",
+    "4 nos"
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression fittings",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10077"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "comp. conectors 1/2\"",
+    "5 ea"
+   ],
+   "families": [
+    "compression_connector"
+   ],
+   "words": [
+    {
+     "as": "comp. conectors",
+     "families": [
+      "compression_connector"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "conectors",
+     "connectors"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10076"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "silicone caulk brown 10oz",
+    "10 ea"
+   ],
+   "families": [
+    "silicone_sealant"
+   ],
+   "words": [
+    {
+     "as": "silicone caulk",
+     "families": [
+      "silicone_sealant"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "brown",
+     "as": "brown"
+    },
+    "volume": {
+     "value": "10 oz",
+     "as": "10oz"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10214"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "61-4253",
+    "1,000"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "61-4253"
+   },
+   "qty_text": "1,000",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10038"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "molybdenum grease cartridges 14 oz",
+    "5"
+   ],
+   "families": [
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "molybdenum grease cartridges",
+     "families": [
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "14 oz",
+     "as": "14 oz"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10209"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "16-4887 step drills 1/8 to 1/2 in",
+    "7 dz"
+   ],
+   "families": [
+    "step_drill"
+   ],
+   "words": [
+    {
+     "as": "step drills",
+     "families": [
+      "step_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8 to 1/2",
+     "as": "1/8 to 1/2 in"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "16-4887"
+   },
+   "qty_text": "7",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10201"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "electrcal tape white",
+    "2"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "electrcal tape",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "white",
+     "as": "white"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "electrcal",
+     "electrical"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "contact cleaner 11 oz",
+    "4 pc"
+   ],
+   "families": [
+    "contact_cleaner"
+   ],
+   "words": [
+    {
+     "as": "contact cleaner",
+     "families": [
+      "contact_cleaner"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "11 oz",
+     "as": "11 oz"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10217"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "grease cartridges",
+    "15 pcs"
+   ],
+   "families": [
+    "lithium_grease",
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "grease cartridges",
+     "families": [
+      "lithium_grease",
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10208"
+  }
+ ],
+ "drawn_text": null
+}

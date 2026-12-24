@@ -1,0 +1,1895 @@
+{
+  "id": "ex1-002",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Vera Lindholm <vera.lindholm@copperline-electric-contractors.example>",
+  "subject": "quote pls",
+  "date": "Tue, 05 Jan 2027 13:05:00 -0500",
+  "buyer_company": "Copperline Electric Contractors",
+  "buyer_person": "Vera Lindholm",
+  "reference": null,
+  "reply_by": "by return",
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | | 16 | pcs | forklift battery",
+      "item_text": "forklift battery",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "pcs",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "forklift battery | group a"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | | 150 | pcs | yellow wire connectors",
+      "item_text": "yellow wire connectors",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "pcs",
+      "qty": "150",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a piece into our unit for this item. We sell it by the box of 100.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10247",
+          "description": "Wire connector yellow (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yellow",
+              "ours": "yellow",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour yellow. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "5.22",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the box of 100."
+          ]
+        }
+      ],
+      "memory_key": "yellow wire connectors | group a"
+    },
+    {
+      "n": 3,
+      "source_text": "3 | | 30 | pcs | JIC fittings -10",
+      "item_text": "JIC fittings -10",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: JIC adapter, male 90 degree elbow and JIC adapter, male straight. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10082",
+          "description": "JIC hydraulic adapter male straight -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.16",
+          "line_total": "364.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10086",
+          "description": "JIC hydraulic adapter male 90 deg elbow -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.80",
+          "line_total": "84.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic fittings -10 | group a"
+    },
+    {
+      "n": 4,
+      "source_text": "4 | | 5 | nos | JIC male str adapters -12",
+      "item_text": "JIC male str adapters -12",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "nos",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10083",
+      "unit_price": "4.53",
+      "line_total": "22.65",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10083",
+          "description": "JIC hydraulic adapter male straight -12",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-12",
+              "ours": "12",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 12.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.53",
+          "line_total": "22.65",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic male str adapters -12 | group a"
+    },
+    {
+      "n": 5,
+      "source_text": "5 | | 150 | each | M16 hex nts zinc pl",
+      "item_text": "M16 hex nts zinc pl",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "each",
+      "qty": "150",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "m16",
+        "hex",
+        "nts",
+        "zinc pl",
+        "group",
+        "a"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc pl",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "30.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m16 hex nts zinc pl | group a"
+    },
+    {
+      "n": 6,
+      "source_text": "6 | | 75 | pcs | stainless steel hex nts M16",
+      "item_text": "stainless steel hex nts M16",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "pcs",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "stainless steel",
+        "hex",
+        "nts",
+        "m16",
+        "group",
+        "a"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "6.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stainless steel hex nts m16 | group a"
+    },
+    {
+      "n": 7,
+      "source_text": "7 | | 16 | pieces | MIG contact tips .045",
+      "item_text": "MIG contact tips .045",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "pieces",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10235",
+      "unit_price": "1.29",
+      "line_total": "20.64",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10235",
+          "description": "MIG contact tip .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".045",
+              "ours": ".045 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .045 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.29",
+          "line_total": "20.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig contact tips .045 | group a"
+    },
+    {
+      "n": 8,
+      "source_text": "8 | | 4 | pc | wire wheeels 6\"",
+      "item_text": "wire wheeels 6\"",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pc",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10131",
+      "unit_price": "8.88",
+      "line_total": "35.52",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"wheeels\" as \"wheel\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10131",
+          "description": "Wire wheel 6 in crimped",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 6 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.88",
+          "line_total": "35.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire wheeels 6\" | group a"
+    },
+    {
+      "n": 9,
+      "source_text": "9 | | 20 | pcs | drill bits 1/2",
+      "item_text": "drill bits 1/2",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.71",
+          "line_total": "154.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.35",
+          "line_total": "247.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drill bits 1/2 | group a"
+    },
+    {
+      "n": 10,
+      "source_text": "10 | | 35 | pcs | sand belts 6 x 48 80 grit",
+      "item_text": "sand belts 6 x 48 80 grit",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "pcs",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10124",
+      "unit_price": "2.90",
+      "line_total": "101.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "80 grit",
+              "ours": "80 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 80 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.90",
+          "line_total": "101.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sand belts 6 x 48 80 grit | group a"
+    },
+    {
+      "n": 11,
+      "source_text": "11 | | 250 | pc | hex nts M8 18-8",
+      "item_text": "hex nts M8 18-8",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "pc",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "hex",
+        "nts",
+        "m8",
+        "18-8",
+        "group",
+        "a"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10017",
+          "description": "Hex nut M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "18-8",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "30.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nts m8 18-8 | group a"
+    },
+    {
+      "n": 12,
+      "source_text": "12 | | 30 | nos | brs pipe nipples 1/2 x 2",
+      "item_text": "brs pipe nipples 1/2 x 2",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "nos",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10079",
+      "unit_price": "1.42",
+      "line_total": "42.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10079",
+          "description": "Brass pipe nipple 1/2 in x 2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.42",
+          "line_total": "42.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brs pipe nipples 1/2 x 2 | group a"
+    },
+    {
+      "n": 13,
+      "source_text": "13 | | 150 | pc | M8 washers",
+      "item_text": "M8 washers",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "pc",
+      "qty": "150",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Flat washer: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "24.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 washers | group a"
+    },
+    {
+      "n": 14,
+      "source_text": "14 | | 1,000 | pc | hex cap screws M12 x 60 A4 stainless",
+      "item_text": "hex cap screws M12 x 60 A4 stainless",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "1,000",
+      "uom_text": "pc",
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: finish or material a4 stainless.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10013",
+          "description": "Hex bolt M12 x 60 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "60 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a4 stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 60 mm. Different: finish or material (buyer wrote a4 stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.71",
+          "line_total": "710.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "40 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a4 stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M12. Different: length (buyer wrote 60, this is 40 mm), finish or material (buyer wrote a4 stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.80",
+          "line_total": "800.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10012",
+          "description": "Hex bolt M12 x 40 stainless A2",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "40 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a4 stainless",
+              "ours": "stainless A2",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M12. Different: length (buyer wrote 60, this is 40 mm), finish or material (buyer wrote a4 stainless, this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.34",
+          "line_total": "340.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex cap screws m12 x 60 a4 stainless | group a"
+    },
+    {
+      "n": 15,
+      "source_text": "15 | IT-10182 | 20 | pc | HSS jobber drill bits 3/8",
+      "item_text": "HSS jobber drill bits 3/8",
+      "context_text": "group A",
+      "part_no": "IT-10182",
+      "qty_text": "20",
+      "uom_text": "pc",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10182 is HSS jobber drill bit 1/2 in, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/8, this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.71",
+          "line_total": "154.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.07",
+          "line_total": "101.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss jobber drill bits 3/8 | group a | IT10182"
+    },
+    {
+      "n": 16,
+      "source_text": "16 | | 4 | | reciprocating saw blades 9\" for wood",
+      "item_text": "reciprocating saw blades 9\" for wood",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": null,
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10199",
+      "unit_price": "2.79",
+      "line_total": "11.16",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for wood",
+              "ours": "wood",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 9 in, material to cut wood.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.79",
+          "line_total": "11.16",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "reciprocating saw blades 9\" for wood | group a"
+    },
+    {
+      "n": 17,
+      "source_text": "17 | | 8 | cs | 14\" cable ties natural",
+      "item_text": "14\" cable ties natural",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "cs",
+      "qty": "8",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10244",
+      "unit_price": "3.14",
+      "line_total": "502.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10244",
+          "description": "Cable tie 14 in natural (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "natural",
+              "ours": "natural",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 14 in, colour natural. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 20,
+          "unit_price": "3.14",
+          "line_total": "502.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "14\" cable ties natural | group a"
+    },
+    {
+      "n": 18,
+      "source_text": "18 | | 120 | each | flat wshrs M8",
+      "item_text": "flat wshrs M8",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "each",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Flat washer: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "14.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "19.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat wshrs m8 | group a"
+    },
+    {
+      "n": 19,
+      "source_text": "19 | | 8 | cases | tie wraps 14\" blk",
+      "item_text": "tie wraps 14\" blk",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "cases",
+      "qty": "8",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10243",
+      "unit_price": "6.76",
+      "line_total": "540.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10243",
+          "description": "Cable tie 14 in black (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blk",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 14 in, colour black. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 10,
+          "unit_price": "6.76",
+          "line_total": "540.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tie wraps 14\" blk | group a"
+    },
+    {
+      "n": 20,
+      "source_text": "20 | 59-8613 | 20 | | .045\" mig wire 33 lb spool",
+      "item_text": ".045\" mig wire 33 lb spool",
+      "context_text": "group A",
+      "part_no": "59-8613",
+      "qty_text": "20",
+      "uom_text": null,
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10228",
+      "unit_price": "72.50",
+      "line_total": "1450.00",
+      "reasons": [],
+      "sentence": "Number 59-8613 is on file and nothing else written disagrees.",
+      "notes": [
+        "Wire type not written. We stock ER70S-6 only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".045\"",
+              "ours": ".045 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lb",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .045 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "72.50",
+          "line_total": "1450.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "045\" mig wire 33 lb spool | group a | 598613"
+    },
+    {
+      "n": 21,
+      "source_text": "21 | | 35 | each | 5/16 HSS jobber drill bits",
+      "item_text": "5/16 HSS jobber drill bits",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "each",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10180",
+      "unit_price": "8.92",
+      "line_total": "312.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10180",
+          "description": "HSS jobber drill bit 5/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/16",
+              "ours": "5/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 5/16 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.92",
+          "line_total": "312.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "5/16 hss jobber drill bits | group a"
+    },
+    {
+      "n": 22,
+      "source_text": "22 | 70-8057 | 300",
+      "item_text": "",
+      "context_text": "group A",
+      "part_no": "70-8057",
+      "qty_text": "300",
+      "uom_text": null,
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10011",
+      "unit_price": "0.80",
+      "line_total": "240.00",
+      "reasons": [],
+      "sentence": "Number 70-8057 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M12",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "40 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M12), length (this is 40 mm), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.80",
+          "line_total": "240.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " | group a | 708057"
+    },
+    {
+      "n": 23,
+      "source_text": "23 | | 5 | rolls | tape 2\"",
+      "item_text": "tape 2\"",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "rolls",
+      "qty": "5",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 5 kinds of product: Anti-slip tape, Duct tape, Aluminum foil tape, Masking tape and Packing tape.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.45",
+          "line_total": "47.25",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.06",
+          "line_total": "30.30",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.73",
+          "line_total": "48.65",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape 2\" | group b"
+    },
+    {
+      "n": 24,
+      "source_text": "24 | | 15 | pcs | 1/2 compression fittings",
+      "item_text": "1/2 compression fittings",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 4 kinds of product: Brass compression connector, Brass compression elbow, Brass compression tee and Brass compression union.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Brass compression elbow",
+          "Brass compression tee",
+          "Brass compression union",
+          "Brass compression connector"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.84",
+          "line_total": "117.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10070",
+          "description": "Brass compression tee 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.65",
+          "line_total": "114.75",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.28",
+          "line_total": "109.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/2 compression fittings | group b"
+    },
+    {
+      "n": 25,
+      "source_text": "25 | | 2 | each | dry film lube 11 oz",
+      "item_text": "dry film lube 11 oz",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "each",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"b\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "b"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10224",
+          "description": "Dry film lubricant 11 oz aerosol",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "11 oz",
+              "ours": "11 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 11 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "24.74",
+          "line_total": "49.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "dry film lube 11 oz | group b"
+    },
+    {
+      "n": 26,
+      "source_text": "26 | | 16 | ea | wedge anch. 1/2 x 4",
+      "item_text": "wedge anch. 1/2 x 4",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "ea",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [
+        "wedge",
+        "anch",
+        "1/2",
+        "4",
+        "group",
+        "b"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4",
+              "ours": "4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 4 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.23",
+          "line_total": "19.68",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anch. 1/2 x 4 | group b"
+    },
+    {
+      "n": 27,
+      "source_text": "27 | | 10 | each | 3/16 HSS drills",
+      "item_text": "3/16 HSS drills",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "each",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"b\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "b"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10178",
+          "description": "HSS jobber drill bit 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.86",
+          "line_total": "68.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "3/16 hss drills | group b"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "3279.47",
+    "auto": 11,
+    "choose": 9,
+    "ask": 5,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi all,\n\nI put everything in the attachment, pricing by return please.\n\nHoping for a quick turnaround on this one.\n\nBest,\nVera Lindholm\nCopperline Electric Contractors\n(608) 555-0121"
+    },
+    {
+      "kind": "excel",
+      "name": "enquiry96044.xlsx, sheet January",
+      "page": null,
+      "text": "[January row 1] Material needed\n[January row 3]  |  | Need\n[January row 4] Pos | Item code | Quantity req. | UoM | Material\n[January row 5] group A\n[January row 6] 1 |  | 16 | pcs | forklift battery\n[January row 7] 2 |  | 150 | pcs | yellow wire connectors\n[January row 8] 3 |  | 30 | pcs | JIC fittings -10\n[January row 9] 4 |  | 5 | nos | JIC male str adapters -12\n[January row 10] 5 |  | 150 | each | M16 hex nts zinc pl\n[January row 11] 6 |  | 75 | pcs | stainless steel hex nts M16\n[January row 12] 7 |  | 16 | pieces | MIG contact tips .045\n[January row 13] 8 |  | 4 | pc | wire wheeels 6\"\n[January row 14] 9 |  | 20 | pcs | drill bits 1/2\n[January row 15] 10 |  | 35 | pcs | sand belts 6 x 48 80 grit\n[January row 16] 11 |  | 250 | pc | hex nts M8 18-8\n[January row 17] 12 |  | 30 | nos | brs pipe nipples 1/2 x 2\n[January row 18] 13 |  | 150 | pc | M8 washers\n[January row 19] 14 |  | 1,000 | pc | hex cap screws M12 x 60 A4 stainless\n[January row 20] 15 | IT-10182 | 20 | pc | HSS jobber drill bits 3/8\n[January row 21] 16 |  | 4 |  | reciprocating saw blades 9\" for wood\n[January row 22] 17 |  | 8 | cs | 14\" cable ties natural\n[January row 23] 18 |  | 120 | each | flat wshrs M8\n[January row 24] 19 |  | 8 | cases | tie wraps 14\" blk\n[January row 25] 20 | 59-8613 | 20 |  | .045\" mig wire 33 lb spool\n[January row 26] 21 |  | 35 | each | 5/16 HSS jobber drill bits\n[January row 27] 22 | 70-8057 | 300\n[January row 29] group B\n[January row 30] 23 |  | 5 | rolls | tape 2\"\n[January row 31] 24 |  | 15 | pcs | 1/2 compression fittings\n[January row 32] 25 |  | 2 | each | dry film lube 11 oz\n[January row 33] 26 |  | 16 | ea | wedge anch. 1/2 x 4\n[January row 34] 27 |  | 10 | each | 3/16 HSS drills\n[January row 36] prices in USD please"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 92.6,
+    "cost_usd": 0.181368,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

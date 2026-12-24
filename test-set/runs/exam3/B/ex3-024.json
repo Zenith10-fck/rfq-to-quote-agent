@@ -1,0 +1,355 @@
+{
+  "id": "ex3-024",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Greta Lindqvist <glindqvist@maplewick-furniture.example>",
+  "subject": "Quote for refit job",
+  "date": "Fri, 21 May 2027 08:12:00 -0500",
+  "buyer_company": "Maplewick Furniture",
+  "buyer_person": "Greta Lindqvist",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "Could you include 8 pieces of burrs in carbide 1/4\" as well?",
+      "item_text": "burrs in carbide 1/4\" of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "pieces",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Carbide burr: the shape is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "shape"
+      ],
+      "ask_values": {
+        "shape": [
+          "cylinder",
+          "ball",
+          "tree"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10203",
+          "description": "Carbide burr 1/4 in cylinder",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "cylinder",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is cylinder).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.79",
+          "line_total": "142.32",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10204",
+          "description": "Carbide burr 1/4 in ball",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "ball",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is ball).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "22.43",
+          "line_total": "179.44",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10205",
+          "description": "Carbide burr 1/4 in tree",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "tree",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is tree).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.50",
+          "line_total": "148.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "burrs in carbide 1/4\" of"
+    },
+    {
+      "n": 2,
+      "source_text": "I would also like a price for 20 nos of carbide burs. 1/4\".",
+      "item_text": "carbide burs. 1/4\" of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "nos",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Carbide burr: the shape is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "shape"
+      ],
+      "ask_values": {
+        "shape": [
+          "cylinder",
+          "ball",
+          "tree"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10203",
+          "description": "Carbide burr 1/4 in cylinder",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "cylinder",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is cylinder).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.79",
+          "line_total": "355.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10204",
+          "description": "Carbide burr 1/4 in ball",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "ball",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is ball).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "22.43",
+          "line_total": "448.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10205",
+          "description": "Carbide burr 1/4 in tree",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "tree",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is tree).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.50",
+          "line_total": "370.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carbide burs. 1/4\" of"
+    },
+    {
+      "n": 3,
+      "source_text": "Finally, please add 4 nos of hacksaw blades 24 TPI (no. 85-9530).",
+      "item_text": "hacksaw blades 24 TPI of",
+      "context_text": null,
+      "part_no": "85-9530",
+      "qty_text": "4",
+      "uom_text": "nos",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Number 85-9530 is Hacksaw blade 12 in 24 TPI. We no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10195",
+          "description": "Hacksaw blade 12 in 18 TPI",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "12 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "tpi",
+              "label": "teeth per inch",
+              "written": "24 tpi",
+              "ours": "18 TPI",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: length 12 in. Different: teeth per inch (buyer wrote 24 tpi, this is 18 TPI).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.47",
+          "line_total": "5.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hacksaw blades 24 tpi of |  | 859530"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day to you,\n\nCould you include 8 pieces of burrs in carbide 1/4\" as well? I would also like a price for 20 nos of carbide burs. 1/4\". Finally, please add 4 nos of hacksaw blades 24 TPI (no. 85-9530).\n\nPlease send it as a PDF, my manager has to sign it.\n\nThanks and regards,\nGreta Lindqvist\nWorkshop Manager\nMaplewick Furniture\nTel. +1 269 555 0188"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 22.4,
+    "cost_usd": 0.028869,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

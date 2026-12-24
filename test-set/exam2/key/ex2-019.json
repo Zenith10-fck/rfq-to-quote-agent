@@ -1,0 +1,88 @@
+{
+ "id": "ex2-019",
+ "format": "email",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "qty 1000 pieces: flat w/shers M16 AISI 304",
+   "qty": "1000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10032",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "qty 8 dozen: bolts, cariage 1/4-20 x 1\" zinc plated",
+   "qty": "8",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10051",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "qty 16 pieces: twist drill 3/8",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 4,
+   "buyer_text": "qty 75 piece: hex socket head cap screws M8x35 blackened quality 10.9",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10043",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 5,
+   "buyer_text": "qty 60 nos: carr bolts 1/4-20 x 2\" bright zinc",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10052",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "qty 16 off: flap sanding discs 4-1/2 40-grit",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10112",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "qty 7 pcs: 3/8 hydraul. hose 100 R2",
+   "qty": "7",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

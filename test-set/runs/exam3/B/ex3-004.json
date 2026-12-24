@@ -1,0 +1,490 @@
+{
+  "id": "ex3-004",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "email",
+  "sender": "Dieter Holzapfel <dholzapfel@halvorsen-marine-repair.example>",
+  "subject": "Prices for attached / below",
+  "date": "Wed, 05 May 2027 16:52:00 -0500",
+  "buyer_company": "Halvorsen Marine",
+  "buyer_person": "Dieter Holzapfel",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "Please tell me what is in stock and what has to be ordered in",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "Please tell me what is in stock and what has to be ordered in"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "47-5851, wire cup brs. 4\", pls 20 nos",
+      "item_text": "wire cup brs. 4\"",
+      "context_text": null,
+      "part_no": "47-5851",
+      "qty_text": "20",
+      "uom_text": "nos",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"brs\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "brs"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10130",
+          "description": "Wire cup brush 4 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4\"",
+              "ours": "4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "16.47",
+          "line_total": "329.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire cup brs. 4\" |  | 475851"
+    },
+    {
+      "n": 2,
+      "source_text": "w. cup brushes 3\", pls 20 nos - target 1.75 if possible",
+      "item_text": "w. cup brushes 3\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "nos",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10129",
+      "unit_price": "14.93",
+      "line_total": "298.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10129",
+          "description": "Wire cup brush 3 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3\"",
+              "ours": "3 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.93",
+          "line_total": "298.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "w. cup brushes 3\""
+    },
+    {
+      "n": 3,
+      "source_text": "hex. bolt m8 x 25 stainl. steel (no. HM1501), pls 75",
+      "item_text": "hex. bolt m8 x 25 stainl. steel",
+      "context_text": null,
+      "part_no": "HM1501",
+      "qty_text": "75",
+      "uom_text": null,
+      "qty": "75",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10005",
+      "unit_price": "0.24",
+      "line_total": "18.00",
+      "reasons": [],
+      "sentence": "Number HM1501 is on file and nothing else written disagrees.",
+      "notes": [
+        "Read \"stainl\" as \"stainless\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10005",
+          "description": "Hex bolt M8 x 25 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainl steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.24",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex. bolt m8 x 25 stainl. steel |  | HM1501"
+    },
+    {
+      "n": 4,
+      "source_text": "m8 x 25 hex hd bolt bright zinc plated ... 75",
+      "item_text": "m8 x 25 hex hd bolt bright zinc plated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": null,
+      "qty": "75",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10004",
+      "unit_price": "0.68",
+      "line_total": "51.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10004",
+          "description": "Hex bolt M8 x 25 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bright zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.68",
+          "line_total": "51.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 x 25 hex hd bolt bright zinc plated"
+    },
+    {
+      "n": 5,
+      "source_text": "compression fittings 1/2\", pls 10 pcs",
+      "item_text": "compression fittings 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 4 kinds of product: Brass compression connector, Brass compression elbow, Brass compression tee and Brass compression union.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Brass compression elbow",
+          "Brass compression tee",
+          "Brass compression union",
+          "Brass compression connector"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.15",
+          "line_total": "81.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10070",
+          "description": "Brass compression tee 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.96",
+          "line_total": "79.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.57",
+          "line_total": "75.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fittings 1/2\""
+    },
+    {
+      "n": 6,
+      "source_text": "leather driver gloves size l thermal lined, pls 48 pairs",
+      "item_text": "leather driver gloves size l thermal lined",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "48",
+      "uom_text": "pairs",
+      "qty": "48",
+      "uom": "PR",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"thermal\" and \"lined\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "thermal",
+        "lined"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10155",
+          "description": "Leather driver gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "l",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "12.75",
+          "line_total": "612.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "leather driver gloves size l thermal lined"
+    },
+    {
+      "n": 7,
+      "source_text": "compn elbows 3/4\", pls 2 - target 1.75 if possible",
+      "item_text": "compn elbows 3/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10069",
+      "unit_price": "7.74",
+      "line_total": "15.48",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"compn\" as \"compression\".",
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.74",
+          "line_total": "15.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compn elbows 3/4\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "383.08",
+    "auto": 4,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear team,\n\nHope all is well. Can you help me with prices for these items?\n\n47-5851, wire cup brs. 4\", pls 20 nos\nw. cup brushes 3\", pls 20 nos - target 1.75 if possible\nhex. bolt m8 x 25 stainl. steel (no. HM1501), pls 75\nm8 x 25 hex hd bolt bright zinc plated ... 75\ncompression fittings 1/2\", pls 10 pcs\nleather driver gloves size l thermal lined, pls 48 pairs\ncompn elbows 3/4\", pls 2 - target 1.75 if possible\n\nPlease tell me what is in stock and what has to be ordered in.\n\nCheers mate,\nDieter Holzapfel\nHalvorsen Marine\nTel. +1 616 555 0122"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 44.8,
+    "cost_usd": 0.056539,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

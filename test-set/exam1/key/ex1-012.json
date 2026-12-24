@@ -1,0 +1,82 @@
+{
+ "id": "ex1-012",
+ "format": "pdf",
+ "customer_id": "C0023",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "87-1630 compression unions, 1/2 in 10 ea",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10074",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "vee belts, A54, cogged 35",
+   "qty": "35",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10279",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 3,
+   "buyer_text": "double sided foam tape 4 rl",
+   "qty": "4",
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "width"
+   ],
+   "case": "missing_width",
+   "why": "what decides the item is not written: width"
+  },
+  {
+   "n": 4,
+   "buyer_text": "IT-10331 carriage bolts, 1/4-20 x 1 in 20 pcs",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10051",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "carriage bolts, 1/4-20 x 2 in 15 pc",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10052",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 6,
+   "buyer_text": "wire cup brushes 20 or 30 pcs",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity",
+    "size"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: quantity, size"
+  }
+ ]
+}

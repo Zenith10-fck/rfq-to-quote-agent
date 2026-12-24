@@ -1,0 +1,357 @@
+{
+  "id": "ex2-013",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Gurpreet Sandhu <gurpreet.sandhu@maplewick-furniture.example>",
+  "subject": "Buying list week 10",
+  "date": "Wed, 10 Mar 2027 19:02:00 -0500",
+  "buyer_company": "Maplewick Furniture Mfg.",
+  "buyer_person": "Gurpreet Sandhu",
+  "reference": "Job: 30407",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 COMPR. UNIONS 1/2\" EA. 8",
+      "item_text": "COMPR. UNIONS 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "EA.",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Particulars Unit Pieces/Amt\". Please check if that changes this line.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.06",
+          "line_total": "56.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compr. unions 1/2\""
+    },
+    {
+      "n": 2,
+      "source_text": "2 GREASE PIECE 60",
+      "item_text": "GREASE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "PIECE",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Lithium grease cartridge and Moly grease cartridge. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.97",
+          "line_total": "1078.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.04",
+          "line_total": "1082.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease"
+    },
+    {
+      "n": 3,
+      "source_text": "3 HOSE CLIPS SIZE 80 NOS 16",
+      "item_text": "HOSE CLIPS SIZE 80",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "NOS / 80 nos",
+      "qty": "16",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The quantity may be another number in this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10099",
+          "description": "Hose clamp worm drive #48 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "80",
+              "ours": "48",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote 80, this is 48). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "0.71",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We do not know the unit \"NOS / 80 nos\" for this item. We sell it by the piece."
+          ]
+        },
+        {
+          "item_id": "IT-10098",
+          "description": "Hose clamp worm drive #24 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "80",
+              "ours": "24",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote 80, this is 24). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "0.66",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We do not know the unit \"NOS / 80 nos\" for this item. We sell it by the piece."
+          ]
+        },
+        {
+          "item_id": "IT-10097",
+          "description": "Hose clamp worm drive #16 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "80",
+              "ours": "16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote 80, this is 16). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "1.30",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We do not know the unit \"NOS / 80 nos\" for this item. We sell it by the piece."
+          ]
+        }
+      ],
+      "memory_key": "hose clips size 80"
+    },
+    {
+      "n": 4,
+      "source_text": "4 HSS JOBBERS 3/8\" 5",
+      "item_text": "HSS JOBBERS 3/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": null,
+      "qty": "5",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Particulars Unit Pieces/Amt\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.92",
+          "line_total": "24.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss jobbers 3/8\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning all,\n\nSee the enclosure. Our planner needs the figures for his budget.\n\nI am on site until noon, afterwards only by mail.\n\nWith thanks\nGurpreet Sandhu\nMaplewick Furniture Mfg.\nPh. 608.555.0111\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    },
+    {
+      "kind": "pdf",
+      "name": "indent_30407.pdf",
+      "page": 1,
+      "text": "Maplewick Furniture Mfg.  Call for prices\nPh. 608.555.0111\nJob: 30407\nDated: 10.03.2027\nSl.  Particulars  Unit  Pieces/Amt\n1  COMPR. UNIONS 1/2\"  EA.  8\n2  GREASE  PIECE  60\n3  HOSE CLIPS SIZE 80  NOS  16\n4  HSS JOBBERS 3/8\"  5\nSigned: stores department.\nLate offers are not opened."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 24.5,
+    "cost_usd": 0.040811,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

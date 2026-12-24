@@ -1,0 +1,153 @@
+{
+  "request": {
+    "id": "re-001",
+    "sender": "Lorraine Pickett <lorraine@homemail.example>",
+    "subject": "Quote for PM work",
+    "date": "Mon, 05 Apr 2027 15:54:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Howdy,\n\nUsing my personal email today, our server is down for maintenance.\n\nPlease work up a quote for the shop on these:\n\n* a bunch of pcs split lock washer M8\n* 10 HM6820 / hacksaw replacement blades 12\" 18-TPI\n* (250) ZP splt lock washers M12\n* grease cartridges - 2 pc\n* 89-7413 / pillow block bearing UCP205, 3\n\nWill call is fine too, one of us is in town every Thursday.\n\nTalk soon,\nLorraine Pickett\nParts Manager\nHalvorsen Marine\n330-555-0189 cell",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "2f82167e41f87350ec65dff1c437255146b00a3fb1e350c027daced3bb896ed4",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Lorraine Pickett",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "a bunch of pcs split lock washer M8",
+            "context_text": null,
+            "item_text": "split lock washer M8",
+            "part_no": null,
+            "qty_text": "a bunch of",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "split lock washer, size M8",
+            "word_meanings": []
+          },
+          {
+            "source_text": "10 HM6820 / hacksaw replacement blades 12\" 18-TPI",
+            "context_text": null,
+            "item_text": "hacksaw replacement blades 12\" 18-TPI",
+            "part_no": "HM6820",
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "hacksaw replacement blades, 12 inch, 18 threads per inch",
+            "word_meanings": [
+              {
+                "written": "TPI",
+                "meaning": "threads per inch"
+              }
+            ]
+          },
+          {
+            "source_text": "(250) ZP splt lock washers M12",
+            "context_text": null,
+            "item_text": "ZP splt lock washers M12",
+            "part_no": null,
+            "qty_text": "(250)",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "zinc plated split lock washers, size M12",
+            "word_meanings": [
+              {
+                "written": "ZP",
+                "meaning": "zinc plated"
+              },
+              {
+                "written": "splt",
+                "meaning": "split"
+              }
+            ]
+          },
+          {
+            "source_text": "grease cartridges - 2 pc",
+            "context_text": null,
+            "item_text": "grease cartridges",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "grease cartridges",
+            "word_meanings": []
+          },
+          {
+            "source_text": "89-7413 / pillow block bearing UCP205, 3",
+            "context_text": null,
+            "item_text": "pillow block bearing UCP205",
+            "part_no": "89-7413",
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "pillow block bearing UCP205",
+            "word_meanings": []
+          }
+        ],
+        "reference": null,
+        "remarks": [
+          {
+            "text": "Howdy,",
+            "about_items": false
+          },
+          {
+            "text": "Using my personal email today, our server is down for maintenance.",
+            "about_items": false
+          },
+          {
+            "text": "Please work up a quote for the shop on these:",
+            "about_items": false
+          },
+          {
+            "text": "Will call is fine too, one of us is in town every Thursday.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Lorraine Pickett",
+            "about_items": false
+          },
+          {
+            "text": "Parts Manager",
+            "about_items": false
+          },
+          {
+            "text": "Halvorsen Marine",
+            "about_items": false
+          },
+          {
+            "text": "330-555-0189 cell",
+            "about_items": false
+          }
+        ],
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 27.6,
+        "cost_usd": 0.042738,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

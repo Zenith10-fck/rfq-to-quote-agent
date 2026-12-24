@@ -1,0 +1,354 @@
+{
+  "request": {
+    "id": "re-007",
+    "sender": "Tina Bergeron <tbergeron@ironvale-welding-supply.example>",
+    "subject": "Spring turnaround items",
+    "date": "Fri, 09 Apr 2027 03:41:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Howdy,\n\nHere is a picture of the list from the shop floor. Can you quote it?\n\nLet me know the lead time and what shipping would run us.\n\nThank you,\nTina Bergeron\nPlant Engineer\nIronvale Welding Supply",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "shoplist7827.jpeg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "9232b5b16fe6119b9b4e0d804cd12cc9b9b5d176d67f6d696c99697a504f002d",
+    "image_names": [
+      "shoplist7827.jpeg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Tina Bergeron",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "bi-metal hole saw 2.5\" - 30 pc",
+            "context_text": null,
+            "item_text": "bi-metal hole saw 2.5\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "bi-metal hole saw 2.5 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "ball bearing 6205-2RS - 10 pieces",
+            "context_text": null,
+            "item_text": "ball bearing",
+            "part_no": "6205-2RS",
+            "qty_text": "10",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "ball bearing 6205-2RS",
+            "word_meanings": []
+          },
+          {
+            "source_text": "hi-vis safety vest lrg - 10",
+            "context_text": null,
+            "item_text": "hi-vis safety vest lrg",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "high visibility safety vest large",
+            "word_meanings": [
+              {
+                "written": "hi-vis",
+                "meaning": "high visibility"
+              },
+              {
+                "written": "lrg",
+                "meaning": "large"
+              }
+            ]
+          },
+          {
+            "source_text": "all-thread rod M12 X 1m - 10 pc",
+            "context_text": null,
+            "item_text": "all-thread rod M12 X 1m",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "all-thread rod M12 x 1 meter",
+            "word_meanings": []
+          },
+          {
+            "source_text": "ball bearings 6202-2RS - 20 pcs",
+            "context_text": null,
+            "item_text": "ball bearings",
+            "part_no": "6202-2RS",
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "ball bearings 6202-2RS",
+            "word_meanings": []
+          },
+          {
+            "source_text": "tape for masking 2\" - 9 rolls",
+            "context_text": null,
+            "item_text": "tape for masking 2\"",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "masking tape 2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "silicone sealer gray 10 oz - 60 pcs",
+            "context_text": null,
+            "item_text": "silicone sealer gray 10 oz",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "silicone sealer gray 10 oz",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Howdy,",
+            "about_items": false
+          },
+          {
+            "text": "Here is a picture of the list from the shop floor. Can you quote it?",
+            "about_items": false
+          },
+          {
+            "text": "Let me know the lead time and what shipping would run us.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you,",
+            "about_items": false
+          },
+          {
+            "text": "Tina Bergeron",
+            "about_items": false
+          },
+          {
+            "text": "Plant Engineer",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "Truck 12",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 31.3,
+        "cost_usd": 0.048919,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Tina Bergeron",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "bi-metal hole saw 2.5\" - 30 pc",
+            "context_text": null,
+            "item_text": "bi-metal hole saw 2.5\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "bi-metal hole saw 2.5 inch",
+            "word_meanings": [
+              {
+                "written": "pc",
+                "meaning": "pieces"
+              }
+            ]
+          },
+          {
+            "source_text": "ball bearing 6205-2RS - 10 pieces",
+            "context_text": null,
+            "item_text": "ball bearing 6205-2RS",
+            "part_no": "6205-2RS",
+            "qty_text": "10",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "ball bearing 6205-2RS",
+            "word_meanings": []
+          },
+          {
+            "source_text": "hi-vis safety vest lrg - 10",
+            "context_text": null,
+            "item_text": "hi-vis safety vest lrg",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "high visibility safety vest large",
+            "word_meanings": [
+              {
+                "written": "hi-vis",
+                "meaning": "high visibility"
+              },
+              {
+                "written": "lrg",
+                "meaning": "large"
+              }
+            ]
+          },
+          {
+            "source_text": "all-thread rod M12 X 1m - 10 pc",
+            "context_text": null,
+            "item_text": "all-thread rod M12 X 1m",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "all-thread rod M12 x 1 meter",
+            "word_meanings": [
+              {
+                "written": "pc",
+                "meaning": "pieces"
+              }
+            ]
+          },
+          {
+            "source_text": "ball bearings 6202-2RS - 20 pcs",
+            "context_text": null,
+            "item_text": "ball bearings 6202-2RS",
+            "part_no": "6202-2RS",
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "ball bearings 6202-2RS",
+            "word_meanings": [
+              {
+                "written": "pcs",
+                "meaning": "pieces"
+              }
+            ]
+          },
+          {
+            "source_text": "tape for masking 2\" - 9 rolls",
+            "context_text": null,
+            "item_text": "tape for masking 2\"",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "masking tape 2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "silicone sealer gray 10 oz - 60 pcs",
+            "context_text": null,
+            "item_text": "silicone sealer gray 10 oz",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "silicone sealer gray 10 ounce",
+            "word_meanings": [
+              {
+                "written": "oz",
+                "meaning": "ounce"
+              },
+              {
+                "written": "pcs",
+                "meaning": "pieces"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Howdy,",
+            "about_items": false
+          },
+          {
+            "text": "Here is a picture of the list from the shop floor.",
+            "about_items": false
+          },
+          {
+            "text": "Can you quote it?",
+            "about_items": false
+          },
+          {
+            "text": "Let me know the lead time and what shipping would run us.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you,",
+            "about_items": false
+          },
+          {
+            "text": "Tina Bergeron",
+            "about_items": false
+          },
+          {
+            "text": "Plant Engineer",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "Truck 12",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 24.3,
+        "cost_usd": 0.045176,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

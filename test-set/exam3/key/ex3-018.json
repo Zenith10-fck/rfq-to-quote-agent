@@ -1,0 +1,75 @@
+{
+ "id": "ex3-018",
+ "format": "pdf",
+ "customer_id": "C0017",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "10 pcs IT-10068",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10068",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "wire rope, galvanised, 3/16 inch 150 ft",
+   "qty": "150",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10260",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "instant coffee 4 pcs",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 4,
+   "buyer_text": "hi-vis safety vests, large 35 pcs",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10173",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "nylon insert lock nuts, M12, stainless 150 nos",
+   "qty": "150",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "finish_not_stocked",
+   "why": "no active item has this finish"
+  },
+  {
+   "n": 6,
+   "buyer_text": "wire rope, galv, 1/8 inch 100 foot",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10259",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

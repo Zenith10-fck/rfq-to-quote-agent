@@ -1,0 +1,88 @@
+{
+ "id": "ex2-021",
+ "format": "excel",
+ "customer_id": "C0023",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "gloves for welding sz l 6 pairs",
+   "qty": "6",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10160",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 2,
+   "buyer_text": "chain master links no.40 30 pieces",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10285",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "stepped drill bits 1/8 up to 1/2 15 ea.",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10201",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "wdg anchors s/s 1/2*4\" 5 each",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "finish_not_stocked",
+   "why": "no active item has this finish"
+  },
+  {
+   "n": 5,
+   "buyer_text": "galvanised wire rope 1/4 150 ft",
+   "qty": "150",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10261",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "galvanised wire rope 3/16 9 rolls",
+   "qty": "9",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10260",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "hx hd bolts m8*40 300 pcs",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  }
+ ]
+}

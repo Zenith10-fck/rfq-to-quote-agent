@@ -1,0 +1,161 @@
+{
+ "id": "ex1-007",
+ "contact": "Wendell Pryce",
+ "company": "Brightwater Tool & Die LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "sanding belts, 6\"x48\", 120 grit, qty 10 - other supplier quotes 0.62"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sanding belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    },
+    "grit": {
+     "value": "120",
+     "as": "120 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- other supplier quotes 0.62"
+   ],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10125"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "600nos 28-7986"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "28-7986"
+   },
+   "qty_text": "600",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10032"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "sanding belts, 6\"x48\", grit 60, qty 15 each (target price 0.45)"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sanding belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    },
+    "grit": {
+     "value": "60",
+     "as": "grit 60"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(target price 0.45)"
+   ],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10123"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "4pieces polyurethane tubing, .375\", blue"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "polyurethane tubing",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": ".375\""
+    },
+    "color": {
+     "value": "blue",
+     "as": "blue"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10257"
+  }
+ ],
+ "drawn_text": null
+}

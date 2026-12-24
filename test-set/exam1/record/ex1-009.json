@@ -1,0 +1,302 @@
+{
+ "id": "ex1-009",
+ "contact": "Quentin Rusk",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "ptfe tape 1/2\", qty 7 rolls"
+   ],
+   "families": [
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "ptfe tape",
+     "families": [
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10143"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "allen bolts m12 x 50, qty 250 ea"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "allen bolts",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "length": {
+     "value": "50",
+     "as": "50"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10045"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "welding filter lenses shade 10 (TP-8080), qty 3 pieces"
+   ],
+   "families": [
+    "welding_lens"
+   ],
+   "words": [
+    {
+     "as": "welding filter lenses",
+     "families": [
+      "welding_lens"
+     ]
+    }
+   ],
+   "attrs": {
+    "shade": {
+     "value": "10",
+     "as": "shade 10"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "TP-8080"
+   },
+   "qty_text": "3",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10237"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "250nos black oxide flat wash. m8"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat wash.",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "finish": {
+     "value": "black oxide",
+     "as": "black oxide"
+    },
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10027"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "cobalt drills 1/2, qty 4 pc"
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "cobalt drills",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10186"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "cobalt drills 3/8, qty 5 dz"
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "cobalt drills",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10185"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "grease 14 oz, qty 35 pc"
+   ],
+   "families": [
+    "lithium_grease",
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "grease",
+     "families": [
+      "lithium_grease",
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "14 oz",
+     "as": "14 oz"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10208"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "zerks straight, qty 60 nos"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "zerks",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "angle": {
+     "value": "straight",
+     "as": "straight"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10105"
+  }
+ ],
+ "drawn_text": null
+}

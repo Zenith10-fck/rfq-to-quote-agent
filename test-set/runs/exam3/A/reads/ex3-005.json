@@ -1,0 +1,434 @@
+{
+  "request": {
+    "id": "ex3-005",
+    "sender": "Meera Pillai <meera.pillai@westmark-plastics.example>",
+    "subject": "Prices for attached / below",
+    "date": "Thu, 06 May 2027 05:31:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello from the workshop,\n\nPlease find our enquiry attached. We look forward to your quotation.\n\nPlease send it as a PDF, my manager has to sign it.\n\nKind regards,\nMeera Pillai\nWorks Foreman\nWestmark Plastics Inc.\nTel. +1 330 555 0120",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "Copy of list 76198.xlsx, sheet Stores",
+        "text": "[Stores row 1]  | Stores requisition\n[Stores row 2]  | Month: May\n[Stores row 3]  |  | Amount\n[Stores row 4]  | Stock code | Qty required | Unit | Description of item\n[Stores row 5]  | Workshop\n[Stores row 6]  |  | 8 | pieces | flap discs 4-1/2\" grit 40\n[Stores row 7]  |  | 20 | off | markg paint yellw 17oz\n[Stores row 8]  |  | 25 | ft | sae100r2 hydraulik hose 1/2\"\n[Stores row 9]  |  | 300 | pcs | flat washers, round m8\n[Stores row 10]  |  | 3 | carton | cable ties, plastic 14\" natural\n[Stores row 11]  |  | 2 | nos | step drills 1/4 to 3/4\"\n[Stores row 13]  | Stores\n[Stores row 14]  |  | 7 | cartons | self-drilling screws no. 12x1-1/2\"\n[Stores row 15]  |  | 6 | cartons | spray btles 32oz\n[Stores row 16]  |  | 3 | carton | self-drilling screws no. 12x1\"\n[Stores row 17]  |  | 15 | off | spiral point taps m6x1.0\n[Stores row 18]  |  | 15 | pcs | bearings 6208\n[Stores row 19]  |  | 16 | pcs | bearings 6202 2-rs hallbrook make\n[Stores row 20]  |  | 8 | boxes | wedge anchor for concrete 1/2\"x5-1/2\"\n[Stores row 21]  | 72-6665 | 150 | ft | hose for hydraulics 3/8\" 100r2\n[Stores row 22]  | 89-7198 | 30 | ea | wedge anchors 1/2\"x4\"\n[Stores row 23]  |  | 9 | pcs | bird netting\n[Stores row 24]  |  | 9 | rls | tape 2\"\n[Stores row 25]  |  | 4 | pcs | flap discs 4-1/2\" grit 120 zirconium\n[Stores row 26]  |  | 15 |  | ball bearings 6204 sealed\n[Stores row 27]  | IT-10113 | 2 | pcs\n[Stores row 28]  |  | 3 |  | moly grease cartridges\n[Stores row 29]  | 80-5075 | 20 | cans\n[Stores row 30]  |  | 15 | ea | compn unions 1/2\"\n[Stores row 31]  |  | 7 | pcs | fire blankets\n[Stores row 32]  | IT-10830 | 4 |  | bearings 6208-2rs\n[Stores row 33]  | IT-10295 | 2 | bags | oil-dry absorbent\n[Stores row 35]  | Prices in US dollars please",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "990e3f1acc32e195ad9f195386106cddf11279f706bae7d356ef2785ed308a52",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Westmark Plastics Inc.",
+        "buyer_person": "Meera Pillai",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "8 | pieces | flap discs 4-1/2\" grit 40",
+            "context_text": null,
+            "item_text": "flap discs 4-1/2\" grit 40",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Flap discs, 4-1/2 inch, grit 40",
+            "word_meanings": []
+          },
+          {
+            "source_text": "20 | off | markg paint yellw 17oz",
+            "context_text": null,
+            "item_text": "markg paint yellw 17oz",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "Marking paint, yellow, 17 oz",
+            "word_meanings": [
+              {
+                "written": "markg",
+                "meaning": "marking"
+              },
+              {
+                "written": "yellw",
+                "meaning": "yellow"
+              }
+            ]
+          },
+          {
+            "source_text": "25 | ft | sae100r2 hydraulik hose 1/2\"",
+            "context_text": null,
+            "item_text": "sae100r2 hydraulik hose 1/2\"",
+            "part_no": null,
+            "qty_text": "25",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "SAE 100R2 hydraulic hose, 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "hydraulik",
+                "meaning": "hydraulic"
+              }
+            ]
+          },
+          {
+            "source_text": "300 | pcs | flat washers, round m8",
+            "context_text": null,
+            "item_text": "flat washers, round m8",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Flat washers, round, M8",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3 | carton | cable ties, plastic 14\" natural",
+            "context_text": null,
+            "item_text": "cable ties, plastic 14\" natural",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "carton",
+            "other_text": null,
+            "plain_words": "Cable ties, plastic, 14 inch, natural",
+            "word_meanings": []
+          },
+          {
+            "source_text": "2 | nos | step drills 1/4 to 3/4\"",
+            "context_text": null,
+            "item_text": "step drills 1/4 to 3/4\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "Step drills, 1/4 to 3/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "7 | cartons | self-drilling screws no. 12x1-1/2\"",
+            "context_text": null,
+            "item_text": "self-drilling screws no. 12x1-1/2\"",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "cartons",
+            "other_text": null,
+            "plain_words": "Self-drilling screws, No.12 x 1-1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "6 | cartons | spray btles 32oz",
+            "context_text": null,
+            "item_text": "spray btles 32oz",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "cartons",
+            "other_text": null,
+            "plain_words": "Spray bottles, 32 oz",
+            "word_meanings": [
+              {
+                "written": "btles",
+                "meaning": "bottles"
+              }
+            ]
+          },
+          {
+            "source_text": "3 | carton | self-drilling screws no. 12x1\"",
+            "context_text": null,
+            "item_text": "self-drilling screws no. 12x1\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "carton",
+            "other_text": null,
+            "plain_words": "Self-drilling screws, No.12 x 1 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "15 | off | spiral point taps m6x1.0",
+            "context_text": null,
+            "item_text": "spiral point taps m6x1.0",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "Spiral point taps, M6x1.0",
+            "word_meanings": []
+          },
+          {
+            "source_text": "15 | pcs | bearings 6208",
+            "context_text": null,
+            "item_text": "bearings 6208",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Bearings, 6208",
+            "word_meanings": []
+          },
+          {
+            "source_text": "16 | pcs | bearings 6202 2-rs hallbrook make",
+            "context_text": null,
+            "item_text": "bearings 6202 2-rs hallbrook make",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Bearings, 6202, 2RS, Hallbrook make",
+            "word_meanings": []
+          },
+          {
+            "source_text": "8 | boxes | wedge anchor for concrete 1/2\"x5-1/2\"",
+            "context_text": null,
+            "item_text": "wedge anchor for concrete 1/2\"x5-1/2\"",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "Wedge anchor for concrete, 1/2 x 5-1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "72-6665 | 150 | ft | hose for hydraulics 3/8\" 100r2",
+            "context_text": null,
+            "item_text": "hose for hydraulics 3/8\" 100r2",
+            "part_no": "72-6665",
+            "qty_text": "150",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "Hose for hydraulics, 3/8 inch, 100R2",
+            "word_meanings": []
+          },
+          {
+            "source_text": "89-7198 | 30 | ea | wedge anchors 1/2\"x4\"",
+            "context_text": null,
+            "item_text": "wedge anchors 1/2\"x4\"",
+            "part_no": "89-7198",
+            "qty_text": "30",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Wedge anchors, 1/2 x 4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "9 | pcs | bird netting",
+            "context_text": null,
+            "item_text": "bird netting",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Bird netting",
+            "word_meanings": []
+          },
+          {
+            "source_text": "9 | rls | tape 2\"",
+            "context_text": null,
+            "item_text": "tape 2\"",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "rls",
+            "other_text": null,
+            "plain_words": "Tape, 2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4 | pcs | flap discs 4-1/2\" grit 120 zirconium",
+            "context_text": null,
+            "item_text": "flap discs 4-1/2\" grit 120 zirconium",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Flap discs, 4-1/2 inch, grit 120, zirconium",
+            "word_meanings": []
+          },
+          {
+            "source_text": "15 |  | ball bearings 6204 sealed",
+            "context_text": null,
+            "item_text": "ball bearings 6204 sealed",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Ball bearings, 6204, sealed",
+            "word_meanings": []
+          },
+          {
+            "source_text": "IT-10113 | 2 | pcs",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "IT-10113",
+            "qty_text": "2",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "3 |  | moly grease cartridges",
+            "context_text": null,
+            "item_text": "moly grease cartridges",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Molybdenum grease cartridges",
+            "word_meanings": [
+              {
+                "written": "moly",
+                "meaning": "molybdenum"
+              }
+            ]
+          },
+          {
+            "source_text": "80-5075 | 20 | cans",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "80-5075",
+            "qty_text": "20",
+            "uom_text": "cans",
+            "other_text": null,
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "15 | ea | compn unions 1/2\"",
+            "context_text": null,
+            "item_text": "compn unions 1/2\"",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Compression unions, 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "compn",
+                "meaning": "compression"
+              }
+            ]
+          },
+          {
+            "source_text": "7 | pcs | fire blankets",
+            "context_text": null,
+            "item_text": "fire blankets",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Fire blankets",
+            "word_meanings": []
+          },
+          {
+            "source_text": "IT-10830 | 4 |  | bearings 6208-2rs",
+            "context_text": null,
+            "item_text": "bearings 6208-2rs",
+            "part_no": "IT-10830",
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Bearings, 6208-2RS",
+            "word_meanings": []
+          },
+          {
+            "source_text": "IT-10295 | 2 | bags | oil-dry absorbent",
+            "context_text": null,
+            "item_text": "oil-dry absorbent",
+            "part_no": "IT-10295",
+            "qty_text": "2",
+            "uom_text": "bags",
+            "other_text": null,
+            "plain_words": "Oil-dry absorbent",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hello from the workshop,",
+            "about_items": false
+          },
+          {
+            "text": "Please find our enquiry attached.",
+            "about_items": false
+          },
+          {
+            "text": "We look forward to your quotation.",
+            "about_items": false
+          },
+          {
+            "text": "Please send it as a PDF, my manager has to sign it.",
+            "about_items": false
+          },
+          {
+            "text": "Kind regards,",
+            "about_items": false
+          },
+          {
+            "text": "Meera Pillai",
+            "about_items": false
+          },
+          {
+            "text": "Works Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Westmark Plastics Inc.",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 330 555 0120",
+            "about_items": false
+          },
+          {
+            "text": "Stores requisition",
+            "about_items": false
+          },
+          {
+            "text": "Month: May",
+            "about_items": false
+          },
+          {
+            "text": "Amount",
+            "about_items": false
+          },
+          {
+            "text": "Stock code | Qty required | Unit | Description of item",
+            "about_items": false
+          },
+          {
+            "text": "Workshop",
+            "about_items": false
+          },
+          {
+            "text": "Stores",
+            "about_items": false
+          },
+          {
+            "text": "Prices in US dollars please",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 107.3,
+        "cost_usd": 0.185784,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

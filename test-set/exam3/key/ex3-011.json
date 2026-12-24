@@ -1,0 +1,66 @@
+{
+ "id": "ex3-011",
+ "format": "email",
+ "customer_id": "C0016",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "5 pcs brass h/barbs 5/8\"X1/4 NPT",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10103",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "20 lbs floor sweep compound",
+   "qty": "20",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10294",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "4 pack of brass hose barbs 1/2\"X1/4\" NPT",
+   "qty": "4",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10102",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "15-20 rls tape rolls for masking 2\"",
+   "qty": null,
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 5,
+   "buyer_text": "6 dozen of zerk grease nipples 1/8 NPT strgt",
+   "qty": "6",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10105",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

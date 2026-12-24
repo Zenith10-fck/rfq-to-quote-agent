@@ -1,0 +1,204 @@
+{
+  "request": {
+    "id": "re-011",
+    "sender": "Duane Kittredge <dkittredge@three-forks-creamery.example>",
+    "subject": "RFQ 4471",
+    "date": "Tue, 13 Apr 2027 19:28:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nWe are new to you. A buddy at another shop said you have good stock. What do you need from us to set up an account?\n\nPlease work up a quote for the shop on these:\n\n- 4 lithiun grease cartridge (quoted 2.40 by another house)\n- 35 pcs vee belt\n- v drive belts a60, 30 - can you beat 0.55?\n- 35 mig weld. wire 0.045\"\n- 4 ea mig wire spools 0.030\" er70s-6\n- 2,000 pc hx nuts m16 304 ss, your # 77-1458 - for the peoria job\n- 12.5 pounds floor sweeping powder - for the peoria job\n- 1,500 ea hex nuts m16 zinc\n\nWe take deliveries until 3:30, dock is around back.\n\nAppreciate it,\nDuane Kittredge\nShop Foreman\nThree Forks Creamery",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "cee895266d3fdea272031fe920d5c097b1bbaa4628ca197de13627a1eb89a8ed",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Three Forks Creamery",
+        "buyer_person": "Duane Kittredge",
+        "is_request": true,
+        "reference": "RFQ 4471",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "4 lithiun grease cartridge (quoted 2.40 by another house)",
+            "context_text": null,
+            "item_text": "lithiun grease",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "cartridge",
+            "other_text": "(quoted 2.40 by another house)",
+            "plain_words": "lithium grease cartridge",
+            "word_meanings": [
+              {
+                "written": "lithiun",
+                "meaning": "lithium"
+              }
+            ]
+          },
+          {
+            "source_text": "35 pcs vee belt",
+            "context_text": null,
+            "item_text": "vee belt",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "V-belt",
+            "word_meanings": []
+          },
+          {
+            "source_text": "v drive belts a60, 30 - can you beat 0.55?",
+            "context_text": null,
+            "item_text": "v drive belts a60",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": "can you beat 0.55?",
+            "plain_words": "V drive belt, size A60",
+            "word_meanings": []
+          },
+          {
+            "source_text": "35 mig weld. wire 0.045\"",
+            "context_text": null,
+            "item_text": "mig weld. wire 0.045\"",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "MIG welding wire, 0.045 inch",
+            "word_meanings": [
+              {
+                "written": "mig",
+                "meaning": "metal inert gas"
+              },
+              {
+                "written": "weld.",
+                "meaning": "welding"
+              }
+            ]
+          },
+          {
+            "source_text": "4 ea mig wire spools 0.030\" er70s-6",
+            "context_text": null,
+            "item_text": "mig wire spools 0.030\" er70s-6",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "MIG welding wire spool, 0.030 inch, ER70S-6",
+            "word_meanings": [
+              {
+                "written": "mig",
+                "meaning": "metal inert gas"
+              }
+            ]
+          },
+          {
+            "source_text": "2,000 pc hx nuts m16 304 ss, your # 77-1458 - for the peoria job",
+            "context_text": null,
+            "item_text": "hx nuts m16 304 ss",
+            "part_no": "77-1458",
+            "qty_text": "2,000",
+            "uom_text": "pc",
+            "other_text": "your # - for the peoria job",
+            "plain_words": "hex nut, M16, 304 stainless steel",
+            "word_meanings": [
+              {
+                "written": "hx",
+                "meaning": "hex"
+              },
+              {
+                "written": "ss",
+                "meaning": "stainless steel"
+              }
+            ]
+          },
+          {
+            "source_text": "12.5 pounds floor sweeping powder - for the peoria job",
+            "context_text": null,
+            "item_text": "floor sweeping powder",
+            "part_no": null,
+            "qty_text": "12.5",
+            "uom_text": "pounds",
+            "other_text": "for the peoria job",
+            "plain_words": "floor sweeping powder",
+            "word_meanings": []
+          },
+          {
+            "source_text": "1,500 ea hex nuts m16 zinc",
+            "context_text": null,
+            "item_text": "hex nuts m16 zinc",
+            "part_no": null,
+            "qty_text": "1,500",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "hex nut, M16, zinc",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "We are new to you.",
+            "about_items": false
+          },
+          {
+            "text": "A buddy at another shop said you have good stock.",
+            "about_items": false
+          },
+          {
+            "text": "What do you need from us to set up an account?",
+            "about_items": false
+          },
+          {
+            "text": "Please work up a quote for the shop on these:",
+            "about_items": false
+          },
+          {
+            "text": "We take deliveries until 3:30, dock is around back.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Duane Kittredge",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Three Forks Creamery",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 56.4,
+        "cost_usd": 0.070336,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

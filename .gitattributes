@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.eml -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.mp4 binary
+*.woff2 binary

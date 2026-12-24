@@ -1,0 +1,325 @@
+{
+  "request": {
+    "id": "re-018",
+    "sender": "Mitch Lanphere <mlanphere@brightwater-tool-die.example>",
+    "subject": "MRO quote for April",
+    "date": "Mon, 19 Apr 2027 15:34:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Howdy,\n\nSorry for the phone picture, the scanner is broken again. Please quote.\n\nHope the storm missed you guys.\n\nThanks!\nMitch Lanphere\nShop Foreman\nBrightwater Tool & Die LLC\n419-555-0135 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "photo-6689.jpeg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e11e76612371eb010892fd829b4275704a622105d9d323747098f28c9be0d6e9",
+    "image_names": [
+      "photo-6689.jpeg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Die LLC",
+        "buyer_person": "Mitch Lanphere",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "sndg belts, 6\" x 48\", 80 grit - 30",
+            "context_text": null,
+            "item_text": "sndg belts, 6\" x 48\", 80 grit",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": "-",
+            "plain_words": "Sanding belts, 6 inch x 48 inch, 80 grit",
+            "word_meanings": [
+              {
+                "written": "sndg",
+                "meaning": "sanding"
+              }
+            ]
+          },
+          {
+            "source_text": "hrd hats, orange, 3",
+            "context_text": null,
+            "item_text": "hrd hats, orange",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hard hats, orange",
+            "word_meanings": [
+              {
+                "written": "hrd",
+                "meaning": "hard"
+              }
+            ]
+          },
+          {
+            "source_text": "comp elbows, 1\", 10 ea",
+            "context_text": null,
+            "item_text": "comp elbows, 1\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Comp elbows, 1 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "(6 cs) hrd hats, white full brim your # IT-10123, 7 doz",
+            "context_text": null,
+            "item_text": "(6 cs) hrd hats, white full brim",
+            "part_no": "IT-10123",
+            "qty_text": "7",
+            "uom_text": "doz",
+            "other_text": "your #",
+            "plain_words": "Hard hats, white, full brim",
+            "word_meanings": [
+              {
+                "written": "hrd",
+                "meaning": "hard"
+              }
+            ]
+          },
+          {
+            "source_text": "4 each pumice hd cleaner, 1 gal.",
+            "context_text": null,
+            "item_text": "pumice hd cleaner, 1 gal.",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "Pumice hand cleaner, 1 gallon",
+            "word_meanings": [
+              {
+                "written": "hd",
+                "meaning": "hand"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Howdy,",
+            "about_items": false
+          },
+          {
+            "text": "Sorry for the phone picture, the scanner is broken again.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote.",
+            "about_items": false
+          },
+          {
+            "text": "Hope the storm missed you guys.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Mitch Lanphere",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Brightwater Tool & Die LLC",
+            "about_items": false
+          },
+          {
+            "text": "419-555-0135 cell",
+            "about_items": false
+          },
+          {
+            "text": "Truck 12",
+            "about_items": false
+          },
+          {
+            "text": "ask Dale if ?",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 74.7,
+        "cost_usd": 0.089276,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Die LLC",
+        "buyer_person": "Mitch Lanphere",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "sndg belts, 6\" x 48\", 80 grit - 30",
+            "context_text": null,
+            "item_text": "sndg belts, 6\" x 48\", 80 grit",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "sanding belts, 6 inch x 48 inch, 80 grit",
+            "word_meanings": [
+              {
+                "written": "sndg",
+                "meaning": "sanding"
+              }
+            ]
+          },
+          {
+            "source_text": "hrd hats, orange, 3",
+            "context_text": null,
+            "item_text": "hrd hats, orange",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "hard hats, orange",
+            "word_meanings": [
+              {
+                "written": "hrd",
+                "meaning": "hard"
+              }
+            ]
+          },
+          {
+            "source_text": "comp elbows, 1\", 10 ea",
+            "context_text": null,
+            "item_text": "comp elbows, 1\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "compression elbows, 1 inch",
+            "word_meanings": [
+              {
+                "written": "comp",
+                "meaning": "compression"
+              }
+            ]
+          },
+          {
+            "source_text": "(6 cs) hrd hats, white full brim your # IT-10123, 7 doz",
+            "context_text": null,
+            "item_text": "(6 cs) hrd hats, white full brim",
+            "part_no": "IT-10123",
+            "qty_text": "7 doz",
+            "uom_text": "doz",
+            "other_text": "your #",
+            "plain_words": "white full brim hard hats, 6 per case",
+            "word_meanings": [
+              {
+                "written": "hrd",
+                "meaning": "hard"
+              }
+            ]
+          },
+          {
+            "source_text": "4 each pumice hd cleaner, 1 gal.",
+            "context_text": null,
+            "item_text": "pumice hd cleaner, 1 gal.",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "pumice hand cleaner, 1 gallon",
+            "word_meanings": [
+              {
+                "written": "hd",
+                "meaning": "hand"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Howdy,",
+            "about_items": false
+          },
+          {
+            "text": "Sorry for the phone picture, the scanner is broken again.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote.",
+            "about_items": false
+          },
+          {
+            "text": "Hope the storm missed you guys.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Mitch Lanphere",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Brightwater Tool & Die LLC",
+            "about_items": false
+          },
+          {
+            "text": "419-555-0135 cell",
+            "about_items": false
+          },
+          {
+            "text": "Truck 12",
+            "about_items": false
+          },
+          {
+            "text": "ask Dale if ?",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 85.2,
+        "cost_usd": 0.1005,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

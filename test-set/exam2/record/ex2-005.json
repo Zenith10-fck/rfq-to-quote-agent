@@ -1,0 +1,81 @@
+{
+ "id": "ex2-005",
+ "contact": "Yannick Lemaire",
+ "company": "BTD",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "taps, spiral point",
+    "",
+    "M8 X 1.25",
+    "30",
+    ""
+   ],
+   "families": [
+    "spiral_tap"
+   ],
+   "words": [
+    {
+     "as": "taps, spiral point",
+     "families": [
+      "spiral_tap"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "pitch": {
+     "value": "1.25",
+     "as": "1.25"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10188"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "76-3639",
+    "",
+    "",
+    "",
+    "60",
+    ""
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "76-3639"
+   },
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10300"
+  }
+ ],
+ "drawn_text": null
+}

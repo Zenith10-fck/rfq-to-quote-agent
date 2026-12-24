@@ -1,0 +1,53 @@
+{
+ "id": "ex3-023",
+ "format": "excel",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "IV2463 wedge anchors 1/2 in.x5 1/2 in. bright zinc plated 3 pieces",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10060",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "1-1/2 in. masking tape 7 rls",
+   "qty": "7",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10136",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 3,
+   "buyer_text": "paint markr white 5 off",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10300",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "40 grit sanding belts 6 in.x48 in. 2 ea",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "grit_not_stocked",
+   "why": "no active item has this grit"
+  }
+ ]
+}

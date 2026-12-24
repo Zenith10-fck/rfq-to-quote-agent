@@ -1,0 +1,309 @@
+{
+ "id": "ex3-022",
+ "contact": "Ulla Mikkelsen",
+ "company": "Redfern Packaging",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "33 LB SPOOL MIG WRE .045",
+    "REQUIRED: 60 OFF"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG WRE",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "spool": {
+     "value": "33 lb",
+     "as": "33 LB SPOOL"
+    },
+    "wire": {
+     "value": ".045",
+     "as": ".045"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10228"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "FOR WOOD RECIP SAW BLDS 9\"",
+    "REQUIRED: 20 EA - TARGET 1.75 IF POSSIBLE"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "RECIP SAW BLDS",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "for_material": {
+     "value": "wood",
+     "as": "FOR WOOD"
+    },
+    "length": {
+     "value": "9",
+     "as": "9\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- TARGET 1.75 IF POSSIBLE"
+   ],
+   "typos": [],
+   "other": [
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10199"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "M12X40 HEX. BOLT STAINLESS",
+    "REQUIRED: A FEW OFF"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX. BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "STAINLESS"
+    }
+   },
+   "number": null,
+   "qty_text": "A FEW",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X",
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10012"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "9\" RECIP. SAW BLADES FOR METAL",
+    "REQUIRED: 4 PCS (LAST TIME 0.95 FROM YOU)"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "RECIP. SAW BLADES",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "9",
+     "as": "9\""
+    },
+    "for_material": {
+     "value": "metal",
+     "as": "FOR METAL"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(LAST TIME 0.95 FROM YOU)"
+   ],
+   "typos": [],
+   "other": [
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10198"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "DOUBLE-SIDED FOAM TAPE .75\"",
+    "REQUIRED: 2 RLS"
+   ],
+   "families": [
+    "foam_tape"
+   ],
+   "words": [
+    {
+     "as": "DOUBLE-SIDED FOAM TAPE",
+     "families": [
+      "foam_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3/4",
+     "as": ".75\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "RLS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10148"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "SANDBELTS 6\"X48\" 60 GRIT ANTISTATIC",
+    "REQUIRED: 30 PCS"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "SANDBELTS",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    },
+    "grit": {
+     "value": "60",
+     "as": "60 GRIT"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [
+    "ANTISTATIC"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X",
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10123"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "RP-3177, .030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL",
+    "REQUIRED: 5 PIECES"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG WIRE FOR WELDING",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".030",
+     "as": ".030"
+    },
+    "wire_type": {
+     "value": "ER70S-6",
+     "as": "ER70S-6"
+    },
+    "spool": {
+     "value": "33 lb",
+     "as": "33 LBS SPOOL"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "RP-3177"
+   },
+   "qty_text": "5",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "REQUIRED"
+   ],
+   "context": [],
+   "base": "IT-10226"
+  }
+ ],
+ "drawn_text": null
+}

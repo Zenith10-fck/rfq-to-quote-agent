@@ -1,0 +1,77 @@
+{
+ "id": "re-026",
+ "format": "email",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "need 10 ea hi vis vsts XL",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10174",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "need 400 pcs socket head cap bolts M10 X 55",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "length_not_stocked",
+   "why": "no active item has this length"
+  },
+  {
+   "n": 3,
+   "buyer_text": "(60) part # IV8720",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10062",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "need 400 pieces flat wash M8",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 5,
+   "buyer_text": "5 dozen cobalt jobber drill bits 0.5\" 135 degree point",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "choose",
+   "item_id": "IT-10186",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 6,
+   "buyer_text": "need 5 roll foam tape double-sided 0.75\"",
+   "qty": "5",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10148",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

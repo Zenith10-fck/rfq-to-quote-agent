@@ -1,0 +1,142 @@
+{
+ "id": "dev-020",
+ "contact": "Odette Marsh",
+ "company": "KMW",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "o-rings dash 222 - 50 pcs"
+   ],
+   "families": [
+    "o_ring"
+   ],
+   "words": [
+    {
+     "as": "o-rings",
+     "families": [
+      "o_ring"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "222",
+     "as": "222"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "dash"
+   ],
+   "context": [],
+   "base": "IT-10288"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "electrical tape red - 6 rolls"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "electrical tape",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "red",
+     "as": "red"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10139"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "electrical tape yellow - 6 rolls"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "electrical tape",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "yellow",
+     "as": "yellow"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10138"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "strut channel - 4 pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "strut channel",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10299"
+  }
+ ],
+ "drawn_text": [
+  "We are out of:",
+  "o-rings dash 222 - 50 pcs",
+  "electrical tape red - 6 rolls",
+  "electrical tape yellow - 6 rolls",
+  "strut channel - 4 pcs",
+  "night shift"
+ ]
+}

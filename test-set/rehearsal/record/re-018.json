@@ -1,0 +1,220 @@
+{
+ "id": "re-018",
+ "contact": "Mitch Lanphere",
+ "company": "Brightwater Tool & Die LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "sndg belts, 6\" x 48\", 80 grit - 30"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sndg belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    },
+    "grit": {
+     "value": "80",
+     "as": "80 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10124"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "hrd hats, orange, 3"
+   ],
+   "families": [
+    "hard_hat"
+   ],
+   "words": [
+    {
+     "as": "hrd hats",
+     "families": [
+      "hard_hat"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "orange",
+     "as": "orange"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10172"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "comp elbows, 1\", 10 ea"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "comp elbows",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1",
+     "as": "1\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "(6 cs) hrd hats, white full brim"
+   ],
+   "families": [
+    "hard_hat"
+   ],
+   "words": [
+    {
+     "as": "hrd hats",
+     "families": [
+      "hard_hat"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "white",
+     "as": "white"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [
+    "full brim"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10171"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "your # IT-10123, 7 doz"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10123"
+   },
+   "qty_text": "7",
+   "uom_text": "doz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "your"
+   ],
+   "context": [],
+   "base": "IT-10123"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "4 each pumice hd cleaner, 1 gal."
+   ],
+   "families": [
+    "hand_cleaner"
+   ],
+   "words": [
+    {
+     "as": "pumice hd cleaner",
+     "families": [
+      "hand_cleaner"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "1 gal",
+     "as": "1 gal."
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10219"
+  }
+ ],
+ "drawn_text": [
+  "Truck 12",
+  "sndg belts, 6\" x 48\", 80 grit - 30",
+  "hrd hats, orange, 3",
+  "comp elbows, 1\", 10 ea",
+  "(6 cs) hrd hats, white full brim",
+  "your # IT-10123, 7 doz",
+  "4 each pumice hd cleaner, 1 gal.",
+  "ask Dale if ?"
+ ]
+}

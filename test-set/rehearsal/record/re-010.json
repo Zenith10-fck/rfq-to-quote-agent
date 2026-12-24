@@ -1,0 +1,259 @@
+{
+ "id": "re-010",
+ "contact": "Rosa Villalobos",
+ "company": "Brightwater Tool & Supply LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "3/16\" HSS jobber length drill bits - 2 pk"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS jobber length drill bits",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "pk",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10178"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "6 dz 1 gal way oil jugs"
+   ],
+   "families": [
+    "way_oil"
+   ],
+   "words": [
+    {
+     "as": "way oil jugs",
+     "families": [
+      "way_oil"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "1 gal",
+     "as": "1 gal"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10218"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "1/2\" clear PVC tube - 200 foot"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "clear PVC tube",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "foot",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10253"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "all-thread rod M16 x 1 m - 2"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "all-thread rod",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "length": {
+     "value": "1",
+     "as": "1 m"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10057"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "moly grease crtg 14oz - 30 pcs"
+   ],
+   "families": [
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "moly grease crtg",
+     "families": [
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "14 oz",
+     "as": "14oz"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10209"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "air couplers 3/8\" - 3 pcs"
+   ],
+   "families": [
+    "coupler_plug",
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "air couplers",
+     "families": [
+      "coupler_plug",
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10088"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "HSS jobber drill bit 3/8\" - 30"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS jobber drill bit",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10181"
+  }
+ ],
+ "drawn_text": [
+  "Shop list",
+  "3/16\" HSS jobber length drill bits - 2 pk",
+  "6 dz 1 gal way oil jugs",
+  "1/2\" clear PVC tube - 200 foot",
+  "all-thread rod M16 x 1 m - 2",
+  "moly grease crtg 14oz - 30 pcs",
+  "air couplers 3/8\" - 3 pcs",
+  "HSS jobber drill bit 3/8\" - 30",
+  "Need by Thurs"
+ ]
+}

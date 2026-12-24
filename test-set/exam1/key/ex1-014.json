@@ -1,0 +1,53 @@
+{
+ "id": "ex1-014",
+ "format": "pdf",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "hex head bolts, M12x40 1,500",
+   "qty": "1500",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10012",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "flat wash., M8 600 nos",
+   "qty": "600",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10028",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "flat washers, M12 150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10031",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "hex head bolts, M8x25 120 pc",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10005",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  }
+ ]
+}

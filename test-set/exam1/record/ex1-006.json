@@ -1,0 +1,274 @@
+{
+ "id": "ex1-006",
+ "contact": "Caspar Neville",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "split pins 0.125\" x 1.5\"",
+    "35",
+    ""
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "split pins",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "0.125\""
+    },
+    "length": {
+     "value": "1-1/2",
+     "as": "1.5\""
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10062"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "garden rakes",
+    "7",
+    "pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "garden rakes",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10105"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "mig welding wire .035\" er70s-6 33 lb spool",
+    "5",
+    "pc"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "mig welding wire",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".035",
+     "as": ".035\""
+    },
+    "wire_type": {
+     "value": "ER70S-6",
+     "as": "er70s-6"
+    },
+    "spool": {
+     "value": "33 lb",
+     "as": "33 lb spool"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10227"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "grease nipples 1/8 npt 45 deg",
+    "10",
+    "pcs"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "grease nipples",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 npt"
+    },
+    "angle": {
+     "value": "45 deg",
+     "as": "45 deg"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10106"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "stick rod 5/32\" e6013",
+    "25",
+    "lb"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "stick rod",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/32",
+     "as": "5/32\""
+    },
+    "electrode": {
+     "value": "E6013",
+     "as": "e6013"
+    }
+   },
+   "number": null,
+   "qty_text": "25",
+   "uom_text": "lb",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10232"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "ring terms 16-14 awg #10",
+    "3",
+    "packs"
+   ],
+   "families": [
+    "ring_terminal"
+   ],
+   "words": [
+    {
+     "as": "ring terms",
+     "families": [
+      "ring_terminal"
+     ]
+    }
+   ],
+   "attrs": {
+    "awg": {
+     "value": "16-14",
+     "as": "16-14 awg"
+    },
+    "stud": {
+     "value": "#10",
+     "as": "#10"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "packs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10245"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "safety helmets white (needed by the 21st)",
+    "10",
+    ""
+   ],
+   "families": [
+    "hard_hat"
+   ],
+   "words": [
+    {
+     "as": "safety helmets",
+     "families": [
+      "hard_hat"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "white",
+     "as": "white"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(needed by the 21st)"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10171"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,121 @@
+{
+  "request": {
+    "id": "dev-002",
+    "sender": "Raymond Pike <rpike@kessler-machine-works.example>",
+    "subject": "Bearings for the gearbox rebuild",
+    "date": "Tue, 17 Nov 2026 10:40:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello Northgate team,\n\nHope you had a good weekend. We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as 20 pcs of the 6200-2RS bearing. My fitter also asked for a bearing 6201, 6 pcs while we are at it.\n\nOne more thing, we have an old compressor here that takes 2 V-belts, size A48. Do you still carry those?\n\nKind regards,\nRaymond Pike\nMaintenance lead, Kessler Machine Works",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "14e505f100f24ca591d94df3cc5a59a8d6bc923cae013f24663cabe39bd5f3cf",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Kessler Machine Works",
+        "buyer_person": "Raymond Pike",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as 20 pcs of the 6200-2RS bearing.",
+            "context_text": null,
+            "item_text": "bearings 6206 sealed",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": null,
+            "other_text": "We are rebuilding two gearboxes next month and I will need as well as 20 pcs of the 6200-2RS bearing.",
+            "plain_words": "40 sealed bearings, size 6206",
+            "word_meanings": []
+          },
+          {
+            "source_text": "We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as 20 pcs of the 6200-2RS bearing.",
+            "context_text": null,
+            "item_text": "6200-2RS bearing",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": "We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as of the",
+            "plain_words": "20 pieces of 6200-2RS bearing",
+            "word_meanings": [
+              {
+                "written": "2RS",
+                "meaning": "two rubber seals"
+              }
+            ]
+          },
+          {
+            "source_text": "My fitter also asked for a bearing 6201, 6 pcs while we are at it.",
+            "context_text": null,
+            "item_text": "bearing 6201",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "pcs",
+            "other_text": "My fitter also asked for a , while we are at it.",
+            "plain_words": "6 pieces of bearing 6201",
+            "word_meanings": []
+          },
+          {
+            "source_text": "One more thing, we have an old compressor here that takes 2 V-belts, size A48. Do you still carry those?",
+            "context_text": null,
+            "item_text": "V-belts, size A48",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": "One more thing, we have an old compressor here that takes . Do you still carry those?",
+            "plain_words": "2 V-belts, size A48",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Bearings for the gearbox rebuild",
+            "about_items": false
+          },
+          {
+            "text": "Hello Northgate team,",
+            "about_items": false
+          },
+          {
+            "text": "Hope you had a good weekend.",
+            "about_items": false
+          },
+          {
+            "text": "Kind regards,",
+            "about_items": false
+          },
+          {
+            "text": "Raymond Pike",
+            "about_items": false
+          },
+          {
+            "text": "Maintenance lead, Kessler Machine Works",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 57.2,
+        "cost_usd": 0.065877,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

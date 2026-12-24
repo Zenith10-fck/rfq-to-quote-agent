@@ -1,0 +1,119 @@
+{
+ "id": "ex3-024",
+ "contact": "Greta Lindqvist",
+ "company": "Maplewick Furniture",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "8 pieces of burrs in carbide 1/4\""
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "burrs in carbide",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10204"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "20 nos of carbide burs. 1/4\""
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "carbide burs.",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10205"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "4 nos of hacksaw blades 24 TPI (no. 85-9530)"
+   ],
+   "families": [
+    "hacksaw_blade"
+   ],
+   "words": [
+    {
+     "as": "hacksaw blades",
+     "families": [
+      "hacksaw_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "tpi": {
+     "value": "24",
+     "as": "24 TPI"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "85-9530"
+   },
+   "qty_text": "4",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "no"
+   ],
+   "context": [],
+   "base": "IT-10196"
+  }
+ ],
+ "drawn_text": null
+}

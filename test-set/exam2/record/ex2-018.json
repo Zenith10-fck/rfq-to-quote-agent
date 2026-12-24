@@ -1,0 +1,176 @@
+{
+ "id": "ex2-018",
+ "contact": "Liesel Brandt",
+ "company": "Halvorsen Marine Repair LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "quick coupler .5\"",
+    "off",
+    "3"
+   ],
+   "families": [
+    "coupler_plug",
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "quick coupler",
+     "families": [
+      "coupler_plug",
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": ".5\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10089"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "stepped drill bits 1/4 thru 3/4",
+    "piece",
+    "3"
+   ],
+   "families": [
+    "step_drill"
+   ],
+   "words": [
+    {
+     "as": "stepped drill bits",
+     "families": [
+      "step_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4 to 3/4",
+     "as": "1/4 thru 3/4"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10202"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "HM6665",
+    "",
+    "",
+    "60"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "HM6665"
+   },
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10172"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "airline coupler sockets 0.375\"",
+    "nos",
+    "5"
+   ],
+   "families": [
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "airline coupler sockets",
+     "families": [
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "0.375\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10088"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "",
+    "stepped drill bits",
+    "nos",
+    "between 10 and 20"
+   ],
+   "families": [
+    "step_drill"
+   ],
+   "words": [
+    {
+     "as": "stepped drill bits",
+     "families": [
+      "step_drill"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "between 10 and 20",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10201"
+  }
+ ],
+ "drawn_text": null
+}

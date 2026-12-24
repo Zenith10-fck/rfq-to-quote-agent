@@ -1,0 +1,79 @@
+{
+ "id": "dev-014",
+ "format": "pdf",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "Hole saw bi-metal, 1 in 4",
+   "qty": "4",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10192",
+   "ask_for": [],
+   "case": "no_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "Hole saw bi-metal, 2 in 4",
+   "qty": "4",
+   "uom": null,
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "the 2 in hole saw is no longer active"
+  },
+  {
+   "n": 3,
+   "buyer_text": "Carbide end mill, 4 flute, .25\" 5",
+   "qty": "5",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10189",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "Carbide end mill, 4 flute, 3/4\", TiAlN coated 2",
+   "qty": "2",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10191",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "a coating is not something the catalogue records"
+  },
+  {
+   "n": 5,
+   "buyer_text": "Rubber air hose, 1/2 in ID 100 feet",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10250",
+   "ask_for": [],
+   "case": "by_the_foot",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "Cut-off wheels 50",
+   "qty": "50",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "size"
+   ],
+   "case": "missing_size",
+   "why": "the wheel size is not written"
+  }
+ ]
+}

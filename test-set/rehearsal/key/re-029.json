@@ -1,0 +1,112 @@
+{
+ "id": "re-029",
+ "format": "email",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "8 box wire twist connectors",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "color"
+   ],
+   "case": "missing_color",
+   "why": "what decides the item is not written: color"
+  },
+  {
+   "n": 2,
+   "buyer_text": "3 anti-spat. spray",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10240",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "15 ea 0.25\" carbide brrs tree",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10205",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "30 each 0.25\" carbide burr ball",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10204",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "4 each .25\" carbide die grinder burrs cylinder",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10203",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "40 lbs stick rods 3/32\" E7014",
+   "qty": "40",
+   "uom": "LB",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "electrode_not_stocked",
+   "why": "no active item has this electrode"
+  },
+  {
+   "n": 7,
+   "buyer_text": "10 lb .125\" stick electrod 7018",
+   "qty": "10",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10231",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "2 pieces utility marking paint white 17oz",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10220",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 9,
+   "buyer_text": "10-12 lbs weld rods 3/32\" 7018",
+   "qty": null,
+   "uom": "LB",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  }
+ ]
+}

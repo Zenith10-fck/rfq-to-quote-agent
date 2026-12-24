@@ -1,0 +1,217 @@
+{
+ "id": "ex1-021",
+ "contact": "Paulette Greer",
+ "company": "Larkspur Food Machinery Ltd.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "60 EACH OF ANTI-SPATTER SPRAY"
+   ],
+   "families": [
+    "anti_spatter"
+   ],
+   "words": [
+    {
+     "as": "ANTI-SPATTER SPRAY",
+     "families": [
+      "anti_spatter"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "EACH",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10240"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "2 BX OF TRASH LINERS 55 GAL"
+   ],
+   "families": [
+    "trash_liner"
+   ],
+   "words": [
+    {
+     "as": "TRASH LINERS",
+     "families": [
+      "trash_liner"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "55 gal",
+     "as": "55 GAL"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "BX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10296"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "PILLOW BLOCKS UCP205 (20)"
+   ],
+   "families": [
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "PILLOW BLOCKS",
+     "families": [
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "UCP205",
+     "as": "UCP205"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10282"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "3 DOZEN OF PILLOW BLOCKS UCP 204"
+   ],
+   "families": [
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "PILLOW BLOCKS",
+     "families": [
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "UCP204",
+     "as": "UCP 204"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "DOZEN",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10281"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "30 PCS OF WIRE CUP BRUSHES 3 IN"
+   ],
+   "families": [
+    "wire_cup_brush"
+   ],
+   "words": [
+    {
+     "as": "WIRE CUP BRUSHES",
+     "families": [
+      "wire_cup_brush"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3",
+     "as": "3 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10129"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "60 PCS OF GREASE NIPPLES 1/8 NPT 90 DEG"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "GREASE NIPPLES",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    },
+    "angle": {
+     "value": "90 deg",
+     "as": "90 DEG"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10107"
+  }
+ ],
+ "drawn_text": null
+}

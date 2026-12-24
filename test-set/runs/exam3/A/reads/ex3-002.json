@@ -1,0 +1,83 @@
+{
+  "request": {
+    "id": "ex3-002",
+    "sender": "Bongani Khumalo <bkhumalo@fennimore-auto-body-supply.example>",
+    "subject": "Delivery note missing",
+    "date": "Tue, 04 May 2027 17:31:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi guys,\n\nthe delivery arrived this morning, all in good order, but there was no delivery note with it. Could you email me a copy for our files?\n\nAll the best,\nBongani Khumalo\nProject Engineer\nFennimore Auto Body\nTel. +1 616 555 0135\nSent from Outlook for Android",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "f622a4a27b7b5f852e8d6fa3ccb9d1b48011192927e5896cc9fde0cb25c050a5",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body",
+        "buyer_person": "Bongani Khumalo",
+        "instructions_quote": null,
+        "is_request": false,
+        "legibility": "clear",
+        "lines": [],
+        "reference": null,
+        "remarks": [
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "the delivery arrived this morning, all in good order, but there was no delivery note with it.",
+            "about_items": false
+          },
+          {
+            "text": "Could you email me a copy for our files?",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Bongani Khumalo",
+            "about_items": false
+          },
+          {
+            "text": "Project Engineer",
+            "about_items": false
+          },
+          {
+            "text": "Fennimore Auto Body",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 616 555 0135",
+            "about_items": false
+          },
+          {
+            "text": "Sent from Outlook for Android",
+            "about_items": false
+          }
+        ],
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 6.8,
+        "cost_usd": 0.02368,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

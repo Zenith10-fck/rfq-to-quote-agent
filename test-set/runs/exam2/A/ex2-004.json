@@ -1,0 +1,393 @@
+{
+  "id": "ex2-004",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [
+    "text_not_used"
+  ],
+  "format": "email",
+  "sender": "Bronagh Tully <btully@thornbury-steel-erectors.example>",
+  "subject": "Tender for consumables",
+  "date": "Wed, 03 Mar 2027 14:32:00 -0500",
+  "buyer_company": "Thornbury Steel Erectors",
+  "buyer_person": "Bronagh Tully",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "text_not_used",
+      "quote": "(2) 36-4976: plummer blocks, ucp 204 -- 4 doz / (3) skt cap screws, m8 by 25; 1500 pieces / (4) part no. 84-5677; 4 ea. / (5) threaded bars, m12; 2 nos / (6) TP-5030: compression tee fittings, .5\"; 5 pieces",
+      "sentence": "Some text with a number was not used by any line."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "ref 89-7413; 30",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "89-7413",
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10282",
+          "description": "Pillow block bearing UCP205",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": null,
+              "ours": "UCP205",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: number (this is UCP205).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.89",
+          "line_total": "536.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | 897413"
+    },
+    {
+      "n": 2,
+      "source_text": "36-4976: plummer blocks, ucp 204 -- 4 doz",
+      "item_text": "plummer blocks, ucp 204",
+      "context_text": null,
+      "part_no": "36-4976",
+      "qty_text": "4",
+      "uom_text": "doz",
+      "qty": "4",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number 36-4976 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number 36-4976 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10281",
+          "description": "Pillow block bearing UCP204",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "ucp 204",
+              "ours": "UCP204",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number UCP204.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "17.46",
+          "line_total": "838.08",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "plummer blocks, ucp 204 |  | 364976"
+    },
+    {
+      "n": 3,
+      "source_text": "skt cap screws, m8 by 25; 1500 pieces",
+      "item_text": "skt cap screws, m8 by 25",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1500",
+      "uom_text": "pieces",
+      "qty": "1500",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10042",
+          "description": "Socket head cap screw M8 x 25 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.87",
+          "line_total": "1305.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "skt cap screws, m8 by 25"
+    },
+    {
+      "n": 4,
+      "source_text": "part no. 84-5677; 4 ea.",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "84-5677",
+      "qty_text": "4",
+      "uom_text": "ea.",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10286",
+          "description": "Roller chain connecting link #50",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "50",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: chain size (this is 50).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.37",
+          "line_total": "5.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | 845677"
+    },
+    {
+      "n": 5,
+      "source_text": "threaded bars, m12; 2 nos",
+      "item_text": "threaded bars, m12",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "nos",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Threaded rod: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "1 m"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10056",
+          "description": "Threaded rod M12 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "1 m",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12. Not written: length (this is 1 m), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.29",
+          "line_total": "16.58",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "threaded bars, m12"
+    },
+    {
+      "n": 6,
+      "source_text": "TP-5030: compression tee fittings, .5\"; 5 pieces",
+      "item_text": "compression tee fittings, .5\"",
+      "context_text": null,
+      "part_no": "TP-5030",
+      "qty_text": "5",
+      "uom_text": "pieces",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10070",
+          "description": "Brass compression tee 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.96",
+          "line_total": "39.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression tee fittings, .5\" |  | TP5030"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 5,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Quotes Desk,\n\nWe are comparing three suppliers. Our wants are:\n\n(1) ref 89-7413; 30\n(2) 36-4976: plummer blocks, ucp 204 -- 4 doz\n(3) skt cap screws, m8 by 25; 1500 pieces\n(4) part no. 84-5677; 4 ea.\n(5) threaded bars, m12; 2 nos\n(6) TP-5030: compression tee fittings, .5\"; 5 pieces\n\nDo mention validity and packing charges.\n\nWith thanks\nBronagh Tully\nThornbury Steel Erectors\nThink twice before you print this mail."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 30.1,
+    "cost_usd": 0.048955,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

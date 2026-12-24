@@ -1,0 +1,141 @@
+{
+  "request": {
+    "id": "dev-001",
+    "sender": "Carol Whitten <carol.whitten@dunmore-fabrication.example>",
+    "subject": "need prices",
+    "date": "Mon, 16 Nov 2026 08:12:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Morning,\n\ncan you give me a price on these please\n\n- 100 pcs hex blt m6x20 SS\n- 200 pcs M10 washers zinc\n- gloves cut lvl A4, large, 12 pair\n- 25 ea DF8648\n- hex nuts M6, stainless, 300 (last time we paid 0.11)\n\nNo rush, end of the week is fine.\n\nCarol Whitten\nDunmore Fabrication Co.\nTel 260-555-0142",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "682a2b55757a2be857a670d52c766b4b871e4e624c5ac80efd8e733ef9cf363b",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Dunmore Fabrication Co.",
+        "buyer_person": "Carol Whitten",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "end of the week",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "100 pcs hex blt m6x20 SS",
+            "context_text": null,
+            "item_text": "hex blt m6x20 SS",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "100 pieces hex bolt M6x20 stainless steel",
+            "word_meanings": [
+              {
+                "written": "blt",
+                "meaning": "bolt"
+              },
+              {
+                "written": "SS",
+                "meaning": "stainless steel"
+              }
+            ]
+          },
+          {
+            "source_text": "200 pcs M10 washers zinc",
+            "context_text": null,
+            "item_text": "M10 washers zinc",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "200 pieces M10 washers zinc",
+            "word_meanings": []
+          },
+          {
+            "source_text": "gloves cut lvl A4, large, 12 pair",
+            "context_text": null,
+            "item_text": "gloves cut lvl A4, large",
+            "part_no": null,
+            "qty_text": "12",
+            "uom_text": "pair",
+            "other_text": null,
+            "plain_words": "gloves cut level A4, large, 12 pairs",
+            "word_meanings": [
+              {
+                "written": "lvl",
+                "meaning": "level"
+              }
+            ]
+          },
+          {
+            "source_text": "25 ea DF8648",
+            "context_text": null,
+            "item_text": "DF8648",
+            "part_no": "DF8648",
+            "qty_text": "25",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "25 each DF8648",
+            "word_meanings": []
+          },
+          {
+            "source_text": "hex nuts M6, stainless, 300 (last time we paid 0.11)",
+            "context_text": null,
+            "item_text": "hex nuts M6, stainless",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": null,
+            "other_text": "(last time we paid 0.11)",
+            "plain_words": "hex nuts M6 stainless 300",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Morning,",
+            "about_items": false
+          },
+          {
+            "text": "can you give me a price on these please",
+            "about_items": false
+          },
+          {
+            "text": "No rush, end of the week is fine.",
+            "about_items": false
+          },
+          {
+            "text": "Carol Whitten",
+            "about_items": false
+          },
+          {
+            "text": "Dunmore Fabrication Co.",
+            "about_items": false
+          },
+          {
+            "text": "Tel 260-555-0142",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 20.3,
+        "cost_usd": 0.028663,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

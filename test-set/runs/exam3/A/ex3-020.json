@@ -1,0 +1,729 @@
+{
+  "id": "ex3-020",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "customer_unclear"
+  ],
+  "format": "email",
+  "sender": "Rhys Llewellyn <rhys@fennimore-auto-body-supply.example>",
+  "subject": "Stock top-up",
+  "date": "Tue, 18 May 2027 16:52:00 -0500",
+  "buyer_company": "Brightwater Tool & Supply LLC",
+  "buyer_person": "Rhys Llewellyn",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": [
+      {
+        "customer_id": "C0017",
+        "name": "Brightwater Tool & Supply LLC"
+      },
+      {
+        "customer_id": "C0023",
+        "name": "Fennimore Auto Body Supply"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "code": "customer_unclear",
+      "quote": "Brightwater Tool & Supply LLC",
+      "sentence": "The sender and the company name point to different customers."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "M12X40MM HEX. BOLT ... 250 OFF",
+      "item_text": "M12X40MM HEX. BOLT",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "OFF",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40mm",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.80",
+          "line_total": "200.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10012",
+          "description": "Hex bolt M12 x 40 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40mm",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.34",
+          "line_total": "85.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12x40mm hex. bolt"
+    },
+    {
+      "n": 2,
+      "source_text": "BELTS FOR SANDER 6 IN.X48 IN. ... 4 PCS",
+      "item_text": "BELTS FOR SANDER 6 IN.X48 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "PCS",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Sanding belt: the grit is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "grit"
+      ],
+      "ask_values": {
+        "grit": [
+          "60 grit",
+          "80 grit",
+          "120 grit"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "60 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Not written: grit (this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.97",
+          "line_total": "7.88",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "80 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Not written: grit (this is 80 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.90",
+          "line_total": "11.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10125",
+          "description": "Sanding belt 6 x 48 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "120 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Not written: grit (this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.11",
+          "line_total": "28.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "belts for sander 6 in.x48 in"
+    },
+    {
+      "n": 3,
+      "source_text": "6 IN.X48 IN. SANDING BLTS GRIT 80 ... 15 OFF",
+      "item_text": "6 IN.X48 IN. SANDING BLTS GRIT 80",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "OFF",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10124",
+      "unit_price": "2.90",
+      "line_total": "43.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"blts\" as \"belt\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 80",
+              "ours": "80 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 80 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.90",
+          "line_total": "43.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "6 in.x48 in. sanding blts grit 80"
+    },
+    {
+      "n": 4,
+      "source_text": "TRASH LIN. 55GAL ... 8 BX",
+      "item_text": "TRASH LIN. 55GAL",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "BX",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10296",
+      "unit_price": "8.73",
+      "line_total": "69.84",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"lin\" as \"liner\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10296",
+          "description": "Trash liner 55 gal (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "55gal",
+              "ours": "55 gal",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 55 gal. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "8.73",
+          "line_total": "69.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "trash lin. 55gal"
+    },
+    {
+      "n": 5,
+      "source_text": "10 , STEEL P. PLUGS 3/4 IN.",
+      "item_text": "STEEL P. PLUGS 3/4 IN.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 3 items: Ear plugs and Steel pipe plug. Please choose. We could not check \"p\" and \"plugs\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "p",
+        "plugs"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10111",
+          "description": "Steel pipe plug 3/4 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in.",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.89",
+          "line_total": "8.90",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10168",
+          "description": "Ear plugs corded (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": null,
+              "ours": "corded",
+              "status": "not_written"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: corded or uncorded (this is corded), pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "18.74",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "No unit was written. We sell it by the box of 100."
+          ]
+        },
+        {
+          "item_id": "IT-10169",
+          "description": "Ear plugs uncorded (box of 200)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": null,
+              "ours": "uncorded",
+              "status": "not_written"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "200",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: corded or uncorded (this is uncorded), pack size (this is 200).",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "17.20",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "No unit was written. We sell it by the box of 200."
+          ]
+        }
+      ],
+      "memory_key": "steel p. plugs 3/4 in"
+    },
+    {
+      "n": 6,
+      "source_text": "4 PCS, 1/2 IN. PIPE PLGS, STEEL",
+      "item_text": "1/2 IN. PIPE PLGS, STEEL",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "PCS",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10110",
+      "unit_price": "1.34",
+      "line_total": "5.36",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"plgs\" as \"plug\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10110",
+          "description": "Steel pipe plug 1/2 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in.",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.34",
+          "line_total": "5.36",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/2 in. pipe plgs, steel"
+    },
+    {
+      "n": 7,
+      "source_text": "50 OFF, M12 NYLOC NTS ZN PLATED",
+      "item_text": "M12 NYLOC NTS ZN PLATED",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "OFF",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10038",
+      "unit_price": "0.31",
+      "line_total": "15.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"NTS\" as \"nuts\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10038",
+          "description": "Nylon insert lock nut M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.31",
+          "line_total": "15.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12 nyloc nts zn plated"
+    },
+    {
+      "n": 8,
+      "source_text": "STICK ELECTR. 1/8 IN. E7018 ... 5 PIECES",
+      "item_text": "STICK ELECTR. 1/8 IN. E7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "PIECES",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a piece into our unit for this item. We sell it by the pound.",
+      "notes": [
+        "Read \"electr\" as \"electrode\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10231",
+          "description": "Stick electrode E7018 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in.",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 1/8 in.",
+          "base_uom": "LB",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "2.30",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the pound."
+          ]
+        }
+      ],
+      "memory_key": "stick electr. 1/8 in. e7018"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "134.20",
+    "auto": 4,
+    "choose": 1,
+    "ask": 3,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi Northgate team,\n\nI am looking after the purchasing for our sister company at the moment, the quotation should be addressed to them.\n\nCould you please send us a quotation for the following items:\n\n  M12X40MM HEX. BOLT ... 250 OFF\n  BELTS FOR SANDER 6 IN.X48 IN. ... 4 PCS\n  6 IN.X48 IN. SANDING BLTS GRIT 80 ... 15 OFF\n  TRASH LIN. 55GAL ... 8 BX\n  10 , STEEL P. PLUGS 3/4 IN.\n  4 PCS, 1/2 IN. PIPE PLGS, STEEL\n  50 OFF, M12 NYLOC NTS ZN PLATED\n  STICK ELECTR. 1/8 IN. E7018 ... 5 PIECES\n\nGive me a ring if you are not sure about anything.\n\nThank you and best regards,\nRhys Llewellyn\nPurchasing Officer\nBrightwater Tool & Supply LLC\nTel. +1 608 555 0124"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 34.8,
+    "cost_usd": 0.050289,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

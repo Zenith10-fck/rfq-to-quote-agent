@@ -1,0 +1,163 @@
+{
+ "id": "ex3-030",
+ "contact": "Imke Verstraete",
+ "company": "Copperline Electric Contractors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "cable-tie, 20\", black : 8 bag"
+   ],
+   "families": [
+    "cable_tie"
+   ],
+   "words": [
+    {
+     "as": "cable-tie",
+     "families": [
+      "cable_tie"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "20",
+     "as": "20\""
+    },
+    "color": {
+     "value": "black",
+     "as": "black"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "bag",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10243"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "grinding wheels, 4 1/2\" ... 7 box"
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "grinding wheels",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4 1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10119"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "grinding disc, 7\" ... 3"
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "grinding disc",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "7",
+     "as": "7\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10120"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "sanding blts, 6\" x 48\", 180 grit ... 10 nos"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sanding blts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    },
+    "grit": {
+     "value": "180",
+     "as": "180 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10125"
+  }
+ ],
+ "drawn_text": [
+  "To order:",
+  "cable-tie, 20\", black : 8 bag",
+  "grinding wheels, 4 1/2\" ... 7 box",
+  "grinding disc, 7\" ... 3",
+  "sanding blts, 6\" x 48\", 180 grit ... 10 nos",
+  "wanted next week"
+ ]
+}

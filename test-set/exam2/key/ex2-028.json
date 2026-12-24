@@ -1,0 +1,55 @@
+{
+ "id": "ex2-028",
+ "format": "email",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "10 off wheel brushes, wire 6\"",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10131",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "20 off welding lens shade no. 10",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10237",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "4 piece valves, ball 1-1/4\"",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "material"
+   ],
+   "case": "missing_material",
+   "why": "what decides the item is not written: material"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 cs valves, ball 3/4\" brass",
+   "qty": "5",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10091",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

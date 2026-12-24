@@ -1,0 +1,433 @@
+{
+  "id": "re-024",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Wade Tillotson <wade@redfern-packaging-systems.example>",
+  "subject": "Quote for PM work",
+  "date": "Fri, 23 Apr 2027 09:25:00 -0500",
+  "buyer_company": "Redfern Packaging",
+  "buyer_person": "Wade Tillotson",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "15 pcs drill bit 3/8 in",
+      "item_text": "drill bit 3/8 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8 in",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.92",
+          "line_total": "73.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8 in",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.66",
+          "line_total": "84.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drill bit 3/8 in"
+    },
+    {
+      "n": 2,
+      "source_text": "8 pcs LED light bulbs",
+      "item_text": "LED light bulbs",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "pcs",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "led light bulbs"
+    },
+    {
+      "n": 3,
+      "source_text": "mkg paint 17 oz., 3 ea",
+      "item_text": "mkg paint 17 oz.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "ea",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Marking paint: the colour is not written.",
+      "notes": [
+        "Read \"mkg\" as \"marking\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "color"
+      ],
+      "ask_values": {
+        "color": [
+          "white",
+          "yellow"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10220",
+          "description": "Marking paint white 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "white",
+              "status": "not_written"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "17 oz.",
+              "ours": "17 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 17 oz. Not written: colour (this is white).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.81",
+          "line_total": "41.43",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10221",
+          "description": "Marking paint yellow 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "yellow",
+              "status": "not_written"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "17 oz.",
+              "ours": "17 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 17 oz. Not written: colour (this is yellow).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.16",
+          "line_total": "54.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mkg paint 17 oz"
+    },
+    {
+      "n": 4,
+      "source_text": "30 pc marking pt yllw 17 oz",
+      "item_text": "marking pt yllw 17 oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pc",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The word \"pt\" can mean more than one thing.",
+      "notes": [
+        "Read \"yllw\" as \"yellow\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "marking pt yllw 17 oz"
+    },
+    {
+      "n": 5,
+      "source_text": "8 cotter pin 3/16 in x 2-1/2 in",
+      "item_text": "cotter pin 3/16 in x 2-1/2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": null,
+      "qty": "8",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10064",
+      "unit_price": "0.09",
+      "line_total": "0.72",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10064",
+          "description": "Cotter pin 3/16 x 2-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16 in",
+              "ours": "3/16 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2-1/2 in",
+              "ours": "2-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 3/16 in, length 2-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "0.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cotter pin 3/16 in x 2-1/2 in"
+    },
+    {
+      "n": 6,
+      "source_text": "35 pc brass ball vlvs. 3/4 in, your # 15-6082 - can you beat 0.55?",
+      "item_text": "brass ball vlvs. 3/4 in 0.55",
+      "context_text": null,
+      "part_no": "15-6082",
+      "qty_text": "35",
+      "uom_text": "pc",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 15-6082 is Ball valve brass 1-1/4 in full port, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10092",
+          "description": "Ball valve brass 1-1/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "brass",
+              "ours": "brass",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in",
+              "ours": "1-1/4 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: material brass. Different: size (buyer wrote 3/4 in, this is 1-1/4 in). Not written: port (this is full port).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.44",
+          "line_total": "505.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10091",
+          "description": "Ball valve brass 3/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "brass",
+              "ours": "brass",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in",
+              "ours": "3/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: material brass, size 3/4 in. Not written: port (this is full port).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.50",
+          "line_total": "472.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass ball vlvs. 3/4 in 0.55 |  | 156082"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.72",
+    "auto": 1,
+    "choose": 3,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi y'all,\n\nCan I get pricing and availability on the list here:\n\n15 pcs drill bit 3/8 in\n8 pcs LED light bulbs\nmkg paint 17 oz., 3 ea\n30 pc marking pt yllw 17 oz\n8 cotter pin 3/16 in x 2-1/2 in\n35 pc brass ball vlvs. 3/4 in, your # 15-6082 - can you beat 0.55?\n\nI will cut a PO as soon as I have your numbers.\n\nAppreciate it,\nWade Tillotson\nMaintenance Supervisor\nRedfern Packaging\n269-555-0139 cell"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 35.2,
+    "cost_usd": 0.04566,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

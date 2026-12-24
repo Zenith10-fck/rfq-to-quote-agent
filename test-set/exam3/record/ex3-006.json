@@ -1,0 +1,164 @@
+{
+ "id": "ex3-006",
+ "contact": "Bruce Tremayne",
+ "company": "Thistledown Organ Builders",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "3 dz, M12x50 socket head cap screws"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "socket head cap screws",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "50",
+     "as": "50"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10045"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "50 ea, M16 nuts, hexagon"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "nuts, hexagon",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10021"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "M8x1.25 taps with spiral point : 4 nos"
+   ],
+   "families": [
+    "spiral_tap"
+   ],
+   "words": [
+    {
+     "as": "taps with spiral point",
+     "families": [
+      "spiral_tap"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "pitch": {
+     "value": "1.25",
+     "as": "1.25"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10188"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "8 bx, #40 roller chain 10 ft"
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "roller chain",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "chain": {
+     "value": "40",
+     "as": "#40"
+    },
+    "length": {
+     "value": "10",
+     "as": "10 ft"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10283"
+  }
+ ],
+ "drawn_text": [
+  "Running low:",
+  "3 dz, M12x50 socket head cap screws",
+  "50 ea, M16 nuts, hexagon",
+  "M8x1.25 taps with spiral point : 4 nos",
+  "8 bx, #40 roller chain 10 ft"
+ ]
+}

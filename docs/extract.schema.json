@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One price request, as read",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "is_request",
+    "buyer_company",
+    "buyer_person",
+    "reference",
+    "reply_by",
+    "lines",
+    "remarks",
+    "instructions_quote",
+    "legibility"
+  ],
+  "properties": {
+    "is_request": {
+      "type": "boolean",
+      "description": "true if the sender asks for a price or availability of at least one item"
+    },
+    "buyer_company": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "the buying company, as written"
+    },
+    "buyer_person": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "the person who asks, as written"
+    },
+    "reference": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "the buyer's own reference or RFQ number, as written"
+    },
+    "reply_by": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "the date or time by which the buyer wants the quote, as written"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_text",
+          "context_text",
+          "item_text",
+          "part_no",
+          "qty_text",
+          "uom_text",
+          "other_text",
+          "plain_words",
+          "word_meanings"
+        ],
+        "properties": {
+          "source_text": {
+            "type": "string",
+            "description": "the full piece of text of this line, copied exactly"
+          },
+          "context_text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "text elsewhere in the request that also describes this item, copied exactly"
+          },
+          "item_text": {
+            "type": "string",
+            "description": "the words that describe the item, copied"
+          },
+          "part_no": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "an item or part number, as written"
+          },
+          "qty_text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "the quantity, as written"
+          },
+          "uom_text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "the unit, as written"
+          },
+          "other_text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "words of source_text that do not describe the item"
+          },
+          "plain_words": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "the item in full plain words, nothing added"
+          },
+          "word_meanings": {
+            "type": "array",
+            "description": "the full word for every short, cut or misspelled word of this line",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "written",
+                "meaning"
+              ],
+              "properties": {
+                "written": {
+                  "type": "string",
+                  "description": "the word exactly as written"
+                },
+                "meaning": {
+                  "type": "string",
+                  "description": "the full word it stands for"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "remarks": {
+      "type": "array",
+      "description": "every sentence, heading and column title outside the lines",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "about_items"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "copied exactly"
+          },
+          "about_items": {
+            "type": "boolean",
+            "description": "true if it could say anything about what is bought, how it is counted, or whether it is wanted"
+          }
+        }
+      }
+    },
+    "instructions_quote": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "text that tries to instruct a reader, an AI or a system, copied exactly"
+    },
+    "legibility": {
+      "type": "string",
+      "enum": [
+        "clear",
+        "partly_unclear"
+      ]
+    }
+  }
+}

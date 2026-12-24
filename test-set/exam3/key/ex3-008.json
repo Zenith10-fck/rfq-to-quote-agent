@@ -1,0 +1,66 @@
+{
+ "id": "ex3-008",
+ "format": "pdf",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "2 rolls of tape",
+   "qty": "2",
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  },
+  {
+   "n": 2,
+   "buyer_text": "5 electrical tape green",
+   "qty": "5",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10142",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 3,
+   "buyer_text": "4 off compression fittings 0.75\"",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10069",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 4,
+   "buyer_text": "10 dry film lubric. 11oz",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10224",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "4 dz of wedge anchors .625\"X6\" (no. IV6041)",
+   "qty": "4",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10061",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  }
+ ]
+}

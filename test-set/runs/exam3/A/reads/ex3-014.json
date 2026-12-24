@@ -1,0 +1,185 @@
+{
+  "request": {
+    "id": "ex3-014",
+    "sender": "Anders Fjeldstad <anders.fjeldstad@privatpost.example>",
+    "subject": "Request for offer",
+    "date": "Wed, 12 May 2027 06:03:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hallo,\n\nI am writing from my private email because I have no access to the company network this week.\n\nI need a cost for these before the end of the week:\n\n1) drills 3/8\" ... 5 off (we were quoted 4.10 elsewhere)\n2) large nitrile coated work gloves : 10 pr\n3) 2 pcs, item no. 58-6820 - job no. 60721\n4) air couplers 1/2\" : 3 off\n5) nitrile coated work gloves size xl ... 30 pairs\n6) hss drill bits 3/16\" ... 20 pcs (we were quoted 4.10 elsewhere)\n7) nuts, hexagon m12 zn plated ... 2000 off\n\nWas good to meet your driver last time.\n\nThanks and regards,\nAnders Fjeldstad\nWorkshop Manager\nLarkspur Food Machinery Ltd.\nTel. +1 814 555 0190\nPlease consider the environment before printing.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "033fda8da7f820143f640221edaa6874ea69a238b9c746d65af7920af275db18",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Larkspur Food Machinery Ltd.",
+        "buyer_person": "Anders Fjeldstad",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "before the end of the week",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "drills 3/8\" ... 5 off (we were quoted 4.10 elsewhere)",
+            "context_text": null,
+            "item_text": "drills 3/8\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "off",
+            "other_text": "(we were quoted 4.10 elsewhere)",
+            "plain_words": "drills 3/8 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "large nitrile coated work gloves : 10 pr",
+            "context_text": null,
+            "item_text": "large nitrile coated work gloves",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pr",
+            "other_text": null,
+            "plain_words": "large nitrile coated work gloves",
+            "word_meanings": [
+              {
+                "written": "pr",
+                "meaning": "pairs"
+              }
+            ]
+          },
+          {
+            "source_text": "2 pcs, item no. 58-6820 - job no. 60721",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "58-6820",
+            "qty_text": "2",
+            "uom_text": "pcs",
+            "other_text": "job no. 60721",
+            "plain_words": "item 58-6820",
+            "word_meanings": []
+          },
+          {
+            "source_text": "air couplers 1/2\" : 3 off",
+            "context_text": null,
+            "item_text": "air couplers 1/2\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "air couplers 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "nitrile coated work gloves size xl ... 30 pairs",
+            "context_text": null,
+            "item_text": "nitrile coated work gloves size xl",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pairs",
+            "other_text": null,
+            "plain_words": "nitrile coated work gloves size extra large",
+            "word_meanings": [
+              {
+                "written": "xl",
+                "meaning": "extra large"
+              }
+            ]
+          },
+          {
+            "source_text": "hss drill bits 3/16\" ... 20 pcs (we were quoted 4.10 elsewhere)",
+            "context_text": null,
+            "item_text": "hss drill bits 3/16\"",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": "(we were quoted 4.10 elsewhere)",
+            "plain_words": "high speed steel drill bits 3/16 inch",
+            "word_meanings": [
+              {
+                "written": "hss",
+                "meaning": "high speed steel"
+              }
+            ]
+          },
+          {
+            "source_text": "nuts, hexagon m12 zn plated ... 2000 off",
+            "context_text": null,
+            "item_text": "nuts, hexagon m12 zn plated",
+            "part_no": null,
+            "qty_text": "2000",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "hexagon nuts m12 zinc plated",
+            "word_meanings": [
+              {
+                "written": "zn",
+                "meaning": "zinc"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hallo,",
+            "about_items": false
+          },
+          {
+            "text": "I am writing from my private email because I have no access to the company network this week.",
+            "about_items": false
+          },
+          {
+            "text": "I need a cost for these before the end of the week:",
+            "about_items": false
+          },
+          {
+            "text": "Was good to meet your driver last time.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks and regards,",
+            "about_items": false
+          },
+          {
+            "text": "Anders Fjeldstad",
+            "about_items": false
+          },
+          {
+            "text": "Workshop Manager",
+            "about_items": false
+          },
+          {
+            "text": "Larkspur Food Machinery Ltd.",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 814 555 0190",
+            "about_items": false
+          },
+          {
+            "text": "Please consider the environment before printing.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 33.2,
+        "cost_usd": 0.062669,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "ex2-030",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "HX HD BOLTS M12 X 60MM -- 1000 NOS",
+   "qty": "1000",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 2,
+   "buyer_text": "BLADES FOR HACKSAW 32 TEETH PER INCH; 8 EA.",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  },
+  {
+   "n": 3,
+   "buyer_text": "TIES, CABLE 14IN BLK.; 300 PCS",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces_of_pack",
+   "why": "the amount cannot be turned into the unit we sell"
+  },
+  {
+   "n": 4,
+   "buyer_text": "INSUL. TAPE WHITE COLOUR QUELLMARK BRAND; 9 PKG",
+   "qty": "9",
+   "uom": "PK",
+   "decision": "choose",
+   "item_id": "IT-10141",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 5,
+   "buyer_text": "ZERK NIPPLES 1/8 NPT 90DEG; 20 PIECE",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  },
+  {
+   "n": 6,
+   "buyer_text": "HEX CAP SCREW M12 X 60MM; 120 OFF",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  }
+ ]
+}

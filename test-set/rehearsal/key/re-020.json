@@ -1,0 +1,64 @@
+{
+ "id": "re-020",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "120 ft tubing, 3/8 in",
+   "qty": "120",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10252",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "5 box your # TP-5819",
+   "qty": "5",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10283",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "5 dz of wedge ancs, 1/2 inx4 in",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10059",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10060",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "300 pieces of soket head cap bolts, M8x25mm",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10042",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

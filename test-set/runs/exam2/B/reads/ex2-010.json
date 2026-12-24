@@ -1,0 +1,125 @@
+{
+  "request": {
+    "id": "ex2-010",
+    "sender": "Dilnoza Karimova <dilnoza.karimova@redfern-packaging-systems.example>",
+    "subject": "Kindly revert with prices",
+    "date": "Tue, 09 Mar 2027 00:46:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "G'day,\n\nSee the enclosure. Our planner needs the figures for his budget.\n\nAwaiting your prompt response.\n\nRespectfully\nDilnoza Karimova\nRedfern Packaging Systems LLC\nThink twice before you print this mail.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "doc_57144.pdf",
+        "text": "Redfern Packaging Systems LLC  Works order materials\nPh. 419.555.0171\nIndent: I/57144\nDated: 09.03.2027\nRates to include delivery to our works.\nSl.  Reqd  Specification  Unit  Ident\n1  4  chain, roller No.50 10 feet  box\n2  18  work gloves, nitrile coated large size  pair\n3  3  belts, V type A60  ea.  RP-7981\n4  40  SAE R2 hydraul. hose 1/2\"  mtr\n5  35  A54 V-belt  each\n6  30  cup brushes, wire 4\"  ea.\n7  120  M12 hexagon nut zinc  pieces\nGoods to be marked with our indent number.\nLate offers are not opened.",
+        "other_order": "Redfern Packaging Systems LLC\nPh. 419.555.0171\nWorks order materials\nIndent: I/57144\nDated: 09.03.2027\nRates to include delivery to our works.\nSl.\nReqd\nSpecification\nUnit\nIdent\n1\n4\nchain, roller No.50 10 feet\nbox\n2\n18\nwork gloves, nitrile coated large size\npair\n3\n3\nbelts, V type A60\nea.\nRP-7981\n4\n40\nSAE R2 hydraul. hose 1/2\"\nmtr\n5\n35\nA54 V-belt\neach\n6\n30\ncup brushes, wire 4\"\nea.\n7\n120\nM12 hexagon nut zinc\npieces\nGoods to be marked with our indent number.\nLate offers are not opened.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e3102c6592ec5f4f1d383abf579e8777aecc0c9507b861e98ef3f3acc2adc48c",
+    "image_names": [
+      "doc_57144.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging Systems LLC",
+        "buyer_person": "Dilnoza Karimova",
+        "is_request": true,
+        "reference": "I/57144",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1  4  chain, roller No.50 10 feet  box",
+            "context_text": null,
+            "item_text": "chain, roller No.50 10 feet",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "box",
+            "other_text": "1",
+            "plain_words": "Roller chain No.50, 10 feet"
+          },
+          {
+            "source_text": "2  18  work gloves, nitrile coated large size  pair",
+            "context_text": null,
+            "item_text": "work gloves, nitrile coated large size",
+            "part_no": null,
+            "qty_text": "18",
+            "uom_text": "pair",
+            "other_text": "2",
+            "plain_words": "Nitrile coated work gloves, large size"
+          },
+          {
+            "source_text": "3  3  belts, V type A60  ea.  RP-7981",
+            "context_text": null,
+            "item_text": "belts, V type A60",
+            "part_no": "RP-7981",
+            "qty_text": "3",
+            "uom_text": "ea.",
+            "other_text": "3",
+            "plain_words": "V-belt type A60"
+          },
+          {
+            "source_text": "4  40  SAE R2 hydraul. hose 1/2\"  mtr",
+            "context_text": null,
+            "item_text": "SAE R2 hydraul. hose 1/2\"",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": "mtr",
+            "other_text": "4",
+            "plain_words": "SAE R2 hydraulic hose, 1/2 inch"
+          },
+          {
+            "source_text": "5  35  A54 V-belt  each",
+            "context_text": null,
+            "item_text": "A54 V-belt",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "each",
+            "other_text": "5",
+            "plain_words": "A54 V-belt"
+          },
+          {
+            "source_text": "6  30  cup brushes, wire 4\"  ea.",
+            "context_text": null,
+            "item_text": "cup brushes, wire 4\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "ea.",
+            "other_text": "6",
+            "plain_words": "Wire cup brushes, 4 inch"
+          },
+          {
+            "source_text": "7  120  M12 hexagon nut zinc  pieces",
+            "context_text": null,
+            "item_text": "M12 hexagon nut zinc",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "pieces",
+            "other_text": "7",
+            "plain_words": "M12 hexagon nut, zinc plated"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 24.5,
+        "cost_usd": 0.045673,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

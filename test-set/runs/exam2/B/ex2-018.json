@@ -1,0 +1,344 @@
+{
+  "id": "ex2-018",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Liesel Brandt <liesel.brandt@halvorsen-marine-repair.example>",
+  "subject": "Your best offer",
+  "date": "Mon, 15 Mar 2027 04:19:00 -0500",
+  "buyer_company": "Halvorsen Marine Repair LLC",
+  "buyer_person": "Liesel Brandt",
+  "reference": "35408-A",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "quick coupler .5\" off 3",
+      "item_text": "quick coupler .5\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "off",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10089",
+          "description": "Pneumatic quick coupler socket 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.45",
+          "line_total": "16.35",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "quick coupler .5\""
+    },
+    {
+      "n": 2,
+      "source_text": "stepped drill bits 1/4 thru 3/4 piece 3",
+      "item_text": "stepped drill bits 1/4 thru 3/4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "piece",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4 thru 3/4",
+              "ours": "1/4 to 3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 to 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "21.51",
+          "line_total": "64.53",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stepped drill bits 1/4 thru 3/4"
+    },
+    {
+      "n": 3,
+      "source_text": "HM6665 60",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "HM6665",
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10172",
+          "description": "Hard hat orange ratchet",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "orange",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is orange).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.73",
+          "line_total": "823.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | HM6665"
+    },
+    {
+      "n": 4,
+      "source_text": "airline coupler sockets 0.375\" nos 5",
+      "item_text": "airline coupler sockets 0.375\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "nos",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"airline\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "airline"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10088",
+          "description": "Pneumatic quick coupler socket 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.375\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.33",
+          "line_total": "41.65",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "airline coupler sockets 0.375\""
+    },
+    {
+      "n": 5,
+      "source_text": "stepped drill bits nos between 10 and 20",
+      "item_text": "stepped drill bits",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "between 10 and 20",
+      "uom_text": "nos",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute",
+        "quantity_unclear"
+      ],
+      "sentence": "Step drill bit: the size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size",
+        "quantity"
+      ],
+      "ask_values": {
+        "size": [
+          "1/8 to 1/2 in",
+          "1/4 to 3/4 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10201",
+          "description": "Step drill bit 1/8 to 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/8 to 1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/8 to 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "20.58",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"between 10 and 20\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/4 to 3/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/4 to 3/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "21.51",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"between 10 and 20\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "stepped drill bits"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Sir/Madam,\n\nHere comes the monthly file.\n\nIf you cannot make the date, say so please.\n\nYours truly\nLiesel Brandt\nHalvorsen Marine Repair LLC\nPh. 616.555.0158\nThink twice before you print this mail."
+    },
+    {
+      "kind": "pdf",
+      "name": "wants_35408.pdf",
+      "page": 1,
+      "text": "Halvorsen Marine Repair LLC  Works order materials\nPh. 616.555.0158\nDoc: 35408-A\nDated: 15.03.2027\nIdent  Wares  UOI  Pieces/Amt\nquick coupler .5\"  off  3\nstepped drill bits 1/4 thru 3/4  piece  3\nHM6665  60\nairline coupler sockets 0.375\"  nos  5\nstepped drill bits  nos  between 10\nand 20\nGoods to be marked with our indent number.\nLate offers are not opened."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 33.9,
+    "cost_usd": 0.052685,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

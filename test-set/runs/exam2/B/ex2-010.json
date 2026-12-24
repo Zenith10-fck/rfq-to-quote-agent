@@ -1,0 +1,490 @@
+{
+  "id": "ex2-010",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Dilnoza Karimova <dilnoza.karimova@redfern-packaging-systems.example>",
+  "subject": "Kindly revert with prices",
+  "date": "Tue, 09 Mar 2027 00:46:00 -0500",
+  "buyer_company": "Redfern Packaging Systems LLC",
+  "buyer_person": "Dilnoza Karimova",
+  "reference": "I/57144",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 4 chain, roller No.50 10 feet box",
+      "item_text": "chain, roller No.50 10 feet",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "box",
+      "qty": "4",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10284",
+          "description": "Roller chain #50 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "no.50",
+              "ours": "50",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10 feet",
+              "ours": "10 ft",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: chain size 50, length 10 ft.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "26.62",
+          "line_total": "106.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chain, roller no.50 10 feet"
+    },
+    {
+      "n": 2,
+      "source_text": "2 18 work gloves, nitrile coated large size pair",
+      "item_text": "work gloves, nitrile coated large size",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "18",
+      "uom_text": "pair",
+      "qty": "18",
+      "uom": "PR",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.35",
+          "line_total": "42.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "work gloves, nitrile coated large size"
+    },
+    {
+      "n": 3,
+      "source_text": "3 3 belts, V type A60 ea. RP-7981",
+      "item_text": "belts, V type A60",
+      "context_text": null,
+      "part_no": "RP-7981",
+      "qty_text": "3",
+      "uom_text": "ea.",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10280",
+          "description": "V-belt A60",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a60",
+              "ours": "A60",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A60.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.21",
+          "line_total": "24.63",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "belts, v type a60 |  | RP7981"
+    },
+    {
+      "n": 4,
+      "source_text": "4 40 SAE R2 hydraul. hose 1/2\" mtr",
+      "item_text": "SAE R2 hydraul. hose 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "mtr",
+      "qty": "40",
+      "uom": "M",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unit_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [
+        "Read \"hydraul\" as \"hydraulic\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10267",
+          "description": "Hydraulic hose 100R2 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 100R2, size 1/2 in.",
+          "base_uom": "FT",
+          "uom": "M",
+          "factor": null,
+          "unit_price": "4.60",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a metre into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "sae r2 hydraul. hose 1/2\""
+    },
+    {
+      "n": 5,
+      "source_text": "5 35 A54 V-belt each",
+      "item_text": "A54 V-belt",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "each",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10279",
+          "description": "V-belt A54",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a54",
+              "ours": "A54",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A54.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.28",
+          "line_total": "219.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "a54 v-belt"
+    },
+    {
+      "n": 6,
+      "source_text": "6 30 cup brushes, wire 4\" ea.",
+      "item_text": "cup brushes, wire 4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "ea.",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10130",
+          "description": "Wire cup brush 4 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4\"",
+              "ours": "4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "15.36",
+          "line_total": "460.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cup brushes, wire 4\""
+    },
+    {
+      "n": 7,
+      "source_text": "7 120 M12 hexagon nut zinc pieces",
+      "item_text": "M12 hexagon nut zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "pieces",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Hex nut M12 zinc fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10018",
+          "description": "Hex nut M10 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M10).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.37",
+          "line_total": "44.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M16).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "22.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10015",
+          "description": "Hex nut M6 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M6",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.32",
+          "line_total": "38.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12 hexagon nut zinc"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 5,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "G'day,\n\nSee the enclosure. Our planner needs the figures for his budget.\n\nAwaiting your prompt response.\n\nRespectfully\nDilnoza Karimova\nRedfern Packaging Systems LLC\nThink twice before you print this mail."
+    },
+    {
+      "kind": "pdf",
+      "name": "doc_57144.pdf",
+      "page": 1,
+      "text": "Redfern Packaging Systems LLC  Works order materials\nPh. 419.555.0171\nIndent: I/57144\nDated: 09.03.2027\nRates to include delivery to our works.\nSl.  Reqd  Specification  Unit  Ident\n1  4  chain, roller No.50 10 feet  box\n2  18  work gloves, nitrile coated large size  pair\n3  3  belts, V type A60  ea.  RP-7981\n4  40  SAE R2 hydraul. hose 1/2\"  mtr\n5  35  A54 V-belt  each\n6  30  cup brushes, wire 4\"  ea.\n7  120  M12 hexagon nut zinc  pieces\nGoods to be marked with our indent number.\nLate offers are not opened."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 24.5,
+    "cost_usd": 0.045673,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

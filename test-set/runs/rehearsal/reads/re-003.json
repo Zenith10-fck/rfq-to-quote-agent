@@ -1,0 +1,161 @@
+{
+  "request": {
+    "id": "re-003",
+    "sender": "Sheila McNutt <sheila.mcnutt@stonebridge-elevator-service.example>",
+    "subject": "Parts quote please",
+    "date": "Wed, 07 Apr 2027 10:25:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nList is attached, please quote when you get a chance.\n\nHope the storm missed you guys.\n\nThanks!\nSheila McNutt\nShop Foreman\nStonebridge Elevator",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "restock 24246.xlsx, sheet MRO list",
+        "text": "[MRO list row 1] Restock list\n[MRO list row 3]  | How much\n[MRO list row 4] Ln # | Qty | Unit | Material Description\n[MRO list row 5] Crib A\n[MRO list row 6] 1 | 60 | pcs | cotter pns 5/32\" x 2\" zinc\n[MRO list row 7] 2 | 9 | rl | tape\n[MRO list row 8] 3 | 2 | pcs | 1/8 - 1/2 in step drill bit\n[MRO list row 10] Crib B\n[MRO list row 11] 4 | 30 | each | 24 TPI hacksaw blds.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "d802f97658218f42b5e03812be2ce26b0a98b5447fa7514d67562cf57c54711f",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Stonebridge Elevator",
+        "buyer_person": "Sheila McNutt",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 | 60 | pcs | cotter pns 5/32\" x 2\" zinc",
+            "context_text": null,
+            "item_text": "cotter pns 5/32\" x 2\" zinc",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": "1",
+            "plain_words": "cotter pins 5/32 inch x 2 inch zinc",
+            "word_meanings": [
+              {
+                "written": "pns",
+                "meaning": "pins"
+              }
+            ]
+          },
+          {
+            "source_text": "2 | 9 | rl | tape",
+            "context_text": null,
+            "item_text": "tape",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "rl",
+            "other_text": "2",
+            "plain_words": "tape",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3 | 2 | pcs | 1/8 - 1/2 in step drill bit",
+            "context_text": null,
+            "item_text": "1/8 - 1/2 in step drill bit",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pcs",
+            "other_text": "3",
+            "plain_words": "1/8 to 1/2 inch step drill bit",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4 | 30 | each | 24 TPI hacksaw blds.",
+            "context_text": null,
+            "item_text": "24 TPI hacksaw blds.",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "each",
+            "other_text": "4",
+            "plain_words": "24 teeth per inch hacksaw blades",
+            "word_meanings": [
+              {
+                "written": "TPI",
+                "meaning": "teeth per inch"
+              },
+              {
+                "written": "blds.",
+                "meaning": "blades"
+              }
+            ]
+          }
+        ],
+        "reference": "24246",
+        "remarks": [
+          {
+            "text": "Restock list",
+            "about_items": false
+          },
+          {
+            "text": " | How much",
+            "about_items": false
+          },
+          {
+            "text": "Ln # | Qty | Unit | Material Description",
+            "about_items": false
+          },
+          {
+            "text": "Crib A",
+            "about_items": false
+          },
+          {
+            "text": "Crib B",
+            "about_items": false
+          },
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "List is attached, please quote when you get a chance.",
+            "about_items": false
+          },
+          {
+            "text": "Hope the storm missed you guys.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Sheila McNutt",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Stonebridge Elevator",
+            "about_items": false
+          }
+        ],
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 26.3,
+        "cost_usd": 0.042044,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

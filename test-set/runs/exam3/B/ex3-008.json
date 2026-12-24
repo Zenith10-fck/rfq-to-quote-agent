@@ -1,0 +1,470 @@
+{
+  "id": "ex3-008",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Elspeth Rennie <elspeth@ironvale-welding-supply.example>",
+  "subject": "Request for offer",
+  "date": "Fri, 07 May 2027 11:35:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Elspeth Rennie",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "We are looking for 2 rolls of tape.",
+      "item_text": "tape",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "rolls",
+      "qty": "2",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 8 kinds of product: Anti-slip tape, Duct tape, Electrical tape, Double-sided foam tape, Aluminum foil tape, Masking tape, Packing tape and PTFE thread seal tape.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Electrical tape",
+          "PTFE thread seal tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Double-sided foam tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 2 in), roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.17",
+          "line_total": "18.34",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 2 in), roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.88",
+          "line_total": "11.76",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10136",
+          "description": "Masking tape 1-1/2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "1-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 1-1/2 in), roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.98",
+          "line_total": "17.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape"
+    },
+    {
+      "n": 2,
+      "source_text": "Could you include 5 electrical tape green as well?",
+      "item_text": "electrical tape green",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": null,
+      "qty": "5",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10142",
+      "unit_price": "5.67",
+      "line_total": "28.35",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Width not written. We stock 3/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10142",
+          "description": "Electrical tape 3/4 in green",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "green",
+              "ours": "green",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour green. Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.67",
+          "line_total": "28.35",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "electrical tape green"
+    },
+    {
+      "n": 3,
+      "source_text": "Our fitters have asked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz.",
+      "item_text": "compression fittings 0.75\" asked",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "off",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 3 items: Brass compression connector, Brass compression elbow and Brass compression tee. Please choose. We could not check \"asked\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "asked"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.22",
+          "line_total": "28.88",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10071",
+          "description": "Brass compression tee 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.29",
+          "line_total": "29.16",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10077",
+          "description": "Brass compression connector 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.23",
+          "line_total": "12.92",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fittings 0.75\" asked"
+    },
+    {
+      "n": 4,
+      "source_text": "Our fitters have asked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz.",
+      "item_text": "dry film lubric. 11oz. asked",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"asked\" against the catalogue.",
+      "notes": [
+        "Read \"lubric\" as \"lubricant\"."
+      ],
+      "unknown_words": [
+        "asked"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10224",
+          "description": "Dry film lubricant 11 oz aerosol",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "11oz.",
+              "ours": "11 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 11 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "24.00",
+          "line_total": "240.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "dry film lubric. 11oz. asked"
+    },
+    {
+      "n": 5,
+      "source_text": "Please also quote for 4 dz of wedge anchors .625\"X6\" (no. IV6041).",
+      "item_text": "wedge anchors .625\"X6\"",
+      "context_text": null,
+      "part_no": "IV6041",
+      "qty_text": "4",
+      "uom_text": "dz",
+      "qty": "4",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10061",
+      "unit_price": "1.46",
+      "line_total": "70.08",
+      "reasons": [],
+      "sentence": "Number IV6041 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10061",
+          "description": "Wedge anchor 5/8 x 6 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".625\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 5/8 in, length 6 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "1.46",
+          "line_total": "70.08",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchors .625\"x6\" |  | IV6041"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "98.43",
+    "auto": 2,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear sales office,\n\nAttached is the list from our stores, please quote.\n\nGive me a ring if you are not sure about anything.\n\nCheers mate,\nElspeth Rennie\nWorks Foreman\nIronvale Welding Supply\nThis email may contain confidential information."
+    },
+    {
+      "kind": "pdf",
+      "name": "Enquiry letter 17054.pdf",
+      "page": 1,
+      "text": "Ironvale Welding Supply\nTel. +1 419 555 0146\n07/05/2027\nSubject: Enquiry for workshop consumables\nDear Sir or Madam of the sales department,\nwith reference to our telephone conversation we kindly ask you to submit a quotation.\nWe are looking for 2 rolls of tape. Could you include 5 electrical tape green as well? Our fitters have\nasked for 4 off compression fittings 0.75\" and 10 dry film lubric. 11oz. Please also quote for 4 dz of\nwedge anchors .625\"X6\" (no. IV6041).\nPlease state your terms of payment and the earliest date of delivery.\nYours sincerely,\nElspeth Rennie"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 50.7,
+    "cost_usd": 0.075415,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

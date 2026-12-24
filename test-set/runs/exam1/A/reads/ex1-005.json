@@ -1,0 +1,105 @@
+{
+  "request": {
+    "id": "ex1-005",
+    "sender": "Anselm Brody <abrody@halvorsen-marine-repair.example>",
+    "subject": "Inquiry MRO parts",
+    "date": "Thu, 07 Jan 2027 07:31:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi all,\n\nFile attached, same procedure as last year.\n\nHoping for a quick turnaround on this one.\n\nCheers,\nAnselm Brody\nHalvorsen Marine\n(330) 555-0147",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "MRO_44938.pdf",
+        "text": "Halvorsen Marine  Price Inquiry\n(330) 555-0147\nReq no: 44938\nDate: 01/07/2027\nOffers without delivery time cannot be considered.\nPos  Cat. no  No. of  Measure  Text\n1  30  pcs  silicone sealant\n2  HM8476  2  cartons\n3  60  nos  silicone caulk grey\n4  16  silicone sealant black 10 oz\n5  39-8480  5  nos\nPart numbers are ours unless noted.\nOffers by e-mail only.",
+        "other_order": "Halvorsen Marine\n(330) 555-0147\nPrice Inquiry\nReq no: 44938\nDate: 01/07/2027\nOffers without delivery time cannot be considered.\nPos\nCat. no\nNo. of\nMeasure\nText\n1\n30\npcs\nsilicone sealant\n2\nHM8476\n2\ncartons\n3\n60\nnos\nsilicone caulk grey\n4\n16\nsilicone sealant black 10 oz\n5\n39-8480\n5\nnos\nPart numbers are ours unless noted.\nOffers by e-mail only.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "63d8a2d089299406f4ea588bc87a5721c49efea4a198ab98685595fa5be0560d",
+    "image_names": [
+      "MRO_44938.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Anselm Brody",
+        "is_request": true,
+        "reference": "44938",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "30 pcs silicone sealant",
+            "context_text": null,
+            "item_text": "silicone sealant",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "silicone sealant"
+          },
+          {
+            "source_text": "HM8476 2 cartons",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "HM8476",
+            "qty_text": "2",
+            "uom_text": "cartons",
+            "other_text": null,
+            "plain_words": null
+          },
+          {
+            "source_text": "60 nos silicone caulk grey",
+            "context_text": null,
+            "item_text": "silicone caulk grey",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "silicone caulk, grey"
+          },
+          {
+            "source_text": "16 silicone sealant black 10 oz",
+            "context_text": null,
+            "item_text": "silicone sealant black 10 oz",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "silicone sealant, black, 10 oz"
+          },
+          {
+            "source_text": "39-8480 5 nos",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "39-8480",
+            "qty_text": "5",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": null
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 30.0,
+        "cost_usd": 0.061216,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

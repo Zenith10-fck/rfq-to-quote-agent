@@ -1,0 +1,161 @@
+{
+ "id": "re-002",
+ "contact": "Gloria Esquivel",
+ "company": "Copperline Electric Contractors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "(60 ea) IT-10069 / brass compression elbow 3/4-inch"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "brass compression elbow",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4-inch"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10069"
+   },
+   "qty_text": "60",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10069"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "2,000pc washer M8 zn plated (last invoice said 1.35)"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washer",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zn plated"
+    }
+   },
+   "number": null,
+   "qty_text": "2,000",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(last invoice said 1.35)"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10034"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "(10 each) flap dcs 4 1/2-inch 60 grit"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "flap dcs",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4 1/2-inch"
+    },
+    "grit": {
+     "value": "60",
+     "as": "60 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10113"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "(4 pcs) 4 1/2-inch flap disc 40-grit"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "flap disc",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4 1/2-inch"
+    },
+    "grit": {
+     "value": "40",
+     "as": "40-grit"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10112"
+  }
+ ],
+ "drawn_text": null
+}

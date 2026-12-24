@@ -1,0 +1,226 @@
+{
+ "id": "ex1-027",
+ "contact": "Xenia Kaur",
+ "company": "Copperline Electric",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "300 EA OF ZINC LOCK WASHERS M8"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "LOCK WASHERS",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    },
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10034"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "V-BELTS A60 COGGED .... 9 PKG"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "V-BELTS",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A60",
+     "as": "A60"
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "PKG",
+   "pack": null,
+   "unknown": [
+    "COGGED"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10280"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "10 TO 15 PCS OF HSS JOBBER DRILL BITS"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS JOBBER DRILL BITS",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "10 TO 15",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10182"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "3/8 CLEAR PVC TUBING: 150 MTR"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "CLEAR PVC TUBING",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "MTR",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10252"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "AIR COUPLER SOCKETS 3/8, QTY 15"
+   ],
+   "families": [
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "AIR COUPLER SOCKETS",
+     "families": [
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "QTY"
+   ],
+   "context": [],
+   "base": "IT-10088"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "400 PCS OF HEX NTS M16"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "HEX NTS",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10021"
+  }
+ ],
+ "drawn_text": [
+  "Need asap",
+  "300 EA OF ZINC LOCK WASHERS M8",
+  "V-BELTS A60 COGGED .... 9 PKG",
+  "10 TO 15 PCS OF HSS JOBBER DRILL BITS",
+  "3/8 CLEAR PVC TUBING: 150 MTR",
+  "AIR COUPLER SOCKETS 3/8, QTY 15",
+  "400 PCS OF HEX NTS M16",
+  "thx"
+ ]
+}

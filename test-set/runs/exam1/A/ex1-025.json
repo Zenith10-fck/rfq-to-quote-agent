@@ -1,0 +1,204 @@
+{
+  "id": "ex1-025",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0021",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Lucinda Barr <lucinda@sablewood-cabinet.example>",
+  "subject": "Parts for site",
+  "date": "Wed, 20 Jan 2027 15:16:00 -0500",
+  "buyer_company": "Sablewood Cabinet Co.",
+  "buyer_person": "Lucinda Barr",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0021",
+    "name": "Sablewood Cabinet Co.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | 15 | pcs | pallet jack",
+      "item_text": "pallet jack",
+      "context_text": "group A",
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [
+        "Read \"pallet\" as \"mallet\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10238",
+          "description": "Chipping hammer spring handle",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.56",
+          "line_total": "98.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pallet jack | group a"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | 10 | | comp. tees 3/4",
+      "item_text": "comp. tees 3/4",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"b\" against the catalogue.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [
+        "b"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10071",
+          "description": "Brass compression tee 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.82",
+          "line_total": "78.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "comp. tees 3/4 | group b"
+    },
+    {
+      "n": 3,
+      "source_text": "3 | 2 | dozen | set screw shaft collars 1",
+      "item_text": "set screw shaft collars 1",
+      "context_text": "group B",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "dozen",
+      "qty": "2",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"b\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "b"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10291",
+          "description": "Shaft collar set screw 1 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "1",
+              "ours": "1 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: bore size 1 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "1.41",
+          "line_total": "33.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "set screw shaft collars 1 | group b"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day,\n\nFile attached, same procedure as last year.\n\nLead time would be good to know too.\n\nCheers,\nLucinda Barr\nSablewood Cabinet Co.\n(815) 555-0166"
+    },
+    {
+      "kind": "excel",
+      "name": "Book36931.xlsx, sheet Tabelle1",
+      "page": null,
+      "text": "[Tabelle1 row 1]  | Enquiry list\n[Tabelle1 row 2]  | please complete the price column\n[Tabelle1 row 3]  | Seq | Order qty | Per | Goods\n[Tabelle1 row 4]  | group A\n[Tabelle1 row 5]  | 1 | 15 | pcs | pallet jack\n[Tabelle1 row 7]  | group B\n[Tabelle1 row 8]  | 2 | 10 |  | comp. tees 3/4\n[Tabelle1 row 9]  | 3 | 2 | dozen | set screw shaft collars 1"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 14.6,
+    "cost_usd": 0.019891,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

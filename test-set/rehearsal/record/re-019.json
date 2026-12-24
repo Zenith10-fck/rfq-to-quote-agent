@@ -1,0 +1,146 @@
+{
+ "id": "re-019",
+ "contact": "Anita Sorrell",
+ "company": "Fennimore Auto Body Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "60 pcs silicone sealer clear 10oz"
+   ],
+   "families": [
+    "silicone_sealant"
+   ],
+   "words": [
+    {
+     "as": "silicone sealer",
+     "families": [
+      "silicone_sealant"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "clear",
+     "as": "clear"
+    },
+    "volume": {
+     "value": "10 oz",
+     "as": "10oz"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10214"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "9 cs chop saw whl 14 in"
+   ],
+   "families": [
+    "chop_saw_wheel"
+   ],
+   "words": [
+    {
+     "as": "chop saw whl",
+     "families": [
+      "chop_saw_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "14",
+     "as": "14 in"
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10118"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "5 pc grind whls 4 1/2 in"
+   ],
+   "families": [
+    "grinding_wheel"
+   ],
+   "words": [
+    {
+     "as": "grind whls",
+     "families": [
+      "grinding_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4 1/2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10119"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "30 pcs MIG cntct tips .045\""
+   ],
+   "families": [
+    "mig_tip"
+   ],
+   "words": [
+    {
+     "as": "MIG cntct tips",
+     "families": [
+      "mig_tip"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".045",
+     "as": ".045\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10235"
+  }
+ ],
+ "drawn_text": null
+}

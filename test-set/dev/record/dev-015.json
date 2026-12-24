@@ -1,0 +1,164 @@
+{
+ "id": "dev-015",
+ "contact": "Sam Doyle",
+ "company": "Cinderford Foundry Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "400 flat washr M6 stainless"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washr",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "washr",
+     "washer"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10026"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "10 compresion elbow 3/8"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "compresion elbow",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "compresion",
+     "compression"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10067"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "10 compression fitting 3/8"
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression fitting",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10073"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "10pcs compression union 1/4 - needed before the 18th"
+   ],
+   "families": [
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression union",
+     "families": [
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- needed before the 18th"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10072"
+  }
+ ],
+ "drawn_text": null
+}

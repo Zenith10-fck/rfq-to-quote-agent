@@ -1,0 +1,198 @@
+{
+  "request": {
+    "id": "ex1-027",
+    "sender": "Xenia Kaur <xkaur@copperline-electric-contractors.example>",
+    "subject": "RFQ - January stock",
+    "date": "Thu, 21 Jan 2027 08:19:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi folks,\n\nThis is from the foreman, please quote what he wrote.\n\nIf anything is unclear just call me.\n\nRegards,\nXenia Kaur\nCopperline Electric",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "IMG_1487.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "740c0eb8d8e8128086a9040eca18e53c47ae613a9334ca315712b72449beedbc",
+    "image_names": [
+      "IMG_1487.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric",
+        "buyer_person": "Xenia Kaur",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "Need asap",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "300 EA OF ZINC LOCK WASHERS M8",
+            "context_text": null,
+            "item_text": "ZINC LOCK WASHERS M8",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "EA",
+            "other_text": "OF",
+            "plain_words": "Zinc lock washers M8"
+          },
+          {
+            "source_text": "V-BELTS A60 COGGED .... 9 PKG",
+            "context_text": null,
+            "item_text": "V-BELTS A60 COGGED",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "PKG",
+            "other_text": "....",
+            "plain_words": "V-belts A60 cogged"
+          },
+          {
+            "source_text": "10 TO 15 PCS OF HSS JOBBER DRILL BITS",
+            "context_text": null,
+            "item_text": "HSS JOBBER DRILL BITS",
+            "part_no": null,
+            "qty_text": "10 TO 15",
+            "uom_text": "PCS",
+            "other_text": "OF",
+            "plain_words": "HSS jobber drill bits"
+          },
+          {
+            "source_text": "3/8 CLEAR PVC TUBING: 150 MTR",
+            "context_text": null,
+            "item_text": "3/8 CLEAR PVC TUBING",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "MTR",
+            "other_text": ":",
+            "plain_words": "3/8 inch clear PVC tubing"
+          },
+          {
+            "source_text": "AIR COUPLER SOCKETS 3/8, QTY 15",
+            "context_text": null,
+            "item_text": "AIR COUPLER SOCKETS 3/8",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": null,
+            "other_text": ", QTY",
+            "plain_words": "Air coupler sockets 3/8 inch"
+          },
+          {
+            "source_text": "400 PCS OF HEX NTS M16",
+            "context_text": null,
+            "item_text": "HEX NTS M16",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "PCS",
+            "other_text": "OF",
+            "plain_words": "Hex nuts M16"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 22.8,
+        "cost_usd": 0.038901,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Copperline Electric",
+        "buyer_person": "Xenia Kaur",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "Need asap",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "300 EA OF ZINC LOCK WASHERS M8",
+            "context_text": null,
+            "item_text": "ZINC LOCK WASHERS M8",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "EA",
+            "other_text": "OF",
+            "plain_words": "Zinc lock washers M8"
+          },
+          {
+            "source_text": "V-BELTS A60 COGGED .... 9 PKG",
+            "context_text": null,
+            "item_text": "V-BELTS A60 COGGED",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "PKG",
+            "other_text": "....",
+            "plain_words": "V-belts A60 cogged"
+          },
+          {
+            "source_text": "10 TO 15 PCS OF HSS JOBBER DRILL BITS",
+            "context_text": null,
+            "item_text": "HSS JOBBER DRILL BITS",
+            "part_no": null,
+            "qty_text": "10 TO 15",
+            "uom_text": "PCS",
+            "other_text": "OF",
+            "plain_words": "HSS jobber drill bits"
+          },
+          {
+            "source_text": "3/8 CLEAR PVC TUBING: 150 MTR",
+            "context_text": null,
+            "item_text": "3/8 CLEAR PVC TUBING",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "MTR",
+            "other_text": null,
+            "plain_words": "3/8 inch clear PVC tubing"
+          },
+          {
+            "source_text": "AIR COUPLER SOCKETS 3/8, QTY 15",
+            "context_text": null,
+            "item_text": "AIR COUPLER SOCKETS 3/8",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": null,
+            "other_text": "QTY",
+            "plain_words": "Air coupler sockets 3/8 inch"
+          },
+          {
+            "source_text": "400 PCS OF HEX NTS M16",
+            "context_text": null,
+            "item_text": "HEX NTS M16",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "PCS",
+            "other_text": "OF",
+            "plain_words": "Hex nuts M16"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 36.0,
+        "cost_usd": 0.056424,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "ex2-007",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Pernille Krogh <pernille.krogh@halvorsen-marine-repair.example>",
+  "subject": "PR 2027-118",
+  "date": "Fri, 05 Mar 2027 00:20:00 -0500",
+  "buyer_company": "Halvorsen Marine",
+  "buyer_person": "Pernille Krogh",
+  "reference": "PR 2027-118",
+  "reply_by": "within ten days",
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "To start with, I would need 7 box screw-on wire connectors yel..",
+      "item_text": "box screw-on wire connectors yel.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "box",
+      "qty": "7",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10247",
+      "unit_price": "5.43",
+      "line_total": "38.01",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10247",
+          "description": "Wire connector yellow (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yel",
+              "ours": "yellow",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour yellow. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "5.43",
+          "line_total": "38.01",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "box screw-on wire connectors yel"
+    },
+    {
+      "n": 2,
+      "source_text": "For the machine room please price 15 pcs HM6665: hard-hats orange.",
+      "item_text": "hard-hats orange",
+      "context_text": null,
+      "part_no": "HM6665",
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The quantity may be a number that means something else.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10172",
+          "description": "Hard hat orange ratchet",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "orange",
+              "ours": "orange",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour orange.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.73",
+          "line_total": "205.95",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hard-hats orange |  | HM6665"
+    },
+    {
+      "n": 3,
+      "source_text": "The night crew asks for 8 bx trash bags 55 gal..",
+      "item_text": "trash bags 55 gal.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "bx",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10296",
+      "unit_price": "9.08",
+      "line_total": "72.64",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10296",
+          "description": "Trash liner 55 gal (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "55 gal.",
+              "ours": "55 gal",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 55 gal. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "9.08",
+          "line_total": "72.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "trash bags 55 gal"
+    },
+    {
+      "n": 4,
+      "source_text": "While you are at it, 15 piece ref HM7153 please.",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "HM7153",
+      "qty_text": "15",
+      "uom_text": "piece",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10114",
+      "unit_price": "4.15",
+      "line_total": "62.25",
+      "reasons": [],
+      "sentence": "Number HM7153 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10114",
+          "description": "Flap disc 4-1/2 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "4-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "120 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 4-1/2 in), grit (this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.15",
+          "line_total": "62.25",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | HM7153"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "172.90",
+    "auto": 3,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello there,\n\nHere comes the monthly file.\n\nWarm regards\nPernille Krogh\nBuyer\nHalvorsen Marine\nPh. 616.555.0112\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    },
+    {
+      "kind": "pdf",
+      "name": "Brief-44697.pdf",
+      "page": 1,
+      "text": "Halvorsen Marine\nPh. 616.555.0112\n05 March 2027\nRe: supply of consumables\nTo the sales manager,\nwe refer to your advertisement in the trade paper and invite you to quote as follows.\nTo start with, I would need 7 box screw-on wire connectors yel.. For the machine room please price 15\npcs HM6665: hard-hats orange. The night crew asks for 8 bx trash bags 55 gal.. While you are at it, 15\npiece ref HM7153 please.\nYour quotation should reach us within ten days.\nWe remain, yours truly,\nPernille Krogh"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 44.0,
+    "cost_usd": 0.072822,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

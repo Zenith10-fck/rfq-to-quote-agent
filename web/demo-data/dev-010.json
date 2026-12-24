@@ -1,0 +1,308 @@
+{
+  "id": "dev-010",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0003",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Carol Whitten <carol.whitten@dunmore-fabrication.example>",
+  "subject": "RE: your quote from October",
+  "date": "Mon, 30 Nov 2026 09:05:00 -0500",
+  "buyer_company": "Dunmore Fabrication Co.",
+  "buyer_person": "Carol Whitten",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0003",
+    "name": "Dunmore Fabrication Co.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "500 pcs M10 washers zinc",
+      "item_text": "M10 washers zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "500",
+      "uom_text": "pcs",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10029",
+          "description": "Flat washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "85.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10035",
+          "description": "Split lock washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.11",
+          "line_total": "55.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m10 washers zinc"
+    },
+    {
+      "n": 2,
+      "source_text": "250 pcs hex bolts M10x50 zinc plated",
+      "item_text": "hex bolts M10x50 zinc plated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "pcs",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10009",
+      "unit_price": "0.16",
+      "line_total": "40.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10009",
+          "description": "Hex bolt M10 x 50 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "50",
+              "ours": "50 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 50 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "40.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolts m10x50 zinc plated"
+    },
+    {
+      "n": 3,
+      "source_text": "20 pcs DF1867",
+      "item_text": "DF1867",
+      "context_text": null,
+      "part_no": "DF1867",
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10055",
+      "unit_price": "3.58",
+      "line_total": "71.60",
+      "reasons": [],
+      "sentence": "Number DF1867 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10055",
+          "description": "Threaded rod M10 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M10",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "1 m",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M10), length (this is 1 m), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.58",
+          "line_total": "71.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "df1867 |  | DF1867"
+    },
+    {
+      "n": 4,
+      "source_text": "2 bx safety glasses clear",
+      "item_text": "safety glasses clear",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "bx",
+      "qty": "2",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10165",
+      "unit_price": "1.91",
+      "line_total": "45.84",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10165",
+          "description": "Safety glasses clear lens",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "lens",
+              "label": "lens colour",
+              "written": "clear",
+              "ours": "clear",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: lens colour clear.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 12,
+          "unit_price": "1.91",
+          "line_total": "45.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "safety glasses clear"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "157.44",
+    "auto": 3,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi,\n\nthanks, that October order arrived and it is all closed. This is a new one:\n\n500 pcs M10 washers zinc\n250 pcs hex bolts M10x50 zinc plated\n20 pcs DF1867\n2 bx safety glasses clear\n\nCarol Whitten\nDunmore Fabrication Co.\n\n> On Mon, 5 Oct 2026 at 10:12, Carol Whitten wrote:\n> Hello, please quote\n> 100 hex nuts M6 zinc\n> 4 boxes dust masks N95\n> Thank you, Carol"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 15.7,
+    "cost_usd": 0.023785,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "ex2-007",
+ "format": "pdf",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "7 box screw-on wire connectors yel.",
+   "qty": "7",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10247",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "15 pcs HM6665: hard-hats orange",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10172",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "8 bx trash bags 55 gal.",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10296",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "15 piece ref HM7153",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10114",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  }
+ ]
+}

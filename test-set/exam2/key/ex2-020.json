@@ -1,0 +1,53 @@
+{
+ "id": "ex2-020",
+ "format": "pdf",
+ "customer_id": "C0017",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "NUTS, HEX M16 120",
+   "qty": "120",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10022",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "M12 X 40 HEX CAP SCREW 400",
+   "qty": "400",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10012",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "HEX CAP SCREW M8 X 25 2000",
+   "qty": "2000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10005",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "WASHERS, FLAT M16 PIECES 600",
+   "qty": "600",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10032",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  }
+ ]
+}

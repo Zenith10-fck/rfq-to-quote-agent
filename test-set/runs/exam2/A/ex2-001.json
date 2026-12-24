@@ -1,0 +1,323 @@
+{
+  "id": "ex2-001",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Ignacio Belmonte <ignacio@ironvale-welding-supply.example>",
+  "subject": "Offerte / quotation please",
+  "date": "Mon, 01 Mar 2027 17:20:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Ignacio Belmonte",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "To start with, I would need 6 bx chain, roller.",
+      "item_text": "chain, roller",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "bx",
+      "qty": "6",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Roller chain: the chain size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "chain"
+      ],
+      "ask_values": {
+        "chain": [
+          "40",
+          "50"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10283",
+          "description": "Roller chain #40 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "40",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "10 ft",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: chain size (this is 40), length (this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "31.31",
+          "line_total": "187.86",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10284",
+          "description": "Roller chain #50 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "50",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "10 ft",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: chain size (this is 50), length (this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "26.62",
+          "line_total": "159.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chain, roller"
+    },
+    {
+      "n": 2,
+      "source_text": "Our welder is after 7 bx chain, roller, size 40 and also 30 nos JIC fitting, -10.",
+      "item_text": "chain, roller, size 40",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "bx",
+      "qty": "7",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10283",
+      "unit_price": "31.31",
+      "line_total": "219.17",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Length not written. We stock 10 ft only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10283",
+          "description": "Roller chain #40 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "40",
+              "ours": "40",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "10 ft",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: chain size 40. Not written: length (this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "31.31",
+          "line_total": "219.17",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chain, roller, size 40"
+    },
+    {
+      "n": 3,
+      "source_text": "Our welder is after 7 bx chain, roller, size 40 and also 30 nos JIC fitting, -10.",
+      "item_text": "JIC fitting, -10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "nos",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: JIC adapter, male 90 degree elbow and JIC adapter, male straight. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10082",
+          "description": "JIC hydraulic adapter male straight -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.80",
+          "line_total": "354.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10086",
+          "description": "JIC hydraulic adapter male 90 deg elbow -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.72",
+          "line_total": "81.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic fitting, -10"
+    },
+    {
+      "n": 4,
+      "source_text": "To round it off, 6 pkg leather driving gloves, L.",
+      "item_text": "leather driving gloves, L round",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "pkg",
+      "qty": "6",
+      "uom": "PK",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"round\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "round"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10155",
+          "description": "Leather driver gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "l",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PK",
+          "factor": 6,
+          "unit_price": "11.89",
+          "line_total": "428.04",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "leather driving gloves, l round"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "219.17",
+    "auto": 1,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good evening,\n\nTo start with, I would need 6 bx chain, roller. Our welder is after 7 bx chain, roller, size 40 and also 30 nos JIC fitting, -10. To round it off, 6 pkg leather driving gloves, L.\n\nThe kids have the flu, so forgive any mistakes!\n\nYours truly\nIgnacio Belmonte\nIronvale Welding Supply\nPh. 812.555.0184"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 23.7,
+    "cost_usd": 0.040843,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

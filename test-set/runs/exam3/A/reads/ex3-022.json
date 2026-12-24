@@ -1,0 +1,199 @@
+{
+  "request": {
+    "id": "ex3-022",
+    "sender": "Ulla Mikkelsen <ulla@redfern-packaging-systems.example>",
+    "subject": "Stock top-up",
+    "date": "Thu, 20 May 2027 01:34:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear sales office,\n\nKindly send your offer for the below mentioned material:\n\n33 LB SPOOL MIG WRE .045\n    REQUIRED: 60 OFF\n\nFOR WOOD RECIP SAW BLDS 9\"\n    REQUIRED: 20 EA - TARGET 1.75 IF POSSIBLE\n\nM12X40 HEX. BOLT STAINLESS\n    REQUIRED: A FEW OFF\n\n9\" RECIP. SAW BLADES FOR METAL\n    REQUIRED: 4 PCS (LAST TIME 0.95 FROM YOU)\n\nDOUBLE-SIDED FOAM TAPE .75\"\n    REQUIRED: 2 RLS\n\nSANDBELTS 6\"X48\" 60 GRIT ANTISTATIC\n    REQUIRED: 30 PCS\n\nRP-3177, .030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL\n    REQUIRED: 5 PIECES\n\nI am on leave from Monday, please copy my colleague in the reply.\n\nAll the best,\nUlla Mikkelsen\nRedfern Packaging\nThis email may contain confidential information.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "514d5f1f8c4fd0a7e7291b856a7c8709864847df7f52eca1756a5794720d220e",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging",
+        "buyer_person": "Ulla Mikkelsen",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "33 LB SPOOL MIG WRE .045\n    REQUIRED: 60 OFF",
+            "context_text": null,
+            "item_text": "33 LB SPOOL MIG WRE .045",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "OFF",
+            "other_text": "REQUIRED:",
+            "plain_words": "33 lb spool MIG wire .045",
+            "word_meanings": [
+              {
+                "written": "LB",
+                "meaning": "POUND"
+              },
+              {
+                "written": "WRE",
+                "meaning": "WIRE"
+              },
+              {
+                "written": "MIG",
+                "meaning": "METAL INERT GAS"
+              }
+            ]
+          },
+          {
+            "source_text": "FOR WOOD RECIP SAW BLDS 9\"\n    REQUIRED: 20 EA - TARGET 1.75 IF POSSIBLE",
+            "context_text": null,
+            "item_text": "FOR WOOD RECIP SAW BLDS 9\"",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "EA",
+            "other_text": "REQUIRED: - TARGET 1.75 IF POSSIBLE",
+            "plain_words": "wood reciprocating saw blades 9 inch",
+            "word_meanings": [
+              {
+                "written": "RECIP",
+                "meaning": "RECIPROCATING"
+              },
+              {
+                "written": "BLDS",
+                "meaning": "BLADES"
+              }
+            ]
+          },
+          {
+            "source_text": "M12X40 HEX. BOLT STAINLESS\n    REQUIRED: A FEW OFF",
+            "context_text": null,
+            "item_text": "M12X40 HEX. BOLT STAINLESS",
+            "part_no": null,
+            "qty_text": "A FEW",
+            "uom_text": "OFF",
+            "other_text": "REQUIRED:",
+            "plain_words": "M12x40 hexagon bolt stainless",
+            "word_meanings": [
+              {
+                "written": "HEX.",
+                "meaning": "HEXAGON"
+              }
+            ]
+          },
+          {
+            "source_text": "9\" RECIP. SAW BLADES FOR METAL\n    REQUIRED: 4 PCS (LAST TIME 0.95 FROM YOU)",
+            "context_text": null,
+            "item_text": "9\" RECIP. SAW BLADES FOR METAL",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "PCS",
+            "other_text": "REQUIRED: (LAST TIME 0.95 FROM YOU)",
+            "plain_words": "9 inch reciprocating saw blades for metal",
+            "word_meanings": [
+              {
+                "written": "RECIP.",
+                "meaning": "RECIPROCATING"
+              }
+            ]
+          },
+          {
+            "source_text": "DOUBLE-SIDED FOAM TAPE .75\"\n    REQUIRED: 2 RLS",
+            "context_text": null,
+            "item_text": "DOUBLE-SIDED FOAM TAPE .75\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "RLS",
+            "other_text": "REQUIRED:",
+            "plain_words": "double-sided foam tape .75 inch",
+            "word_meanings": [
+              {
+                "written": "RLS",
+                "meaning": "ROLLS"
+              }
+            ]
+          },
+          {
+            "source_text": "SANDBELTS 6\"X48\" 60 GRIT ANTISTATIC\n    REQUIRED: 30 PCS",
+            "context_text": null,
+            "item_text": "SANDBELTS 6\"X48\" 60 GRIT ANTISTATIC",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "PCS",
+            "other_text": "REQUIRED:",
+            "plain_words": "sandbelts 6 inch by 48 inch 60 grit antistatic",
+            "word_meanings": []
+          },
+          {
+            "source_text": "RP-3177, .030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL\n    REQUIRED: 5 PIECES",
+            "context_text": null,
+            "item_text": ".030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL",
+            "part_no": "RP-3177",
+            "qty_text": "5",
+            "uom_text": "PIECES",
+            "other_text": "REQUIRED:",
+            "plain_words": "RP-3177, .030 MIG wire for welding ER70S-6 33 lbs spool",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "METAL INERT GAS"
+              },
+              {
+                "written": "LBS",
+                "meaning": "POUNDS"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Dear sales office,",
+            "about_items": false
+          },
+          {
+            "text": "Kindly send your offer for the below mentioned material:",
+            "about_items": false
+          },
+          {
+            "text": "I am on leave from Monday, please copy my colleague in the reply.",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Ulla Mikkelsen",
+            "about_items": false
+          },
+          {
+            "text": "Redfern Packaging",
+            "about_items": false
+          },
+          {
+            "text": "This email may contain confidential information.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 41.1,
+        "cost_usd": 0.054851,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

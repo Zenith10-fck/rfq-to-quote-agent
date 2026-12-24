@@ -1,0 +1,260 @@
+{
+ "id": "re-022",
+ "contact": "Brent Sizemore",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "4boxes nitrile gloves disposable"
+   ],
+   "families": [
+    "disposable_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile gloves disposable",
+     "families": [
+      "disposable_gloves"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10164"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "20pcs jic male 90 elbow # 10"
+   ],
+   "families": [
+    "jic_elbow"
+   ],
+   "words": [
+    {
+     "as": "jic male 90 elbow",
+     "families": [
+      "jic_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "# 10"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10086"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "3pcs barb ftgs 5/8x1/4 npt"
+   ],
+   "families": [
+    "hose_barb"
+   ],
+   "words": [
+    {
+     "as": "barb ftgs",
+     "families": [
+      "hose_barb"
+     ]
+    }
+   ],
+   "attrs": {
+    "barb": {
+     "value": "5/8",
+     "as": "5/8"
+    },
+    "npt": {
+     "value": "1/4",
+     "as": "1/4 npt"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10103"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "60pieces v drive belts a42"
+   ],
+   "families": [
+    "v_belt"
+   ],
+   "words": [
+    {
+     "as": "v drive belts",
+     "families": [
+      "v_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "belt": {
+     "value": "A42",
+     "as": "a42"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10279"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "(19 pcs) desk calendars"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "desk calendars",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "19",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10180"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "part # IT-10102, 3 (quoted 2.40 by another house)"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10102"
+   },
+   "qty_text": "3",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(quoted 2.40 by another house)"
+   ],
+   "typos": [],
+   "other": [
+    "part"
+   ],
+   "context": [],
+   "base": "IT-10102"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "part # TP-7889, 600"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "TP-7889"
+   },
+   "qty_text": "600",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "part"
+   ],
+   "context": [],
+   "base": "IT-10011"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "120 zinc plated hex bolts m12x60"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated"
+    },
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "length": {
+     "value": "60",
+     "as": "60"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10013"
+  }
+ ],
+ "drawn_text": null
+}

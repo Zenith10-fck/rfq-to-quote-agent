@@ -1,0 +1,136 @@
+{
+ "id": "ex2-007",
+ "contact": "Pernille Krogh",
+ "company": "Halvorsen Marine",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "7 box screw-on wire connectors yel."
+   ],
+   "families": [
+    "wire_connector"
+   ],
+   "words": [
+    {
+     "as": "screw-on wire connectors",
+     "families": [
+      "wire_connector"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "yellow",
+     "as": "yel."
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10247"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "15 pcs HM6665: hard-hats orange"
+   ],
+   "families": [
+    "hard_hat"
+   ],
+   "words": [
+    {
+     "as": "hard-hats",
+     "families": [
+      "hard_hat"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "orange",
+     "as": "orange"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "HM6665"
+   },
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10172"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "8 bx trash bags 55 gal."
+   ],
+   "families": [
+    "trash_liner"
+   ],
+   "words": [
+    {
+     "as": "trash bags",
+     "families": [
+      "trash_liner"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "55 gal",
+     "as": "55 gal."
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10296"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "15 piece ref HM7153"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "HM7153"
+   },
+   "qty_text": "15",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "ref"
+   ],
+   "context": [],
+   "base": "IT-10114"
+  }
+ ],
+ "drawn_text": null
+}

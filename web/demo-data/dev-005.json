@@ -1,0 +1,463 @@
+{
+  "id": "dev-005",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0001",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "email",
+  "sender": "Nora Petrakis <nora@harlow-fastener-supply.example>",
+  "subject": "Quote needed - fasteners",
+  "date": "Thu, 19 Nov 2026 09:22:00 -0500",
+  "buyer_company": "Harlow Fastener Supply Inc.",
+  "buyer_person": "Nora Petrakis",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0001",
+    "name": "Harlow Fastener Supply Inc.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "All stainless / All zinc",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "All stainless",
+        "All zinc"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "hex bolts M10 x 30 - 150",
+      "item_text": "hex bolts M10 x 30",
+      "context_text": "All stainless:",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10008",
+      "unit_price": "0.54",
+      "line_total": "81.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10008",
+          "description": "Hex bolt M10 x 30 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 30 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.54",
+          "line_total": "81.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolts m10 x 30 | all stainless:"
+    },
+    {
+      "n": 2,
+      "source_text": "hex nuts M10 - 150",
+      "item_text": "hex nuts M10",
+      "context_text": "All stainless:",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10019",
+      "unit_price": "0.14",
+      "line_total": "21.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10019",
+          "description": "Hex nut M10 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "21.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nuts m10 | all stainless:"
+    },
+    {
+      "n": 3,
+      "source_text": "flat washers M10 - 300",
+      "item_text": "flat washers M10",
+      "context_text": "All stainless:",
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": null,
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10030",
+      "unit_price": "0.14",
+      "line_total": "42.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10030",
+          "description": "Flat washer M10 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "42.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers m10 | all stainless:"
+    },
+    {
+      "n": 4,
+      "source_text": "hex bolts M10 x 30 - 100",
+      "item_text": "hex bolts M10 x 30",
+      "context_text": "All zinc:",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": null,
+      "qty": "100",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10007",
+      "unit_price": "0.47",
+      "line_total": "47.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10007",
+          "description": "Hex bolt M10 x 30 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 30 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.47",
+          "line_total": "47.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolts m10 x 30 | all zinc:"
+    },
+    {
+      "n": 5,
+      "source_text": "split lock washers M10 - 100",
+      "item_text": "split lock washers M10",
+      "context_text": "All zinc:",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": null,
+      "qty": "100",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10035",
+      "unit_price": "0.11",
+      "line_total": "11.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10035",
+          "description": "Split lock washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.11",
+          "line_total": "11.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split lock washers m10 | all zinc:"
+    },
+    {
+      "n": 6,
+      "source_text": "flat washers M6 - 100",
+      "item_text": "flat washers M6",
+      "context_text": "All zinc:",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": null,
+      "qty": "100",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Flat washer M6 zinc fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10026",
+          "description": "Flat washer M6 stainless A2",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "stainless A2",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M6. Different: finish or material (buyer wrote zinc, this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.15",
+          "line_total": "15.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10023",
+          "description": "Flat washer M5 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M5",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m6, this is M5).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "9.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M8",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m6, this is M8).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "12.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers m6 | all zinc:"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "202.00",
+    "auto": 5,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi there,\n\nwe are restocking two bins, could you quote the following.\n\nAll stainless:\n  hex bolts M10 x 30 - 150\n  hex nuts M10 - 150\n  flat washers M10 - 300\n\nAll zinc:\n  hex bolts M10 x 30 - 100\n  split lock washers M10 - 100\n  flat washers M6 - 100\n\nDelivery to Dayton as always.\n\nThanks and have a nice day\nNora Petrakis\nHarlow Fastener Supply Inc.\n410 Mill Road, Dayton"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 25.6,
+    "cost_usd": 0.035305,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

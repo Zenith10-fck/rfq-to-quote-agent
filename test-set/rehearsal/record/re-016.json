@@ -1,0 +1,158 @@
+{
+ "id": "re-016",
+ "contact": "Dale Huckaby",
+ "company": "Copperline Electric",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "15",
+    "pcs",
+    "MIG wire spools .023 ER70S-6"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG wire spools",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".023",
+     "as": ".023"
+    },
+    "wire_type": {
+     "value": "ER70S-6",
+     "as": "ER70S-6"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10227"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "2",
+    "case",
+    "ear plugs for hearing protection no cords"
+   ],
+   "families": [
+    "ear_plugs"
+   ],
+   "words": [
+    {
+     "as": "ear plugs for hearing protection",
+     "families": [
+      "ear_plugs"
+     ]
+    }
+   ],
+   "attrs": {
+    "cords": {
+     "value": "uncorded",
+     "as": "no cords"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "case",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10169"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "9",
+    "",
+    "elec tp 3/4\" grn."
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "elec tp",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3/4",
+     "as": "3/4\""
+    },
+    "color": {
+     "value": "green",
+     "as": "grn."
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10142"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "30",
+    "each",
+    "brass nipple 1/2\""
+   ],
+   "families": [
+    "pipe_nipple"
+   ],
+   "words": [
+    {
+     "as": "brass nipple",
+     "families": [
+      "pipe_nipple"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10079"
+  }
+ ],
+ "drawn_text": null
+}

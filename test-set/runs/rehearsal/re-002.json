@@ -1,0 +1,319 @@
+{
+  "id": "re-002",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "customer_unclear"
+  ],
+  "format": "email",
+  "sender": "Gloria Esquivel <gloria.esquivel@brightwater-tool-die.example>",
+  "subject": "Can I get a price on these",
+  "date": "Tue, 06 Apr 2027 13:04:00 -0500",
+  "buyer_company": "Copperline Electric Contractors",
+  "buyer_person": "Gloria Esquivel",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": [
+      {
+        "customer_id": "C0010",
+        "name": "Copperline Electric Contractors"
+      },
+      {
+        "customer_id": "C0016",
+        "name": "Brightwater Tool & Die LLC"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "code": "customer_unclear",
+      "quote": "Copperline Electric Contractors",
+      "sentence": "The sender and the company name point to different customers."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "(60 ea) IT-10069 / brass compression elbow 3/4-inch",
+      "item_text": "brass compression elbow 3/4-inch",
+      "context_text": null,
+      "part_no": "IT-10069",
+      "qty_text": "60",
+      "uom_text": "ea",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10069",
+      "unit_price": "7.44",
+      "line_total": "446.40",
+      "reasons": [],
+      "sentence": "Number IT-10069 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4-inch",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.44",
+          "line_total": "446.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass compression elbow 3/4-inch |  | IT10069"
+    },
+    {
+      "n": 2,
+      "source_text": "2,000pc washer M8 zn plated (last invoice said 1.35)",
+      "item_text": "washer M8 zn plated .35",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2,000",
+      "uom_text": "pc",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose. We could not check \".35\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        ".35"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "240.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "180.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washer m8 zn plated .35"
+    },
+    {
+      "n": 3,
+      "source_text": "(10 each) flap dcs 4 1/2-inch 60 grit",
+      "item_text": "flap dcs 4 1/2-inch 60 grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "each",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "flap",
+        "dcs",
+        "4 1/2-inch",
+        "60 grit"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10113",
+          "description": "Flap disc 4-1/2 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4 1/2-inch",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "60 grit",
+              "ours": "60 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 60 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.43",
+          "line_total": "54.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap dcs 4 1/2-inch 60 grit"
+    },
+    {
+      "n": 4,
+      "source_text": "(4 pcs) 4 1/2-inch flap disc 40-grit",
+      "item_text": "4 1/2-inch flap disc 40-grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10112",
+      "unit_price": "4.88",
+      "line_total": "19.52",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10112",
+          "description": "Flap disc 4-1/2 in 40 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4 1/2-inch",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40-grit",
+              "ours": "40 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 40 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.88",
+          "line_total": "19.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "4 1/2-inch flap disc 40-grit"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "465.92",
+    "auto": 2,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Howdy,\n\nI am covering for the buyer at our other location, so please put the quote in their name.\n\nOur storeroom is getting low, please quote these for me:\n\n- (60 ea) IT-10069 / brass compression elbow 3/4-inch\n- 2,000pc washer M8 zn plated (last invoice said 1.35)\n- (10 each) flap dcs 4 1/2-inch 60 grit\n- (4 pcs) 4 1/2-inch flap disc 40-grit\n\nIf something is back ordered just tell me.\n\nTake care,\nGloria Esquivel\nParts Manager\nCopperline Electric Contractors\n269-555-0142 cell\nCONFIDENTIAL: intended only for the person named above."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 23.0,
+    "cost_usd": 0.038728,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

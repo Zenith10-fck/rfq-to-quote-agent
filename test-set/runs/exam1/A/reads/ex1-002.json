@@ -1,0 +1,323 @@
+{
+  "request": {
+    "id": "ex1-002",
+    "sender": "Vera Lindholm <vera.lindholm@copperline-electric-contractors.example>",
+    "subject": "quote pls",
+    "date": "Tue, 05 Jan 2027 13:05:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi all,\n\nI put everything in the attachment, pricing by return please.\n\nHoping for a quick turnaround on this one.\n\nBest,\nVera Lindholm\nCopperline Electric Contractors\n(608) 555-0121",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "enquiry96044.xlsx, sheet January",
+        "text": "[January row 1] Material needed\n[January row 3]  |  | Need\n[January row 4] Pos | Item code | Quantity req. | UoM | Material\n[January row 5] group A\n[January row 6] 1 |  | 16 | pcs | forklift battery\n[January row 7] 2 |  | 150 | pcs | yellow wire connectors\n[January row 8] 3 |  | 30 | pcs | JIC fittings -10\n[January row 9] 4 |  | 5 | nos | JIC male str adapters -12\n[January row 10] 5 |  | 150 | each | M16 hex nts zinc pl\n[January row 11] 6 |  | 75 | pcs | stainless steel hex nts M16\n[January row 12] 7 |  | 16 | pieces | MIG contact tips .045\n[January row 13] 8 |  | 4 | pc | wire wheeels 6\"\n[January row 14] 9 |  | 20 | pcs | drill bits 1/2\n[January row 15] 10 |  | 35 | pcs | sand belts 6 x 48 80 grit\n[January row 16] 11 |  | 250 | pc | hex nts M8 18-8\n[January row 17] 12 |  | 30 | nos | brs pipe nipples 1/2 x 2\n[January row 18] 13 |  | 150 | pc | M8 washers\n[January row 19] 14 |  | 1,000 | pc | hex cap screws M12 x 60 A4 stainless\n[January row 20] 15 | IT-10182 | 20 | pc | HSS jobber drill bits 3/8\n[January row 21] 16 |  | 4 |  | reciprocating saw blades 9\" for wood\n[January row 22] 17 |  | 8 | cs | 14\" cable ties natural\n[January row 23] 18 |  | 120 | each | flat wshrs M8\n[January row 24] 19 |  | 8 | cases | tie wraps 14\" blk\n[January row 25] 20 | 59-8613 | 20 |  | .045\" mig wire 33 lb spool\n[January row 26] 21 |  | 35 | each | 5/16 HSS jobber drill bits\n[January row 27] 22 | 70-8057 | 300\n[January row 29] group B\n[January row 30] 23 |  | 5 | rolls | tape 2\"\n[January row 31] 24 |  | 15 | pcs | 1/2 compression fittings\n[January row 32] 25 |  | 2 | each | dry film lube 11 oz\n[January row 33] 26 |  | 16 | ea | wedge anch. 1/2 x 4\n[January row 34] 27 |  | 10 | each | 3/16 HSS drills\n[January row 36] prices in USD please",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "b73dba8f78bd5da62a570b084a1ff0e1b82cc81f413a426c95da288615995609",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric Contractors",
+        "buyer_person": "Vera Lindholm",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "by return",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 |  | 16 | pcs | forklift battery",
+            "context_text": "group A",
+            "item_text": "forklift battery",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "pcs",
+            "other_text": "1",
+            "plain_words": "forklift battery"
+          },
+          {
+            "source_text": "2 |  | 150 | pcs | yellow wire connectors",
+            "context_text": "group A",
+            "item_text": "yellow wire connectors",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "pcs",
+            "other_text": "2",
+            "plain_words": "yellow wire connectors"
+          },
+          {
+            "source_text": "3 |  | 30 | pcs | JIC fittings -10",
+            "context_text": "group A",
+            "item_text": "JIC fittings -10",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": "3",
+            "plain_words": "JIC fittings, size -10"
+          },
+          {
+            "source_text": "4 |  | 5 | nos | JIC male str adapters -12",
+            "context_text": "group A",
+            "item_text": "JIC male str adapters -12",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "nos",
+            "other_text": "4",
+            "plain_words": "JIC male straight adapters, size -12"
+          },
+          {
+            "source_text": "5 |  | 150 | each | M16 hex nts zinc pl",
+            "context_text": "group A",
+            "item_text": "M16 hex nts zinc pl",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "each",
+            "other_text": "5",
+            "plain_words": "M16 hex nuts, zinc plated"
+          },
+          {
+            "source_text": "6 |  | 75 | pcs | stainless steel hex nts M16",
+            "context_text": "group A",
+            "item_text": "stainless steel hex nts M16",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "pcs",
+            "other_text": "6",
+            "plain_words": "stainless steel hex nuts M16"
+          },
+          {
+            "source_text": "7 |  | 16 | pieces | MIG contact tips .045",
+            "context_text": "group A",
+            "item_text": "MIG contact tips .045",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "pieces",
+            "other_text": "7",
+            "plain_words": "MIG contact tips .045 inch"
+          },
+          {
+            "source_text": "8 |  | 4 | pc | wire wheeels 6\"",
+            "context_text": "group A",
+            "item_text": "wire wheeels 6\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pc",
+            "other_text": "8",
+            "plain_words": "wire wheels 6 inch"
+          },
+          {
+            "source_text": "9 |  | 20 | pcs | drill bits 1/2",
+            "context_text": "group A",
+            "item_text": "drill bits 1/2",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": "9",
+            "plain_words": "drill bits 1/2 inch"
+          },
+          {
+            "source_text": "10 |  | 35 | pcs | sand belts 6 x 48 80 grit",
+            "context_text": "group A",
+            "item_text": "sand belts 6 x 48 80 grit",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "pcs",
+            "other_text": "10",
+            "plain_words": "sanding belts 6 x 48 inch, 80 grit"
+          },
+          {
+            "source_text": "11 |  | 250 | pc | hex nts M8 18-8",
+            "context_text": "group A",
+            "item_text": "hex nts M8 18-8",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "pc",
+            "other_text": "11",
+            "plain_words": "hex nuts M8, 18-8 stainless steel"
+          },
+          {
+            "source_text": "12 |  | 30 | nos | brs pipe nipples 1/2 x 2",
+            "context_text": "group A",
+            "item_text": "brs pipe nipples 1/2 x 2",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "nos",
+            "other_text": "12",
+            "plain_words": "brass pipe nipples 1/2 x 2 inch"
+          },
+          {
+            "source_text": "13 |  | 150 | pc | M8 washers",
+            "context_text": "group A",
+            "item_text": "M8 washers",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "pc",
+            "other_text": "13",
+            "plain_words": "M8 washers"
+          },
+          {
+            "source_text": "14 |  | 1,000 | pc | hex cap screws M12 x 60 A4 stainless",
+            "context_text": "group A",
+            "item_text": "hex cap screws M12 x 60 A4 stainless",
+            "part_no": null,
+            "qty_text": "1,000",
+            "uom_text": "pc",
+            "other_text": "14",
+            "plain_words": "hex cap screws M12 x 60, A4 stainless steel"
+          },
+          {
+            "source_text": "15 | IT-10182 | 20 | pc | HSS jobber drill bits 3/8",
+            "context_text": "group A",
+            "item_text": "HSS jobber drill bits 3/8",
+            "part_no": "IT-10182",
+            "qty_text": "20",
+            "uom_text": "pc",
+            "other_text": "15",
+            "plain_words": "HSS jobber drill bits 3/8 inch"
+          },
+          {
+            "source_text": "16 |  | 4 |  | reciprocating saw blades 9\" for wood",
+            "context_text": "group A",
+            "item_text": "reciprocating saw blades 9\" for wood",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": "16",
+            "plain_words": "reciprocating saw blades 9 inch for wood"
+          },
+          {
+            "source_text": "17 |  | 8 | cs | 14\" cable ties natural",
+            "context_text": "group A",
+            "item_text": "14\" cable ties natural",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "cs",
+            "other_text": "17",
+            "plain_words": "14 inch cable ties, natural color"
+          },
+          {
+            "source_text": "18 |  | 120 | each | flat wshrs M8",
+            "context_text": "group A",
+            "item_text": "flat wshrs M8",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "each",
+            "other_text": "18",
+            "plain_words": "flat washers M8"
+          },
+          {
+            "source_text": "19 |  | 8 | cases | tie wraps 14\" blk",
+            "context_text": "group A",
+            "item_text": "tie wraps 14\" blk",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "cases",
+            "other_text": "19",
+            "plain_words": "tie wraps 14 inch, black"
+          },
+          {
+            "source_text": "20 | 59-8613 | 20 |  | .045\" mig wire 33 lb spool",
+            "context_text": "group A",
+            "item_text": ".045\" mig wire 33 lb spool",
+            "part_no": "59-8613",
+            "qty_text": "20",
+            "uom_text": null,
+            "other_text": "20",
+            "plain_words": ".045 inch MIG wire, 33 lb spool"
+          },
+          {
+            "source_text": "21 |  | 35 | each | 5/16 HSS jobber drill bits",
+            "context_text": "group A",
+            "item_text": "5/16 HSS jobber drill bits",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "each",
+            "other_text": "21",
+            "plain_words": "5/16 inch HSS jobber drill bits"
+          },
+          {
+            "source_text": "22 | 70-8057 | 300",
+            "context_text": "group A",
+            "item_text": "",
+            "part_no": "70-8057",
+            "qty_text": "300",
+            "uom_text": null,
+            "other_text": "22",
+            "plain_words": null
+          },
+          {
+            "source_text": "23 |  | 5 | rolls | tape 2\"",
+            "context_text": "group B",
+            "item_text": "tape 2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "rolls",
+            "other_text": "23",
+            "plain_words": "tape 2 inch"
+          },
+          {
+            "source_text": "24 |  | 15 | pcs | 1/2 compression fittings",
+            "context_text": "group B",
+            "item_text": "1/2 compression fittings",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": "24",
+            "plain_words": "1/2 inch compression fittings"
+          },
+          {
+            "source_text": "25 |  | 2 | each | dry film lube 11 oz",
+            "context_text": "group B",
+            "item_text": "dry film lube 11 oz",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "each",
+            "other_text": "25",
+            "plain_words": "dry film lubricant, 11 oz"
+          },
+          {
+            "source_text": "26 |  | 16 | ea | wedge anch. 1/2 x 4",
+            "context_text": "group B",
+            "item_text": "wedge anch. 1/2 x 4",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "ea",
+            "other_text": "26",
+            "plain_words": "wedge anchors 1/2 x 4 inch"
+          },
+          {
+            "source_text": "27 |  | 10 | each | 3/16 HSS drills",
+            "context_text": "group B",
+            "item_text": "3/16 HSS drills",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "each",
+            "other_text": "27",
+            "plain_words": "3/16 inch HSS drills"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 55.1,
+        "cost_usd": 0.078317,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

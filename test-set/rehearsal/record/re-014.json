@@ -1,0 +1,275 @@
+{
+ "id": "re-014",
+ "contact": "Kyle Brandvold",
+ "company": "Redfern Packaging Systems LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "5",
+    "each",
+    "hss jobber length drill bits 5/16\" 135 degree point"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "hss jobber length drill bits",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/16",
+     "as": "5/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [
+    "135 degree point"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10180"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "60",
+    "pcs",
+    "compression fittings 3/4\""
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression fittings",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10071"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "20",
+    "pieces",
+    "1/2\" hss drl bits"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "hss drl bits",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10182"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "100",
+    "feet",
+    "galvanized wire rope cable 3/16\""
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "galvanized wire rope cable",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10260"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "8",
+    "pc",
+    "drill bits 1/2\""
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "drill bits",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10186"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "2",
+    "dozen",
+    "1/4\" qc plugs, air"
+   ],
+   "families": [
+    "coupler_plug"
+   ],
+   "words": [
+    {
+     "as": "qc plugs, air",
+     "families": [
+      "coupler_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10087"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "2",
+    "pc",
+    "6\" x 48\" sand. belts 100 grit"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sand. belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6\""
+    },
+    "length": {
+     "value": "48",
+     "as": "48\""
+    },
+    "grit": {
+     "value": "100",
+     "as": "100 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10123"
+  }
+ ],
+ "drawn_text": null
+}

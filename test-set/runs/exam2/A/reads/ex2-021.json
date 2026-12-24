@@ -1,0 +1,123 @@
+{
+  "request": {
+    "id": "ex2-021",
+    "sender": "Unnur Einarsdottir <ueinarsdottir@fennimore-auto-body-supply.example>",
+    "subject": "Tender for consumables",
+    "date": "Wed, 17 Mar 2027 03:21:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello there,\n\nDetails are in the file, prices back to me please.\n\nWith thanks\nUnnur Einarsdottir\nFennimore Auto Body Supply\nPh. 419.555.0128",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "indent 82805.xlsx, sheet Sheet A",
+        "text": "[Sheet A row 1] Consumables, second quarter\n[Sheet A row 3] Kind | Spec | Meas. | Pieces/Amt | Unit\n[Sheet A row 4] gloves for welding | sz l |  | 6 | pairs\n[Sheet A row 6] chain master links |  | no.40 | 30 | pieces\n[Sheet A row 7] stepped drill bits |  | 1/8 up to 1/2 | 15 | ea.\n[Sheet A row 8] wdg anchors | s/s | 1/2*4\" | 5 | each\n[Sheet A row 9] galvanised wire rope |  | 1/4 | 150 | ft\n[Sheet A row 10] galvanised wire rope |  | 3/16 | 9 | rolls\n[Sheet A row 11] hx hd bolts |  | m8*40 | 300 | pcs",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "0adac43f44a118e95a7ab61557488eae8366f9b399330787860cb0ee186acb74",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body Supply",
+        "buyer_person": "Unnur Einarsdottir",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "gloves for welding | sz l |  | 6 | pairs",
+            "context_text": "Consumables, second quarter",
+            "item_text": "gloves for welding sz l",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "pairs",
+            "other_text": null,
+            "plain_words": "welding gloves, size large"
+          },
+          {
+            "source_text": "chain master links |  | no.40 | 30 | pieces",
+            "context_text": "Consumables, second quarter",
+            "item_text": "chain master links no.40",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "master links for chain, size no.40"
+          },
+          {
+            "source_text": "stepped drill bits |  | 1/8 up to 1/2 | 15 | ea.",
+            "context_text": "Consumables, second quarter",
+            "item_text": "stepped drill bits 1/8 up to 1/2",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "ea.",
+            "other_text": null,
+            "plain_words": "stepped drill bits, 1/8 up to 1/2 inch"
+          },
+          {
+            "source_text": "wdg anchors | s/s | 1/2*4\" | 5 | each",
+            "context_text": "Consumables, second quarter",
+            "item_text": "wdg anchors s/s 1/2*4\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "wedge anchors, stainless steel, 1/2 x 4 inch"
+          },
+          {
+            "source_text": "galvanised wire rope |  | 1/4 | 150 | ft",
+            "context_text": "Consumables, second quarter",
+            "item_text": "galvanised wire rope 1/4",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "galvanised wire rope, 1/4 inch"
+          },
+          {
+            "source_text": "galvanised wire rope |  | 3/16 | 9 | rolls",
+            "context_text": "Consumables, second quarter",
+            "item_text": "galvanised wire rope 3/16",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "galvanised wire rope, 3/16 inch"
+          },
+          {
+            "source_text": "hx hd bolts |  | m8*40 | 300 | pcs",
+            "context_text": "Consumables, second quarter",
+            "item_text": "hx hd bolts m8*40",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "hex head bolts, M8 x 40"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 20.5,
+        "cost_usd": 0.030595,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

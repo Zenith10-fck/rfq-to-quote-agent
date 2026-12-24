@@ -1,0 +1,113 @@
+{
+  "request": {
+    "id": "ex2-009",
+    "sender": "Tomasz Zielony <tomasz.zielony@stonebridge-elevator-service.example>",
+    "subject": "for the spring shutdown",
+    "date": "Mon, 08 Mar 2027 03:03:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Northgate colleagues,\n\nHere comes the monthly file.\n\nDo mention validity and packing charges.\n\nKind rgds\nTomasz Zielony\nTool crib\nStonebridge Elevator",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "indent 91462.xlsx, sheet wants",
+        "text": "[wants row 1] Planner export\n[wants row 3] do not sort this sheet\n[wants row 4] Count | Particulars | UOI\n[wants row 5] 8 | blades for reciprocating saw for cutting metal | each\n[wants row 6] 5 | blades for reciprocating saw 9\" for cutting wood | each\n[wants row 7] 4 | PTFE sealing tape .75\" | roll\n[wants row 8] 2 | JIC 90 elb male dash-10\n[wants row 9] 48 | work gloves, nitrile coated | pairs\n[wants row 10] 16 | IT-10199 blades for reciprocating saw 9\" metal | pieces\n[wants row 12] end of list",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "06b2907702e90f870505a1bc9842c40090b1c2fab72e1193c1290538e41f8485",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Stonebridge Elevator",
+        "buyer_person": "Tomasz Zielony",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": "do not sort this sheet",
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "8 | blades for reciprocating saw for cutting metal | each",
+            "context_text": null,
+            "item_text": "blades for reciprocating saw for cutting metal",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "Reciprocating saw blades for cutting metal"
+          },
+          {
+            "source_text": "5 | blades for reciprocating saw 9\" for cutting wood | each",
+            "context_text": null,
+            "item_text": "blades for reciprocating saw 9\" for cutting wood",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "Reciprocating saw blades, 9 inch, for cutting wood"
+          },
+          {
+            "source_text": "4 | PTFE sealing tape .75\" | roll",
+            "context_text": null,
+            "item_text": "PTFE sealing tape .75\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "roll",
+            "other_text": null,
+            "plain_words": "PTFE sealing tape, 0.75 inch"
+          },
+          {
+            "source_text": "2 | JIC 90 elb male dash-10",
+            "context_text": null,
+            "item_text": "JIC 90 elb male dash-10",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "JIC 90 degree elbow, male, dash-10"
+          },
+          {
+            "source_text": "48 | work gloves, nitrile coated | pairs",
+            "context_text": null,
+            "item_text": "work gloves, nitrile coated",
+            "part_no": null,
+            "qty_text": "48",
+            "uom_text": "pairs",
+            "other_text": null,
+            "plain_words": "Work gloves, nitrile coated"
+          },
+          {
+            "source_text": "16 | IT-10199 blades for reciprocating saw 9\" metal | pieces",
+            "context_text": null,
+            "item_text": "blades for reciprocating saw 9\" metal",
+            "part_no": "IT-10199",
+            "qty_text": "16",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Reciprocating saw blades, 9 inch, for metal, part IT-10199"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 22.3,
+        "cost_usd": 0.030603,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

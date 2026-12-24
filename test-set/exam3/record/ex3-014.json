@@ -1,0 +1,247 @@
+{
+ "id": "ex3-014",
+ "contact": "Anders Fjeldstad",
+ "company": "Larkspur Food Machinery Ltd.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "drills 3/8\" ... 5 off (we were quoted 4.10 elsewhere)"
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "drills",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(we were quoted 4.10 elsewhere)"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10181"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "large nitrile coated work gloves : 10 pr"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile coated work gloves",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "large"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10152"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "2 pcs, item no. 58-6820 - job no. 60721"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "58-6820"
+   },
+   "qty_text": "2",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- job no. 60721"
+   ],
+   "typos": [],
+   "other": [
+    "item",
+    "no"
+   ],
+   "context": [],
+   "base": "IT-10180"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "air couplers 1/2\" : 3 off"
+   ],
+   "families": [
+    "coupler_plug",
+    "coupler_socket"
+   ],
+   "words": [
+    {
+     "as": "air couplers",
+     "families": [
+      "coupler_plug",
+      "coupler_socket"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10089"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "nitrile coated work gloves size xl ... 30 pairs"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile coated work gloves",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "size xl"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pairs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10153"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "hss drill bits 3/16\" ... 20 pcs (we were quoted 4.10 elsewhere)"
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "hss drill bits",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(we were quoted 4.10 elsewhere)"
+   ],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10178"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "nuts, hexagon m12 zn plated ... 2000 off"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "nuts, hexagon",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zn plated"
+    }
+   },
+   "number": null,
+   "qty_text": "2000",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10020"
+  }
+ ],
+ "drawn_text": null
+}

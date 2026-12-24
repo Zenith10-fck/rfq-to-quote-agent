@@ -1,0 +1,203 @@
+{
+ "id": "ex2-004",
+ "contact": "Bronagh Tully",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "ref 89-7413; 30"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "89-7413"
+   },
+   "qty_text": "30",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "ref"
+   ],
+   "context": [],
+   "base": "IT-10282"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "36-4976: plummer blocks, ucp 204 -- 4 doz"
+   ],
+   "families": [
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "plummer blocks",
+     "families": [
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "UCP204",
+     "as": "ucp 204"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "36-4976"
+   },
+   "qty_text": "4",
+   "uom_text": "doz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10281"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "skt cap screws, m8 by 25; 1500 pieces"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "skt cap screws",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    }
+   },
+   "number": null,
+   "qty_text": "1500",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "by"
+   ],
+   "context": [],
+   "base": "IT-10042"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "part no. 84-5677; 4 ea."
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "84-5677"
+   },
+   "qty_text": "4",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "part",
+    "no"
+   ],
+   "context": [],
+   "base": "IT-10286"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "threaded bars, m12; 2 nos"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "threaded bars",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10056"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "TP-5030: compression tee fittings, .5\"; 5 pieces"
+   ],
+   "families": [
+    "compression_tee"
+   ],
+   "words": [
+    {
+     "as": "compression tee fittings",
+     "families": [
+      "compression_tee"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": ".5\""
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "TP-5030"
+   },
+   "qty_text": "5",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10070"
+  }
+ ],
+ "drawn_text": null
+}

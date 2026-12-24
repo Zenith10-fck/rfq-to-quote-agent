@@ -1,0 +1,792 @@
+{
+  "id": "re-008",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Russ Dykstra <russ.dykstra@thornbury-steel-erectors.example>",
+  "subject": "Can I get a price on these",
+  "date": "Fri, 09 Apr 2027 23:36:00 -0500",
+  "buyer_company": "Thornbury Steel Erectors",
+  "buyer_person": "Russ Dykstra",
+  "reference": "Q-83061",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "roller chain boxes, 10-ft 9 boxes",
+      "item_text": "roller chain boxes, 10-ft",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "boxes",
+      "qty": "9",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Roller chain: the chain size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "chain"
+      ],
+      "ask_values": {
+        "chain": [
+          "40",
+          "50"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10283",
+          "description": "Roller chain #40 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "40",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10-ft",
+              "ours": "10 ft",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 10 ft. Not written: chain size (this is 40).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "33.57",
+          "line_total": "302.13",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10284",
+          "description": "Roller chain #50 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": null,
+              "ours": "50",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10-ft",
+              "ours": "10 ft",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 10 ft. Not written: chain size (this is 50).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "28.54",
+          "line_total": "256.86",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "roller chain boxes, 10-ft"
+    },
+    {
+      "n": 2,
+      "source_text": "socket head cap screw, M8 x 35mm, grade 14.9 4 box",
+      "item_text": "socket head cap screw, M8 x 35mm, grade 14.9",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "box",
+      "qty": "4",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"grade 14.9\" against the catalogue.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [
+        "grade 14.9"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35mm",
+              "ours": "35 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 35 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 100,
+          "unit_price": "0.51",
+          "line_total": "204.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "socket head cap screw, m8 x 35mm, grade 14.9"
+    },
+    {
+      "n": 3,
+      "source_text": "weld rods, 5/32 in, E7018 8 boxes",
+      "item_text": "weld rods, 5/32 in, E7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "boxes",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"weld\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "weld"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10232",
+          "description": "Stick electrode E7018 5/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32 in",
+              "ours": "5/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 5/32 in.",
+          "base_uom": "LB",
+          "uom": "BX",
+          "factor": 50,
+          "unit_price": "3.73",
+          "line_total": "1492.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "weld rods, 5/32 in, e7018"
+    },
+    {
+      "n": 4,
+      "source_text": "tape, 2 in 7 rl",
+      "item_text": "tape, 2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "rl",
+      "qty": "7",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 5 kinds of product: Anti-slip tape, Duct tape, Aluminum foil tape, Masking tape and Packing tape.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.83",
+          "line_total": "68.81",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.30",
+          "line_total": "44.10",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "10.12",
+          "line_total": "70.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape, 2 in"
+    },
+    {
+      "n": 5,
+      "source_text": "washer, M8 150 pc",
+      "item_text": "washer, M8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "pc",
+      "qty": "150",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Flat washer and Split lock washer. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "25.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "13.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washer, m8"
+    },
+    {
+      "n": 6,
+      "source_text": "flat wash, M8, zinc finish 8 boxes of 200",
+      "item_text": "flat wash, M8, zinc finish",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "boxes of 200",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The word \"wash\" can mean more than one thing.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "flat wash, m8, zinc finish"
+    },
+    {
+      "n": 7,
+      "source_text": "hyd. hose line, 3/4 in, SAE 100R2 40 ft",
+      "item_text": "hyd. hose line, 3/4 in, SAE 100R2",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "ft",
+      "qty": "40",
+      "uom": "FT",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size 3/4 in.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10267",
+          "description": "Hydraulic hose 100R2 1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "sae 100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote 3/4 in, this is 1/2 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.93",
+          "line_total": "197.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10266",
+          "description": "Hydraulic hose 100R2 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "sae 100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote 3/4 in, this is 3/8 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.35",
+          "line_total": "134.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10265",
+          "description": "Hydraulic hose 100R2 1/4 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "sae 100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in",
+              "ours": "1/4 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote 3/4 in, this is 1/4 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.20",
+          "line_total": "168.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hyd. hose line, 3/4 in, sae 100r2"
+    },
+    {
+      "n": 8,
+      "source_text": "ball vlvs., 1-1/4 in, brass full port 3 boxes",
+      "item_text": "ball vlvs., 1-1/4 in, brass full port",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "boxes",
+      "qty": "3",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10092",
+      "unit_price": "15.49",
+      "line_total": "278.82",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10092",
+          "description": "Ball valve brass 1-1/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "brass",
+              "ours": "brass",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1-1/4 in",
+              "ours": "1-1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": "full port",
+              "ours": "full port",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: material brass, size 1-1/4 in, port full port.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 6,
+          "unit_price": "15.49",
+          "line_total": "278.82",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball vlvs., 1-1/4 in, brass full port"
+    },
+    {
+      "n": 9,
+      "source_text": "flt washers, M12, stainless 9 boxes IT-10806",
+      "item_text": "flt washers, M12, stainless",
+      "context_text": null,
+      "part_no": "IT-10806",
+      "qty_text": "9",
+      "uom_text": "boxes",
+      "qty": "9",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number IT-10806 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Read \"flt\" as \"flat\".",
+        "Number IT-10806 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10031",
+          "description": "Flat washer M12 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 100,
+          "unit_price": "0.12",
+          "line_total": "108.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flt washers, m12, stainless |  | IT10806"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "278.82",
+    "auto": 1,
+    "choose": 5,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi y'all,\n\nFile is attached. Please send your pricing back by email.\n\nHope the storm missed you guys.\n\nTalk soon,\nRuss Dykstra\nShop Foreman\nThornbury Steel Erectors\n815-555-0196 cell"
+    },
+    {
+      "kind": "pdf",
+      "name": "quote_request_83061.pdf",
+      "page": 1,
+      "text": "Thornbury Steel Erectors  Purchase Requisition\n815-555-0196 cell\nQuote #: Q-83061\nDate: April 09, 2027\nPlease provide pricing and lead time for the items listed below.\nLine  Part Description  QTY  U/M  P/N\n1  roller chain boxes, 10-ft  9  boxes\n2  socket head cap screw, M8 x 35mm, grade 14.9  4  box\n3  weld rods, 5/32 in, E7018  8  boxes\n4  tape, 2 in  7  rl\n5  washer, M8  150  pc\n6  flat wash, M8, zinc finish  8  boxes of\n200\n7  hyd. hose line, 3/4 in, SAE 100R2  40  ft\n8  ball vlvs., 1-1/4 in, brass full port  3  boxes\n9  flt washers, M12, stainless  9  boxes  IT-10806\nDo not ship without a PO number.\nEmail quotes to the buyer listed above."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 78.8,
+    "cost_usd": 0.102318,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "re-004",
+  "status": "not_a_request",
+  "error": null,
+  "is_request": false,
+  "customer_id": "C0024",
+  "flag_codes": [
+    "not_a_request"
+  ],
+  "format": "email",
+  "sender": "Travis Oberholt <travis.oberholt@quillfeather-printing-works.example>",
+  "subject": "W-9 needed",
+  "date": "Wed, 07 Apr 2027 21:24:00 -0500",
+  "buyer_company": "Quillfeather Printing Works",
+  "buyer_person": "Travis Oberholt",
+  "reference": null,
+  "reply_by": "end of the month",
+  "customer": {
+    "customer_id": "C0024",
+    "name": "Quillfeather Printing Works",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "not_a_request",
+      "quote": null,
+      "sentence": "This email does not ask for a price."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello,\n\nour accounting department needs an updated W-9 form from your company before they can release the next payment. Can you email it to me?\n\nNo hurry, end of the month is fine.\n\nThanks!\nTravis Oberholt\nQuillfeather Printing Works"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 9.0,
+    "cost_usd": 0.023988,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "ex1-004",
+ "format": "email",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "male straight JIC adapters dash 10, qty 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10082",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "100ft clear hose 3/8 in ID",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10252",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "1500ea hex cap screws M12 x 40mm",
+   "qty": "1500",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  }
+ ]
+}

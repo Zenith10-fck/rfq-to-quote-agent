@@ -1,0 +1,268 @@
+{
+  "request": {
+    "id": "ex3-030",
+    "sender": "Imke Verstraete <iverstraete@copperline-electric-contractors.example>",
+    "subject": "Enquiry 27/0611",
+    "date": "Wed, 26 May 2027 07:21:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi guys,\n\nPhoto from our storeman attached, can you please quote?\n\nGive me a ring if you are not sure about anything.\n\nThank you and best regards,\nImke Verstraete\nWorkshop Manager\nCopperline Electric Contractors\nTel. +1 812 555 0127\nThis email may contain confidential information.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "Foto_4442.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "8a5ec0314128899de91324f1fffb2ca9a7a849b64648121eb57b04168ca3bd36",
+    "image_names": [
+      "Foto_4442.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric Contractors",
+        "buyer_person": "Imke Verstraete",
+        "is_request": true,
+        "reference": "Enquiry 27/0611",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "cable-tie, 20\", black : 8 bag",
+            "context_text": null,
+            "item_text": "cable-tie, 20\", black",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bag",
+            "other_text": null,
+            "plain_words": "cable tie, 20 inch, black",
+            "word_meanings": []
+          },
+          {
+            "source_text": "grinding wheels, 4 1/2\" ... 7 box",
+            "context_text": null,
+            "item_text": "grinding wheels, 4 1/2\"",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "box",
+            "other_text": null,
+            "plain_words": "grinding wheels, 4 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "grinding disc, 7\" ... 3",
+            "context_text": null,
+            "item_text": "grinding disc, 7\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "grinding disc, 7 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "sanding blts, 6\" x 48\", 180 grit ... 10 nos",
+            "context_text": null,
+            "item_text": "sanding blts, 6\" x 48\", 180 grit",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "sanding belts, 6 inch x 48 inch, 180 grit",
+            "word_meanings": [
+              {
+                "written": "blts",
+                "meaning": "belts"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "Photo from our storeman attached, can you please quote?",
+            "about_items": false
+          },
+          {
+            "text": "Give me a ring if you are not sure about anything.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you and best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Imke Verstraete",
+            "about_items": false
+          },
+          {
+            "text": "Workshop Manager",
+            "about_items": false
+          },
+          {
+            "text": "Copperline Electric Contractors",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 812 555 0127",
+            "about_items": false
+          },
+          {
+            "text": "This email may contain confidential information.",
+            "about_items": false
+          },
+          {
+            "text": "To order:",
+            "about_items": false
+          },
+          {
+            "text": "wanted next week",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 27.2,
+        "cost_usd": 0.044129,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Copperline Electric Contractors",
+        "buyer_person": "Imke Verstraete",
+        "is_request": true,
+        "reference": "Enquiry 27/0611",
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "cable-tie, 20\", black : 8 bag",
+            "context_text": null,
+            "item_text": "cable-tie, 20\", black",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bag",
+            "other_text": null,
+            "plain_words": "cable tie, 20 inch, black",
+            "word_meanings": []
+          },
+          {
+            "source_text": "grinding wheels, 4 1/2\" ... 7 box",
+            "context_text": null,
+            "item_text": "grinding wheels, 4 1/2\"",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "box",
+            "other_text": null,
+            "plain_words": "grinding wheels, 4 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "grinding disc, 7\" ... 3",
+            "context_text": null,
+            "item_text": "grinding disc, 7\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "grinding disc, 7 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "sanding blts, 6\" x 48\", 180 grit ... 10 nos",
+            "context_text": null,
+            "item_text": "sanding blts, 6\" x 48\", 180 grit",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "sanding belts, 6 inch x 48 inch, 180 grit",
+            "word_meanings": [
+              {
+                "written": "blts",
+                "meaning": "belts"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "Photo from our storeman attached, can you please quote?",
+            "about_items": false
+          },
+          {
+            "text": "Give me a ring if you are not sure about anything.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you and best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Imke Verstraete",
+            "about_items": false
+          },
+          {
+            "text": "Workshop Manager",
+            "about_items": false
+          },
+          {
+            "text": "Copperline Electric Contractors",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 812 555 0127",
+            "about_items": false
+          },
+          {
+            "text": "This email may contain confidential information.",
+            "about_items": false
+          },
+          {
+            "text": "To order:",
+            "about_items": true
+          },
+          {
+            "text": "wanted next week",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 20.7,
+        "cost_usd": 0.038362,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

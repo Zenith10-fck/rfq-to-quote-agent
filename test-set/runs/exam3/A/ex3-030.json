@@ -1,0 +1,445 @@
+{
+  "id": "ex3-030",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Imke Verstraete <iverstraete@copperline-electric-contractors.example>",
+  "subject": "Enquiry 27/0611",
+  "date": "Wed, 26 May 2027 07:21:00 -0500",
+  "buyer_company": "Copperline Electric Contractors",
+  "buyer_person": "Imke Verstraete",
+  "reference": "Enquiry 27/0611",
+  "reply_by": "wanted next week",
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "cable-tie, 20\", black : 8 bag",
+      "item_text": "cable-tie, 20\", black",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "bag",
+      "qty": "8",
+      "uom": "BG",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 20\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10243",
+          "description": "Cable tie 14 in black (bag of 100)",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20\"",
+              "ours": "14 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour black. Different: length (buyer wrote 20\", this is 14 in). Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BG",
+          "factor": 1,
+          "unit_price": "6.76",
+          "line_total": "54.08",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10242",
+          "description": "Cable tie 11 in black (bag of 100)",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20\"",
+              "ours": "11 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour black. Different: length (buyer wrote 20\", this is 11 in). Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BG",
+          "factor": 1,
+          "unit_price": "5.84",
+          "line_total": "46.72",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10241",
+          "description": "Cable tie 4 in black (bag of 100)",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20\"",
+              "ours": "4 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour black. Different: length (buyer wrote 20\", this is 4 in). Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BG",
+          "factor": 1,
+          "unit_price": "1.31",
+          "line_total": "10.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cable-tie, 20\", black"
+    },
+    {
+      "n": 2,
+      "source_text": "grinding wheels, 4 1/2\" ... 7 box",
+      "item_text": "grinding wheels, 4 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "box",
+      "qty": "7",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10119",
+      "unit_price": "2.83",
+      "line_total": "198.10",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Thickness not written. We stock 1/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10119",
+          "description": "Grinding wheel 4-1/2 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4 1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 10,
+          "unit_price": "2.83",
+          "line_total": "198.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grinding wheels, 4 1/2\""
+    },
+    {
+      "n": 3,
+      "source_text": "grinding disc, 7\" ... 3",
+      "item_text": "grinding disc, 7\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10120",
+      "unit_price": "4.58",
+      "line_total": "13.74",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Thickness not written. We stock 1/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10120",
+          "description": "Grinding wheel 7 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "7\"",
+              "ours": "7 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 7 in. Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.58",
+          "line_total": "13.74",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grinding disc, 7\""
+    },
+    {
+      "n": 4,
+      "source_text": "sanding blts, 6\" x 48\", 180 grit ... 10 nos",
+      "item_text": "sanding blts, 6\" x 48\", 180 grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "nos",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: grit 180 grit.",
+      "notes": [
+        "Read \"blts\" as \"belt\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10125",
+          "description": "Sanding belt 6 x 48 in 120 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "180 grit",
+              "ours": "120 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 180 grit, this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.11",
+          "line_total": "71.10",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "180 grit",
+              "ours": "80 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 180 grit, this is 80 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.90",
+          "line_total": "29.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "180 grit",
+              "ours": "60 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 180 grit, this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.97",
+          "line_total": "19.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sanding blts, 6\" x 48\", 180 grit"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "211.84",
+    "auto": 2,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi guys,\n\nPhoto from our storeman attached, can you please quote?\n\nGive me a ring if you are not sure about anything.\n\nThank you and best regards,\nImke Verstraete\nWorkshop Manager\nCopperline Electric Contractors\nTel. +1 812 555 0127\nThis email may contain confidential information."
+    },
+    {
+      "kind": "image",
+      "name": "Foto_4442.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 47.8,
+    "cost_usd": 0.084843,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

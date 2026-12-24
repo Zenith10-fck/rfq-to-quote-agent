@@ -1,0 +1,57 @@
+{
+ "id": "ex3-003",
+ "format": "photo",
+ "customer_id": "C0021",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "hex nuts, M16 : 2,000 ea",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 2,
+   "buyer_text": "bolts, hexagon head, M8X40, zinc plt. x150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10006",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "clear PVC tubing, 0.5\" ID x300",
+   "qty": "300",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_none",
+   "why": "the amount cannot be turned into the unit we sell"
+  },
+  {
+   "n": 4,
+   "buyer_text": "connector compression fitting, 0.5\" : 10 ea",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10076",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

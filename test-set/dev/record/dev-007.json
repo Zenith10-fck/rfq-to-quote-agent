@@ -1,0 +1,242 @@
+{
+ "id": "dev-007",
+ "contact": "Walt Jennings",
+ "company": "Oakhaven",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "76-8649",
+    "nylock nut M10",
+    "500 ea"
+   ],
+   "families": [
+    "nylon_lock_nut"
+   ],
+   "words": [
+    {
+     "as": "nylock nut",
+     "families": [
+      "nylon_lock_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "76-8649"
+   },
+   "qty_text": "500",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10037"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "89-2061",
+    "flat washer M10 zinc",
+    "500 ea"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washer",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "89-2061"
+   },
+   "qty_text": "500",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10029"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "IT-10058",
+    "",
+    "40 pcs"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10058"
+   },
+   "qty_text": "40",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10058"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "52-1188",
+    "threaded rod M8 x 1 m",
+    "20 pcs"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "threaded rod",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "1",
+     "as": "1 m"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "52-1188"
+   },
+   "qty_text": "20",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10054"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "",
+    "threaded rod M10 zinc",
+    "10 pcs"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "threaded rod",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10055"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "",
+    "wedge anchor 3/8 x 4 in zinc",
+    "40 pcs"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge anchor",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    },
+    "length": {
+     "value": "4",
+     "as": "4 in"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10058"
+  }
+ ],
+ "drawn_text": null
+}

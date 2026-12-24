@@ -1,0 +1,53 @@
+{
+ "id": "ex1-018",
+ "format": "photo",
+ "customer_id": "C0021",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "roller chain #40 10 inch / 9 box",
+   "qty": "9",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10283",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "leather drivers gloves lg / 18 pr",
+   "qty": "18",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10155",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "rlr chain #50 10 inch / 3 cs",
+   "qty": "3",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10284",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "leather driver gloves medium / 6 pr",
+   "qty": "6",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10154",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

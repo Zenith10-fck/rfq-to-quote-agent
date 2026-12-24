@@ -1,0 +1,53 @@
+{
+ "id": "ex1-028",
+ "format": "pdf",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "16 pieces of #64 worm drive hose clamps",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "number_not_stocked",
+   "why": "no active item has this number"
+  },
+  {
+   "n": 2,
+   "buyer_text": "3 box of SHCS M8 x 35",
+   "qty": "3",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10043",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "3 pc worm drive hose clamps no. 36",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "number_not_stocked",
+   "why": "no active item has this number"
+  },
+  {
+   "n": 4,
+   "buyer_text": "10 no. 79-5398",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10194",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  }
+ ]
+}

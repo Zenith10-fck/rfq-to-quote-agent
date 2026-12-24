@@ -1,0 +1,152 @@
+{
+ "id": "ex2-017",
+ "contact": "Baptiste Morel",
+ "company": "Tamarack Loom Works",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "concrete mixer; 10 pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "concrete mixer",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10036"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "Tape; 4 rolls"
+   ],
+   "families": [
+    "antislip_tape",
+    "duct_tape",
+    "electrical_tape",
+    "foam_tape",
+    "foil_tape",
+    "masking_tape",
+    "packing_tape",
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "Tape",
+     "families": [
+      "antislip_tape",
+      "duct_tape",
+      "electrical_tape",
+      "foam_tape",
+      "foil_tape",
+      "masking_tape",
+      "packing_tape",
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "transparent PVC tubing",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "1/2",
+     "as": "1/2\" I.D."
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "72-2550"
+   },
+   "qty_text": "120",
+   "uom_text": "foot",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10253"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "chop saw whls, 14\"; 3 pcs"
+   ],
+   "families": [
+    "chop_saw_wheel"
+   ],
+   "words": [
+    {
+     "as": "chop saw whls",
+     "families": [
+      "chop_saw_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "14",
+     "as": "14\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10118"
+  }
+ ],
+ "drawn_text": [
+  "Ask Northgate",
+  "concrete mixer; 10 pcs",
+  "Tape; 4 rolls",
+  "72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot",
+  "chop saw whls, 14\"; 3 pcs",
+  "- shift B"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+  "request": {
+    "id": "ex3-004",
+    "sender": "Dieter Holzapfel <dholzapfel@halvorsen-marine-repair.example>",
+    "subject": "Prices for attached / below",
+    "date": "Wed, 05 May 2027 16:52:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear team,\n\nHope all is well. Can you help me with prices for these items?\n\n47-5851, wire cup brs. 4\", pls 20 nos\nw. cup brushes 3\", pls 20 nos - target 1.75 if possible\nhex. bolt m8 x 25 stainl. steel (no. HM1501), pls 75\nm8 x 25 hex hd bolt bright zinc plated ... 75\ncompression fittings 1/2\", pls 10 pcs\nleather driver gloves size l thermal lined, pls 48 pairs\ncompn elbows 3/4\", pls 2 - target 1.75 if possible\n\nPlease tell me what is in stock and what has to be ordered in.\n\nCheers mate,\nDieter Holzapfel\nHalvorsen Marine\nTel. +1 616 555 0122",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "39cf5b5e02ed5ad7cdffc789a28468d6e2dc0895b77110243e6b7d14e991270b",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Dieter Holzapfel",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "47-5851, wire cup brs. 4\", pls 20 nos",
+            "context_text": null,
+            "item_text": "wire cup brs. 4\"",
+            "part_no": "47-5851",
+            "qty_text": "20",
+            "uom_text": "nos",
+            "other_text": "pls",
+            "plain_words": "wire cup brush 4 inch",
+            "word_meanings": [
+              {
+                "written": "brs.",
+                "meaning": "brushes"
+              }
+            ]
+          },
+          {
+            "source_text": "w. cup brushes 3\", pls 20 nos - target 1.75 if possible",
+            "context_text": null,
+            "item_text": "w. cup brushes 3\"",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "nos",
+            "other_text": "pls - target 1.75 if possible",
+            "plain_words": "wire cup brushes 3 inch",
+            "word_meanings": [
+              {
+                "written": "w.",
+                "meaning": "wire"
+              }
+            ]
+          },
+          {
+            "source_text": "hex. bolt m8 x 25 stainl. steel (no. HM1501), pls 75",
+            "context_text": null,
+            "item_text": "hex. bolt m8 x 25 stainl. steel",
+            "part_no": "HM1501",
+            "qty_text": "75",
+            "uom_text": null,
+            "other_text": "(no. ), pls",
+            "plain_words": "hexagon bolt m8 x 25 stainless steel",
+            "word_meanings": [
+              {
+                "written": "hex.",
+                "meaning": "hexagon"
+              },
+              {
+                "written": "stainl.",
+                "meaning": "stainless"
+              }
+            ]
+          },
+          {
+            "source_text": "m8 x 25 hex hd bolt bright zinc plated ... 75",
+            "context_text": null,
+            "item_text": "m8 x 25 hex hd bolt bright zinc plated",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": null,
+            "other_text": "...",
+            "plain_words": "m8 x 25 hexagon head bolt bright zinc plated",
+            "word_meanings": [
+              {
+                "written": "hd",
+                "meaning": "head"
+              }
+            ]
+          },
+          {
+            "source_text": "compression fittings 1/2\", pls 10 pcs",
+            "context_text": null,
+            "item_text": "compression fittings 1/2\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": "pls",
+            "plain_words": "compression fittings 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "leather driver gloves size l thermal lined, pls 48 pairs",
+            "context_text": null,
+            "item_text": "leather driver gloves size l thermal lined",
+            "part_no": null,
+            "qty_text": "48",
+            "uom_text": "pairs",
+            "other_text": "pls",
+            "plain_words": "leather driver gloves size l thermal lined",
+            "word_meanings": []
+          },
+          {
+            "source_text": "compn elbows 3/4\", pls 2 - target 1.75 if possible",
+            "context_text": null,
+            "item_text": "compn elbows 3/4\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": "pls - target 1.75 if possible",
+            "plain_words": "compression elbows 3/4 inch",
+            "word_meanings": [
+              {
+                "written": "compn",
+                "meaning": "compression"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Dear team,",
+            "about_items": false
+          },
+          {
+            "text": "Hope all is well.",
+            "about_items": false
+          },
+          {
+            "text": "Can you help me with prices for these items?",
+            "about_items": false
+          },
+          {
+            "text": "Please tell me what is in stock and what has to be ordered in.",
+            "about_items": true
+          },
+          {
+            "text": "Cheers mate,",
+            "about_items": false
+          },
+          {
+            "text": "Dieter Holzapfel",
+            "about_items": false
+          },
+          {
+            "text": "Halvorsen Marine",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 616 555 0122",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 44.8,
+        "cost_usd": 0.056539,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

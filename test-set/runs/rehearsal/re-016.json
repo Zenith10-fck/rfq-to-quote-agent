@@ -1,0 +1,366 @@
+{
+  "id": "re-016",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Dale Huckaby <dale.huckaby@copperline-electric-contractors.example>",
+  "subject": "Parts quote please",
+  "date": "Fri, 16 Apr 2027 21:28:00 -0500",
+  "buyer_company": "Copperline Electric",
+  "buyer_person": "Dale Huckaby",
+  "reference": "24681",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 15 pcs MIG wire spools .023 ER70S-6",
+      "item_text": "MIG wire spools .023 ER70S-6",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: wire size .023.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".023",
+              "ours": ".030 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6. Different: wire size (buyer wrote .023, this is .030 in). Not written: spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "66.84",
+          "line_total": "1002.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".023",
+              "ours": ".035 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6. Different: wire size (buyer wrote .023, this is .035 in). Not written: spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "71.24",
+          "line_total": "1068.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".023",
+              "ours": ".045 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6. Different: wire size (buyer wrote .023, this is .045 in). Not written: spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "72.50",
+          "line_total": "1087.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig wire spools .023 er70s-6"
+    },
+    {
+      "n": 2,
+      "source_text": "2 2 case ear plugs for hearing protection no cords",
+      "item_text": "ear plugs for hearing protection no cords",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "case",
+      "qty": "2",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10169",
+      "unit_price": "17.20",
+      "line_total": "344.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10169",
+          "description": "Ear plugs uncorded (box of 200)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": "no cords",
+              "ours": "uncorded",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "200",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: corded or uncorded uncorded. Not written: pack size (this is 200).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 10,
+          "unit_price": "17.20",
+          "line_total": "344.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ear plugs for hearing protection no cords"
+    },
+    {
+      "n": 3,
+      "source_text": "3 9 elec tp 3/4\" grn.",
+      "item_text": "elec tp 3/4\" grn.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": null,
+      "qty": "9",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10142",
+      "unit_price": "5.85",
+      "line_total": "52.65",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"tp\" as \"tape\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10142",
+          "description": "Electrical tape 3/4 in green",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "grn",
+              "ours": "green",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3/4 in, colour green.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.85",
+          "line_total": "52.65",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "elec tp 3/4\" grn"
+    },
+    {
+      "n": 4,
+      "source_text": "4 30 each brass nipple 1/2\"",
+      "item_text": "brass nipple 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "each",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Brass pipe nipple: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "2 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10079",
+          "description": "Brass pipe nipple 1/2 in x 2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Not written: length (this is 2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.42",
+          "line_total": "42.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass nipple 1/2\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "396.65",
+    "auto": 2,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey there,\n\nAttached is what we need for the next PM cycle.\n\nSame ship-to as our last order.\n\nThanks so much,\nDale Huckaby\nShop Foreman\nCopperline Electric\n812-555-0148 cell"
+    },
+    {
+      "kind": "pdf",
+      "name": "RFQ_24681.pdf",
+      "page": 1,
+      "text": "Copperline Electric  Storeroom Requisition\n812-555-0148 cell\nReq #: 24681\nDate: April 16, 2027\nPlease provide pricing and lead time for the items listed below.\nLine  QTY  U/M  Material Description\n1  15  pcs  MIG wire spools .023 ER70S-6\n2  2  case  ear plugs for hearing protection no cords\n3  9  elec tp 3/4\" grn.\n4  30  each  brass nipple 1/2\"\nEmail quotes to the buyer listed above.\nVendor must confirm receipt of this request."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 38.3,
+    "cost_usd": 0.059014,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

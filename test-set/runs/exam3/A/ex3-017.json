@@ -1,0 +1,287 @@
+{
+  "id": "ex3-017",
+  "status": "ready",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0025",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Sanne Kuipers <sanne@stonebridge-elevator-service.example>",
+  "subject": "Could you price these up",
+  "date": "Fri, 14 May 2027 08:55:00 -0500",
+  "buyer_company": "Stonebridge Elevator Service",
+  "buyer_person": "Sanne Kuipers",
+  "reference": "SR-80738",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0025",
+    "name": "Stonebridge Elevator Service",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 nuts, hexagon, m16 50 pieces",
+      "item_text": "nuts, hexagon, m16",
+      "context_text": "All items in zinc plated please.",
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "pieces",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10021",
+      "unit_price": "0.19",
+      "line_total": "9.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "9.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nuts, hexagon, m16 | all items in zinc plated please."
+    },
+    {
+      "n": 2,
+      "source_text": "2 flat washrs., m8 2000 pcs",
+      "item_text": "flat washrs., m8",
+      "context_text": "All items in zinc plated please.",
+      "part_no": null,
+      "qty_text": "2000",
+      "uom_text": "pcs",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10027",
+      "unit_price": "0.12",
+      "line_total": "240.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "240.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washrs., m8 | all items in zinc plated please."
+    },
+    {
+      "n": 3,
+      "source_text": "3 hex. bolt, m12x60 75 ea",
+      "item_text": "hex. bolt, m12x60",
+      "context_text": "All items in zinc plated please.",
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "ea",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10013",
+      "unit_price": "0.69",
+      "line_total": "51.75",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10013",
+          "description": "Hex bolt M12 x 60 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "60 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 60 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.69",
+          "line_total": "51.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex. bolt, m12x60 | all items in zinc plated please."
+    },
+    {
+      "n": 4,
+      "source_text": "4 hex. bolt, m12x40 300 pcs",
+      "item_text": "hex. bolt, m12x40",
+      "context_text": "All items in zinc plated please.",
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "pcs",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10011",
+      "unit_price": "0.78",
+      "line_total": "234.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.78",
+          "line_total": "234.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex. bolt, m12x40 | all items in zinc plated please."
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "535.25",
+    "auto": 4,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi Northgate team,\n\nEnclosed is our enquiry for the coming month.\n\nAll items in zinc plated please.\n\nAll the best,\nSanne Kuipers\nWorkshop Manager\nStonebridge Elevator Service"
+    },
+    {
+      "kind": "pdf",
+      "name": "Purchase_enquiry_80738.pdf",
+      "page": 1,
+      "text": "Stonebridge Elevator Service  PURCHASE ENQUIRY\nTel. +1 616 555 0172\nRequisition: SR-80738\nDate: 14/05/2027\nPlease quote your best price and delivery for the items below.\nPos.  Description of item  Qty.\n1  nuts, hexagon, m16  50 pieces\n2  flat washrs., m8  2000 pcs\n3  hex. bolt, m12x60  75 ea\n4  hex. bolt, m12x40  300 pcs\nPlease confirm receipt of this enquiry by email.\nPrices to be held for 90 days."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 30.2,
+    "cost_usd": 0.053131,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

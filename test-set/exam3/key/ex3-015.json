@@ -1,0 +1,64 @@
+{
+ "id": "ex3-015",
+ "format": "email",
+ "customer_id": "C0010",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "1500 off of socket hd cap screws m8 x 25",
+   "qty": "1500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10042",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "250 ea of m8 x 35 socket cap screws",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10043",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 3,
+   "buyer_text": "8 pcs of lith grease crtr.",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "250 pcs of washer m12 bright zinc plated",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10036",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "5 pieces of drills 0.5\" - wanted for week 21",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10182",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+  "request": {
+    "id": "ex1-009",
+    "sender": "Quentin Rusk <qrusk@thornbury-steel-erectors.example>",
+    "subject": "Parts for site",
+    "date": "Mon, 11 Jan 2027 09:05:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good day,\n\nBelow you find our requirement for January:\n\n  ptfe tape 1/2\", qty 7 rolls\n  allen bolts m12 x 50, qty 250 ea\n  welding filter lenses shade 10 (TP-8080), qty 3 pieces\n  250nos black oxide flat wash. m8\n  cobalt drills 1/2, qty 4 pc\n  cobalt drills 3/8, qty 5 dz\n  grease 14 oz, qty 35 pc\n  zerks straight, qty 60 nos\n\nMany thanks in advance,\nQuentin Rusk\nThornbury Steel Erectors\n(419) 555-0161",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "f6f16b9906db7d694744601f3f9d385f368c1ac17fd35582431dea1744bdf18f",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "{\"value\": \"Thornbury Steel Erectors\"}",
+        "buyer_person": "Quentin Rusk",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "ptfe tape 1/2\", qty 7 rolls",
+            "context_text": null,
+            "item_text": "ptfe tape 1/2\"",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "PTFE tape 1/2 inch"
+          },
+          {
+            "source_text": "allen bolts m12 x 50, qty 250 ea",
+            "context_text": null,
+            "item_text": "allen bolts m12 x 50",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Allen bolts M12 x 50"
+          },
+          {
+            "source_text": "welding filter lenses shade 10 (TP-8080), qty 3 pieces",
+            "context_text": null,
+            "item_text": "welding filter lenses shade 10",
+            "part_no": "TP-8080",
+            "qty_text": "3",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "welding filter lenses shade 10"
+          },
+          {
+            "source_text": "250nos black oxide flat wash. m8",
+            "context_text": null,
+            "item_text": "black oxide flat wash. m8",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "black oxide flat washer M8"
+          },
+          {
+            "source_text": "cobalt drills 1/2, qty 4 pc",
+            "context_text": null,
+            "item_text": "cobalt drills 1/2",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "cobalt drill bits 1/2 inch"
+          },
+          {
+            "source_text": "cobalt drills 3/8, qty 5 dz",
+            "context_text": null,
+            "item_text": "cobalt drills 3/8",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "cobalt drill bits 3/8 inch"
+          },
+          {
+            "source_text": "grease 14 oz, qty 35 pc",
+            "context_text": null,
+            "item_text": "grease 14 oz",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "grease 14 oz"
+          },
+          {
+            "source_text": "zerks straight, qty 60 nos",
+            "context_text": null,
+            "item_text": "zerks straight",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "straight grease zerk fittings"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 15.5,
+        "cost_usd": 0.024223,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "request": {
+    "id": "ex1-030",
+    "sender": "Yusuf Adair <yusuf.adair@maplewick-furniture.example>",
+    "subject": "Pricing request",
+    "date": "Mon, 25 Jan 2027 13:40:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi folks,\n\nOur stock is running low on the following:\n\n  office desks: 13 pcs\n  mig wire .030 .... 15 ea\n  52-8500 spiral pt taps M6 x 1.0: 4 pcs\n  cup brushes 4\"\n  floor sweep compound: 11 ea\n  wedge anch. 5/8\" x 6\" seismic rated (7 doz) (target price 0.45)\n\nLead time would be good to know too.\n\nCheers,\nYusuf Adair\nMaplewick Furniture Mfg.\n(269) 555-0146",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "11c4a049753763393db1d7380ad77493c31793158658b596be014aafb0106584",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Maplewick Furniture Mfg.",
+        "buyer_person": "Yusuf Adair",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "office desks: 13 pcs",
+            "context_text": null,
+            "item_text": "office desks",
+            "part_no": null,
+            "qty_text": "13",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "office desks"
+          },
+          {
+            "source_text": "mig wire .030 .... 15 ea",
+            "context_text": null,
+            "item_text": "mig wire .030",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "ea",
+            "other_text": "....",
+            "plain_words": "MIG welding wire .030 inch"
+          },
+          {
+            "source_text": "52-8500 spiral pt taps M6 x 1.0: 4 pcs",
+            "context_text": null,
+            "item_text": "spiral pt taps M6 x 1.0",
+            "part_no": "52-8500",
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "spiral point taps M6 x 1.0"
+          },
+          {
+            "source_text": "cup brushes 4\"",
+            "context_text": null,
+            "item_text": "cup brushes 4\"",
+            "part_no": null,
+            "qty_text": null,
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "cup brushes 4 inch"
+          },
+          {
+            "source_text": "floor sweep compound: 11 ea",
+            "context_text": null,
+            "item_text": "floor sweep compound",
+            "part_no": null,
+            "qty_text": "11",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "floor sweep compound"
+          },
+          {
+            "source_text": "wedge anch. 5/8\" x 6\" seismic rated (7 doz) (target price 0.45)",
+            "context_text": null,
+            "item_text": "wedge anch. 5/8\" x 6\" seismic rated",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "doz",
+            "other_text": "(target price 0.45)",
+            "plain_words": "wedge anchor 5/8 inch x 6 inch seismic rated"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 18.4,
+        "cost_usd": 0.026009,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

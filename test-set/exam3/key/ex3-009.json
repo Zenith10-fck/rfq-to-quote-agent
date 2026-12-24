@@ -1,0 +1,132 @@
+{
+ "id": "ex3-009",
+ "format": "pdf",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "WELDING LENSES SHADE NR. 10 10 PCS",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10237",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "THRD. ROD M16X1M ZINC PLATED 35 PIECES",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10057",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "HSS DRL. 3/4 IN. 3 PIECES",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "CARRIAGE BLT. 1/4-20 X 1 IN. 8 BX",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10051",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "COBALT DRLS 3/4 IN. 4 EA",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 6,
+   "buyer_text": "COBALT DRILL BITS 3/8 IN. 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10185",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "SPLIT LOCK WASHERS M12 300 PCS",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10036",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 8,
+   "buyer_text": "FLAT WASHERS M16 600 PCS",
+   "qty": "600",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 9,
+   "buyer_text": "DRILLS, HSS JOBBER 1/2 IN. 5 EA",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10182",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 10,
+   "buyer_text": "FOIL TAPE, ALUMINIUM 2 IN. 2 PK",
+   "qty": "2",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10147",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 11,
+   "buyer_text": "ROD, THREADDED M12X1M 30 EA",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10056",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

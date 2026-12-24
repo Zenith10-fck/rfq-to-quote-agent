@@ -1,0 +1,75 @@
+{
+ "id": "ex2-008",
+ "format": "photo",
+ "customer_id": "C0010",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "15 x elbows, compression 3/4 inches",
+   "qty": "15",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10069",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "qty 30 nos: sander belts 6 inches by 48 inches 120grit alumina",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10125",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 3,
+   "buyer_text": "80-grit sander belts 6 inches by 48 inches -> 60 pieces",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10124",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "16 x elbows, compression 1/2 inches",
+   "qty": "16",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10068",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "10 pcs -> wheelbarrow",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 6,
+   "buyer_text": "7bx - disposable gloves, nitrile X-Large",
+   "qty": "7",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10164",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

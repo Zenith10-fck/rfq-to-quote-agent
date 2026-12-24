@@ -1,0 +1,401 @@
+{
+  "id": "ex1-005",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Anselm Brody <abrody@halvorsen-marine-repair.example>",
+  "subject": "Inquiry MRO parts",
+  "date": "Thu, 07 Jan 2027 07:31:00 -0500",
+  "buyer_company": "Halvorsen Marine",
+  "buyer_person": "Anselm Brody",
+  "reference": "44938",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 30 pcs silicone sealant",
+      "item_text": "silicone sealant",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Silicone sealant: the colour is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "color"
+      ],
+      "ask_values": {
+        "color": [
+          "clear",
+          "black",
+          "grey"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10214",
+          "description": "Silicone sealant clear 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "clear",
+              "status": "not_written"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "10 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is clear), size (this is 10 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "26.26",
+          "line_total": "787.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10215",
+          "description": "Silicone sealant black 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "10 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is black), size (this is 10 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.95",
+          "line_total": "568.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10216",
+          "description": "Silicone sealant grey 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "grey",
+              "status": "not_written"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "10 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is grey), size (this is 10 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "22.88",
+          "line_total": "686.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "silicone sealant"
+    },
+    {
+      "n": 2,
+      "source_text": "2 HM8476 2 cartons",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "HM8476",
+      "qty_text": "2",
+      "uom_text": "cartons",
+      "qty": "2",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10244",
+      "unit_price": "3.27",
+      "line_total": "130.80",
+      "reasons": [],
+      "sentence": "Number HM8476 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10244",
+          "description": "Cable tie 14 in natural (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "14 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "natural",
+              "status": "not_written"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: length (this is 14 in), colour (this is natural), pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 20,
+          "unit_price": "3.27",
+          "line_total": "130.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | HM8476"
+    },
+    {
+      "n": 3,
+      "source_text": "3 60 nos silicone caulk grey",
+      "item_text": "silicone caulk grey",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "nos",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10216",
+      "unit_price": "22.88",
+      "line_total": "1372.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Size not written. We stock 10 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10216",
+          "description": "Silicone sealant grey 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "grey",
+              "ours": "grey",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "10 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: colour grey. Not written: size (this is 10 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "22.88",
+          "line_total": "1372.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "silicone caulk grey"
+    },
+    {
+      "n": 4,
+      "source_text": "4 16 silicone sealant black 10 oz",
+      "item_text": "silicone sealant black 10 oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": null,
+      "qty": "16",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10215",
+      "unit_price": "18.95",
+      "line_total": "303.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10215",
+          "description": "Silicone sealant black 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10 oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour black, size 10 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.95",
+          "line_total": "303.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "silicone sealant black 10 oz"
+    },
+    {
+      "n": 5,
+      "source_text": "5 39-8480 5 nos",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "39-8480",
+      "qty_text": "5",
+      "uom_text": "nos",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10208",
+      "unit_price": "19.27",
+      "line_total": "96.35",
+      "reasons": [],
+      "sentence": "Number 39-8480 is on file and nothing else written disagrees.",
+      "notes": [
+        "Size not written. We stock 14 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.27",
+          "line_total": "96.35",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | 398480"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1903.15",
+    "auto": 4,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi all,\n\nFile attached, same procedure as last year.\n\nHoping for a quick turnaround on this one.\n\nCheers,\nAnselm Brody\nHalvorsen Marine\n(330) 555-0147"
+    },
+    {
+      "kind": "pdf",
+      "name": "MRO_44938.pdf",
+      "page": 1,
+      "text": "Halvorsen Marine  Price Inquiry\n(330) 555-0147\nReq no: 44938\nDate: 01/07/2027\nOffers without delivery time cannot be considered.\nPos  Cat. no  No. of  Measure  Text\n1  30  pcs  silicone sealant\n2  HM8476  2  cartons\n3  60  nos  silicone caulk grey\n4  16  silicone sealant black 10 oz\n5  39-8480  5  nos\nPart numbers are ours unless noted.\nOffers by e-mail only."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 31.5,
+    "cost_usd": 0.065017,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

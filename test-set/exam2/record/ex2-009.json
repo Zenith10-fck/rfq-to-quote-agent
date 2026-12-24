@@ -1,0 +1,226 @@
+{
+ "id": "ex2-009",
+ "contact": "Tomasz Zielony",
+ "company": "Stonebridge Elevator",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "8",
+    "blades for reciprocating saw for cutting metal",
+    "each"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "blades for reciprocating saw",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "for_material": {
+     "value": "metal",
+     "as": "for cutting metal"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10198"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "5",
+    "blades for reciprocating saw 9\" for cutting wood",
+    "each"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "blades for reciprocating saw",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "9",
+     "as": "9\""
+    },
+    "for_material": {
+     "value": "wood",
+     "as": "for cutting wood"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10199"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "4",
+    "PTFE sealing tape .75\"",
+    "roll"
+   ],
+   "families": [
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "PTFE sealing tape",
+     "families": [
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3/4",
+     "as": ".75\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10144"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "2",
+    "JIC 90 elb male dash-10",
+    ""
+   ],
+   "families": [
+    "jic_elbow"
+   ],
+   "words": [
+    {
+     "as": "JIC 90 elb male",
+     "families": [
+      "jic_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "dash-10"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10086"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "48",
+    "work gloves, nitrile coated",
+    "pairs"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "work gloves, nitrile coated",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "48",
+   "uom_text": "pairs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10152"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "16",
+    "IT-10199 blades for reciprocating saw 9\" metal",
+    "pieces"
+   ],
+   "families": [
+    "recip_blade"
+   ],
+   "words": [
+    {
+     "as": "blades for reciprocating saw",
+     "families": [
+      "recip_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "9",
+     "as": "9\""
+    },
+    "for_material": {
+     "value": "metal",
+     "as": "metal"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10199"
+   },
+   "qty_text": "16",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10198"
+  }
+ ],
+ "drawn_text": null
+}

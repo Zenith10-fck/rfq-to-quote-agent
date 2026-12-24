@@ -1,0 +1,652 @@
+{
+  "id": "ex1-008",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "pdf",
+  "sender": "Kofi Mensah <kmensah@tinsel-vane-stage-works.example>",
+  "subject": "quote pls",
+  "date": "Fri, 08 Jan 2027 15:36:00 -0500",
+  "buyer_company": "Tinsel & Vane Stage Works",
+  "buyer_person": "Kofi Mensah",
+  "reference": "MR81727",
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Tinsel & Vane Stage Works",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "compression fittings 3/4\" 4 nos",
+      "item_text": "compression fittings 3/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "nos",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Brass compression connector, Brass compression elbow and Brass compression tee. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.44",
+          "line_total": "29.76",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10071",
+          "description": "Brass compression tee 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.52",
+          "line_total": "30.08",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10077",
+          "description": "Brass compression connector 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.33",
+          "line_total": "13.32",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fittings 3/4\""
+    },
+    {
+      "n": 2,
+      "source_text": "comp. conectors 1/2\" 5 ea",
+      "item_text": "comp. conectors 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "ea",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10076",
+      "unit_price": "6.38",
+      "line_total": "31.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"conectors\" as \"connector\".",
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10076",
+          "description": "Brass compression connector 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.38",
+          "line_total": "31.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "comp. conectors 1/2\""
+    },
+    {
+      "n": 3,
+      "source_text": "silicone caulk brown 10oz 10 ea",
+      "item_text": "silicone caulk brown 10oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: colour brown.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10214",
+          "description": "Silicone sealant clear 10 oz",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "brown",
+              "ours": "clear",
+              "status": "disagree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 10 oz. Different: colour (buyer wrote brown, this is clear).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "25.25",
+          "line_total": "252.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10215",
+          "description": "Silicone sealant black 10 oz",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "brown",
+              "ours": "black",
+              "status": "disagree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 10 oz. Different: colour (buyer wrote brown, this is black).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.22",
+          "line_total": "182.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10216",
+          "description": "Silicone sealant grey 10 oz",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "brown",
+              "ours": "grey",
+              "status": "disagree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 10 oz. Different: colour (buyer wrote brown, this is grey).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "22.00",
+          "line_total": "220.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "silicone caulk brown 10oz"
+    },
+    {
+      "n": 4,
+      "source_text": "61-4253 1,000",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "61-4253",
+      "qty_text": "1,000",
+      "uom_text": null,
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10038",
+      "unit_price": "0.31",
+      "line_total": "310.00",
+      "reasons": [],
+      "sentence": "Number 61-4253 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10038",
+          "description": "Nylon insert lock nut M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M12",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M12), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.31",
+          "line_total": "310.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | 614253"
+    },
+    {
+      "n": 5,
+      "source_text": "molybdenum grease cartridges 14 oz 5",
+      "item_text": "molybdenum grease cartridges 14 oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": null,
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10209",
+      "unit_price": "18.60",
+      "line_total": "93.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "14 oz",
+              "ours": "14 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 14 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.60",
+          "line_total": "93.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "molybdenum grease cartridges 14 oz"
+    },
+    {
+      "n": 6,
+      "source_text": "16-4887 step drills 1/8 to 1/2 in 7 dz",
+      "item_text": "step drills 1/8 to 1/2 in",
+      "context_text": null,
+      "part_no": "16-4887",
+      "qty_text": "7",
+      "uom_text": "dz",
+      "qty": "7",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10201",
+      "unit_price": "19.79",
+      "line_total": "1662.36",
+      "reasons": [],
+      "sentence": "Number 16-4887 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10201",
+          "description": "Step drill bit 1/8 to 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 to 1/2",
+              "ours": "1/8 to 1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 to 1/2 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "19.79",
+          "line_total": "1662.36",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "step drills 1/8 to 1/2 in |  | 164887"
+    },
+    {
+      "n": 7,
+      "source_text": "electrcal tape white 2",
+      "item_text": "electrcal tape white",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10141",
+      "unit_price": "5.45",
+      "line_total": "10.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"electrcal\" as \"electrical\".",
+        "Width not written. We stock 3/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10141",
+          "description": "Electrical tape 3/4 in white",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "white",
+              "ours": "white",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour white. Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.45",
+          "line_total": "10.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "electrcal tape white"
+    },
+    {
+      "n": 8,
+      "source_text": "contact cleaner 11 oz 4 pc",
+      "item_text": "contact cleaner 11 oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pc",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10217",
+      "unit_price": "27.68",
+      "line_total": "110.72",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10217",
+          "description": "Contact cleaner 11 oz aerosol",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "11 oz",
+              "ours": "11 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 11 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "27.68",
+          "line_total": "110.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "contact cleaner 11 oz"
+    },
+    {
+      "n": 9,
+      "source_text": "grease cartridges 15 pcs",
+      "item_text": "grease cartridges",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Lithium grease cartridge and Moly grease cartridge. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.53",
+          "line_total": "277.95",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.60",
+          "line_total": "279.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease cartridges"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "2218.88",
+    "auto": 6,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey,\n\nYou do not know us yet. We opened last autumn and are looking for a regular supplier.\n\nRequirement attached. Kindly quote.\n\nIf anything is unclear just call me.\n\nSincerely,\nKofi Mensah\nTinsel & Vane Stage Works\n(330) 555-0158"
+    },
+    {
+      "kind": "pdf",
+      "name": "list_81727.pdf",
+      "page": 1,
+      "text": "Tinsel & Vane Stage Works  Quote Request Sheet\n(330) 555-0158\nOur ref: MR81727\nDate: 01/08/2027\nOffers without delivery time cannot be considered.\nMaterial  How much\ncompression fittings 3/4\"  4 nos\ncomp. conectors 1/2\"  5 ea\nsilicone caulk brown 10oz  10 ea\n61-4253  1,000\nmolybdenum grease cartridges 14 oz  5\n16-4887 step drills 1/8 to 1/2 in  7 dz\nelectrcal tape white  2\ncontact cleaner 11 oz  4 pc\ngrease cartridges  15 pcs\nPart numbers are ours unless noted.\nPartial deliveries are accepted."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 36.4,
+    "cost_usd": 0.076321,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

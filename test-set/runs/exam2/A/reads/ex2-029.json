@@ -1,0 +1,45 @@
+{
+  "request": {
+    "id": "ex2-029",
+    "sender": "Zoltan Farkas <zoltan@redfern-packaging-systems.example>",
+    "subject": "Closed for inventory",
+    "date": "Tue, 23 Mar 2027 06:10:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear all,\n\nour receiving department counts stock during the last week of the month. Nobody can sign for deliveries then.\n\nWith thanks\nZoltan Farkas\nTool crib\nRedfern Packaging",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "c287232bb32659f2a074a31fe590f5f7054defcfe89aeb1afb65109ad7c50029",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": false,
+        "buyer_company": "Redfern Packaging",
+        "buyer_person": "Zoltan Farkas",
+        "reference": null,
+        "reply_by": null,
+        "lines": [],
+        "instructions_quote": null,
+        "legibility": "clear"
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 6.5,
+        "cost_usd": 0.010533,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

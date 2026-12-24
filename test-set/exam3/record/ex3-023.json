@@ -1,0 +1,173 @@
+{
+ "id": "ex3-023",
+ "contact": "Kirsty Abercrombie",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "IV2463",
+    "wedge anchors 1/2 in.x5 1/2 in. bright zinc plated",
+    "3 pieces"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge anchors",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 in."
+    },
+    "length": {
+     "value": "5-1/2",
+     "as": "5 1/2 in."
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "bright zinc plated"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "IV2463"
+   },
+   "qty_text": "3",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10060"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "1-1/2 in. masking tape",
+    "7 rls"
+   ],
+   "families": [
+    "masking_tape"
+   ],
+   "words": [
+    {
+     "as": "masking tape",
+     "families": [
+      "masking_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "1-1/2",
+     "as": "1-1/2 in."
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "rls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10136"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "paint markr white",
+    "5 off"
+   ],
+   "families": [
+    "paint_marker"
+   ],
+   "words": [
+    {
+     "as": "paint markr",
+     "families": [
+      "paint_marker"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "white",
+     "as": "white"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10300"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "40 grit sanding belts 6 in.x48 in.",
+    "2 ea"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sanding belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "grit": {
+     "value": "40",
+     "as": "40 grit"
+    },
+    "width": {
+     "value": "6",
+     "as": "6 in."
+    },
+    "length": {
+     "value": "48",
+     "as": "48 in."
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10125"
+  }
+ ],
+ "drawn_text": null
+}

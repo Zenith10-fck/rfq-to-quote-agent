@@ -1,0 +1,77 @@
+{
+ "id": "dev-003",
+ "format": "pdf",
+ "customer_id": "C0012",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "40 EA JIC ADAPTER MALE STRAIGHT -6",
+   "qty": "40",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10080",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "12 EA JIC ADAPTER MALE 90 DEG ELBOW -8",
+   "qty": "12",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10085",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "10 EA JIC FITTING -6",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10084",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "straight and elbow both exist in -6"
+  },
+  {
+   "n": 4,
+   "buyer_text": "250 FT HYD HOSE 100R2 1/4\"",
+   "qty": "250",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10265",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "60 FT HYDRAULIC HOSE 1/4 IN",
+   "qty": "60",
+   "uom": "FT",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "grade"
+   ],
+   "case": "missing_grade",
+   "why": "the hose grade is not written"
+  },
+  {
+   "n": 6,
+   "buyer_text": "6 EA BALL VALVE 1/2\" S/S",
+   "qty": "6",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10093",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

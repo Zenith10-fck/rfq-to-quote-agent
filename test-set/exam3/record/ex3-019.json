@@ -1,0 +1,126 @@
+{
+ "id": "ex3-019",
+ "contact": "Hamish Buchan",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "30 ea IV9230, pumice hand cleaner"
+   ],
+   "families": [
+    "hand_cleaner"
+   ],
+   "words": [
+    {
+     "as": "pumice hand cleaner",
+     "families": [
+      "hand_cleaner"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "IV9230"
+   },
+   "qty_text": "30",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10219"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "16 nos hole saws, bi-metal 2-1/2 in."
+   ],
+   "families": [
+    "hole_saw"
+   ],
+   "words": [
+    {
+     "as": "hole saws, bi-metal",
+     "families": [
+      "hole_saw"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "2-1/2",
+     "as": "2-1/2 in."
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10194"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "15 ea paint markers"
+   ],
+   "families": [
+    "paint_marker"
+   ],
+   "words": [
+    {
+     "as": "paint markers",
+     "families": [
+      "paint_marker"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10300"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "6 pcs, ergonomic chairs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "ergonomic chairs",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10218"
+  }
+ ],
+ "drawn_text": null
+}

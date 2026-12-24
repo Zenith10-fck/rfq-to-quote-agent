@@ -1,0 +1,543 @@
+{
+  "id": "ex2-015",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0023",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Vikram Chaudhary <vikram@fennimore-auto-body-supply.example>",
+  "subject": "Price check!!",
+  "date": "Thu, 11 Mar 2027 16:25:00 -0500",
+  "buyer_company": "Fennimore Auto Body Supply",
+  "buyer_person": "Vikram Chaudhary",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0023",
+    "name": "Fennimore Auto Body Supply",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "2nos - MIG filler wire 0.035 33lb spool",
+      "item_text": "MIG filler wire 0.035 33lb spool",
+      "context_text": "WANTED",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "nos",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10227",
+      "unit_price": "71.24",
+      "line_total": "142.48",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Wire type not written. We stock ER70S-6 only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "0.035",
+              "ours": ".035 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33lb",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .035 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "71.24",
+          "line_total": "142.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig filler wire 0.035 33lb spool | wanted"
+    },
+    {
+      "n": 2,
+      "source_text": "qty 5 pieces: filter lenses for welding helmet shade no. 9",
+      "item_text": "filter lenses for welding helmet shade no. 9 qty",
+      "context_text": "WANTED",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pieces",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10171",
+          "description": "Hard hat white ratchet",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "white",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is white).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "10.21",
+          "line_total": "51.05",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10172",
+          "description": "Hard hat orange ratchet",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "orange",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is orange).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.20",
+          "line_total": "66.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "filter lenses for welding helmet shade no. 9 qty | wanted"
+    },
+    {
+      "n": 3,
+      "source_text": "qty 3 each: IT-10227: welding wire, MIG .030\" 33-lb spool",
+      "item_text": "welding wire, MIG .030\" 33-lb spool qty",
+      "context_text": "WANTED",
+      "part_no": "IT-10227",
+      "qty_text": "3",
+      "uom_text": "each",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10227 is MIG wire ER70S-6 .035 in 33 lb spool, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".030\"",
+              "ours": ".035 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33-lb",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: spool size 33 lb. Different: wire size (buyer wrote .030\", this is .035 in). Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "71.24",
+          "line_total": "213.72",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".030\"",
+              "ours": ".030 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33-lb",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .030 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "66.84",
+          "line_total": "200.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "welding wire, mig .030\" 33-lb spool qty | wanted | IT10227"
+    },
+    {
+      "n": 4,
+      "source_text": "qty 5-8 rls: mask tape 1-1/2in",
+      "item_text": "mask tape 1-1/2in qty",
+      "context_text": "WANTED",
+      "part_no": null,
+      "qty_text": "5-8",
+      "uom_text": "rls",
+      "qty": null,
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word",
+        "quantity_unclear"
+      ],
+      "sentence": "We could not check \"mask\" against the catalogue.",
+      "notes": [
+        "Roll length not written. We stock 60 yd only."
+      ],
+      "unknown_words": [
+        "mask"
+      ],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10136",
+          "description": "Masking tape 1-1/2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "1-1/2in",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 1-1/2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.26",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"5-8\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "mask tape 1-1/2in qty | wanted"
+    },
+    {
+      "n": 5,
+      "source_text": "qty 60 each: collars for shaft, set screw 1 7/16in bore",
+      "item_text": "collars for shaft, set screw 1 7/16in bore qty",
+      "context_text": "WANTED",
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "each",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10039",
+          "description": "Socket head cap screw M4 x 12 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M4",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "12 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M4), length (this is 12 mm), finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.88",
+          "line_total": "52.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10040",
+          "description": "Socket head cap screw M5 x 16 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M5",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "16 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M5), length (this is 16 mm), finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "11.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10041",
+          "description": "Socket head cap screw M6 x 30 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "30 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M6), length (this is 30 mm), finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.21",
+          "line_total": "12.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "collars for shaft, set screw 1 7/16in bore qty | wanted"
+    },
+    {
+      "n": 6,
+      "source_text": "qty 30 pcs: setscrew shaft collars 3/4in bore",
+      "item_text": "setscrew shaft collars 3/4in bore qty",
+      "context_text": "WANTED",
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10290",
+      "unit_price": "2.43",
+      "line_total": "72.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10290",
+          "description": "Shaft collar set screw 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "3/4in bore",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: bore size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.43",
+          "line_total": "72.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "setscrew shaft collars 3/4in bore qty | wanted"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "215.38",
+    "auto": 2,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Northgate colleagues,\n\nMy apprentice wrote it down for you.\n\nThe kids have the flu, so forgive any mistakes!\n\nWarm regards\nVikram Chaudhary\nFennimore Auto Body Supply\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    },
+    {
+      "kind": "image",
+      "name": "1645.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 76.0,
+    "cost_usd": 0.113571,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

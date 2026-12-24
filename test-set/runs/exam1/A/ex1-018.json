@@ -1,0 +1,365 @@
+{
+  "id": "ex1-018",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0021",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Farrah Dunne <fdunne@sablewood-cabinet.example>",
+  "subject": "Items for the workshop",
+  "date": "Fri, 15 Jan 2027 05:58:00 -0500",
+  "buyer_company": "Sablewood Cabinet Co.",
+  "buyer_person": "Farrah Dunne",
+  "reference": null,
+  "reply_by": "for Monday",
+  "customer": {
+    "customer_id": "C0021",
+    "name": "Sablewood Cabinet Co.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "roller chain #40 10 inch / 9 box",
+      "item_text": "roller chain #40 10 inch",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "box",
+      "qty": "9",
+      "uom": "BX",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 10 inch.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10283",
+          "description": "Roller chain #40 10 ft box",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#40",
+              "ours": "40",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10 inch",
+              "ours": "10 ft",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: chain size 40. Different: length (buyer wrote 10 inch, this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "33.57",
+          "line_total": "302.13",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10284",
+          "description": "Roller chain #50 10 ft box",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#40",
+              "ours": "50",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10 inch",
+              "ours": "10 ft",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: chain size (buyer wrote #40, this is 50), length (buyer wrote 10 inch, this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "28.54",
+          "line_total": "256.86",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "roller chain #40 10 inch | for monday"
+    },
+    {
+      "n": 2,
+      "source_text": "leather drivers gloves lg / 18 pr",
+      "item_text": "leather drivers gloves lg",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "18",
+      "uom_text": "pr",
+      "qty": "18",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10155",
+      "unit_price": "12.75",
+      "line_total": "229.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10155",
+          "description": "Leather driver gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "lg",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "12.75",
+          "line_total": "229.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "leather drivers gloves lg | for monday"
+    },
+    {
+      "n": 3,
+      "source_text": "rlr chain #50 10 inch / 3 cs",
+      "item_text": "rlr chain #50 10 inch",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "cs",
+      "qty": "3",
+      "uom": "CS",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size #50.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10262",
+          "description": "Proof coil chain grade 30 3/16 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "30",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "#50",
+              "ours": "3/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote #50, this is 3/16 in). Not written: grade (this is 30).",
+          "base_uom": "FT",
+          "uom": "CS",
+          "factor": null,
+          "unit_price": "2.45",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a case into our unit for this item. We sell it by the foot."
+          ]
+        },
+        {
+          "item_id": "IT-10263",
+          "description": "Proof coil chain grade 30 5/16 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "30",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "#50",
+              "ours": "5/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote #50, this is 5/16 in). Not written: grade (this is 30).",
+          "base_uom": "FT",
+          "uom": "CS",
+          "factor": null,
+          "unit_price": "4.84",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a case into our unit for this item. We sell it by the foot."
+          ]
+        },
+        {
+          "item_id": "IT-10264",
+          "description": "Proof coil chain grade 30 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "30",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "#50",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote #50, this is 3/8 in). Not written: grade (this is 30).",
+          "base_uom": "FT",
+          "uom": "CS",
+          "factor": null,
+          "unit_price": "3.97",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a case into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "rlr chain #50 10 inch | for monday"
+    },
+    {
+      "n": 4,
+      "source_text": "leather driver gloves medium / 6 pr",
+      "item_text": "leather driver gloves medium",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "pr",
+      "qty": "6",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10154",
+      "unit_price": "10.23",
+      "line_total": "61.38",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10154",
+          "description": "Leather driver gloves size M",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "medium",
+              "ours": "M",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size M.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "10.23",
+          "line_total": "61.38",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "leather driver gloves medium | for monday"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "290.88",
+    "auto": 2,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey,\n\nSnapped this in the workshop, can you work out a price?\n\nFreight to our dock, usual terms.\n\nMany thanks in advance,\nFarrah Dunne\nSablewood Cabinet Co.\n(616) 555-0117"
+    },
+    {
+      "kind": "image",
+      "name": "scan4650.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 41.2,
+    "cost_usd": 0.068208,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

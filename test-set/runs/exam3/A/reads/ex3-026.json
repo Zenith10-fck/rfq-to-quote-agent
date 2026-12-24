@@ -1,0 +1,154 @@
+{
+  "request": {
+    "id": "ex3-026",
+    "sender": "Else Sorensen <else@redfern-packaging-systems.example>",
+    "subject": "Prices for attached / below",
+    "date": "Mon, 24 May 2027 07:46:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear team,\n\nKindly send your offer for the below mentioned material:\n\nQuantity req  Unit m.   Article description\n5         dz        hard ht orange ventilated\n150       pcs       flat washrs. M8\n4         pcs       IT-10171\n2,000     nos       flat washers, round M8\n8         pcs       zerk grease nipples 1/8 NPT 90 deg\n\nWas good to meet your driver last time.\n\nBest regards,\nElse Sorensen\nStorekeeper\nRedfern Packaging Systems LLC\nTel. +1 330 555 0184",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "63481941fc8d3c1838ee5eca1a2ee6ef6550f5f7d926cb8046ea2c4e6d730411",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging Systems LLC",
+        "buyer_person": "Else Sorensen",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "5         dz        hard ht orange ventilated",
+            "context_text": null,
+            "item_text": "hard ht orange ventilated",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "orange ventilated hard hat",
+            "word_meanings": [
+              {
+                "written": "ht",
+                "meaning": "hat"
+              }
+            ]
+          },
+          {
+            "source_text": "150       pcs       flat washrs. M8",
+            "context_text": null,
+            "item_text": "flat washrs. M8",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "flat washers M8",
+            "word_meanings": [
+              {
+                "written": "washrs.",
+                "meaning": "washers"
+              }
+            ]
+          },
+          {
+            "source_text": "4         pcs       IT-10171",
+            "context_text": null,
+            "item_text": "IT-10171",
+            "part_no": "IT-10171",
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "2,000     nos       flat washers, round M8",
+            "context_text": null,
+            "item_text": "flat washers, round M8",
+            "part_no": null,
+            "qty_text": "2,000",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "round flat washers M8",
+            "word_meanings": []
+          },
+          {
+            "source_text": "8         pcs       zerk grease nipples 1/8 NPT 90 deg",
+            "context_text": null,
+            "item_text": "zerk grease nipples 1/8 NPT 90 deg",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "grease nipple (zerk fitting) 1/8 NPT 90 degree",
+            "word_meanings": [
+              {
+                "written": "deg",
+                "meaning": "degrees"
+              }
+            ]
+          }
+        ],
+        "reference": null,
+        "remarks": [
+          {
+            "text": "Dear team,",
+            "about_items": false
+          },
+          {
+            "text": "Kindly send your offer for the below mentioned material:",
+            "about_items": false
+          },
+          {
+            "text": "Quantity req  Unit m.   Article description",
+            "about_items": false
+          },
+          {
+            "text": "Was good to meet your driver last time.",
+            "about_items": false
+          },
+          {
+            "text": "Best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Else Sorensen",
+            "about_items": false
+          },
+          {
+            "text": "Storekeeper",
+            "about_items": false
+          },
+          {
+            "text": "Redfern Packaging Systems LLC",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 330 555 0184",
+            "about_items": false
+          }
+        ],
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 45.2,
+        "cost_usd": 0.072567,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

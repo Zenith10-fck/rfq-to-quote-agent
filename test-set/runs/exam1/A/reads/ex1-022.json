@@ -1,0 +1,86 @@
+{
+  "request": {
+    "id": "ex1-022",
+    "sender": "Birgit Snow <bsnow@westmark-plastics.example>",
+    "subject": "Prices wanted",
+    "date": "Tue, 19 Jan 2027 14:45:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "To whom it may concern,\n\nI was asked to collect prices for this:\n\n- stl pipe plugs 1/2\", qty 10 (needed by the 21st)\n- 4pcs hi-vis safety vests size XL\n- male 90 deg elbow JIC adapters -10, qty 2 (target price 0.45)\n- 30nos IT-10102 brass hose barbs 5/8\" x 1/4 NPT\n\nFreight to our dock, usual terms.\n\nBest,\nBirgit Snow\nWestmark Plastics Inc.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "3d2bda5bec99238111d4d2bde8cede76ed62a7ae8a6b296e2165c40128628e8f",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Westmark Plastics Inc.",
+        "buyer_person": "Birgit Snow",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "stl pipe plugs 1/2\", qty 10 (needed by the 21st)",
+            "context_text": null,
+            "item_text": "stl pipe plugs 1/2\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "(needed by the 21st)",
+            "plain_words": "steel pipe plugs 1/2 inch"
+          },
+          {
+            "source_text": "4pcs hi-vis safety vests size XL",
+            "context_text": null,
+            "item_text": "hi-vis safety vests size XL",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "high-visibility safety vests, size XL"
+          },
+          {
+            "source_text": "male 90 deg elbow JIC adapters -10, qty 2 (target price 0.45)",
+            "context_text": null,
+            "item_text": "male 90 deg elbow JIC adapters -10",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": "(target price 0.45)",
+            "plain_words": "male 90 degree elbow JIC adapter, size -10"
+          },
+          {
+            "source_text": "30nos IT-10102 brass hose barbs 5/8\" x 1/4 NPT",
+            "context_text": null,
+            "item_text": "IT-10102 brass hose barbs 5/8\" x 1/4 NPT",
+            "part_no": "IT-10102",
+            "qty_text": "30",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "brass hose barbs, 5/8 inch x 1/4 inch NPT"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 13.9,
+        "cost_usd": 0.020129,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

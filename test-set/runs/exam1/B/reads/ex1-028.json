@@ -1,0 +1,95 @@
+{
+  "request": {
+    "id": "ex1-028",
+    "sender": "Jolene Tarrant <jtarrant@ironvale-welding-supply.example>",
+    "subject": "Requirement list",
+    "date": "Fri, 22 Jan 2027 05:06:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi folks,\n\nYou will find the list enclosed, let me know what it costs.\n\nSincerely,\nJolene Tarrant\nIronvale Welding Supply\n(814) 555-0179",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "letter_10220.pdf",
+        "text": "Ironvale Welding Supply\n(814) 555-0179\nJanuary 22, 2027\nSubject: enquiry\nLadies and gentlemen,\nour workshop is preparing the spring season. We would be glad to have your offer.\nPlease also look at 16 pieces of #64 worm drive hose clamps, plus 3 box of SHCS M8 x 35. Could you\ncheck 3 pc worm drive hose clamps no. 36 for me? And finally 10 no. 79-5398.\nKindly mention how long your offer stays valid.\nWith best regards,\nJolene Tarrant",
+        "other_order": "Ironvale Welding Supply\n(814) 555-0179\nJanuary 22, 2027\nSubject: enquiry\nLadies and gentlemen,\nour workshop is preparing the spring season. We would be glad to have your offer.\nPlease also look at 16 pieces of #64 worm drive hose clamps, plus 3 box of SHCS M8 x 35. Could you\ncheck 3 pc worm drive hose clamps no. 36 for me? And finally 10 no. 79-5398.\nKindly mention how long your offer stays valid.\nWith best regards,\nJolene Tarrant",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "d9c226e99aac16851c9e6954af0e985c96d06d3033b2a73238a0cda8daf4b4b1",
+    "image_names": [
+      "letter_10220.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Jolene Tarrant",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "Please also look at 16 pieces of #64 worm drive hose clamps, plus 3 box of SHCS M8 x 35.",
+            "context_text": null,
+            "item_text": "#64 worm drive hose clamps",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "pieces",
+            "other_text": "Please also look at of, plus 3 box of SHCS M8 x 35.",
+            "plain_words": "Worm drive hose clamps, size #64"
+          },
+          {
+            "source_text": "Please also look at 16 pieces of #64 worm drive hose clamps, plus 3 box of SHCS M8 x 35.",
+            "context_text": null,
+            "item_text": "SHCS M8 x 35",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "box",
+            "other_text": "Please also look at 16 pieces of #64 worm drive hose clamps, plus of.",
+            "plain_words": "Socket head cap screws M8 x 35"
+          },
+          {
+            "source_text": "Could you check 3 pc worm drive hose clamps no. 36 for me?",
+            "context_text": null,
+            "item_text": "worm drive hose clamps no. 36",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pc",
+            "other_text": "Could you check for me?",
+            "plain_words": "Worm drive hose clamps, size 36"
+          },
+          {
+            "source_text": "And finally 10 no. 79-5398.",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "no. 79-5398",
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "And finally.",
+            "plain_words": "Item number 79-5398"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 71.0,
+        "cost_usd": 0.120247,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

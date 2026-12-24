@@ -1,0 +1,77 @@
+{
+ "id": "dev-019",
+ "format": "excel",
+ "customer_id": "C0007",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "cable ties 4 in black 2 cs",
+   "qty": "2",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10241",
+   "ask_for": [],
+   "case": "case",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "cable ties 11 in natural 2 cs",
+   "qty": "2",
+   "uom": "CS",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "colour_not_stocked",
+   "why": "11 in is stocked in black only"
+  },
+  {
+   "n": 3,
+   "buyer_text": "clear hose 3/4\" 100 ft",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10254",
+   "ask_for": [],
+   "case": "same_meaning",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "polyurethane tubing 1/4\" OD blue 1 roll",
+   "qty": "1",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10255",
+   "ask_for": [],
+   "case": "roll",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "polyurethane tubing 1/4\" OD 50 ft",
+   "qty": "50",
+   "uom": "FT",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "color"
+   ],
+   "case": "missing_colour",
+   "why": "blue or black is not written"
+  },
+  {
+   "n": 6,
+   "buyer_text": "tubing 1/4\" 60 ft",
+   "qty": "60",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10251",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "1/4 fits the clear PVC and two colours of polyurethane"
+  }
+ ]
+}

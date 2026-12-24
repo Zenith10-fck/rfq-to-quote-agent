@@ -1,0 +1,75 @@
+{
+ "id": "ex1-021",
+ "format": "email",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "60 EACH OF ANTI-SPATTER SPRAY",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10240",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 2,
+   "buyer_text": "2 BX OF TRASH LINERS 55 GAL",
+   "qty": "2",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10296",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "PILLOW BLOCKS UCP205 (20)",
+   "qty": "20",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10282",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "3 DOZEN OF PILLOW BLOCKS UCP 204",
+   "qty": "3",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10281",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "30 PCS OF WIRE CUP BRUSHES 3 IN",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10129",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "60 PCS OF GREASE NIPPLES 1/8 NPT 90 DEG",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  }
+ ]
+}

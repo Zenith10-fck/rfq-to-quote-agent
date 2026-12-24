@@ -1,0 +1,237 @@
+{
+ "id": "ex2-015",
+ "contact": "Vikram Chaudhary",
+ "company": "Fennimore Auto Body Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "2nos - MIG filler wire 0.035 33lb spool"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG filler wire",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".035",
+     "as": "0.035"
+    },
+    "spool": {
+     "value": "33 lb",
+     "as": "33lb spool"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10227"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "qty 5 pieces: filter lenses for welding helmet shade no. 9"
+   ],
+   "families": [
+    "welding_lens"
+   ],
+   "words": [
+    {
+     "as": "filter lenses for welding helmet",
+     "families": [
+      "welding_lens"
+     ]
+    }
+   ],
+   "attrs": {
+    "shade": {
+     "value": "9",
+     "as": "shade no. 9"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10237"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "qty 3 each: IT-10227: welding wire, MIG .030\" 33-lb spool"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "welding wire, MIG",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".030",
+     "as": ".030\""
+    },
+    "spool": {
+     "value": "33 lb",
+     "as": "33-lb spool"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10227"
+   },
+   "qty_text": "3",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10226"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "qty 5-8 rls: mask tape 1-1/2in"
+   ],
+   "families": [
+    "masking_tape"
+   ],
+   "words": [
+    {
+     "as": "mask tape",
+     "families": [
+      "masking_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "1-1/2",
+     "as": "1-1/2in"
+    }
+   },
+   "number": null,
+   "qty_text": "5-8",
+   "uom_text": "rls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10136"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "qty 60 each: collars for shaft, set screw 1 7/16in bore"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "collars for shaft, set screw",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "1-7/16",
+     "as": "1 7/16in bore"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10291"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "qty 30 pcs: setscrew shaft collars 3/4in bore"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "setscrew shaft collars",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "3/4",
+     "as": "3/4in bore"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10290"
+  }
+ ],
+ "drawn_text": [
+  "WANTED",
+  "2nos - MIG filler wire 0.035 33lb spool",
+  "qty 5 pieces: filter lenses for welding helmet shade no. 9",
+  "qty 3 each: IT-10227: welding wire, MIG .030\" 33-lb spool",
+  "qty 5-8 rls: mask tape 1-1/2in",
+  "qty 60 each: collars for shaft, set screw 1 7/16in bore",
+  "qty 30 pcs: setscrew shaft collars 3/4in bore"
+ ]
+}

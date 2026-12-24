@@ -1,0 +1,77 @@
+{
+ "id": "ex1-003",
+ "format": "excel",
+ "customer_id": "C0017",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "5 bx ball valves 3/4\" brass",
+   "qty": "5",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10091",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "15-6082 20 ball valves 1 1/4\" brass",
+   "qty": "20",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10092",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "IT-10094 16",
+   "qty": "16",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10094",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 pc reciprocating saw blades 9\" metal cutting",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10198",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "35 pcs hacksaw blades 18 TPI",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10195",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 6,
+   "buyer_text": "10 pc drills 3/8\"",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  }
+ ]
+}

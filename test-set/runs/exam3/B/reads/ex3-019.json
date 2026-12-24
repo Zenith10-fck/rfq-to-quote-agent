@@ -1,0 +1,148 @@
+{
+  "request": {
+    "id": "ex3-019",
+    "sender": "Hamish Buchan <hamish.buchan@ironvale-welding-supply.example>",
+    "subject": "Request for offer",
+    "date": "Mon, 17 May 2027 19:47:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi guys,\n\nMonthly top-up time, I am short of the following:\n\n– 30 ea IV9230, pumice hand cleaner\n– 16 nos hole saws, bi-metal 2-1/2 in.\n– 15 ea paint markers\n– 6 pcs, ergonomic chairs\n\nDelivery to the yard as usual, gate closes at four.\n\nBest regards,\nHamish Buchan\nStorekeeper\nIronvale Welding Supply\nPlease consider the environment before printing.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "8105f64c6ac4a66f322f9ed8f3b7e9fba40539dfbb0f70764e289df0d9ea5b2f",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Hamish Buchan",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "30 ea IV9230, pumice hand cleaner",
+            "context_text": null,
+            "item_text": "pumice hand cleaner",
+            "part_no": "IV9230",
+            "qty_text": "30",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Pumice hand cleaner",
+            "word_meanings": [
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "16 nos hole saws, bi-metal 2-1/2 in.",
+            "context_text": null,
+            "item_text": "hole saws, bi-metal 2-1/2 in.",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "Hole saws, bi-metal, 2-1/2 inch",
+            "word_meanings": [
+              {
+                "written": "nos",
+                "meaning": "number of"
+              },
+              {
+                "written": "in.",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "15 ea paint markers",
+            "context_text": null,
+            "item_text": "paint markers",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Paint markers",
+            "word_meanings": [
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "6 pcs, ergonomic chairs",
+            "context_text": null,
+            "item_text": "ergonomic chairs",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Ergonomic chairs",
+            "word_meanings": [
+              {
+                "written": "pcs",
+                "meaning": "pieces"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "Monthly top-up time, I am short of the following:",
+            "about_items": false
+          },
+          {
+            "text": "Delivery to the yard as usual, gate closes at four.",
+            "about_items": false
+          },
+          {
+            "text": "Best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Hamish Buchan",
+            "about_items": false
+          },
+          {
+            "text": "Storekeeper",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "Please consider the environment before printing.",
+            "about_items": false
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 23.4,
+        "cost_usd": 0.030801,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

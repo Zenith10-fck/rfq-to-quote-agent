@@ -1,0 +1,277 @@
+{
+  "id": "re-019",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0023",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "email",
+  "sender": "Anita Sorrell <anita.sorrell@fennimore-auto-body-supply.example>",
+  "subject": "Parts quote please",
+  "date": "Tue, 20 Apr 2027 03:33:00 -0500",
+  "buyer_company": "Fennimore Auto Body Supply",
+  "buyer_person": "Anita Sorrell",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0023",
+    "name": "Fennimore Auto Body Supply",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "For the truck",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "For the truck"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "First off I need 60 pcs silicone sealer clear 10oz.",
+      "item_text": "silicone sealer clear 10oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pcs",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10214",
+      "unit_price": "25.25",
+      "line_total": "1515.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10214",
+          "description": "Silicone sealant clear 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "clear",
+              "ours": "clear",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour clear, size 10 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "25.25",
+          "line_total": "1515.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "silicone sealer clear 10oz"
+    },
+    {
+      "n": 2,
+      "source_text": "Go ahead and add 9 cs chop saw whl 14 in too.",
+      "item_text": "chop saw whl 14 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "cs",
+      "qty": "9",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10118",
+      "unit_price": "6.41",
+      "line_total": "11538.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Thickness not written. We stock 1/8 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10118",
+          "description": "Cut-off wheel 14 x 1/8 in chop saw",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "14 in",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/8 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 14 in. Not written: thickness (this is 1/8 in).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 200,
+          "unit_price": "6.41",
+          "line_total": "11538.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chop saw whl 14 in"
+    },
+    {
+      "n": 3,
+      "source_text": "For the truck I could use 5 pc grind whls 4 1/2 in",
+      "item_text": "grind whls 4 1/2 in",
+      "context_text": "For the truck",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pc",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10119",
+      "unit_price": "2.83",
+      "line_total": "14.15",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Thickness not written. We stock 1/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10119",
+          "description": "Grinding wheel 4-1/2 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4 1/2 in",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.83",
+          "line_total": "14.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grind whls 4 1/2 in | for the truck"
+    },
+    {
+      "n": 4,
+      "source_text": "plus 30 pcs MIG cntct tips .045\".",
+      "item_text": "MIG cntct tips .045\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10235",
+      "unit_price": "1.29",
+      "line_total": "38.70",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"cntct\" as \"contact\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10235",
+          "description": "MIG contact tip .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".045\"",
+              "ours": ".045 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .045 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.29",
+          "line_total": "38.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig cntct tips .045\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "13105.85",
+    "auto": 4,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi y'all,\n\nFirst off I need 60 pcs silicone sealer clear 10oz. Go ahead and add 9 cs chop saw whl 14 in too. For the truck I could use 5 pc grind whls 4 1/2 in plus 30 pcs MIG cntct tips .045\".\n\nIf something is back ordered just tell me.\n\nThank you,\nAnita Sorrell\nFennimore Auto Body Supply\n815-555-0118 cell"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 25.3,
+    "cost_usd": 0.032892,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

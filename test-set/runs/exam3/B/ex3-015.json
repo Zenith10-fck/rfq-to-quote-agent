@@ -1,0 +1,359 @@
+{
+  "id": "ex3-015",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Finlay Drummond <finlay@copperline-electric-contractors.example>",
+  "subject": "Request for offer",
+  "date": "Thu, 13 May 2027 02:49:00 -0500",
+  "buyer_company": "Copperline Electric",
+  "buyer_person": "Finlay Drummond",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1500 off of socket hd cap screws m8 x 25",
+      "item_text": "socket hd cap screws m8 x 25 of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1500",
+      "uom_text": "off",
+      "qty": "1500",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10042",
+      "unit_price": "0.84",
+      "line_total": "1260.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10042",
+          "description": "Socket head cap screw M8 x 25 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.84",
+          "line_total": "1260.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "socket hd cap screws m8 x 25 of"
+    },
+    {
+      "n": 2,
+      "source_text": "250 ea of m8 x 35 socket cap screws",
+      "item_text": "m8 x 35 socket cap screws of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "ea",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10043",
+      "unit_price": "0.49",
+      "line_total": "122.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35",
+              "ours": "35 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 35 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.49",
+          "line_total": "122.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 x 35 socket cap screws of"
+    },
+    {
+      "n": 3,
+      "source_text": "8 pcs of lith grease crtr.",
+      "item_text": "lith grease crtr. of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "pcs",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10208",
+      "unit_price": "18.53",
+      "line_total": "148.24",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"crtr.\" as \"cartridge\".",
+        "Read \"lith\" as \"lithium\".",
+        "Size not written. We stock 14 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.53",
+          "line_total": "148.24",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "lith grease crtr. of"
+    },
+    {
+      "n": 4,
+      "source_text": "250 pcs of washer m12 bright zinc plated",
+      "item_text": "washer m12 bright zinc plated of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "pcs",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can also mean Flat washer. With these details we only stock Split lock washer. Please check.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bright zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "32.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washer m12 bright zinc plated of"
+    },
+    {
+      "n": 5,
+      "source_text": "5 pieces of drills 0.5\" - wanted for week 21",
+      "item_text": "drills 0.5\" of 21",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pieces",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose. We could not check \"21\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "21"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.71",
+          "line_total": "38.55",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.35",
+          "line_total": "61.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drills 0.5\" of 21"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1530.74",
+    "auto": 3,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear team,\n\nThank you for the quotation below, we have since ordered those and they have arrived. Could you now please quote for the following:\n\n- 1500 off of socket hd cap screws m8 x 25\n- 250 ea of m8 x 35 socket cap screws\n- 8 pcs of lith grease crtr.\n- 250 pcs of washer m12 bright zinc plated\n- 5 pieces of drills 0.5\" - wanted for week 21\n\nOur order would follow within the week.\n\nAll the best,\nFinlay Drummond\nYard Manager\nCopperline Electric\nTel. +1 812 555 0191\nPlease consider the environment before printing.\n\n> ----- Original message -----\n> From: Finlay Drummond\n> Sent: Sat, 27 Feb 2027 02:49:00 -0500\n> Hello, could you please send me a quotation for the following?\n> m8 spring wshrs zinc plt. : 1000\n> 2 carton of item no. IT-10164"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 25.6,
+    "cost_usd": 0.033475,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

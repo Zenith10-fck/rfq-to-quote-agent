@@ -1,0 +1,348 @@
+{
+  "id": "ex2-017",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "photo",
+  "sender": "Baptiste Morel <bmorel@tamarack-loom-works.example>",
+  "subject": "Tender for consumables",
+  "date": "Fri, 12 Mar 2027 08:48:00 -0500",
+  "buyer_company": "Tamarack Loom Works",
+  "buyer_person": "Baptiste Morel",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Tamarack Loom Works",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "concrete mixer; 10 pcs",
+      "item_text": "concrete mixer",
+      "context_text": "Ask Northgate",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "concrete mixer | ask northgate"
+    },
+    {
+      "n": 2,
+      "source_text": "Tape; 4 rolls",
+      "item_text": "Tape",
+      "context_text": "Ask Northgate",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "rolls",
+      "qty": "4",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 8 kinds of product: Anti-slip tape, Duct tape, Electrical tape, Double-sided foam tape, Aluminum foil tape, Masking tape, Packing tape and PTFE thread seal tape.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Electrical tape",
+          "PTFE thread seal tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Double-sided foam tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 2 in), roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.45",
+          "line_total": "37.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 2 in), roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.06",
+          "line_total": "24.24",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10136",
+          "description": "Masking tape 1-1/2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "1-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 1-1/2 in), roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.26",
+          "line_total": "37.04",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape | ask northgate"
+    },
+    {
+      "n": 3,
+      "source_text": "72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot",
+      "item_text": "transparent PVC tubing, 1/2\" I.D.",
+      "context_text": "Ask Northgate",
+      "part_no": "72-2550",
+      "qty_text": "120",
+      "uom_text": "foot",
+      "qty": "120",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unknown_word"
+      ],
+      "sentence": "Two reads of the picture differ: \"72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot\" and \"72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot\". We could not check \"ask\" and \"northgate\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "ask",
+        "northgate"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10253",
+          "description": "PVC clear tubing 1/2 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "1/2\" id",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 1/2 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.28",
+          "line_total": "153.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "transparent pvc tubing, 1/2\" i.d | ask northgate | 722550"
+    },
+    {
+      "n": 4,
+      "source_text": "chop saw whls, 14\"; 3 pcs",
+      "item_text": "chop saw whls, 14\"",
+      "context_text": "Ask Northgate",
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "pcs",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unknown_word"
+      ],
+      "sentence": "Two reads of the picture differ: \"chop saw whls, 14\"; 3 pcs\" and \"chop saw whls, 14\"; 3 pcs\". We could not check \"ask\" and \"northgate\" against the catalogue.",
+      "notes": [
+        "Thickness not written. We stock 1/8 in only."
+      ],
+      "unknown_words": [
+        "ask",
+        "northgate"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10118",
+          "description": "Cut-off wheel 14 x 1/8 in chop saw",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/8 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 14 in. Not written: thickness (this is 1/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.41",
+          "line_total": "19.23",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chop saw whls, 14\" | ask northgate"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Northgate colleagues,\n\nYour firm was recommended by a neighbour of ours. Is there a form to become a customer?\n\nMy apprentice wrote it down for you.\n\nRespectfully\nBaptiste Morel\nBuyer\nTamarack Loom Works"
+    },
+    {
+      "kind": "image",
+      "name": "4699.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 44.1,
+    "cost_usd": 0.066871,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

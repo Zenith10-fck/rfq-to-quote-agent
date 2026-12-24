@@ -1,0 +1,79 @@
+{
+ "id": "ex1-030",
+ "format": "email",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "office desks: 13 pcs",
+   "qty": "13",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "mig wire .030 .... 15 ea",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10226",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "52-8500 spiral pt taps M6 x 1.0: 4 pcs",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10187",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "cup brushes 4\"",
+   "qty": null,
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 5,
+   "buyer_text": "floor sweep compound: 11 ea",
+   "qty": "11",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces",
+   "why": "the amount cannot be turned into the unit we sell"
+  },
+  {
+   "n": 6,
+   "buyer_text": "wedge anch. 5/8\" x 6\" seismic rated (7 doz) (target price 0.45)",
+   "qty": "7",
+   "uom": "DZ",
+   "decision": "choose",
+   "item_id": "IT-10061",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  }
+ ]
+}

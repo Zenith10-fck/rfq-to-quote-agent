@@ -1,0 +1,414 @@
+{
+  "id": "re-018",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0016",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Mitch Lanphere <mlanphere@brightwater-tool-die.example>",
+  "subject": "MRO quote for April",
+  "date": "Mon, 19 Apr 2027 15:34:00 -0500",
+  "buyer_company": "Brightwater Tool & Die LLC",
+  "buyer_person": "Mitch Lanphere",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0016",
+    "name": "Brightwater Tool & Die LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "sndg belts, 6\" x 48\", 80 grit - 30",
+      "item_text": "sndg belts, 6\" x 48\", 80 grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10124",
+      "unit_price": "2.90",
+      "line_total": "87.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"sndg\" as \"sanding\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "80 grit",
+              "ours": "80 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 80 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.90",
+          "line_total": "87.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sndg belts, 6\" x 48\", 80 grit"
+    },
+    {
+      "n": 2,
+      "source_text": "hrd hats, orange, 3",
+      "item_text": "hrd hats, orange",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10172",
+      "unit_price": "13.20",
+      "line_total": "39.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"hrd\" as \"hard\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10172",
+          "description": "Hard hat orange ratchet",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "orange",
+              "ours": "orange",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour orange.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.20",
+          "line_total": "39.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hrd hats, orange"
+    },
+    {
+      "n": 3,
+      "source_text": "comp elbows, 1\", 10 ea",
+      "item_text": "comp elbows, 1\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size 1\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1\"",
+              "ours": "3/4 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 1\", this is 3/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.44",
+          "line_total": "74.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1\"",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 1\", this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.84",
+          "line_total": "78.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10067",
+          "description": "Brass compression elbow 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1\"",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 1\", this is 3/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.34",
+          "line_total": "93.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "comp elbows, 1\""
+    },
+    {
+      "n": 4,
+      "source_text": "(6 cs) hrd hats, white full brim your # IT-10123, 7 doz",
+      "item_text": "(6 cs) hrd hats, white full brim",
+      "context_text": null,
+      "part_no": "IT-10123",
+      "qty_text": "7",
+      "uom_text": "doz / 6 cs",
+      "qty": "7",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict",
+        "unit_unclear"
+      ],
+      "sentence": "Number IT-10123 is Sanding belt 6 x 48 in 60 grit, but the other words do not fit it. Please check which one is right.",
+      "notes": [
+        "Read \"hrd\" as \"hard\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "48 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "60 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 6 in. Not written: length (this is 48 in), grit (this is 60 grit).",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "1.97",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We do not know the unit \"doz / 6 cs\" for this item. We sell it by the piece."
+          ]
+        },
+        {
+          "item_id": "IT-10171",
+          "description": "Hard hat white ratchet",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "white",
+              "ours": "white",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour white.",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": null,
+          "unit_price": "10.21",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We do not know the unit \"doz / 6 cs\" for this item. We sell it by the piece."
+          ]
+        }
+      ],
+      "memory_key": "(6 cs) hrd hats, white full brim |  | IT10123"
+    },
+    {
+      "n": 5,
+      "source_text": "4 each pumice hd cleaner, 1 gal.",
+      "item_text": "pumice hd cleaner, 1 gal.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "each",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"hd\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "hd"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10219",
+          "description": "Pumice hand cleaner 1 gal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "1 gal.",
+              "ours": "1 gal",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1 gal.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.28",
+          "line_total": "69.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pumice hd cleaner, 1 gal"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "126.60",
+    "auto": 2,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Howdy,\n\nSorry for the phone picture, the scanner is broken again. Please quote.\n\nHope the storm missed you guys.\n\nThanks!\nMitch Lanphere\nShop Foreman\nBrightwater Tool & Die LLC\n419-555-0135 cell"
+    },
+    {
+      "kind": "image",
+      "name": "photo-6689.jpeg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 159.9,
+    "cost_usd": 0.189776,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "request": {
+    "id": "ex1-001",
+    "sender": "Emmett Okoro <emmett.okoro@quillfeather-printing-works.example>",
+    "subject": "Need a quote by Friday",
+    "date": "Tue, 05 Jan 2027 04:59:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "To whom it may concern,\n\nCould you check 200 ft galvanzed wire rope 3/16\" for me? Please also look at 100 feet tubing 3/8\", plus 600 each hexagon nuts M12 ZP (78-9635). On top of that 150 feet clear hose 1/2\" ID (72-2550) would be needed.\n\nLead time would be good to know too.\n\nRegards,\nEmmett Okoro\nQuillfeather Printing Works",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "11c7ea0ee9728f8d2d18b97003159e20fb23165f06e293a1bdd6f470253994ea",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Quillfeather Printing Works",
+        "buyer_person": "Emmett Okoro",
+        "reference": null,
+        "reply_by": "Friday",
+        "is_request": true,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "200 ft galvanzed wire rope 3/16\"",
+            "context_text": null,
+            "item_text": "galvanzed wire rope 3/16\"",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "galvanized wire rope 3/16 inch"
+          },
+          {
+            "source_text": "100 feet tubing 3/8\"",
+            "context_text": null,
+            "item_text": "tubing 3/8\"",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "feet",
+            "other_text": null,
+            "plain_words": "tubing 3/8 inch"
+          },
+          {
+            "source_text": "600 each hexagon nuts M12 ZP (78-9635)",
+            "context_text": null,
+            "item_text": "hexagon nuts M12 ZP",
+            "part_no": "78-9635",
+            "qty_text": "600",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "hexagon nuts M12 zinc plated"
+          },
+          {
+            "source_text": "150 feet clear hose 1/2\" ID (72-2550)",
+            "context_text": null,
+            "item_text": "clear hose 1/2\" ID",
+            "part_no": "72-2550",
+            "qty_text": "150",
+            "uom_text": "feet",
+            "other_text": null,
+            "plain_words": "clear hose 1/2 inch ID"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 17.0,
+        "cost_usd": 0.022955,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

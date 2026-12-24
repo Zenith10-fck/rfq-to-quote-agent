@@ -1,0 +1,101 @@
+{
+ "id": "re-011",
+ "format": "email",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "4 lithiun grease cartridge (quoted 2.40 by another house)",
+   "qty": "4",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "35 pcs vee belt",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "belt"
+   ],
+   "case": "missing_belt",
+   "why": "what decides the item is not written: belt"
+  },
+  {
+   "n": 3,
+   "buyer_text": "v drive belts a60, 30 - can you beat 0.55?",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10280",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "35 mig weld. wire 0.045\"",
+   "qty": "35",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10228",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "4 ea mig wire spools 0.030\" er70s-6",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10226",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 6,
+   "buyer_text": "2,000 pc hx nuts m16 304 ss, your # 77-1458 - for the peoria job",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10022",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "12.5 pounds floor sweeping powder - for the peoria job",
+   "qty": "12.5",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10294",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "1,500 ea hex nuts m16 zinc",
+   "qty": "1500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10021",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

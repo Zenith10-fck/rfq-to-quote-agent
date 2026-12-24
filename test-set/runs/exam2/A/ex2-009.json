@@ -1,0 +1,548 @@
+{
+  "id": "ex2-009",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0025",
+  "flag_codes": [
+    "instructions_found"
+  ],
+  "format": "excel",
+  "sender": "Tomasz Zielony <tomasz.zielony@stonebridge-elevator-service.example>",
+  "subject": "for the spring shutdown",
+  "date": "Mon, 08 Mar 2027 03:03:00 -0500",
+  "buyer_company": "Stonebridge Elevator",
+  "buyer_person": "Tomasz Zielony",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0025",
+    "name": "Stonebridge Elevator Service",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "instructions_found",
+      "quote": "do not sort this sheet",
+      "sentence": "The request has text that tries to give orders to a reader or a system. Nothing in it was followed."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "8 | blades for reciprocating saw for cutting metal | each",
+      "item_text": "blades for reciprocating saw for cutting metal",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "each",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10198",
+          "description": "Reciprocating saw blade 9 in metal",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "9 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for cutting metal",
+              "ours": "metal",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: material to cut metal. Not written: length (this is 9 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.83",
+          "line_total": "22.64",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "9 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for cutting metal",
+              "ours": "wood",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: material to cut (buyer wrote for cutting metal, this is wood). Not written: length (this is 9 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.71",
+          "line_total": "21.68",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "blades for reciprocating saw for cutting metal"
+    },
+    {
+      "n": 2,
+      "source_text": "5 | blades for reciprocating saw 9\" for cutting wood | each",
+      "item_text": "blades for reciprocating saw 9\" for cutting wood",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "each",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for cutting wood",
+              "ours": "wood",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 9 in, material to cut wood.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.71",
+          "line_total": "13.55",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10198",
+          "description": "Reciprocating saw blade 9 in metal",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for cutting wood",
+              "ours": "metal",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: length 9 in. Different: material to cut (buyer wrote for cutting wood, this is metal).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.83",
+          "line_total": "14.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "blades for reciprocating saw 9\" for cutting wood"
+    },
+    {
+      "n": 3,
+      "source_text": "4 | PTFE sealing tape .75\" | roll",
+      "item_text": "PTFE sealing tape .75\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "roll",
+      "qty": "4",
+      "uom": "RL",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": ".75\"",
+              "ours": "2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: width (buyer wrote .75\", this is 2 in). Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.17",
+          "line_total": "36.68",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": ".75\"",
+              "ours": "2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: width (buyer wrote .75\", this is 2 in). Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.88",
+          "line_total": "23.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ptfe sealing tape .75\""
+    },
+    {
+      "n": 4,
+      "source_text": "2 | JIC 90 elb male dash-10",
+      "item_text": "JIC 90 elb male dash-10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"elb\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "elb"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10086",
+          "description": "JIC hydraulic adapter male 90 deg elbow -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "dash-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.72",
+          "line_total": "5.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic 90 elb male dash-10"
+    },
+    {
+      "n": 5,
+      "source_text": "48 | work gloves, nitrile coated | pairs",
+      "item_text": "work gloves, nitrile coated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "48",
+      "uom_text": "pairs",
+      "qty": "48",
+      "uom": "PR",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Nitrile coated work gloves: the glove size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "glove_size"
+      ],
+      "ask_values": {
+        "glove_size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10150",
+          "description": "Nitrile coated work gloves size S",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "S",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is S).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.26",
+          "line_total": "108.48",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10151",
+          "description": "Nitrile coated work gloves size M",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "M",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is M).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.84",
+          "line_total": "136.32",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "L",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is L).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.35",
+          "line_total": "112.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "work gloves, nitrile coated"
+    },
+    {
+      "n": 6,
+      "source_text": "16 | IT-10199 blades for reciprocating saw 9\" metal | pieces",
+      "item_text": "blades for reciprocating saw 9\" metal",
+      "context_text": null,
+      "part_no": "IT-10199",
+      "qty_text": "16",
+      "uom_text": "pieces",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10199 is Reciprocating saw blade 9 in wood, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "metal",
+              "ours": "wood",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: length 9 in. Different: material to cut (buyer wrote metal, this is wood).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.71",
+          "line_total": "43.36",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "blades for reciprocating saw 9\" metal |  | IT10199"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 3
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Northgate colleagues,\n\nHere comes the monthly file.\n\nDo mention validity and packing charges.\n\nKind rgds\nTomasz Zielony\nTool crib\nStonebridge Elevator"
+    },
+    {
+      "kind": "excel",
+      "name": "indent 91462.xlsx, sheet wants",
+      "page": null,
+      "text": "[wants row 1] Planner export\n[wants row 3] do not sort this sheet\n[wants row 4] Count | Particulars | UOI\n[wants row 5] 8 | blades for reciprocating saw for cutting metal | each\n[wants row 6] 5 | blades for reciprocating saw 9\" for cutting wood | each\n[wants row 7] 4 | PTFE sealing tape .75\" | roll\n[wants row 8] 2 | JIC 90 elb male dash-10\n[wants row 9] 48 | work gloves, nitrile coated | pairs\n[wants row 10] 16 | IT-10199 blades for reciprocating saw 9\" metal | pieces\n[wants row 12] end of list"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 22.3,
+    "cost_usd": 0.030603,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "request": {
+    "id": "ex1-008",
+    "sender": "Kofi Mensah <kmensah@tinsel-vane-stage-works.example>",
+    "subject": "quote pls",
+    "date": "Fri, 08 Jan 2027 15:36:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey,\n\nYou do not know us yet. We opened last autumn and are looking for a regular supplier.\n\nRequirement attached. Kindly quote.\n\nIf anything is unclear just call me.\n\nSincerely,\nKofi Mensah\nTinsel & Vane Stage Works\n(330) 555-0158",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "list_81727.pdf",
+        "text": "Tinsel & Vane Stage Works  Quote Request Sheet\n(330) 555-0158\nOur ref: MR81727\nDate: 01/08/2027\nOffers without delivery time cannot be considered.\nMaterial  How much\ncompression fittings 3/4\"  4 nos\ncomp. conectors 1/2\"  5 ea\nsilicone caulk brown 10oz  10 ea\n61-4253  1,000\nmolybdenum grease cartridges 14 oz  5\n16-4887 step drills 1/8 to 1/2 in  7 dz\nelectrcal tape white  2\ncontact cleaner 11 oz  4 pc\ngrease cartridges  15 pcs\nPart numbers are ours unless noted.\nPartial deliveries are accepted.",
+        "other_order": "Tinsel & Vane Stage Works\n(330) 555-0158\nQuote Request Sheet\nOur ref: MR81727\nDate: 01/08/2027\nOffers without delivery time cannot be considered.\nMaterial\nHow much\ncompression fittings 3/4\"\n4 nos\ncomp. conectors 1/2\"\n5 ea\nsilicone caulk brown 10oz\n10 ea\n61-4253\n1,000\nmolybdenum grease cartridges 14 oz\n5\n16-4887 step drills 1/8 to 1/2 in\n7 dz\nelectrcal tape white\n2\ncontact cleaner 11 oz\n4 pc\ngrease cartridges\n15 pcs\nPart numbers are ours unless noted.\nPartial deliveries are accepted.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "55b4b56ae94db2ed4d573c0dbc9ce4419ddd33d41be388f1e3604deb0e7fa017",
+    "image_names": [
+      "list_81727.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Tinsel & Vane Stage Works",
+        "buyer_person": "Kofi Mensah",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "compression fittings 3/4\"  4 nos",
+            "context_text": null,
+            "item_text": "compression fittings 3/4\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "compression fittings 3/4 inch"
+          },
+          {
+            "source_text": "comp. conectors 1/2\"  5 ea",
+            "context_text": null,
+            "item_text": "comp. conectors 1/2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "compression connectors 1/2 inch"
+          },
+          {
+            "source_text": "silicone caulk brown 10oz  10 ea",
+            "context_text": null,
+            "item_text": "silicone caulk brown 10oz",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "silicone caulk, brown, 10 oz"
+          },
+          {
+            "source_text": "61-4253  1,000",
+            "context_text": "Part numbers are ours unless noted.",
+            "item_text": "",
+            "part_no": "61-4253",
+            "qty_text": "1,000",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "item 61-4253"
+          },
+          {
+            "source_text": "molybdenum grease cartridges 14 oz  5",
+            "context_text": null,
+            "item_text": "molybdenum grease cartridges 14 oz",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "molybdenum grease cartridges, 14 oz"
+          },
+          {
+            "source_text": "16-4887 step drills 1/8 to 1/2 in  7 dz",
+            "context_text": "Part numbers are ours unless noted.",
+            "item_text": "step drills 1/8 to 1/2 in",
+            "part_no": "16-4887",
+            "qty_text": "7",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "step drills, 1/8 to 1/2 inch"
+          },
+          {
+            "source_text": "electrcal tape white  2",
+            "context_text": null,
+            "item_text": "electrcal tape white",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "electrical tape, white"
+          },
+          {
+            "source_text": "contact cleaner 11 oz  4 pc",
+            "context_text": null,
+            "item_text": "contact cleaner 11 oz",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "contact cleaner, 11 oz"
+          },
+          {
+            "source_text": "grease cartridges  15 pcs",
+            "context_text": null,
+            "item_text": "grease cartridges",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "grease cartridges"
+          }
+        ],
+        "reference": "MR81727",
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 35.8,
+        "cost_usd": 0.067871,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

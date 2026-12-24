@@ -1,0 +1,44 @@
+{
+ "id": "ex2-011",
+ "format": "email",
+ "customer_id": "C0015",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "5piece - h/saw blades 24 teeth per inch",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  },
+  {
+   "n": 2,
+   "buyer_text": "6boxes - skt cap screws M10 by 40 blackened with patch",
+   "qty": "6",
+   "uom": "BX",
+   "decision": "choose",
+   "item_id": "IT-10044",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 3,
+   "buyer_text": "2box - carriage-blts 5/16-18 x 2\" heavy duty",
+   "qty": "2",
+   "uom": "BX",
+   "decision": "choose",
+   "item_id": "IT-10053",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  }
+ ]
+}

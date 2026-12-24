@@ -1,0 +1,504 @@
+{
+  "id": "ex1-006",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Caspar Neville <caspar@ironvale-welding-supply.example>",
+  "subject": "Inquiry MRO parts",
+  "date": "Thu, 07 Jan 2027 21:39:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Caspar Neville",
+  "reference": null,
+  "reply_by": "before the weekend",
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "split pins 0.125\" x 1.5\" 35",
+      "item_text": "split pins 0.125\" x 1.5\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10062",
+      "unit_price": "0.09",
+      "line_total": "3.15",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10062",
+          "description": "Cotter pin 1/8 x 1-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.125\"",
+              "ours": "1/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1.5\"",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/8 in, length 1-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "3.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split pins 0.125\" x 1.5\""
+    },
+    {
+      "n": 2,
+      "source_text": "garden rakes 7 pcs",
+      "item_text": "garden rakes",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "pcs",
+      "qty": "7",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10297",
+          "description": "Push broom 24 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "24 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 24 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.02",
+          "line_total": "42.14",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "garden rakes"
+    },
+    {
+      "n": 3,
+      "source_text": "mig welding wire .035\" er70s-6 33 lb spool 5 pc",
+      "item_text": "mig welding wire .035\" er70s-6 33 lb spool",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pc",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10227",
+      "unit_price": "69.10",
+      "line_total": "345.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".035\"",
+              "ours": ".035 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lb",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6, wire size .035 in, spool size 33 lb.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "69.10",
+          "line_total": "345.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig welding wire .035\" er70s-6 33 lb spool"
+    },
+    {
+      "n": 4,
+      "source_text": "grease nipples 1/8 npt 45 deg 10 pcs",
+      "item_text": "grease nipples 1/8 npt 45 deg",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10106",
+      "unit_price": "0.38",
+      "line_total": "3.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "1/8 npt: the usual thread for this item. Our description does not give it."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10106",
+          "description": "Grease fitting 1/8 NPT 45 deg",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "45-deg",
+              "ours": "45 deg",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT, angle 45 deg.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.38",
+          "line_total": "3.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease nipples 1/8 npt 45 deg"
+    },
+    {
+      "n": 5,
+      "source_text": "stick rod 5/32\" e6013 25 lb",
+      "item_text": "stick rod 5/32\" e6013",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "25",
+      "uom_text": "lb",
+      "qty": "25",
+      "uom": "LB",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: electrode type e6013.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10232",
+          "description": "Stick electrode E7018 5/32 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e6013",
+              "ours": "E7018",
+              "status": "disagree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32\"",
+              "ours": "5/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 5/32 in. Different: electrode type (buyer wrote e6013, this is E7018).",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.48",
+          "line_total": "87.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10229",
+          "description": "Stick electrode E6011 1/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e6013",
+              "ours": "E6011",
+              "status": "disagree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32\"",
+              "ours": "1/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: electrode type (buyer wrote e6013, this is E6011), size (buyer wrote 5/32\", this is 1/8 in).",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.49",
+          "line_total": "87.25",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10231",
+          "description": "Stick electrode E7018 1/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e6013",
+              "ours": "E7018",
+              "status": "disagree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32\"",
+              "ours": "1/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: electrode type (buyer wrote e6013, this is E7018), size (buyer wrote 5/32\", this is 1/8 in).",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "2.23",
+          "line_total": "55.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stick rod 5/32\" e6013"
+    },
+    {
+      "n": 6,
+      "source_text": "ring terms 16-14 awg #10 3 packs",
+      "item_text": "ring terms 16-14 awg #10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "packs",
+      "qty": "3",
+      "uom": "PK",
+      "decision": "auto",
+      "item_id": "IT-10245",
+      "unit_price": "9.11",
+      "line_total": "27.33",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10245",
+          "description": "Ring terminal 16-14 AWG #10 (pack of 50)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "awg",
+              "label": "wire size",
+              "written": "16-14 awg",
+              "ours": "16-14 AWG",
+              "status": "agree"
+            },
+            {
+              "attribute": "stud",
+              "label": "stud size",
+              "written": "#10",
+              "ours": "#10",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "50",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire size 16-14 AWG, stud size #10. Not written: pack size (this is 50).",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 1,
+          "unit_price": "9.11",
+          "line_total": "27.33",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ring terms 16-14 awg #10"
+    },
+    {
+      "n": 7,
+      "source_text": "safety helmets white (needed by the 21st) 10",
+      "item_text": "safety helmets white",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10171",
+      "unit_price": "9.90",
+      "line_total": "99.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10171",
+          "description": "Hard hat white ratchet",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "white",
+              "ours": "white",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour white.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.90",
+          "line_total": "99.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "safety helmets white"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "478.78",
+    "auto": 5,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "To whom it may concern,\n\nWe are looking for the material below:\n\nMaterial                                    No. of    UoM\nsplit pins 0.125\" x 1.5\"                    35\ngarden rakes                                7         pcs\nmig welding wire .035\" er70s-6 33 lb spool  5         pc\ngrease nipples 1/8 npt 45 deg               10        pcs\nstick rod 5/32\" e6013                       25        lb\nring terms 16-14 awg #10                    3         packs\nsafety helmets white (needed by the 21st)   10\n\nA reply before the weekend would be lovely.\n\nRegards,\nCaspar Neville\nIronvale Welding Supply"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 21.4,
+    "cost_usd": 0.029357,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

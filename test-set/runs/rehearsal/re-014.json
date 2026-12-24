@@ -1,0 +1,558 @@
+{
+  "id": "re-014",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Kyle Brandvold <kyle@redfern-packaging-systems.example>",
+  "subject": "Quote needed - line down",
+  "date": "Thu, 15 Apr 2027 16:50:00 -0500",
+  "buyer_company": "Redfern Packaging Systems LLC",
+  "buyer_person": "Kyle Brandvold",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | 5 | each | hss jobber length drill bits 5/16\" 135 degree point",
+      "item_text": "hss jobber length drill bits 5/16\" 135 degree point",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "each",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"point\" and \"135 degree\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "point",
+        "135 degree"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10180",
+          "description": "HSS jobber drill bit 5/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/16\"",
+              "ours": "5/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 5/16 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.65",
+          "line_total": "43.25",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss jobber length drill bits 5/16\" 135 degree point"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | 60 | pcs | compression fittings 3/4\"",
+      "item_text": "compression fittings 3/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pcs",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Brass compression connector, Brass compression elbow and Brass compression tee. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.22",
+          "line_total": "433.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10071",
+          "description": "Brass compression tee 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.29",
+          "line_total": "437.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10077",
+          "description": "Brass compression connector 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.23",
+          "line_total": "193.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fittings 3/4\""
+    },
+    {
+      "n": 3,
+      "source_text": "3 | 20 | pieces | 1/2\" hss drl bits",
+      "item_text": "1/2\" hss drl bits",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "pieces",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10182",
+      "unit_price": "7.48",
+      "line_total": "149.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.48",
+          "line_total": "149.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/2\" hss drl bits"
+    },
+    {
+      "n": 4,
+      "source_text": "4 | 100 | feet | galvanized wire rope cable 3/16\"",
+      "item_text": "galvanized wire rope cable 3/16\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "feet",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10260",
+      "unit_price": "0.81",
+      "line_total": "81.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10260",
+          "description": "Wire rope galvanized 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16\"",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.81",
+          "line_total": "81.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galvanized wire rope cable 3/16\""
+    },
+    {
+      "n": 5,
+      "source_text": "5 | 8 | pc | drill bits 1/2\"",
+      "item_text": "drill bits 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "pc",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.48",
+          "line_total": "59.84",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.98",
+          "line_total": "95.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drill bits 1/2\""
+    },
+    {
+      "n": 6,
+      "source_text": "6 | 2 | dozen | 1/4\" qc plugs, air",
+      "item_text": "1/4\" qc plugs, air",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "dozen",
+      "qty": "2",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10087",
+      "unit_price": "2.05",
+      "line_total": "49.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"qc\" as \"quick connect\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10087",
+          "description": "Pneumatic quick coupler plug 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "2.05",
+          "line_total": "49.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/4\" qc plugs, air"
+    },
+    {
+      "n": 7,
+      "source_text": "7 | 2 | pc | 6\" x 48\" sand. belts 100 grit",
+      "item_text": "6\" x 48\" sand. belts 100 grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "pc",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: grit 100 grit.",
+      "notes": [
+        "Read \"sand\" as \"sander\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10125",
+          "description": "Sanding belt 6 x 48 in 120 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "100 grit",
+              "ours": "120 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 100 grit, this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.90",
+          "line_total": "13.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "100 grit",
+              "ours": "80 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 100 grit, this is 80 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.81",
+          "line_total": "5.62",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "100 grit",
+              "ours": "60 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 100 grit, this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.91",
+          "line_total": "3.82",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "6\" x 48\" sand. belts 100 grit"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "279.80",
+    "auto": 3,
+    "choose": 3,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Afternoon,\n\nAttached is what we need for the next PM cycle.\n\nWe take deliveries until 3:30, dock is around back.\n\nThank you,\nKyle Brandvold\nPlant Engineer\nRedfern Packaging Systems LLC\n419-555-0186 cell"
+    },
+    {
+      "kind": "excel",
+      "name": "storeroom_11359.xlsx, sheet MRO list",
+      "page": null,
+      "text": "[MRO list row 1] MRO QUOTE REQUEST\n[MRO list row 2] Prepared by the storeroom\n[MRO list row 4] No | Quantity | Unit | Item Description\n[MRO list row 5] 1 | 5 | each | hss jobber length drill bits 5/16\" 135 degree point\n[MRO list row 6] 2 | 60 | pcs | compression fittings 3/4\"\n[MRO list row 7] 3 | 20 | pieces | 1/2\" hss drl bits\n[MRO list row 8] 4 | 100 | feet | galvanized wire rope cable 3/16\"\n[MRO list row 9] 5 | 8 | pc | drill bits 1/2\"\n[MRO list row 10] 6 | 2 | dozen | 1/4\" qc plugs, air\n[MRO list row 12] 7 | 2 | pc | 6\" x 48\" sand. belts 100 grit"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 29.0,
+    "cost_usd": 0.042642,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

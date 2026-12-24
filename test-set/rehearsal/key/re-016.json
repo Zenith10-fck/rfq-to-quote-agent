@@ -1,0 +1,55 @@
+{
+ "id": "re-016",
+ "format": "pdf",
+ "customer_id": "C0010",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "15 pcs MIG wire spools .023 ER70S-6",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "wire_not_stocked",
+   "why": "no active item has this wire"
+  },
+  {
+   "n": 2,
+   "buyer_text": "2 case ear plugs for hearing protection no cords",
+   "qty": "2",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10169",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "9 elec tp 3/4\" grn.",
+   "qty": "9",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10142",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "30 each brass nipple 1/2\"",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "length"
+   ],
+   "case": "missing_length",
+   "why": "what decides the item is not written: length"
+  }
+ ]
+}

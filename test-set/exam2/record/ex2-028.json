@@ -1,0 +1,150 @@
+{
+ "id": "ex2-028",
+ "contact": "Nilufar Rahimi",
+ "company": "Larkspur Food Machinery Ltd.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "10 off",
+    "wheel brushes, wire 6\""
+   ],
+   "families": [
+    "wire_wheel"
+   ],
+   "words": [
+    {
+     "as": "wheel brushes, wire",
+     "families": [
+      "wire_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "6",
+     "as": "6\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10131"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "20 off",
+    "welding lens shade no. 10"
+   ],
+   "families": [
+    "welding_lens"
+   ],
+   "words": [
+    {
+     "as": "welding lens",
+     "families": [
+      "welding_lens"
+     ]
+    }
+   ],
+   "attrs": {
+    "shade": {
+     "value": "10",
+     "as": "shade no. 10"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10237"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "4 piece",
+    "valves, ball 1-1/4\""
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "valves, ball",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1-1/4",
+     "as": "1-1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10092"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "5 cs",
+    "valves, ball 3/4\" brass"
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "valves, ball",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    },
+    "material": {
+     "value": "brass",
+     "as": "brass"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10091"
+  }
+ ],
+ "drawn_text": null
+}

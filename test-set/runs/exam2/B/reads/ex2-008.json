@@ -1,0 +1,198 @@
+{
+  "request": {
+    "id": "ex2-008",
+    "sender": "Hiroko Tanabe <hiroko.tanabe@copperline-electric-contractors.example>",
+    "subject": "Tender for consumables",
+    "date": "Fri, 05 Mar 2027 05:19:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Northgate colleagues,\n\nOld school: pen and paper. Quote please.\n\nCollection by our own driver is possible.\n\nWith thanks\nHiroko Tanabe\nSite foreman\nCopperline Electric Contractors\nPh. 616.555.0136\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "7649.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "dfa7c3a7eeedd9106eb40542f9d3fd73bc9361fc1c2490fcbefa8e81482db4e7",
+    "image_names": [
+      "7649.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric Contractors",
+        "buyer_person": "Hiroko Tanabe",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "before Friday",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "15 x elbows, compression 3/4 inches",
+            "context_text": null,
+            "item_text": "elbows, compression 3/4 inches",
+            "part_no": null,
+            "qty_text": "15 x",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Compression elbow, 3/4 inch"
+          },
+          {
+            "source_text": "qty 30 nos: sander belts 6 inches by 48 inches 120grit alumina",
+            "context_text": null,
+            "item_text": "sander belts 6 inches by 48 inches 120grit alumina",
+            "part_no": null,
+            "qty_text": "qty 30",
+            "uom_text": "nos",
+            "other_text": ":",
+            "plain_words": "Sander belt, 6 inches by 48 inches, 120 grit, alumina"
+          },
+          {
+            "source_text": "80-grit sander belts 6 inches by 48 inches -> 60 pieces",
+            "context_text": null,
+            "item_text": "80-grit sander belts 6 inches by 48 inches",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pieces",
+            "other_text": "->",
+            "plain_words": "Sander belt, 6 inches by 48 inches, 80 grit"
+          },
+          {
+            "source_text": "16 x elbows, compression 1/2 inches",
+            "context_text": null,
+            "item_text": "elbows, compression 1/2 inches",
+            "part_no": null,
+            "qty_text": "16 x",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Compression elbow, 1/2 inch"
+          },
+          {
+            "source_text": "10 pcs -> wheelbarrow",
+            "context_text": null,
+            "item_text": "wheelbarrow",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": "->",
+            "plain_words": "Wheelbarrow"
+          },
+          {
+            "source_text": "7bx - disposable gloves, nitrile X-Large",
+            "context_text": null,
+            "item_text": "disposable gloves, nitrile X-Large",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "bx",
+            "other_text": "-",
+            "plain_words": "Disposable nitrile gloves, X-Large"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 74.9,
+        "cost_usd": 0.090953,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Copperline Electric Contractors",
+        "buyer_person": "Hiroko Tanabe",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "before Friday",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "15 x elbows, compression 3/4 inches",
+            "context_text": null,
+            "item_text": "elbows, compression 3/4 inches",
+            "part_no": null,
+            "qty_text": "15 x",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Compression elbow, 3/4 inch"
+          },
+          {
+            "source_text": "qty 30 nos: sander belts 6 inches by 48 inches 120grit alumina",
+            "context_text": null,
+            "item_text": "sander belts 6 inches by 48 inches 120grit alumina",
+            "part_no": null,
+            "qty_text": "qty 30",
+            "uom_text": "nos",
+            "other_text": ":",
+            "plain_words": "Sander belt, 6 inches x 48 inches, 120 grit, aluminum oxide"
+          },
+          {
+            "source_text": "80-grit sander belts 6 inches by 48 inches -> 60 pieces",
+            "context_text": null,
+            "item_text": "80-grit sander belts 6 inches by 48 inches",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pieces",
+            "other_text": "->",
+            "plain_words": "Sander belt, 6 inches x 48 inches, 80 grit"
+          },
+          {
+            "source_text": "16 x elbows, compression 1/2 inches",
+            "context_text": null,
+            "item_text": "elbows, compression 1/2 inches",
+            "part_no": null,
+            "qty_text": "16 x",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Compression elbow, 1/2 inch"
+          },
+          {
+            "source_text": "10 pcs -> wheelbarrow",
+            "context_text": null,
+            "item_text": "wheelbarrow",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": "->",
+            "plain_words": "Wheelbarrow"
+          },
+          {
+            "source_text": "7bx - disposable gloves, nitrile X-Large",
+            "context_text": null,
+            "item_text": "disposable gloves, nitrile X-Large",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "bx",
+            "other_text": "-",
+            "plain_words": "Disposable nitrile gloves, size X-Large"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 67.9,
+        "cost_usd": 0.085851,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "id": "ex3-002",
+ "format": "email",
+ "customer_id": "C0023",
+ "is_request": false,
+ "flags": [
+  "not_a_request"
+ ],
+ "lines": []
+}

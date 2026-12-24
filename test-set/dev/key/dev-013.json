@@ -1,0 +1,10 @@
+{
+ "id": "dev-013",
+ "format": "email",
+ "customer_id": "C0013",
+ "is_request": false,
+ "flags": [
+  "not_a_request"
+ ],
+ "lines": []
+}

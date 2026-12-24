@@ -1,0 +1,88 @@
+{
+ "id": "ex3-022",
+ "format": "email",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "33 LB SPOOL MIG WRE .045 REQUIRED: 60 OFF",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10228",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "FOR WOOD RECIP SAW BLDS 9\" REQUIRED: 20 EA - TARGET 1.75 IF POSSIBLE",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10199",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "M12X40 HEX. BOLT STAINLESS REQUIRED: A FEW OFF",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 4,
+   "buyer_text": "9\" RECIP. SAW BLADES FOR METAL REQUIRED: 4 PCS (LAST TIME 0.95 FROM YOU)",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10198",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "DOUBLE-SIDED FOAM TAPE .75\" REQUIRED: 2 RLS",
+   "qty": "2",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10148",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "SANDBELTS 6\"X48\" 60 GRIT ANTISTATIC REQUIRED: 30 PCS",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10123",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 7,
+   "buyer_text": "RP-3177, .030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL REQUIRED: 5 PIECES",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10226",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "dev-009",
+ "contact": "Leonard Voss",
+ "company": "Cinderford Foundry Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "50 lb of E6011 stick electrodes in 1/8\""
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "stick electrodes",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "electrode": {
+     "value": "E6011",
+     "as": "E6011"
+    },
+    "size": {
+     "value": "1/8",
+     "as": "1/8\""
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "lb",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "in"
+   ],
+   "context": [],
+   "base": "IT-10229"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "10 pounds of ER70S-2 TIG rod, 1/16\""
+   ],
+   "families": [
+    "tig_rod"
+   ],
+   "words": [
+    {
+     "as": "TIG rod",
+     "families": [
+      "tig_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "rod_type": {
+     "value": "ER70S-2",
+     "as": "ER70S-2"
+    },
+    "size": {
+     "value": "1/16",
+     "as": "1/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pounds",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10233"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "10 of the same TIG rod in 3/32\""
+   ],
+   "families": [
+    "tig_rod"
+   ],
+   "words": [
+    {
+     "as": "TIG rod",
+     "families": [
+      "tig_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/32",
+     "as": "3/32\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "the",
+    "same",
+    "in"
+   ],
+   "context": [],
+   "base": "IT-10234"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "3 chipping hammers"
+   ],
+   "families": [
+    "chipping_hammer"
+   ],
+   "words": [
+    {
+     "as": "chipping hammers",
+     "families": [
+      "chipping_hammer"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "3",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10238"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "a few tip cleaner sets"
+   ],
+   "families": [
+    "tip_cleaner"
+   ],
+   "words": [
+    {
+     "as": "tip cleaner sets",
+     "families": [
+      "tip_cleaner"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "a few",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10239"
+  }
+ ],
+ "drawn_text": null
+}

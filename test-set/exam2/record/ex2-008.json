@@ -1,0 +1,235 @@
+{
+ "id": "ex2-008",
+ "contact": "Hiroko Tanabe",
+ "company": "Copperline Electric Contractors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "15 x elbows, compression 3/4 inches"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "elbows, compression",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4 inches"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10069"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "qty 30 nos: sander belts 6 inches by 48 inches 120grit alumina"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sander belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6 inches"
+    },
+    "length": {
+     "value": "48",
+     "as": "48 inches"
+    },
+    "grit": {
+     "value": "120",
+     "as": "120grit"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [
+    "alumina"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty",
+    "by"
+   ],
+   "context": [],
+   "base": "IT-10125"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "80-grit sander belts 6 inches by 48 inches -> 60 pieces"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "sander belts",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "grit": {
+     "value": "80",
+     "as": "80-grit"
+    },
+    "width": {
+     "value": "6",
+     "as": "6 inches"
+    },
+    "length": {
+     "value": "48",
+     "as": "48 inches"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "by"
+   ],
+   "context": [],
+   "base": "IT-10124"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "16 x elbows, compression 1/2 inches"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "elbows, compression",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 inches"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "10 pcs -> wheelbarrow"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "wheelbarrow",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10056"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "7bx - disposable gloves, nitrile X-Large"
+   ],
+   "families": [
+    "disposable_gloves"
+   ],
+   "words": [
+    {
+     "as": "disposable gloves, nitrile",
+     "families": [
+      "disposable_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "X-Large"
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10164"
+  }
+ ],
+ "drawn_text": [
+  "Ask Northgate",
+  "15 x elbows, compression 3/4 inches",
+  "qty 30 nos: sander belts 6 inches by 48 inches 120grit alumina",
+  "80-grit sander belts 6 inches by 48 inches -> 60 pieces",
+  "16 x elbows, compression 1/2 inches",
+  "10 pcs -> wheelbarrow",
+  "7bx - disposable gloves, nitrile X-Large",
+  "before Friday"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "request": {
+    "id": "ex2-020",
+    "sender": "Cosimo Ferrante <cosimo.ferrante@brightwater-tool-supply.example>",
+    "subject": "Offerte / quotation please",
+    "date": "Tue, 16 Mar 2027 09:11:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Salutations from the shop floor,\n\nHere comes the monthly file.\n\nNote for all positions of the enclosure: stainless steel.\n\nAwaiting your prompt response.\n\nKind rgds\nCosimo Ferrante\nSite foreman\nBrightwater Tool & Supply LLC\nPh. 330.555.0115",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "tender_75118.pdf",
+        "text": "Brightwater Tool & Supply LLC  Call for prices\nPh. 330.555.0115\nIndent: I/75118\nDated: 16.03.2027\nRates to include delivery to our works.\nWares  UOI  Nos.\nNUTS, HEX M16  120\nM12 X 40 HEX CAP SCREW  400\nHEX CAP SCREW M8 X 25  2000\nWASHERS, FLAT M16  PIECES  600\nSigned: stores department.\nGoods to be marked with our indent number.",
+        "other_order": "Brightwater Tool & Supply LLC\nPh. 330.555.0115\nCall for prices\nIndent: I/75118\nDated: 16.03.2027\nRates to include delivery to our works.\nWares\nUOI\nNos.\nNUTS, HEX M16\n120\nM12 X 40 HEX CAP SCREW\n400\nHEX CAP SCREW M8 X 25\n2000\nWASHERS, FLAT M16\nPIECES\n600\nSigned: stores department.\nGoods to be marked with our indent number.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "d114fe1faecbe82da532abb0a0a31979c17974454b3c56f0b9cb0bdd5c8238fb",
+    "image_names": [
+      "tender_75118.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Supply LLC",
+        "buyer_person": "Cosimo Ferrante",
+        "is_request": true,
+        "reference": "I/75118",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "NUTS, HEX M16  120",
+            "context_text": "Note for all positions of the enclosure: stainless steel.",
+            "item_text": "NUTS, HEX M16",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hex nut, M16, stainless steel"
+          },
+          {
+            "source_text": "M12 X 40 HEX CAP SCREW  400",
+            "context_text": "Note for all positions of the enclosure: stainless steel.",
+            "item_text": "M12 X 40 HEX CAP SCREW",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hex cap screw, M12 x 40mm, stainless steel"
+          },
+          {
+            "source_text": "HEX CAP SCREW M8 X 25  2000",
+            "context_text": "Note for all positions of the enclosure: stainless steel.",
+            "item_text": "HEX CAP SCREW M8 X 25",
+            "part_no": null,
+            "qty_text": "2000",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hex cap screw, M8 x 25mm, stainless steel"
+          },
+          {
+            "source_text": "WASHERS, FLAT M16  PIECES  600",
+            "context_text": "Note for all positions of the enclosure: stainless steel.",
+            "item_text": "WASHERS, FLAT M16",
+            "part_no": null,
+            "qty_text": "600",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "Flat washer, M16, stainless steel"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 20.7,
+        "cost_usd": 0.039737,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

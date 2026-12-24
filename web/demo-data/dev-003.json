@@ -1,0 +1,402 @@
+{
+  "id": "dev-003",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0012",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Granite Peak Purchasing <purchasing@granite-peak-mining-services.example>",
+  "subject": "RFQ GP-20817",
+  "date": "Tue, 17 Nov 2026 14:05:00 -0600",
+  "buyer_company": "Granite Peak Mining Services",
+  "buyer_person": "Denise Okafor",
+  "reference": "GP-20817",
+  "reply_by": "24 Nov 2026",
+  "customer": {
+    "customer_id": "C0012",
+    "name": "Granite Peak Mining Services",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 40 EA JIC ADAPTER MALE STRAIGHT -6",
+      "item_text": "JIC ADAPTER MALE STRAIGHT -6",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "EA",
+      "qty": "40",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10080",
+      "unit_price": "10.72",
+      "line_total": "428.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10080",
+          "description": "JIC hydraulic adapter male straight -6",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-6",
+              "ours": "6",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 6.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "10.72",
+          "line_total": "428.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic adapter male straight -6"
+    },
+    {
+      "n": 2,
+      "source_text": "2 12 EA JIC ADAPTER MALE 90 DEG ELBOW -8",
+      "item_text": "JIC ADAPTER MALE 90 DEG ELBOW -8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "12",
+      "uom_text": "EA",
+      "qty": "12",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10085",
+      "unit_price": "11.97",
+      "line_total": "143.64",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10085",
+          "description": "JIC hydraulic adapter male 90 deg elbow -8",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-8",
+              "ours": "8",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 8.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.97",
+          "line_total": "143.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic adapter male 90 deg elbow -8"
+    },
+    {
+      "n": 3,
+      "source_text": "3 10 EA JIC FITTING -6",
+      "item_text": "JIC FITTING -6",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "EA",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: JIC adapter, male 90 degree elbow and JIC adapter, male straight. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10080",
+          "description": "JIC hydraulic adapter male straight -6",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-6",
+              "ours": "6",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 6.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "10.72",
+          "line_total": "107.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10084",
+          "description": "JIC hydraulic adapter male 90 deg elbow -6",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-6",
+              "ours": "6",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 6.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.29",
+          "line_total": "32.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic fitting -6"
+    },
+    {
+      "n": 4,
+      "source_text": "4 250 FT HYD HOSE 100R2 1/4\"",
+      "item_text": "HYD HOSE 100R2 1/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "FT",
+      "qty": "250",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10265",
+      "unit_price": "4.20",
+      "line_total": "1050.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10265",
+          "description": "Hydraulic hose 100R2 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 100R2, size 1/4 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.20",
+          "line_total": "1050.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hyd hose 100r2 1/4\""
+    },
+    {
+      "n": 5,
+      "source_text": "5 60 FT HYDRAULIC HOSE 1/4 IN",
+      "item_text": "HYDRAULIC HOSE 1/4 IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "FT",
+      "qty": "60",
+      "uom": "FT",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hydraulic hose: the grade is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "grade"
+      ],
+      "ask_values": {
+        "grade": [
+          "100R2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10265",
+          "description": "Hydraulic hose 100R2 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "100R2",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4 in",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: grade (this is 100R2).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.20",
+          "line_total": "252.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hydraulic hose 1/4 in"
+    },
+    {
+      "n": 6,
+      "source_text": "6 6 EA BALL VALVE 1/2\" S/S",
+      "item_text": "BALL VALVE 1/2\" S/S",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "EA",
+      "qty": "6",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10093",
+      "unit_price": "43.76",
+      "line_total": "262.56",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Port not written. We stock full port only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10093",
+          "description": "Ball valve stainless 1/2 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "ss",
+              "ours": "stainless",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: material stainless, size 1/2 in. Not written: port (this is full port).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "43.76",
+          "line_total": "262.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball valve 1/2\" s/s"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1885.00",
+    "auto": 4,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good afternoon,\n\nOur request is attached. Please quote each line.\n\nDenise Okafor\nGranite Peak Mining Services"
+    },
+    {
+      "kind": "pdf",
+      "name": "RFQ_GP-20817.pdf",
+      "page": 1,
+      "text": "Granite Peak Mining Services  REQUEST FOR QUOTATION\nDuluth, Minnesota\nRFQ no: GP-20817\nDate: 17 Nov 2026\nReply by: 24 Nov 2026\nLn  Qty  Unit  Description\n1  40  EA  JIC ADAPTER MALE STRAIGHT -6\n2  12  EA  JIC ADAPTER MALE 90 DEG ELBOW -8\n3  10  EA  JIC FITTING -6\n4  250  FT  HYD HOSE 100R2 1/4\"\n5  60  FT  HYDRAULIC HOSE 1/4 IN\n6  6  EA  BALL VALVE 1/2\" S/S\nDeliver to: Warehouse 2, Duluth.\nRequested by: Denise Okafor"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 42.3,
+    "cost_usd": 0.076682,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

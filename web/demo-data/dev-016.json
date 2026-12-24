@@ -1,0 +1,385 @@
+{
+  "id": "dev-016",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0001",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Harlow Purchasing <purchasing@harlow-fastener-supply.example>",
+  "subject": "Request 7731",
+  "date": "Mon, 07 Dec 2026 09:33:00 -0500",
+  "buyer_company": "Harlow Fastener",
+  "buyer_person": "Theo Marchetti",
+  "reference": "7731",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0001",
+    "name": "Harlow Fastener Supply Inc.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "MRO-8158 25 EA",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "MRO-8158",
+      "qty_text": "25",
+      "uom_text": "EA",
+      "qty": "25",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10116",
+      "unit_price": "2.32",
+      "line_total": "58.00",
+      "reasons": [],
+      "sentence": "Number MRO-8158 is on file and nothing else written disagrees.",
+      "notes": [
+        "Thickness not written. We stock .045 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10116",
+          "description": "Cut-off wheel 5 x .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "5 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": ".045 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 5 in), thickness (this is .045 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.32",
+          "line_total": "58.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | MRO8158"
+    },
+    {
+      "n": 2,
+      "source_text": "MRO-2207 Heat shrink tubing 1/2 in x 4 ft 10 EA",
+      "item_text": "Heat shrink tubing 1/2 in x 4 ft",
+      "context_text": null,
+      "part_no": "MRO-2207",
+      "qty_text": "10",
+      "uom_text": "EA",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10249",
+      "unit_price": "5.56",
+      "line_total": "55.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Number MRO-2207 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10249",
+          "description": "Heat shrink tubing 1/2 in x 4 ft",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4 ft",
+              "ours": "4 ft",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 4 ft.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.56",
+          "line_total": "55.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "heat shrink tubing 1/2 in x 4 ft |  | MRO2207"
+    },
+    {
+      "n": 3,
+      "source_text": "Proof coil chain 3/8 in grade 30 1 roll",
+      "item_text": "Proof coil chain 3/8 in grade 30",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "roll",
+      "qty": "1",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10264",
+      "unit_price": "3.82",
+      "line_total": "955.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10264",
+          "description": "Proof coil chain grade 30 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "grade 30",
+              "ours": "30",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8 in",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 30, size 3/8 in.",
+          "base_uom": "FT",
+          "uom": "RL",
+          "factor": 250,
+          "unit_price": "3.82",
+          "line_total": "955.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "proof coil chain 3/8 in grade 30"
+    },
+    {
+      "n": 4,
+      "source_text": "MRO-5489 Socket head cap screw M5 x 16 100 EA",
+      "item_text": "Socket head cap screw M5 x 16",
+      "context_text": null,
+      "part_no": "MRO-5489",
+      "qty_text": "100",
+      "uom_text": "EA",
+      "qty": "100",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number MRO-5489 is Socket head cap screw M4 x 12 black oxide, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10039",
+          "description": "Socket head cap screw M4 x 12 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M4",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "16",
+              "ours": "12 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m5, this is M4), length (buyer wrote 16, this is 12 mm). Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.88",
+          "line_total": "88.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10040",
+          "description": "Socket head cap screw M5 x 16 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M5",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "16",
+              "ours": "16 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M5, length 16 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "19.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "socket head cap screw m5 x 16 |  | MRO5489"
+    },
+    {
+      "n": 5,
+      "source_text": "Proof coil chain 3/16 in grade 30 FT",
+      "item_text": "Proof coil chain 3/16 in grade 30",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": null,
+      "uom_text": "FT",
+      "qty": null,
+      "uom": "FT",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "No quantity was written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10262",
+          "description": "Proof coil chain grade 30 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "grade 30",
+              "ours": "30",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16 in",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 30, size 3/16 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "2.36",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "No quantity was written."
+          ]
+        }
+      ],
+      "memory_key": "proof coil chain 3/16 in grade 30"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1068.60",
+    "auto": 3,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Please see attached request 7731.\n\nTheo Marchetti\nHarlow Fastener"
+    },
+    {
+      "kind": "pdf",
+      "name": "REQ7731.pdf",
+      "page": 1,
+      "text": "Harlow Fastener  Purchase request\nPurchasing department\nRequest: 7731\nDayton, OH\nIssued: 12/07/2026\nOur part  Description  Qty  UOM\nMRO-8158  25  EA\nMRO-2207  Heat shrink tubing 1/2 in x 4 ft  10  EA\nProof coil chain 3/8 in grade 30  1  roll\nMRO-5489  Socket head cap screw M5 x 16  100  EA\nProof coil chain 3/16 in grade 30  FT\nBuyer: Theo Marchetti"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 23.7,
+    "cost_usd": 0.046254,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,387 @@
+{
+ "id": "re-008",
+ "contact": "Russ Dykstra",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "roller chain boxes, 10-ft",
+    "9",
+    "boxes",
+    ""
+   ],
+   "families": [
+    "roller_chain"
+   ],
+   "words": [
+    {
+     "as": "roller chain boxes",
+     "families": [
+      "roller_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "10",
+     "as": "10-ft"
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10284"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "socket head cap screw, M8 x 35mm, grade 14.9",
+    "4",
+    "box",
+    ""
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "socket head cap screw",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "35",
+     "as": "35mm"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [
+    "grade 14.9"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10043"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "weld rods, 5/32 in, E7018",
+    "8",
+    "boxes",
+    ""
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "weld rods",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/32",
+     "as": "5/32 in"
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E7018"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10232"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "tape, 2 in",
+    "7",
+    "rl",
+    ""
+   ],
+   "families": [
+    "antislip_tape",
+    "duct_tape",
+    "electrical_tape",
+    "foam_tape",
+    "foil_tape",
+    "masking_tape",
+    "packing_tape",
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "tape",
+     "families": [
+      "antislip_tape",
+      "duct_tape",
+      "electrical_tape",
+      "foam_tape",
+      "foil_tape",
+      "masking_tape",
+      "packing_tape",
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "rl",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10137"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "washer, M8",
+    "150",
+    "pc",
+    ""
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washer",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10028"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "flat wash, M8, zinc finish",
+    "8",
+    "boxes of 200",
+    ""
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat wash",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc finish"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "boxes",
+   "pack": "200",
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10027"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "hyd. hose line, 3/4 in, SAE 100R2",
+    "40",
+    "ft",
+    ""
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "hyd. hose line",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4 in"
+    },
+    "grade": {
+     "value": "100R2",
+     "as": "SAE 100R2"
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10266"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "ball vlvs., 1-1/4 in, brass full port",
+    "3",
+    "boxes",
+    ""
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "ball vlvs.",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1-1/4",
+     "as": "1-1/4 in"
+    },
+    "material": {
+     "value": "brass",
+     "as": "brass"
+    },
+    "port": {
+     "value": "full port",
+     "as": "full port"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10092"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "flt washers, M12, stainless",
+    "9",
+    "boxes",
+    "IT-10806"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flt washers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless"
+    }
+   },
+   "number": {
+    "kind": "badours",
+    "as": "IT-10806"
+   },
+   "qty_text": "9",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10031"
+  }
+ ],
+ "drawn_text": null
+}

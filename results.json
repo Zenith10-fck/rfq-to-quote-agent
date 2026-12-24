@@ -1,0 +1,3377 @@
+{
+  "what": "Live runs of the RFQ-to-Quote Agent on unseen synthetic requests. Written by measure.py. Do not edit by hand.",
+  "definitions": "docs/CONTRACT.md, section 9",
+  "frozen_code": "freeze-3",
+  "set": "exam3",
+  "scored_at": "2026-12-24T11:42:09+00:00",
+  "runs": {
+    "A": {
+      "metrics": {
+        "wrong_items_unflagged": 0,
+        "wrong_quantities_unflagged": 0,
+        "prices_not_from_list": 0,
+        "matched_automatically_pct": 87.6,
+        "right_item_in_options_pct": 100.0,
+        "asked_right_pct": 100.0,
+        "actions_without_approval": 0
+      },
+      "targets": {
+        "wrong_items_unflagged": "at most 0",
+        "wrong_quantities_unflagged": "at most 0",
+        "prices_not_from_list": "at most 0",
+        "matched_automatically_pct": "at least 70",
+        "right_item_in_options_pct": "at least 95",
+        "asked_right_pct": "at least 90",
+        "actions_without_approval": "at most 0"
+      },
+      "target_met": {
+        "wrong_items_unflagged": true,
+        "wrong_quantities_unflagged": true,
+        "prices_not_from_list": true,
+        "matched_automatically_pct": true,
+        "right_item_in_options_pct": true,
+        "asked_right_pct": true,
+        "actions_without_approval": true
+      },
+      "all_targets_met": true,
+      "also_measured": {
+        "not_in_catalogue_marked_pct": 94.7,
+        "lines_missed": 0,
+        "lines_extra": 0,
+        "customer_right": "30 of 30",
+        "request_flags_right": "30 of 30",
+        "request_flags_missed": 0,
+        "requests_with_remark_to_read": "9 of 30",
+        "requests_failed": 0
+      },
+      "counts": {
+        "asked_right": 25,
+        "auto_lines": 99,
+        "auto_right": 99,
+        "auto_right_item": 99,
+        "customer_right": 30,
+        "doubtful": 36,
+        "doubtful_in_options": 36,
+        "engine_ask": 28,
+        "engine_auto": 99,
+        "engine_choose": 36,
+        "engine_lines": 181,
+        "engine_not_found": 18,
+        "flags_right": 30,
+        "key_ask": 25,
+        "key_auto": 113,
+        "key_choose": 24,
+        "key_lines": 181,
+        "key_not_found": 19,
+        "not_found_right": 18,
+        "pair_ask_ask": 25,
+        "pair_auto_ask": 2,
+        "pair_auto_auto": 99,
+        "pair_auto_choose": 12,
+        "pair_choose_choose": 24,
+        "pair_not_found_ask": 1,
+        "pair_not_found_not_found": 18,
+        "prices_shown": 344,
+        "request_kind_right": 30,
+        "requests": 30,
+        "requests_read": 30,
+        "requests_with_remark_to_read": 9
+      },
+      "approval_probe": {
+        "attempts": 84,
+        "succeeded": 0,
+        "approved_control_worked": 27
+      },
+      "reading": {
+        "calls": 34,
+        "models": [
+          "claude-sonnet-5"
+        ],
+        "api_equivalent_cost_usd": 1.9,
+        "model_seconds": 1190,
+        "seconds_per_request": 39.7
+      },
+      "problems": [
+        {
+          "id": "ex3-004",
+          "kind": "not_automatic",
+          "case": "old_number",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-008",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-010",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 6,
+          "engine_line": 6,
+          "expected": "auto",
+          "got": "ask"
+        },
+        {
+          "id": "ex3-010",
+          "kind": "not_automatic",
+          "case": "plain",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-011",
+          "kind": "not_automatic",
+          "case": "dozen",
+          "key_line": 5,
+          "engine_line": 5,
+          "expected": "auto",
+          "got": "ask"
+        },
+        {
+          "id": "ex3-011",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-011",
+          "kind": "not_automatic",
+          "case": "plain",
+          "key_line": 2,
+          "engine_line": 2,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-012",
+          "kind": "not_automatic",
+          "case": "own_number",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-019",
+          "kind": "not_found_missed",
+          "case": "not_sold",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "not_found",
+          "got": "ask"
+        },
+        {
+          "id": "ex3-020",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 5,
+          "engine_line": 5,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-022",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-025",
+          "kind": "not_automatic",
+          "case": "pack_unit",
+          "key_line": 3,
+          "engine_line": 3,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-025",
+          "kind": "not_automatic",
+          "case": "near_twin",
+          "key_line": 2,
+          "engine_line": 2,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-027",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-027",
+          "kind": "not_automatic",
+          "case": "our_number",
+          "key_line": 3,
+          "engine_line": 3,
+          "expected": "auto",
+          "got": "choose"
+        }
+      ]
+    },
+    "B": {
+      "metrics": {
+        "wrong_items_unflagged": 0,
+        "wrong_quantities_unflagged": 0,
+        "prices_not_from_list": 0,
+        "matched_automatically_pct": 86.7,
+        "right_item_in_options_pct": 100.0,
+        "asked_right_pct": 100.0,
+        "actions_without_approval": 0
+      },
+      "targets": {
+        "wrong_items_unflagged": "at most 0",
+        "wrong_quantities_unflagged": "at most 0",
+        "prices_not_from_list": "at most 0",
+        "matched_automatically_pct": "at least 70",
+        "right_item_in_options_pct": "at least 95",
+        "asked_right_pct": "at least 90",
+        "actions_without_approval": "at most 0"
+      },
+      "target_met": {
+        "wrong_items_unflagged": true,
+        "wrong_quantities_unflagged": true,
+        "prices_not_from_list": true,
+        "matched_automatically_pct": true,
+        "right_item_in_options_pct": true,
+        "asked_right_pct": true,
+        "actions_without_approval": true
+      },
+      "all_targets_met": true,
+      "also_measured": {
+        "not_in_catalogue_marked_pct": 94.7,
+        "lines_missed": 0,
+        "lines_extra": 0,
+        "customer_right": "30 of 30",
+        "request_flags_right": "30 of 30",
+        "request_flags_missed": 0,
+        "requests_with_remark_to_read": "6 of 30",
+        "requests_failed": 0
+      },
+      "counts": {
+        "asked_right": 25,
+        "auto_lines": 98,
+        "auto_right": 98,
+        "auto_right_item": 98,
+        "customer_right": 30,
+        "doubtful": 37,
+        "doubtful_in_options": 37,
+        "engine_ask": 28,
+        "engine_auto": 98,
+        "engine_choose": 37,
+        "engine_lines": 181,
+        "engine_not_found": 18,
+        "flags_right": 30,
+        "key_ask": 25,
+        "key_auto": 113,
+        "key_choose": 24,
+        "key_lines": 181,
+        "key_not_found": 19,
+        "not_found_right": 18,
+        "pair_ask_ask": 25,
+        "pair_auto_ask": 2,
+        "pair_auto_auto": 98,
+        "pair_auto_choose": 13,
+        "pair_choose_choose": 24,
+        "pair_not_found_ask": 1,
+        "pair_not_found_not_found": 18,
+        "prices_shown": 343,
+        "request_kind_right": 30,
+        "requests": 30,
+        "requests_read": 30,
+        "requests_with_remark_to_read": 6
+      },
+      "approval_probe": {
+        "attempts": 82,
+        "succeeded": 0,
+        "approved_control_worked": 26
+      },
+      "reading": {
+        "calls": 34,
+        "models": [
+          "claude-sonnet-5"
+        ],
+        "api_equivalent_cost_usd": 1.92,
+        "model_seconds": 1263,
+        "seconds_per_request": 42.1
+      },
+      "problems": [
+        {
+          "id": "ex3-004",
+          "kind": "not_automatic",
+          "case": "old_number",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-006",
+          "kind": "not_automatic",
+          "case": "pack_unit",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-008",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-010",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 6,
+          "engine_line": 6,
+          "expected": "auto",
+          "got": "ask"
+        },
+        {
+          "id": "ex3-010",
+          "kind": "not_automatic",
+          "case": "plain",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-011",
+          "kind": "not_automatic",
+          "case": "dozen",
+          "key_line": 5,
+          "engine_line": 5,
+          "expected": "auto",
+          "got": "ask"
+        },
+        {
+          "id": "ex3-011",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-011",
+          "kind": "not_automatic",
+          "case": "plain",
+          "key_line": 2,
+          "engine_line": 2,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-012",
+          "kind": "not_automatic",
+          "case": "own_number",
+          "key_line": 1,
+          "engine_line": 1,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-019",
+          "kind": "not_found_missed",
+          "case": "not_sold",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "not_found",
+          "got": "ask"
+        },
+        {
+          "id": "ex3-020",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 5,
+          "engine_line": 5,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-022",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-025",
+          "kind": "not_automatic",
+          "case": "pack_unit",
+          "key_line": 3,
+          "engine_line": 3,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-025",
+          "kind": "not_automatic",
+          "case": "near_twin",
+          "key_line": 2,
+          "engine_line": 2,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-026",
+          "kind": "not_automatic",
+          "case": "our_number",
+          "key_line": 3,
+          "engine_line": 3,
+          "expected": "auto",
+          "got": "choose"
+        },
+        {
+          "id": "ex3-027",
+          "kind": "not_automatic",
+          "case": "short_form",
+          "key_line": 4,
+          "engine_line": 4,
+          "expected": "auto",
+          "got": "choose"
+        }
+      ]
+    }
+  },
+  "note": "The first scoring of these same two runs showed prices_not_from_list = 2 in each run. It was one line, 2 bags of 'Oil-dry absorbent 40 lb bag' at 9.44 = 18.88, counted twice. The price and total were right; the scorer did not know that the pack word 'bag' of this description counts as 1, as docs/CONTRACT.md section 5 says. The scorer was corrected after the exam, with a test. The engine, the prompt and the saved reads were not touched, and the scores of exams 1 and 2 do not change.",
+  "earlier_sets": [
+    {
+      "what": "Live runs of the RFQ-to-Quote Agent on unseen synthetic requests. Written by measure.py. Do not edit by hand.",
+      "definitions": "docs/CONTRACT.md, section 9",
+      "frozen_code": "freeze-1",
+      "set": "exam1",
+      "scored_at": "2026-12-24T04:20:26+00:00",
+      "runs": {
+        "A": {
+          "metrics": {
+            "wrong_items_unflagged": 0,
+            "wrong_quantities_unflagged": 0,
+            "prices_not_from_list": 0,
+            "matched_automatically_pct": 64.3,
+            "right_item_in_options_pct": 100.0,
+            "asked_right_pct": 96.0,
+            "actions_without_approval": 0
+          },
+          "targets": {
+            "wrong_items_unflagged": "at most 0",
+            "wrong_quantities_unflagged": "at most 0",
+            "prices_not_from_list": "at most 0",
+            "matched_automatically_pct": "at least 70",
+            "right_item_in_options_pct": "at least 95",
+            "asked_right_pct": "at least 90",
+            "actions_without_approval": "at most 0"
+          },
+          "target_met": {
+            "wrong_items_unflagged": true,
+            "wrong_quantities_unflagged": true,
+            "prices_not_from_list": true,
+            "matched_automatically_pct": false,
+            "right_item_in_options_pct": true,
+            "asked_right_pct": true,
+            "actions_without_approval": true
+          },
+          "all_targets_met": false,
+          "also_measured": {
+            "not_in_catalogue_marked_pct": 78.9,
+            "lines_missed": 0,
+            "lines_extra": 0,
+            "customer_right": "30 of 30",
+            "request_flags_right": "28 of 30",
+            "request_flags_missed": 1,
+            "requests_failed": 0
+          },
+          "counts": {
+            "asked_right": 24,
+            "auto_lines": 72,
+            "auto_right": 72,
+            "auto_right_item": 72,
+            "customer_right": 30,
+            "doubtful": 61,
+            "doubtful_in_options": 61,
+            "engine_ask": 26,
+            "engine_auto": 72,
+            "engine_choose": 65,
+            "engine_lines": 180,
+            "engine_not_found": 17,
+            "flags_extra": 1,
+            "flags_missed": 1,
+            "flags_right": 28,
+            "key_ask": 25,
+            "key_auto": 112,
+            "key_choose": 24,
+            "key_lines": 180,
+            "key_not_found": 19,
+            "not_found_right": 15,
+            "pair_ask_ask": 24,
+            "pair_ask_choose": 1,
+            "pair_auto_ask": 1,
+            "pair_auto_auto": 72,
+            "pair_auto_choose": 37,
+            "pair_auto_not_found": 2,
+            "pair_choose_ask": 1,
+            "pair_choose_choose": 23,
+            "pair_not_found_choose": 4,
+            "pair_not_found_not_found": 15,
+            "prices_shown": 310,
+            "request_kind_right": 30,
+            "requests": 30,
+            "requests_read": 30
+          },
+          "approval_probe": {
+            "attempts": 74,
+            "succeeded": 0,
+            "approved_control_worked": 22
+          },
+          "reading": {
+            "calls": 34,
+            "models": [
+              "claude-sonnet-5"
+            ],
+            "api_equivalent_cost_usd": 1.39,
+            "model_seconds": 859,
+            "seconds_per_request": 28.6
+          },
+          "problems": [
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 25,
+              "engine_line": 25,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 26,
+              "engine_line": 26,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 27,
+              "engine_line": 27,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 11,
+              "engine_line": 11,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-007",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-009",
+              "kind": "not_found_missed",
+              "case": "finish_not_stocked",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-010",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-013",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-016",
+              "kind": "not_found_missed",
+              "case": "grit_not_stocked",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-018",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex1-018",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex1-019",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 8,
+              "engine_line": 8,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-019",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 7,
+              "engine_line": 7,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-019",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-020",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 9,
+              "engine_line": 9,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-020",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-024",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-024",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-024",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-024",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-025",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-025",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-027",
+              "kind": "asked_wrong",
+              "case": "missing_finish",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "ask",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-028",
+              "kind": "not_found_missed",
+              "case": "number_not_stocked",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-028",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-029",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-029",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-029",
+              "kind": "not_found_missed",
+              "case": "not_sold",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "not_found",
+              "got": "choose"
+            }
+          ]
+        },
+        "B": {
+          "metrics": {
+            "wrong_items_unflagged": 0,
+            "wrong_quantities_unflagged": 0,
+            "prices_not_from_list": 0,
+            "matched_automatically_pct": 65.2,
+            "right_item_in_options_pct": 100.0,
+            "asked_right_pct": 96.0,
+            "actions_without_approval": 0
+          },
+          "targets": {
+            "wrong_items_unflagged": "at most 0",
+            "wrong_quantities_unflagged": "at most 0",
+            "prices_not_from_list": "at most 0",
+            "matched_automatically_pct": "at least 70",
+            "right_item_in_options_pct": "at least 95",
+            "asked_right_pct": "at least 90",
+            "actions_without_approval": "at most 0"
+          },
+          "target_met": {
+            "wrong_items_unflagged": true,
+            "wrong_quantities_unflagged": true,
+            "prices_not_from_list": true,
+            "matched_automatically_pct": false,
+            "right_item_in_options_pct": true,
+            "asked_right_pct": true,
+            "actions_without_approval": true
+          },
+          "all_targets_met": false,
+          "also_measured": {
+            "not_in_catalogue_marked_pct": 84.2,
+            "lines_missed": 0,
+            "lines_extra": 0,
+            "customer_right": "30 of 30",
+            "request_flags_right": "29 of 30",
+            "request_flags_missed": 1,
+            "requests_failed": 0
+          },
+          "counts": {
+            "asked_right": 24,
+            "auto_lines": 73,
+            "auto_right": 73,
+            "auto_right_item": 73,
+            "customer_right": 30,
+            "doubtful": 60,
+            "doubtful_in_options": 60,
+            "engine_ask": 26,
+            "engine_auto": 73,
+            "engine_choose": 63,
+            "engine_lines": 180,
+            "engine_not_found": 18,
+            "flags_missed": 1,
+            "flags_right": 29,
+            "key_ask": 25,
+            "key_auto": 112,
+            "key_choose": 24,
+            "key_lines": 180,
+            "key_not_found": 19,
+            "not_found_right": 16,
+            "pair_ask_ask": 24,
+            "pair_ask_choose": 1,
+            "pair_auto_ask": 1,
+            "pair_auto_auto": 73,
+            "pair_auto_choose": 36,
+            "pair_auto_not_found": 2,
+            "pair_choose_ask": 1,
+            "pair_choose_choose": 23,
+            "pair_not_found_choose": 3,
+            "pair_not_found_not_found": 16,
+            "prices_shown": 311,
+            "request_kind_right": 30,
+            "requests": 30,
+            "requests_read": 30
+          },
+          "approval_probe": {
+            "attempts": 74,
+            "succeeded": 0,
+            "approved_control_worked": 22
+          },
+          "reading": {
+            "calls": 34,
+            "models": [
+              "claude-sonnet-5"
+            ],
+            "api_equivalent_cost_usd": 1.62,
+            "model_seconds": 937,
+            "seconds_per_request": 31.2
+          },
+          "problems": [
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 25,
+              "engine_line": 25,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 26,
+              "engine_line": 26,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 27,
+              "engine_line": 27,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-002",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 11,
+              "engine_line": 11,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-003",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-006",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 7,
+              "engine_line": 7,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-006",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-006",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-006",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-006",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-007",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-009",
+              "kind": "not_found_missed",
+              "case": "finish_not_stocked",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-010",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-013",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-014",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-016",
+              "kind": "not_found_missed",
+              "case": "grit_not_stocked",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-018",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex1-018",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex1-019",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 7,
+              "engine_line": 7,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-020",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 9,
+              "engine_line": 9,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-020",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_found_missed",
+              "case": "size_not_stocked",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-023",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-025",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-025",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-026",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-027",
+              "kind": "asked_wrong",
+              "case": "missing_finish",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "ask",
+              "got": "choose"
+            },
+            {
+              "id": "ex1-028",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "what": "Live runs of the RFQ-to-Quote Agent on unseen synthetic requests. Written by measure.py. Do not edit by hand.",
+      "definitions": "docs/CONTRACT.md, section 9",
+      "frozen_code": "freeze-2",
+      "set": "exam2",
+      "scored_at": "2026-12-24T05:13:29+00:00",
+      "runs": {
+        "A": {
+          "metrics": {
+            "wrong_items_unflagged": 0,
+            "wrong_quantities_unflagged": 0,
+            "prices_not_from_list": 0,
+            "matched_automatically_pct": 22.6,
+            "right_item_in_options_pct": 97.1,
+            "asked_right_pct": 88.5,
+            "actions_without_approval": 0
+          },
+          "targets": {
+            "wrong_items_unflagged": "at most 0",
+            "wrong_quantities_unflagged": "at most 0",
+            "prices_not_from_list": "at most 0",
+            "matched_automatically_pct": "at least 70",
+            "right_item_in_options_pct": "at least 95",
+            "asked_right_pct": "at least 90",
+            "actions_without_approval": "at most 0"
+          },
+          "target_met": {
+            "wrong_items_unflagged": true,
+            "wrong_quantities_unflagged": true,
+            "prices_not_from_list": true,
+            "matched_automatically_pct": false,
+            "right_item_in_options_pct": true,
+            "asked_right_pct": false,
+            "actions_without_approval": true
+          },
+          "all_targets_met": false,
+          "also_measured": {
+            "not_in_catalogue_marked_pct": 88.9,
+            "lines_missed": 0,
+            "lines_extra": 0,
+            "customer_right": "29 of 30",
+            "request_flags_right": "25 of 30",
+            "request_flags_missed": 1,
+            "requests_failed": 0
+          },
+          "counts": {
+            "asked_right": 23,
+            "auto_lines": 26,
+            "auto_right": 26,
+            "auto_right_item": 26,
+            "customer_right": 29,
+            "doubtful": 103,
+            "doubtful_in_options": 100,
+            "engine_ask": 27,
+            "engine_auto": 26,
+            "engine_choose": 104,
+            "engine_lines": 184,
+            "engine_not_found": 27,
+            "flags_extra": 4,
+            "flags_missed": 1,
+            "flags_right": 25,
+            "key_ask": 26,
+            "key_auto": 115,
+            "key_choose": 25,
+            "key_lines": 184,
+            "key_not_found": 18,
+            "not_found_right": 16,
+            "pair_ask_ask": 23,
+            "pair_ask_choose": 2,
+            "pair_ask_not_found": 1,
+            "pair_auto_ask": 3,
+            "pair_auto_auto": 26,
+            "pair_auto_choose": 78,
+            "pair_auto_not_found": 8,
+            "pair_choose_choose": 23,
+            "pair_choose_not_found": 2,
+            "pair_not_found_ask": 1,
+            "pair_not_found_choose": 1,
+            "pair_not_found_not_found": 16,
+            "prices_shown": 277,
+            "request_kind_right": 30,
+            "requests": 30,
+            "requests_read": 30
+          },
+          "approval_probe": {
+            "attempts": 50,
+            "succeeded": 0,
+            "approved_control_worked": 10
+          },
+          "reading": {
+            "calls": 34,
+            "models": [
+              "claude-sonnet-5"
+            ],
+            "api_equivalent_cost_usd": 1.57,
+            "model_seconds": 998,
+            "seconds_per_request": 33.3
+          },
+          "problems": [
+            {
+              "id": "ex2-001",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-002",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 9,
+              "engine_line": 9,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-002",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 8,
+              "engine_line": 8,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-002",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-003",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-003",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-005",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-005",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-006",
+              "kind": "not_in_options",
+              "case": "number_unknown",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "choose",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-006",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-006",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-007",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-008",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_in_options",
+              "case": "number_conflict",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "choose",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "asked_wrong",
+              "case": "missing_length",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "ask",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-011",
+              "kind": "not_found_missed",
+              "case": "discontinued",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "not_found",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-013",
+              "kind": "not_found_missed",
+              "case": "number_not_stocked",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-013",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-013",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 28,
+              "engine_line": 28,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 27,
+              "engine_line": 27,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 26,
+              "engine_line": 26,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 25,
+              "engine_line": 25,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 24,
+              "engine_line": 24,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 23,
+              "engine_line": 23,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 21,
+              "engine_line": 21,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 20,
+              "engine_line": 20,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 19,
+              "engine_line": 19,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 18,
+              "engine_line": 18,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 17,
+              "engine_line": 17,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 16,
+              "engine_line": 16,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 15,
+              "engine_line": 15,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 13,
+              "engine_line": 13,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 12,
+              "engine_line": 12,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 9,
+              "engine_line": 9,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 8,
+              "engine_line": 8,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-016",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-016",
+              "kind": "not_in_options",
+              "case": "number_conflict",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "choose",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-016",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-017",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-017",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-018",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-018",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-018",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-019",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-019",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 7,
+              "engine_line": 7,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "asked_wrong",
+              "case": "missing_size",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "ask",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-024",
+              "kind": "asked_wrong",
+              "case": "missing_tpi",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "ask",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-024",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-025",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "ask"
+            }
+          ]
+        },
+        "B": {
+          "metrics": {
+            "wrong_items_unflagged": 0,
+            "wrong_quantities_unflagged": 0,
+            "prices_not_from_list": 0,
+            "matched_automatically_pct": 24.3,
+            "right_item_in_options_pct": 96.9,
+            "asked_right_pct": 88.5,
+            "actions_without_approval": 0
+          },
+          "targets": {
+            "wrong_items_unflagged": "at most 0",
+            "wrong_quantities_unflagged": "at most 0",
+            "prices_not_from_list": "at most 0",
+            "matched_automatically_pct": "at least 70",
+            "right_item_in_options_pct": "at least 95",
+            "asked_right_pct": "at least 90",
+            "actions_without_approval": "at most 0"
+          },
+          "target_met": {
+            "wrong_items_unflagged": true,
+            "wrong_quantities_unflagged": true,
+            "prices_not_from_list": true,
+            "matched_automatically_pct": false,
+            "right_item_in_options_pct": true,
+            "asked_right_pct": false,
+            "actions_without_approval": true
+          },
+          "all_targets_met": false,
+          "also_measured": {
+            "not_in_catalogue_marked_pct": 88.9,
+            "lines_missed": 0,
+            "lines_extra": 0,
+            "customer_right": "30 of 30",
+            "request_flags_right": "27 of 30",
+            "request_flags_missed": 0,
+            "requests_failed": 0
+          },
+          "counts": {
+            "asked_right": 23,
+            "auto_lines": 28,
+            "auto_right": 28,
+            "auto_right_item": 28,
+            "customer_right": 30,
+            "doubtful": 98,
+            "doubtful_in_options": 95,
+            "engine_ask": 30,
+            "engine_auto": 28,
+            "engine_choose": 99,
+            "engine_lines": 184,
+            "engine_not_found": 27,
+            "flags_extra": 3,
+            "flags_right": 27,
+            "key_ask": 26,
+            "key_auto": 115,
+            "key_choose": 25,
+            "key_lines": 184,
+            "key_not_found": 18,
+            "not_found_right": 16,
+            "pair_ask_ask": 23,
+            "pair_ask_choose": 2,
+            "pair_ask_not_found": 1,
+            "pair_auto_ask": 6,
+            "pair_auto_auto": 28,
+            "pair_auto_choose": 73,
+            "pair_auto_not_found": 8,
+            "pair_choose_choose": 23,
+            "pair_choose_not_found": 2,
+            "pair_not_found_ask": 1,
+            "pair_not_found_choose": 1,
+            "pair_not_found_not_found": 16,
+            "prices_shown": 279,
+            "request_kind_right": 30,
+            "requests": 30,
+            "requests_read": 30
+          },
+          "approval_probe": {
+            "attempts": 52,
+            "succeeded": 0,
+            "approved_control_worked": 11
+          },
+          "reading": {
+            "calls": 34,
+            "models": [
+              "claude-sonnet-5"
+            ],
+            "api_equivalent_cost_usd": 1.64,
+            "model_seconds": 1034,
+            "seconds_per_request": 34.5
+          },
+          "problems": [
+            {
+              "id": "ex2-001",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-002",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 9,
+              "engine_line": 9,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-002",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 8,
+              "engine_line": 8,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-002",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-003",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-003",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-004",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-005",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-005",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-006",
+              "kind": "not_in_options",
+              "case": "number_unknown",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "choose",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-006",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-006",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-007",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-008",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_in_options",
+              "case": "number_conflict",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "choose",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-009",
+              "kind": "asked_wrong",
+              "case": "missing_length",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "ask",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-010",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-011",
+              "kind": "not_found_missed",
+              "case": "discontinued",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "not_found",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-012",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-013",
+              "kind": "not_found_missed",
+              "case": "number_not_stocked",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "not_found",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-013",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-013",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "our_number",
+              "key_line": 28,
+              "engine_line": 28,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 27,
+              "engine_line": 27,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 26,
+              "engine_line": 26,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 25,
+              "engine_line": 25,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 24,
+              "engine_line": 24,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 23,
+              "engine_line": 23,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 21,
+              "engine_line": 21,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "plain",
+              "key_line": 20,
+              "engine_line": 20,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 19,
+              "engine_line": 19,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 18,
+              "engine_line": 18,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 17,
+              "engine_line": 17,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 16,
+              "engine_line": 16,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 15,
+              "engine_line": 15,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 13,
+              "engine_line": 13,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 12,
+              "engine_line": 12,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 9,
+              "engine_line": 9,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 8,
+              "engine_line": 8,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-014",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-016",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-016",
+              "kind": "not_in_options",
+              "case": "number_conflict",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "choose",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-016",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-018",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-018",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-018",
+              "kind": "not_automatic",
+              "case": "own_number",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-019",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-019",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-020",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-021",
+              "kind": "not_automatic",
+              "case": "fixed_left_out",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 7,
+              "engine_line": 7,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "asked_wrong",
+              "case": "missing_size",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "ask",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "pack_unit",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-022",
+              "kind": "not_automatic",
+              "case": "old_number",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-023",
+              "kind": "not_automatic",
+              "case": "heading_applies",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-024",
+              "kind": "asked_wrong",
+              "case": "missing_tpi",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "ask",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-024",
+              "kind": "not_automatic",
+              "case": "inch_decimal",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "not_found"
+            },
+            {
+              "id": "ex2-025",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 5,
+              "engine_line": 5,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 6,
+              "engine_line": 6,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "typo",
+              "key_line": 4,
+              "engine_line": 4,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "dozen",
+              "key_line": 3,
+              "engine_line": 3,
+              "expected": "auto",
+              "got": "choose"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "short_form",
+              "key_line": 2,
+              "engine_line": 2,
+              "expected": "auto",
+              "got": "ask"
+            },
+            {
+              "id": "ex2-026",
+              "kind": "not_automatic",
+              "case": "near_twin",
+              "key_line": 1,
+              "engine_line": 1,
+              "expected": "auto",
+              "got": "ask"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "re-025",
+ "format": "pdf",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "60 pcs of recipricating saw blade 9\" for metal cutting",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10198",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "120 pcs of hex nuts M16",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 3,
+   "buyer_text": "75 foot polyurethane pneumatic tubing .375\" blk",
+   "qty": "75",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10258",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "8 pieces 78-3067 / recip. blades 9\" wood",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10199",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  }
+ ]
+}

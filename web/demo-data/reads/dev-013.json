@@ -1,0 +1,67 @@
+{
+  "request": {
+    "id": "dev-013",
+    "sender": "Bluestem Accounts <accounts@bluestem-agri-parts.example>",
+    "subject": "Copy of invoice",
+    "date": "Thu, 03 Dec 2026 10:10:00 -0600",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello,\n\ncould you send us a copy of the invoice for our October delivery? We cannot find it and the auditor is asking.\n\nMany thanks,\nJoyce Abernathy\nAccounts, Bluestem Agri Parts Inc.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "8ba1caab3b64ba7b920452304095181eab2cd7932f5419ebca5e354274240946",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Bluestem Agri Parts Inc.",
+        "buyer_person": "Joyce Abernathy",
+        "reference": null,
+        "reply_by": null,
+        "lines": [],
+        "remarks": [
+          {
+            "text": "Hello,",
+            "about_items": false
+          },
+          {
+            "text": "could you send us a copy of the invoice for our October delivery? We cannot find it and the auditor is asking.",
+            "about_items": false
+          },
+          {
+            "text": "Many thanks,",
+            "about_items": false
+          },
+          {
+            "text": "Joyce Abernathy",
+            "about_items": false
+          },
+          {
+            "text": "Accounts, Bluestem Agri Parts Inc.",
+            "about_items": false
+          }
+        ],
+        "instructions_quote": null,
+        "legibility": "clear",
+        "is_request": false
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 6.7,
+        "cost_usd": 0.008919,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

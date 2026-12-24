@@ -1,0 +1,75 @@
+{
+  "request": {
+    "id": "re-004",
+    "sender": "Travis Oberholt <travis.oberholt@quillfeather-printing-works.example>",
+    "subject": "W-9 needed",
+    "date": "Wed, 07 Apr 2027 21:24:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello,\n\nour accounting department needs an updated W-9 form from your company before they can release the next payment. Can you email it to me?\n\nNo hurry, end of the month is fine.\n\nThanks!\nTravis Oberholt\nQuillfeather Printing Works",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "4b3e412e1fa5b34c318417ae3a24986476f258ab537d4f786ab3809c01826107",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": false,
+        "buyer_company": "Quillfeather Printing Works",
+        "buyer_person": "Travis Oberholt",
+        "reference": null,
+        "reply_by": "end of the month",
+        "lines": [],
+        "remarks": [
+          {
+            "text": "Hello,",
+            "about_items": false
+          },
+          {
+            "text": "our accounting department needs an updated W-9 form from your company before they can release the next payment.",
+            "about_items": false
+          },
+          {
+            "text": "Can you email it to me?",
+            "about_items": false
+          },
+          {
+            "text": "No hurry, end of the month is fine.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Travis Oberholt",
+            "about_items": false
+          },
+          {
+            "text": "Quillfeather Printing Works",
+            "about_items": false
+          }
+        ],
+        "instructions_quote": null,
+        "legibility": "clear"
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 9.0,
+        "cost_usd": 0.023988,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

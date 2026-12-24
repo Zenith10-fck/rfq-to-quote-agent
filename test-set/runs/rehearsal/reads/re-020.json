@@ -1,0 +1,146 @@
+{
+  "request": {
+    "id": "re-020",
+    "sender": "Vince Pagliaro <vince@thornbury-steel-erectors.example>",
+    "subject": "MRO quote for April",
+    "date": "Wed, 21 Apr 2027 00:17:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey there,\n\nI am also looking for 120 ft tubing, 3/8 in. Go ahead and add 5 box your # TP-5819 too. Then please quote me 5 dz of wedge ancs, 1/2 inx4 in. The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and 300 pieces of soket head cap bolts, M8x25mm.\n\nWe take deliveries until 3:30, dock is around back.\n\nThanks so much,\nVince Pagliaro\nPlant Engineer\nThornbury Steel Erectors",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "db7636d5f30a341ab7265828d83777f7089c6419a300310e4f5d6abfd08d04c8",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel Erectors",
+        "buyer_person": "Vince Pagliaro",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "I am also looking for 120 ft tubing, 3/8 in.",
+            "context_text": null,
+            "item_text": "tubing, 3/8 in.",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "ft",
+            "other_text": "I am also looking for",
+            "plain_words": "Tubing, 3/8 inch, 120 feet",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Go ahead and add 5 box your # TP-5819 too.",
+            "context_text": null,
+            "item_text": "your # TP-5819",
+            "part_no": "TP-5819",
+            "qty_text": "5",
+            "uom_text": "box",
+            "other_text": "Go ahead and add too.",
+            "plain_words": "Box of part number TP-5819",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Then please quote me 5 dz of wedge ancs, 1/2 inx4 in.",
+            "context_text": null,
+            "item_text": "wedge ancs, 1/2 inx4 in.",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": "Then please quote me of",
+            "plain_words": "Wedge anchors, 1/2 inch x 4 inch",
+            "word_meanings": [
+              {
+                "written": "ancs",
+                "meaning": "anchors"
+              }
+            ]
+          },
+          {
+            "source_text": "The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and 300 pieces of soket head cap bolts, M8x25mm.",
+            "context_text": null,
+            "item_text": "wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "each",
+            "other_text": "The line crew is also out of and 300 pieces of soket head cap bolts, M8x25mm.",
+            "plain_words": "Wedge anchors for concrete, 1/2 inch x 5-1/2 inch, zinc plated",
+            "word_meanings": [
+              {
+                "written": "pltd",
+                "meaning": "plated"
+              }
+            ]
+          },
+          {
+            "source_text": "The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and 300 pieces of soket head cap bolts, M8x25mm.",
+            "context_text": null,
+            "item_text": "soket head cap bolts, M8x25mm",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "pieces",
+            "other_text": "The line crew is also out of 5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd and of",
+            "plain_words": "Socket head cap bolts, M8 x 25mm",
+            "word_meanings": [
+              {
+                "written": "soket",
+                "meaning": "socket"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "MRO quote for April",
+            "about_items": false
+          },
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "We take deliveries until 3:30, dock is around back.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks so much,",
+            "about_items": false
+          },
+          {
+            "text": "Vince Pagliaro",
+            "about_items": false
+          },
+          {
+            "text": "Plant Engineer",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel Erectors",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 53.4,
+        "cost_usd": 0.087676,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

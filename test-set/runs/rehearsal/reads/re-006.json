@@ -1,0 +1,155 @@
+{
+  "request": {
+    "id": "re-006",
+    "sender": "Jerome Baptiste <jerome@ironvale-welding-supply.example>",
+    "subject": "Spring turnaround items",
+    "date": "Thu, 08 Apr 2027 20:53:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Afternoon,\n\nAttached is what we need for the next PM cycle.\n\nI will cut a PO as soon as I have your numbers.\n\nThanks so much,\nJerome Baptiste\nOffice Manager\nIronvale Welding Supply",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "quote_request_90586.pdf",
+        "text": "Ironvale Welding Supply  Purchase Requisition\n616-555-0140 cell\nReq #: 90586\nDate: April 08, 2027\nPrices should be good for 60 days.\nNo  P/N  Description  Qty\n1  compression fitting 1/2  15 each\n2  padlocks  3 pcs\n3  IV9112  flt washers M8 18-8 stainless  150\nDo not ship without a PO number.\nVendor must confirm receipt of this request.",
+        "other_order": "Ironvale Welding Supply\n616-555-0140 cell\nPurchase Requisition\nReq #: 90586\nDate: April 08, 2027\nPrices should be good for 60 days.\nNo\nP/N\nDescription\nQty\n1\ncompression fitting 1/2\n15 each\n2\npadlocks\n3 pcs\n3\nIV9112\nflt washers M8 18-8 stainless\n150\nDo not ship without a PO number.\nVendor must confirm receipt of this request.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "9095d3cd42ab4c550491e54d59379366017dfdb67dc6d187d5bcf9f8f0b5888d",
+    "image_names": [
+      "quote_request_90586.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Jerome Baptiste",
+        "is_request": true,
+        "reference": "90586",
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "compression fitting 1/2  15 each",
+            "context_text": null,
+            "item_text": "compression fitting 1/2",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "compression fitting 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "padlocks  3 pcs",
+            "context_text": null,
+            "item_text": "padlocks",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "padlocks",
+            "word_meanings": []
+          },
+          {
+            "source_text": "IV9112  flt washers M8 18-8 stainless  150",
+            "context_text": null,
+            "item_text": "flt washers M8 18-8 stainless",
+            "part_no": "IV9112",
+            "qty_text": "150",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "flat washers M8 18-8 stainless steel",
+            "word_meanings": [
+              {
+                "written": "flt",
+                "meaning": "flat"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Afternoon,",
+            "about_items": false
+          },
+          {
+            "text": "Attached is what we need for the next PM cycle.",
+            "about_items": false
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks so much,",
+            "about_items": false
+          },
+          {
+            "text": "Jerome Baptiste",
+            "about_items": false
+          },
+          {
+            "text": "Office Manager",
+            "about_items": false
+          },
+          {
+            "text": "Ironvale Welding Supply",
+            "about_items": false
+          },
+          {
+            "text": "616-555-0140 cell",
+            "about_items": false
+          },
+          {
+            "text": "Purchase Requisition",
+            "about_items": false
+          },
+          {
+            "text": "Req #: 90586",
+            "about_items": false
+          },
+          {
+            "text": "Date: April 08, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Prices should be good for 60 days.",
+            "about_items": false
+          },
+          {
+            "text": "No  P/N  Description  Qty",
+            "about_items": false
+          },
+          {
+            "text": "Do not ship without a PO number.",
+            "about_items": false
+          },
+          {
+            "text": "Vendor must confirm receipt of this request.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 17.2,
+        "cost_usd": 0.045643,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

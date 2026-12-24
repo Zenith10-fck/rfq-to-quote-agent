@@ -1,0 +1,66 @@
+{
+ "id": "re-001",
+ "format": "email",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "a bunch of pcs split lock washer M8",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 2,
+   "buyer_text": "10 HM6820 / hacksaw replacement blades 12\" 18-TPI",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10195",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "(250) ZP splt lock washers M12",
+   "qty": "250",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10036",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "grease cartridges - 2 pc",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "89-7413 / pillow block bearing UCP205, 3",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10282",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  }
+ ]
+}

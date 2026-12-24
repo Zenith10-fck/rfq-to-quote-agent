@@ -1,0 +1,517 @@
+{
+  "id": "ex3-010",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Niamh Costigan <ncostigan@ironvale-welding-supply.example>",
+  "subject": "Supplies for site, prices please",
+  "date": "Mon, 10 May 2027 09:37:00 -0500",
+  "buyer_company": "Ironvale Welding",
+  "buyer_person": "Niamh Costigan",
+  "reference": "ENQ16920",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "10 PAIR GLOVES, WELDING, 14\" LARGE",
+      "item_text": "GLOVES, WELDING, 14\" LARGE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "PAIR",
+      "qty": "10",
+      "uom": "PR",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Qty required Unit m\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10160",
+          "description": "Welding gloves 14 in size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 14 in, glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "16.01",
+          "line_total": "160.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "gloves, welding, 14\" large"
+    },
+    {
+      "n": 2,
+      "source_text": "60 V-BELTS, A60",
+      "item_text": "V-BELTS, A60",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10280",
+      "unit_price": "8.21",
+      "line_total": "492.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10280",
+          "description": "V-belt A60",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a60",
+              "ours": "A60",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A60.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.21",
+          "line_total": "492.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "v-belts, a60"
+    },
+    {
+      "n": 3,
+      "source_text": "40 FT TUBING, 3/8\"",
+      "item_text": "TUBING, 3/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "FT",
+      "qty": "40",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Polyurethane tubing and PVC clear tubing. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.39",
+          "line_total": "175.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is blue).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.01",
+          "line_total": "120.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is black).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.43",
+          "line_total": "177.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tubing, 3/8\""
+    },
+    {
+      "n": 4,
+      "source_text": "30 PCS VBELTS, A54",
+      "item_text": "VBELTS, A54",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "PCS",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10279",
+      "unit_price": "6.28",
+      "line_total": "188.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10279",
+          "description": "V-belt A54",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a54",
+              "ours": "A54",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A54.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.28",
+          "line_total": "188.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "vbelts, a54"
+    },
+    {
+      "n": 5,
+      "source_text": "8 PCS GREASE CARTRIDGES, 14OZ",
+      "item_text": "GREASE CARTRIDGES, 14OZ",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "PCS",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Lithium grease cartridge and Moly grease cartridge. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "14oz",
+              "ours": "14 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 14 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.97",
+          "line_total": "143.76",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "14oz",
+              "ours": "14 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 14 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.04",
+          "line_total": "144.32",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease cartridges, 14oz"
+    },
+    {
+      "n": 6,
+      "source_text": "4 PIECES ROLLER CHAIN CON. LINKS, #50",
+      "item_text": "ROLLER CHAIN CON. LINKS, #50",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "PIECES",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word",
+        "unit_unclear"
+      ],
+      "sentence": "We could not check \"con\" and \"links\" against the catalogue.",
+      "notes": [
+        "Length not written. We stock 10 ft only."
+      ],
+      "unknown_words": [
+        "con",
+        "links"
+      ],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10284",
+          "description": "Roller chain #50 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#50",
+              "ours": "50",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "10 ft",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: chain size 50. Not written: length (this is 10 ft).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "26.62",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the box."
+          ]
+        }
+      ],
+      "memory_key": "roller chain con. links, #50"
+    },
+    {
+      "n": 7,
+      "source_text": "4 BX ROLLER CH., #50, 10 FT HALLBROOK MAKE",
+      "item_text": "ROLLER CH., #50, 10 FT HALLBROOK MAKE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "BX",
+      "qty": "4",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"hallbrook\" and \"make\" against the catalogue.",
+      "notes": [
+        "Read \"ROLLER CH.\" as \"roller chain\"."
+      ],
+      "unknown_words": [
+        "hallbrook",
+        "make"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10284",
+          "description": "Roller chain #50 10 ft box",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#50",
+              "ours": "50",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "10 ft",
+              "ours": "10 ft",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: chain size 50, length 10 ft.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "26.62",
+          "line_total": "106.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "roller ch., #50, 10 ft hallbrook make"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "681.00",
+    "auto": 2,
+    "choose": 4,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello from the workshop,\n\nThe attached came from our planning department this morning.\n\nGive me a ring if you are not sure about anything.\n\nCheers mate,\nNiamh Costigan\nProject Engineer\nIronvale Welding\nTel. +1 269 555 0175"
+    },
+    {
+      "kind": "pdf",
+      "name": "Requisition_stores_16920.pdf",
+      "page": 1,
+      "text": "Ironvale Welding  Request for Quotation\nTel. +1 269 555 0175\nEnquiry no.: ENQ16920\nDate: 10/05/2027\nPlease quote your best price and delivery for the items below.\nQty required  Unit m.  Article description\n10  PAIR  GLOVES, WELDING, 14\" LARGE\n60  V-BELTS, A60\n40  FT  TUBING, 3/8\"\n30  PCS  VBELTS, A54\n8  PCS  GREASE CARTRIDGES, 14OZ\n4  PIECES  ROLLER CHAIN CON. LINKS, #50\n4  BX  ROLLER CH., #50, 10 FT HALLBROOK MAKE\nPlease confirm receipt of this enquiry by email.\nPlease quote our enquiry number in all correspondence."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 32.2,
+    "cost_usd": 0.055873,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

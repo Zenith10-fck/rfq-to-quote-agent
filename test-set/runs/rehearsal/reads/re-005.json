@@ -1,0 +1,201 @@
+{
+  "request": {
+    "id": "re-005",
+    "sender": "Yolanda Trevino <yolanda.trevino@halvorsen-marine-repair.example>",
+    "subject": "Quote needed - line down",
+    "date": "Thu, 08 Apr 2027 13:45:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nList is attached, please quote when you get a chance.\n\nI will cut a PO as soon as I have your numbers.\n\nAppreciate it,\nYolanda Trevino\nParts Manager\nHalvorsen Marine\nOffice hours Monday to Friday 7 to 4.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "storeroom_2943.xlsx, sheet Sheet1",
+        "text": "[Sheet1 row 1] Storeroom reorder\n[Sheet1 row 2] Week of April 5\n[Sheet1 row 3] Line | Part # | Item Description | Quantity\n[Sheet1 row 4] 1 |  | 12\" 32 TPI hacksaw blade | 35 pc\n[Sheet1 row 5] 2 |  | pipe plug 1/2\" | 4 boxes of 50\n[Sheet1 row 6] 3 |  | pipe plug 3/4\" | 3 boxes\n[Sheet1 row 7] 4 |  | #10 stud ring type wire terminals | 7 cs\n[Sheet1 row 8] 5 | HM4329 |  | 3 pc\n[Sheet1 row 9] 6 | HM7153 | flap disc 4 1/2\" 120-grit | 10 pieces\n[Sheet1 row 10] 7 | 60-5968 | carriage type bolts 1/4-20 x 1\" | 4 pieces\n[Sheet1 row 11] 8 |  | JIC adapters -10 | 3 pcs\n[Sheet1 row 13] Any questions call the storeroom",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "c534dc1177a8569386c015bcd47ae926038f07d6b10aa02eee4a853a2cf73c46",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Yolanda Trevino",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "reference": null,
+        "reply_by": null,
+        "lines": [
+          {
+            "source_text": "12\" 32 TPI hacksaw blade | 35 pc",
+            "context_text": null,
+            "item_text": "12\" 32 TPI hacksaw blade",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "12 inch 32 teeth per inch hacksaw blade",
+            "word_meanings": [
+              {
+                "written": "TPI",
+                "meaning": "Teeth Per Inch"
+              }
+            ]
+          },
+          {
+            "source_text": "pipe plug 1/2\" | 4 boxes of 50",
+            "context_text": null,
+            "item_text": "pipe plug 1/2\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "boxes of 50",
+            "other_text": null,
+            "plain_words": "pipe plug half inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "pipe plug 3/4\" | 3 boxes",
+            "context_text": null,
+            "item_text": "pipe plug 3/4\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "pipe plug three quarter inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "#10 stud ring type wire terminals | 7 cs",
+            "context_text": null,
+            "item_text": "#10 stud ring type wire terminals",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "cs",
+            "other_text": null,
+            "plain_words": "number 10 stud ring type wire terminals",
+            "word_meanings": [
+              {
+                "written": "cs",
+                "meaning": "cases"
+              }
+            ]
+          },
+          {
+            "source_text": "HM4329 |  | 3 pc",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "HM4329",
+            "qty_text": "3",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "HM7153 | flap disc 4 1/2\" 120-grit | 10 pieces",
+            "context_text": null,
+            "item_text": "flap disc 4 1/2\" 120-grit",
+            "part_no": "HM7153",
+            "qty_text": "10",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "flap disc 4 and a half inch 120 grit",
+            "word_meanings": []
+          },
+          {
+            "source_text": "60-5968 | carriage type bolts 1/4-20 x 1\" | 4 pieces",
+            "context_text": null,
+            "item_text": "carriage type bolts 1/4-20 x 1\"",
+            "part_no": "60-5968",
+            "qty_text": "4",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "carriage type bolts quarter-20 by 1 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "JIC adapters -10 | 3 pcs",
+            "context_text": null,
+            "item_text": "JIC adapters -10",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "JIC adapters dash 10",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "List is attached, please quote when you get a chance.",
+            "about_items": false
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Yolanda Trevino",
+            "about_items": false
+          },
+          {
+            "text": "Parts Manager",
+            "about_items": false
+          },
+          {
+            "text": "Halvorsen Marine",
+            "about_items": false
+          },
+          {
+            "text": "Office hours Monday to Friday 7 to 4.",
+            "about_items": false
+          },
+          {
+            "text": "Storeroom reorder",
+            "about_items": false
+          },
+          {
+            "text": "Week of April 5",
+            "about_items": false
+          },
+          {
+            "text": "Line | Part # | Item Description | Quantity",
+            "about_items": false
+          },
+          {
+            "text": "Any questions call the storeroom",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 38.7,
+        "cost_usd": 0.050932,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "dev-008",
+ "format": "email",
+ "customer_id": "C0009",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "12 brake parts cleaner 14 oz",
+   "qty": "12",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10210",
+   "ask_for": [],
+   "case": "no_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "1 case cutting fluid 1 gal",
+   "qty": "1",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10207",
+   "ask_for": [],
+   "case": "case",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "4 threadlocker red 50ml",
+   "qty": "4",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10212",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "10 threadlocker 50ml",
+   "qty": "10",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "strength"
+   ],
+   "case": "missing_strength",
+   "why": "blue or red is not written"
+  }
+ ]
+}

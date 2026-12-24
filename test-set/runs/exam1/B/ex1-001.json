@@ -1,0 +1,372 @@
+{
+  "id": "ex1-001",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0024",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Emmett Okoro <emmett.okoro@quillfeather-printing-works.example>",
+  "subject": "Need a quote by Friday",
+  "date": "Tue, 05 Jan 2027 04:59:00 -0500",
+  "buyer_company": "Quillfeather Printing Works",
+  "buyer_person": "Emmett Okoro",
+  "reference": null,
+  "reply_by": "Friday",
+  "customer": {
+    "customer_id": "C0024",
+    "name": "Quillfeather Printing Works",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "200 ft galvanzed wire rope 3/16\"",
+      "item_text": "galvanzed wire rope 3/16\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "ft",
+      "qty": "200",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10260",
+      "unit_price": "0.87",
+      "line_total": "174.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"galvanzed\" as \"galvanized\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10260",
+          "description": "Wire rope galvanized 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16\"",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.87",
+          "line_total": "174.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galvanzed wire rope 3/16\""
+    },
+    {
+      "n": 2,
+      "source_text": "100 feet tubing 3/8\"",
+      "item_text": "tubing 3/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "feet",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Polyurethane tubing and PVC clear tubing. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.71",
+          "line_total": "471.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is blue).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.22",
+          "line_total": "322.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is black).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.75",
+          "line_total": "475.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tubing 3/8\""
+    },
+    {
+      "n": 3,
+      "source_text": "600 each hexagon nuts M12 ZP (78-9635)",
+      "item_text": "hexagon nuts M12 ZP",
+      "context_text": null,
+      "part_no": "78-9635",
+      "qty_text": "600",
+      "uom_text": "each",
+      "qty": "600",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Number 78-9635 is Hex nut M12 zinc. We no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10018",
+          "description": "Hex nut M10 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M10).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.40",
+          "line_total": "240.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M16).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.21",
+          "line_total": "126.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10015",
+          "description": "Hex nut M6 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M6",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m12, this is M6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.34",
+          "line_total": "204.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hexagon nuts m12 zp |  | 789635"
+    },
+    {
+      "n": 4,
+      "source_text": "150 feet clear hose 1/2\" ID (72-2550)",
+      "item_text": "clear hose 1/2\" ID",
+      "context_text": null,
+      "part_no": "72-2550",
+      "qty_text": "150",
+      "uom_text": "feet",
+      "qty": "150",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10253",
+      "unit_price": "1.33",
+      "line_total": "199.50",
+      "reasons": [],
+      "sentence": "Number 72-2550 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10253",
+          "description": "PVC clear tubing 1/2 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "1/2\" id",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 1/2 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.33",
+          "line_total": "199.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "clear hose 1/2\" id |  | 722550"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "373.50",
+    "auto": 2,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "To whom it may concern,\n\nCould you check 200 ft galvanzed wire rope 3/16\" for me? Please also look at 100 feet tubing 3/8\", plus 600 each hexagon nuts M12 ZP (78-9635). On top of that 150 feet clear hose 1/2\" ID (72-2550) would be needed.\n\nLead time would be good to know too.\n\nRegards,\nEmmett Okoro\nQuillfeather Printing Works"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 17.0,
+    "cost_usd": 0.022955,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

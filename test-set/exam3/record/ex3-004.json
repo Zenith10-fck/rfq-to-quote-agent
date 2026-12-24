@@ -1,0 +1,291 @@
+{
+ "id": "ex3-004",
+ "contact": "Dieter Holzapfel",
+ "company": "Halvorsen Marine",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "47-5851, wire cup brs. 4\", pls 20 nos"
+   ],
+   "families": [
+    "wire_cup_brush"
+   ],
+   "words": [
+    {
+     "as": "wire cup brs.",
+     "families": [
+      "wire_cup_brush"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4",
+     "as": "4\""
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "47-5851"
+   },
+   "qty_text": "20",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "pls"
+   ],
+   "context": [],
+   "base": "IT-10130"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "w. cup brushes 3\", pls 20 nos - target 1.75 if possible"
+   ],
+   "families": [
+    "wire_cup_brush"
+   ],
+   "words": [
+    {
+     "as": "w. cup brushes",
+     "families": [
+      "wire_cup_brush"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3",
+     "as": "3\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- target 1.75 if possible"
+   ],
+   "typos": [],
+   "other": [
+    "pls"
+   ],
+   "context": [],
+   "base": "IT-10129"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "hex. bolt m8 x 25 stainl. steel (no. HM1501), pls 75"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex. bolt",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainl. steel"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "HM1501"
+   },
+   "qty_text": "75",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "no",
+    "pls"
+   ],
+   "context": [],
+   "base": "IT-10005"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "m8 x 25 hex hd bolt bright zinc plated ... 75"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex hd bolt",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "bright zinc plated"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10004"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "compression fittings 1/2\", pls 10 pcs"
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression fittings",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "pls"
+   ],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "leather driver gloves size l thermal lined, pls 48 pairs"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "leather driver gloves",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "size l"
+    }
+   },
+   "number": null,
+   "qty_text": "48",
+   "uom_text": "pairs",
+   "pack": null,
+   "unknown": [
+    "thermal lined"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "pls"
+   ],
+   "context": [],
+   "base": "IT-10155"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "compn elbows 3/4\", pls 2 - target 1.75 if possible"
+   ],
+   "families": [
+    "compression_elbow"
+   ],
+   "words": [
+    {
+     "as": "compn elbows",
+     "families": [
+      "compression_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- target 1.75 if possible"
+   ],
+   "typos": [],
+   "other": [
+    "pls"
+   ],
+   "context": [],
+   "base": "IT-10069"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,115 @@
+{
+  "request": {
+    "id": "ex2-024",
+    "sender": "Siobhan Keane <siobhan@osprey-lane-clockmakers.example>",
+    "subject": "Need your rates",
+    "date": "Fri, 19 Mar 2027 01:52:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Salutations from the shop floor,\n\nYour firm was recommended by a neighbour of ours. Is there a form to become a customer?\n\nSee the enclosure. Our planner needs the figures for his budget.\n\nDo mention validity and packing charges.\n\nWarm regards\nSiobhan Keane\nSite foreman\nOsprey Lane Clockmakers",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "wants_49128.pdf",
+        "text": "Osprey Lane Clockmakers  Stores Indent\nPh. 815.555.0110\nJob: 49128\nDated: 19.03.2027\nPlease insert your rate and return the sheet to us.\nParticulars  Packing  Pieces/Amt\nPTFE SEALING TAPE .5\"  ROLL  4\nM16 BY 1 METRE STUDDING  30\n.625\" BY 6\" WDG ANCHORS  35\nLITH. GREASE  CASE  3\nH/SAW BLADES  PIECE  4\nSTUDDING M12 BY 1.0 M  PCS  2\nLate offers are not opened.\nSigned: stores department.",
+        "other_order": "Osprey Lane Clockmakers\nPh. 815.555.0110\nStores Indent\nJob: 49128\nDated: 19.03.2027\nPlease insert your rate and return the sheet to us.\nParticulars\nPacking\nPieces/Amt\nPTFE SEALING TAPE .5\"\nROLL\n4\nM16 BY 1 METRE STUDDING\n30\n.625\" BY 6\" WDG ANCHORS\n35\nLITH. GREASE\nCASE\n3\nH/SAW BLADES\nPIECE\n4\nSTUDDING M12 BY 1.0 M\nPCS\n2\nLate offers are not opened.\nSigned: stores department.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e6707a4f4cc09cabca0411e8f701040507b690fa95865959a6d27224c15dd134",
+    "image_names": [
+      "wants_49128.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Osprey Lane Clockmakers",
+        "buyer_person": "Siobhan Keane",
+        "is_request": true,
+        "reference": "Job: 49128",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "PTFE SEALING TAPE .5\"  ROLL  4",
+            "context_text": null,
+            "item_text": "PTFE SEALING TAPE .5\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "ROLL",
+            "other_text": null,
+            "plain_words": "PTFE sealing tape, 0.5 inch"
+          },
+          {
+            "source_text": "M16 BY 1 METRE STUDDING  30",
+            "context_text": null,
+            "item_text": "M16 BY 1 METRE STUDDING",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "M16 studding, 1 metre"
+          },
+          {
+            "source_text": ".625\" BY 6\" WDG ANCHORS  35",
+            "context_text": null,
+            "item_text": ".625\" BY 6\" WDG ANCHORS",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "0.625 inch by 6 inch wedge anchors"
+          },
+          {
+            "source_text": "LITH. GREASE  CASE  3",
+            "context_text": null,
+            "item_text": "LITH. GREASE",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "CASE",
+            "other_text": null,
+            "plain_words": "Lithium grease"
+          },
+          {
+            "source_text": "H/SAW BLADES  PIECE  4",
+            "context_text": null,
+            "item_text": "H/SAW BLADES",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "PIECE",
+            "other_text": null,
+            "plain_words": "Hacksaw blades"
+          },
+          {
+            "source_text": "STUDDING M12 BY 1.0 M  PCS  2",
+            "context_text": null,
+            "item_text": "STUDDING M12 BY 1.0 M",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "M12 studding, 1.0 metre"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 21.8,
+        "cost_usd": 0.041991,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

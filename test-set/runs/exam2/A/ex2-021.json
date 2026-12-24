@@ -1,0 +1,561 @@
+{
+  "id": "ex2-021",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0023",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Unnur Einarsdottir <ueinarsdottir@fennimore-auto-body-supply.example>",
+  "subject": "Tender for consumables",
+  "date": "Wed, 17 Mar 2027 03:21:00 -0500",
+  "buyer_company": "Fennimore Auto Body Supply",
+  "buyer_person": "Unnur Einarsdottir",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0023",
+    "name": "Fennimore Auto Body Supply",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "gloves for welding | sz l | | 6 | pairs",
+      "item_text": "gloves for welding sz l",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "pairs",
+      "qty": "6",
+      "uom": "PR",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"second\" and \"quarter\" against the catalogue.",
+      "notes": [
+        "Length not written. We stock 14 in only."
+      ],
+      "unknown_words": [
+        "second",
+        "quarter"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10160",
+          "description": "Welding gloves 14 in size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "14 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "l",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L. Not written: length (this is 14 in).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "16.51",
+          "line_total": "99.06",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "gloves for welding sz l | consumables, second quarter"
+    },
+    {
+      "n": 2,
+      "source_text": "chain master links | | no.40 | 30 | pieces",
+      "item_text": "chain master links no.40",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pieces",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"second\" and \"quarter\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "second",
+        "quarter"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10285",
+          "description": "Roller chain connecting link #40",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "no.40",
+              "ours": "40",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: chain size 40.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.74",
+          "line_total": "22.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chain master links no.40 | consumables, second quarter"
+    },
+    {
+      "n": 3,
+      "source_text": "stepped drill bits | | 1/8 up to 1/2 | 15 | ea.",
+      "item_text": "stepped drill bits 1/8 up to 1/2",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "ea.",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Step drill bit: the size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size"
+      ],
+      "ask_values": {
+        "size": [
+          "1/8 to 1/2 in",
+          "1/4 to 3/4 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10201",
+          "description": "Step drill bit 1/8 to 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/8 to 1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/8 to 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.79",
+          "line_total": "296.85",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/4 to 3/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/4 to 3/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "20.68",
+          "line_total": "310.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stepped drill bits 1/8 up to 1/2 | consumables, second quarter"
+    },
+    {
+      "n": 4,
+      "source_text": "wdg anchors | s/s | 1/2*4\" | 5 | each",
+      "item_text": "wdg anchors s/s 1/2*4\"",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "each",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: finish or material ss.",
+      "notes": [
+        "Read \"wdg\" as \"wedge\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "ss",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 4 in. Different: finish or material (buyer wrote ss, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.23",
+          "line_total": "6.15",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "5-1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "ss",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Different: length (buyer wrote 4\", this is 5-1/2 in), finish or material (buyer wrote ss, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.95",
+          "line_total": "9.75",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10058",
+          "description": "Wedge anchor 3/8 x 3 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "3/8 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "3 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "ss",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 1/2, this is 3/8 in), length (buyer wrote 4\", this is 3 in), finish or material (buyer wrote ss, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.86",
+          "line_total": "9.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wdg anchors s/s 1/2*4\" | consumables, second quarter"
+    },
+    {
+      "n": 5,
+      "source_text": "galvanised wire rope | | 1/4 | 150 | ft",
+      "item_text": "galvanised wire rope 1/4",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "ft",
+      "qty": "150",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"second\" and \"quarter\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "second",
+        "quarter"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10261",
+          "description": "Wire rope galvanized 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "2.65",
+          "line_total": "397.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galvanised wire rope 1/4 | consumables, second quarter"
+    },
+    {
+      "n": 6,
+      "source_text": "galvanised wire rope | | 3/16 | 9 | rolls",
+      "item_text": "galvanised wire rope 3/16",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "rolls",
+      "qty": "9",
+      "uom": "RL",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"second\" and \"quarter\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "second",
+        "quarter"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10260",
+          "description": "Wire rope galvanized 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "FT",
+          "uom": "RL",
+          "factor": 100,
+          "unit_price": "0.84",
+          "line_total": "756.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galvanised wire rope 3/16 | consumables, second quarter"
+    },
+    {
+      "n": 7,
+      "source_text": "hx hd bolts | | m8*40 | 300 | pcs",
+      "item_text": "hx hd bolts m8*40",
+      "context_text": "Consumables, second quarter",
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "pcs",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 40 mm. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.56",
+          "line_total": "168.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hx hd bolts m8*40 | consumables, second quarter"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello there,\n\nDetails are in the file, prices back to me please.\n\nWith thanks\nUnnur Einarsdottir\nFennimore Auto Body Supply\nPh. 419.555.0128"
+    },
+    {
+      "kind": "excel",
+      "name": "indent 82805.xlsx, sheet Sheet A",
+      "page": null,
+      "text": "[Sheet A row 1] Consumables, second quarter\n[Sheet A row 3] Kind | Spec | Meas. | Pieces/Amt | Unit\n[Sheet A row 4] gloves for welding | sz l |  | 6 | pairs\n[Sheet A row 6] chain master links |  | no.40 | 30 | pieces\n[Sheet A row 7] stepped drill bits |  | 1/8 up to 1/2 | 15 | ea.\n[Sheet A row 8] wdg anchors | s/s | 1/2*4\" | 5 | each\n[Sheet A row 9] galvanised wire rope |  | 1/4 | 150 | ft\n[Sheet A row 10] galvanised wire rope |  | 3/16 | 9 | rolls\n[Sheet A row 11] hx hd bolts |  | m8*40 | 300 | pcs"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 20.5,
+    "cost_usd": 0.030595,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

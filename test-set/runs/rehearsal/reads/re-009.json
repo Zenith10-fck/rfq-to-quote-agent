@@ -1,0 +1,311 @@
+{
+  "request": {
+    "id": "re-009",
+    "sender": "Denise Pohlman <denise@larkspur-food-machinery.example>",
+    "subject": "Can I get a price on these",
+    "date": "Mon, 12 Apr 2027 20:05:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey there,\n\nSorry for the phone picture, the scanner is broken again. Please quote.\n\nHope the storm missed you guys.\n\nTalk soon,\nDenise Pohlman\nPurchasing\nLarkspur Food Machinery Ltd.\n608-555-0145 cell\nOffice hours Monday to Friday 7 to 4.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "photo-8395.jpeg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "02f1c20602bf3917e1e341acb58530d3f39e54700ab1cf858451e0f03a2ba41d",
+    "image_names": [
+      "photo-8395.jpeg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Larkspur Food Machinery Ltd.",
+        "buyer_person": "Denise Pohlman",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "10 pieces brass compression union, 1/2 in",
+            "context_text": null,
+            "item_text": "brass compression union, 1/2 in",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "brass compression union, 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "self-drilling tek screws, no. 12, 75 ea",
+            "context_text": null,
+            "item_text": "self-drilling tek screws, no. 12",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "self-drilling tek screws, number 12",
+            "word_meanings": [
+              {
+                "written": "no.",
+                "meaning": "number"
+              },
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "tek scrws, no. 12 x 1 in, 75 each",
+            "context_text": null,
+            "item_text": "tek scrws, no. 12 x 1 in",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "tek screws, number 12 x 1 inch",
+            "word_meanings": [
+              {
+                "written": "scrws",
+                "meaning": "screws"
+              },
+              {
+                "written": "no.",
+                "meaning": "number"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "hex cap bolts, m8 x 40mm, zinc plated, 1500 each",
+            "context_text": null,
+            "item_text": "hex cap bolts, m8 x 40mm, zinc plated",
+            "part_no": null,
+            "qty_text": "1500",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "hex cap bolts, M8 x 40mm, zinc plated",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Truck 12",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "Sorry for the phone picture, the scanner is broken again.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote.",
+            "about_items": false
+          },
+          {
+            "text": "Hope the storm missed you guys.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Denise Pohlman",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing",
+            "about_items": false
+          },
+          {
+            "text": "Larkspur Food Machinery Ltd.",
+            "about_items": false
+          },
+          {
+            "text": "608-555-0145 cell",
+            "about_items": false
+          },
+          {
+            "text": "Office hours Monday to Friday 7 to 4.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 34.7,
+        "cost_usd": 0.05475,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Larkspur Food Machinery Ltd.",
+        "buyer_person": "Denise Pohlman",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "10 pieces brass compression union, 1/2 in",
+            "context_text": null,
+            "item_text": "brass compression union, 1/2 in",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "brass compression union, 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "self-drilling tek screws, no. 12, 75 ea",
+            "context_text": null,
+            "item_text": "self-drilling tek screws, no. 12",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "self-drilling tek screws, number 12",
+            "word_meanings": [
+              {
+                "written": "no.",
+                "meaning": "number"
+              },
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "tek scrws, no. 12 x 1 in, 75 each",
+            "context_text": null,
+            "item_text": "tek scrws, no. 12 x 1 in",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "tek screws, number 12 x 1 inch",
+            "word_meanings": [
+              {
+                "written": "scrws",
+                "meaning": "screws"
+              },
+              {
+                "written": "no.",
+                "meaning": "number"
+              }
+            ]
+          },
+          {
+            "source_text": "hex cap bolts, m8 x 40mm, zinc plated, 1500 each",
+            "context_text": null,
+            "item_text": "hex cap bolts, m8 x 40mm, zinc plated",
+            "part_no": null,
+            "qty_text": "1500",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "hex cap bolts, M8 x 40mm, zinc plated",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "Sorry for the phone picture, the scanner is broken again.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote.",
+            "about_items": false
+          },
+          {
+            "text": "Hope the storm missed you guys.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Denise Pohlman",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing",
+            "about_items": false
+          },
+          {
+            "text": "Larkspur Food Machinery Ltd.",
+            "about_items": false
+          },
+          {
+            "text": "608-555-0145 cell",
+            "about_items": false
+          },
+          {
+            "text": "Office hours Monday to Friday 7 to 4.",
+            "about_items": false
+          },
+          {
+            "text": "Truck 12",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 24.5,
+        "cost_usd": 0.045482,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

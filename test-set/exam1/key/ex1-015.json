@@ -1,0 +1,80 @@
+{
+ "id": "ex1-015",
+ "format": "email",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "traffic cones .... 13 pcs",
+   "qty": "13",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "14-9872 flat washers, M8, zinc .... 75 nos",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10027",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "roller chain master links .... 60 pieces",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "chain"
+   ],
+   "case": "missing_chain",
+   "why": "what decides the item is not written: chain"
+  },
+  {
+   "n": 4,
+   "buyer_text": "no. IV6243, qty 9 rolls",
+   "qty": "9",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10142",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "grindng discs, 7\" .... 15 pcs",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10120",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "step bits .... a few nos",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity",
+    "size"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: quantity, size"
+  }
+ ]
+}

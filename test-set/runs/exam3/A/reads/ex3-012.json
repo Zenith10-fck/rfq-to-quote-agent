@@ -1,0 +1,169 @@
+{
+  "request": {
+    "id": "ex3-012",
+    "sender": "Aoife Hanrahan <aoife.hanrahan@thornbury-steel-erectors.example>",
+    "subject": "Please quote",
+    "date": "Tue, 11 May 2027 12:54:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good morning from a rainy yard,\n\nEnclosed is our enquiry for the coming month.\n\nPlease tell me what is in stock and what has to be ordered in.\n\nThank you and best regards,\nAoife Hanrahan\nThornbury Steel\nTel. +1 812 555 0190",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "Copy of list 6886.xlsx, sheet Stores",
+        "text": "[Stores row 1]  | Workshop stock list\n[Stores row 3]  | Quantity | Unit | Description of item | Stock code\n[Stores row 4]  | 5 | OFF | WELDG LENS SHADE NR. 10 | TP-8080\n[Stores row 5]  | 8 | PIECES | MIG WIRE FOR WELDING ER70S-6\n[Stores row 7]  | A COUPLE OF | ROLLS | ELECTRICAL TAPE\n[Stores row 8]  | 5 | PCS | 5/16-18 X 2\" CARRIEGE BLT.\n[Stores row 9]  | 50 |  | STICK ELECTR. 3/32\" E7018",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "d65dd4d56b7c05612924aa8ea381d82b7e7a834045e746f3a02116734b1cf1cc",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel",
+        "buyer_person": "Aoife Hanrahan",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "5 | OFF | WELDG LENS SHADE NR. 10 | TP-8080",
+            "context_text": "Quantity | Unit | Description of item | Stock code",
+            "item_text": "WELDG LENS SHADE NR. 10",
+            "part_no": "TP-8080",
+            "qty_text": "5",
+            "uom_text": "OFF",
+            "other_text": null,
+            "plain_words": "welding lens shade number 10",
+            "word_meanings": [
+              {
+                "written": "WELDG",
+                "meaning": "WELDING"
+              },
+              {
+                "written": "NR.",
+                "meaning": "NUMBER"
+              }
+            ]
+          },
+          {
+            "source_text": "8 | PIECES | MIG WIRE FOR WELDING ER70S-6",
+            "context_text": "Quantity | Unit | Description of item | Stock code",
+            "item_text": "MIG WIRE FOR WELDING ER70S-6",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "MIG wire for welding ER70S-6",
+            "word_meanings": []
+          },
+          {
+            "source_text": "A COUPLE OF | ROLLS | ELECTRICAL TAPE",
+            "context_text": "Quantity | Unit | Description of item | Stock code",
+            "item_text": "ELECTRICAL TAPE",
+            "part_no": null,
+            "qty_text": "A COUPLE OF",
+            "uom_text": "ROLLS",
+            "other_text": null,
+            "plain_words": "electrical tape",
+            "word_meanings": []
+          },
+          {
+            "source_text": "5 | PCS | 5/16-18 X 2\" CARRIEGE BLT.",
+            "context_text": "Quantity | Unit | Description of item | Stock code",
+            "item_text": "5/16-18 X 2\" CARRIEGE BLT.",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "5/16-18 by 2 inch carriage bolt",
+            "word_meanings": [
+              {
+                "written": "CARRIEGE",
+                "meaning": "CARRIAGE"
+              },
+              {
+                "written": "BLT.",
+                "meaning": "BOLT"
+              }
+            ]
+          },
+          {
+            "source_text": "50 |  | STICK ELECTR. 3/32\" E7018",
+            "context_text": "Quantity | Unit | Description of item | Stock code",
+            "item_text": "STICK ELECTR. 3/32\" E7018",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "stick electrode 3/32 inch E7018",
+            "word_meanings": [
+              {
+                "written": "ELECTR.",
+                "meaning": "ELECTRODE"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good morning from a rainy yard,",
+            "about_items": false
+          },
+          {
+            "text": "Enclosed is our enquiry for the coming month.",
+            "about_items": false
+          },
+          {
+            "text": "Please tell me what is in stock and what has to be ordered in.",
+            "about_items": true
+          },
+          {
+            "text": "Thank you and best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Aoife Hanrahan",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 812 555 0190",
+            "about_items": false
+          },
+          {
+            "text": "Workshop stock list",
+            "about_items": false
+          },
+          {
+            "text": "Quantity | Unit | Description of item | Stock code",
+            "about_items": true
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 20.4,
+        "cost_usd": 0.031091,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

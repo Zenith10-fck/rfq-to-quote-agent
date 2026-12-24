@@ -1,0 +1,301 @@
+{
+ "id": "ex3-005",
+ "format": "excel",
+ "customer_id": "C0015",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "8 pieces flap discs 4-1/2\" grit 40",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10112",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "20 off markg paint yellw 17oz",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10221",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "25 ft sae100r2 hydraulik hose 1/2\"",
+   "qty": "25",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10267",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "300 pcs flat washers, round m8",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 5,
+   "buyer_text": "3 carton cable ties, plastic 14\" natural",
+   "qty": "3",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10244",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "2 nos step drills 1/4 to 3/4\"",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10202",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "7 cartons self-drilling screws no. 12x1-1/2\"",
+   "qty": "7",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10050",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "6 cartons spray btles 32oz",
+   "qty": "6",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10298",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 9,
+   "buyer_text": "3 carton self-drilling screws no. 12x1\"",
+   "qty": "3",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10049",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 10,
+   "buyer_text": "15 off spiral point taps m6x1.0",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10187",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 11,
+   "buyer_text": "15 pcs bearings 6208",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "seal"
+   ],
+   "case": "missing_seal",
+   "why": "what decides the item is not written: seal"
+  },
+  {
+   "n": 12,
+   "buyer_text": "16 pcs bearings 6202 2-rs hallbrook make",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10270",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 13,
+   "buyer_text": "8 boxes wedge anchor for concrete 1/2\"x5-1/2\"",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10060",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 14,
+   "buyer_text": "72-6665 150 ft hose for hydraulics 3/8\" 100r2",
+   "qty": "150",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10266",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 15,
+   "buyer_text": "89-7198 30 ea wedge anchors 1/2\"x4\"",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10059",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 16,
+   "buyer_text": "9 pcs bird netting",
+   "qty": "9",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 17,
+   "buyer_text": "9 rls tape 2\"",
+   "qty": "9",
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  },
+  {
+   "n": 18,
+   "buyer_text": "4 pcs flap discs 4-1/2\" grit 120 zirconium",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10114",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 19,
+   "buyer_text": "15 ball bearings 6204 sealed",
+   "qty": "15",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10272",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 20,
+   "buyer_text": "IT-10113 2 pcs",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10113",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 21,
+   "buyer_text": "3 moly grease cartridges",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10209",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 22,
+   "buyer_text": "80-5075 20 cans",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10225",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 23,
+   "buyer_text": "15 ea compn unions 1/2\"",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10074",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 24,
+   "buyer_text": "7 pcs fire blankets",
+   "qty": "7",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 25,
+   "buyer_text": "IT-10830 4 bearings 6208-2rs",
+   "qty": "4",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10275",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 26,
+   "buyer_text": "IT-10295 2 bags oil-dry absorbent",
+   "qty": "2",
+   "uom": "BG",
+   "decision": "auto",
+   "item_id": "IT-10295",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  }
+ ]
+}

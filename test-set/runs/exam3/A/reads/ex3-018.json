@@ -1,0 +1,193 @@
+{
+  "request": {
+    "id": "ex3-018",
+    "sender": "Devika Menon <dmenon@brightwater-tool-supply.example>",
+    "subject": "Price enquiry - consumables",
+    "date": "Mon, 17 May 2027 06:53:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good day to you,\n\nEnclosed is our enquiry for the coming month.\n\nGive me a ring if you are not sure about anything.\n\nMany thanks,\nDevika Menon\nWorks Foreman\nBTS\nTel. +1 330 555 0113",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "material_request_52262.pdf",
+        "text": "BTS  PURCHASE ENQUIRY\nTel. +1 330 555 0113\nOur reference: 52262/SK\nDate: 17/05/2027\nPos.  Description of item  Qty required  Item no.\n1  10 pcs  IT-10068\n2  wire rope, galvanised, 3/16 inch  150 ft\n3  instant coffee  4 pcs\n4  hi-vis safety vests, large  35 pcs\n5  nylon insert lock nuts, M12, stainless  150 nos\n6  wire rope, galv, 1/8 inch  100 foot\nAuthorised by the stores manager.\nPlease quote our enquiry number in all correspondence.",
+        "other_order": "BTS\nTel. +1 330 555 0113\nPURCHASE ENQUIRY\nOur reference: 52262/SK\nDate: 17/05/2027\nPos.\nDescription of item\nQty required\nItem no.\n1\n10 pcs\nIT-10068\n2\nwire rope, galvanised, 3/16 inch\n150 ft\n3\ninstant coffee\n4 pcs\n4\nhi-vis safety vests, large\n35 pcs\n5\nnylon insert lock nuts, M12, stainless\n150 nos\n6\nwire rope, galv, 1/8 inch\n100 foot\nAuthorised by the stores manager.\nPlease quote our enquiry number in all correspondence.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "a5aa7911c4da7f092aef4c2b3b22063668ce03dea2301dab8ae63f0b6c8fb5af",
+    "image_names": [
+      "material_request_52262.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "BTS",
+        "buyer_person": "Devika Menon",
+        "reference": "52262/SK",
+        "reply_by": null,
+        "is_request": true,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "10 pcs IT-10068",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "IT-10068",
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "wire rope, galvanised, 3/16 inch 150 ft",
+            "context_text": null,
+            "item_text": "wire rope, galvanised, 3/16 inch",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "wire rope, galvanized, 3/16 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "instant coffee 4 pcs",
+            "context_text": null,
+            "item_text": "instant coffee",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "instant coffee",
+            "word_meanings": []
+          },
+          {
+            "source_text": "hi-vis safety vests, large 35 pcs",
+            "context_text": null,
+            "item_text": "hi-vis safety vests, large",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "high visibility safety vests, large",
+            "word_meanings": [
+              {
+                "written": "hi-vis",
+                "meaning": "high visibility"
+              }
+            ]
+          },
+          {
+            "source_text": "nylon insert lock nuts, M12, stainless 150 nos",
+            "context_text": null,
+            "item_text": "nylon insert lock nuts, M12, stainless",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "nylon insert lock nuts, M12, stainless steel",
+            "word_meanings": []
+          },
+          {
+            "source_text": "wire rope, galv, 1/8 inch 100 foot",
+            "context_text": null,
+            "item_text": "wire rope, galv, 1/8 inch",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "foot",
+            "other_text": null,
+            "plain_words": "wire rope, galvanized, 1/8 inch",
+            "word_meanings": [
+              {
+                "written": "galv",
+                "meaning": "galvanized"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good day to you,",
+            "about_items": false
+          },
+          {
+            "text": "Enclosed is our enquiry for the coming month.",
+            "about_items": false
+          },
+          {
+            "text": "Give me a ring if you are not sure about anything.",
+            "about_items": false
+          },
+          {
+            "text": "Many thanks,",
+            "about_items": false
+          },
+          {
+            "text": "Devika Menon",
+            "about_items": false
+          },
+          {
+            "text": "Works Foreman",
+            "about_items": false
+          },
+          {
+            "text": "BTS",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 330 555 0113",
+            "about_items": false
+          },
+          {
+            "text": "BTS PURCHASE ENQUIRY",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 330 555 0113",
+            "about_items": false
+          },
+          {
+            "text": "Our reference: 52262/SK",
+            "about_items": false
+          },
+          {
+            "text": "Date: 17/05/2027",
+            "about_items": false
+          },
+          {
+            "text": "Pos. Description of item Qty required Item no.",
+            "about_items": true
+          },
+          {
+            "text": "Authorised by the stores manager.",
+            "about_items": false
+          },
+          {
+            "text": "Please quote our enquiry number in all correspondence.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 34.5,
+        "cost_usd": 0.056655,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

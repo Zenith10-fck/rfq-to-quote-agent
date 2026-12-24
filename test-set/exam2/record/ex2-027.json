@@ -1,0 +1,319 @@
+{
+ "id": "ex2-027",
+ "contact": "Wiremu Parata",
+ "company": "Maplewick Furniture",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "wdg anchors .5\"x7\"",
+    "Qty: 35 off"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wdg anchors",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": ".5\""
+    },
+    "length": {
+     "value": "7",
+     "as": "7\""
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10059"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "bearing 6204 sealed",
+    "Qty: 60 pieces"
+   ],
+   "families": [
+    "ball_bearing",
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "bearing",
+     "families": [
+      "ball_bearing",
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6204",
+     "as": "6204"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "sealed"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10272"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "work gloves, nitrile coated",
+    "Qty: 24 pairs - urgent, line is down"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "work gloves, nitrile coated",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "24",
+   "uom_text": "pairs",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- urgent, line is down"
+   ],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10153"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "ball bearing 6208-2RS",
+    "Qty: 35"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball bearing",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6208",
+     "as": "6208"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10275"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "ball-brgs 6202-2RS",
+    "Qty: 20 off"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball-brgs",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6202",
+     "as": "6202"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10270"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "set scr. collars 1\"",
+    "Qty: 2 off"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "set scr. collars",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "1",
+     "as": "1\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10291"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "1/8 NPT lubrication nipples",
+    "Qty: 60 ea. (for machine 4)"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "lubrication nipples",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "(for machine 4)"
+   ],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10105"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "IT-10185: cobalt twist drills .5\"",
+    "Qty: 35 pcs"
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "cobalt twist drills",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": ".5\""
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10185"
+   },
+   "qty_text": "35",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "Qty"
+   ],
+   "context": [],
+   "base": "IT-10186"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,105 @@
+{
+  "request": {
+    "id": "ex1-026",
+    "sender": "Harriet Quist <harriet.quist@ironvale-welding-supply.example>",
+    "subject": "Can you quote?",
+    "date": "Thu, 21 Jan 2027 02:51:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear sales team,\n\nThe attachment has what we are after.\n\nA reply before the weekend would be lovely.\n\nSincerely,\nHarriet Quist\nIronvale Welding Supply",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Req_50658.pdf",
+        "text": "Ironvale Welding Supply  Enquiry form\n(815) 555-0127\nFile: 50658/27\nDate: 01/21/2027\nMaterial  Requirement\nstep drills 1/4-3/4  10 nos\nwelding gloves 14\" size L  48 pr\ndouble-sided foam tape .75\"  4\nextension ladders  7 pcs\nberings 6205-2RS1  10 pcs\nPartial deliveries are accepted.\nThis enquiry is not an order.",
+        "other_order": "Ironvale Welding Supply\n(815) 555-0127\nEnquiry form\nFile: 50658/27\nDate: 01/21/2027\nMaterial\nRequirement\nstep drills 1/4-3/4\n10 nos\nwelding gloves 14\" size L\n48 pr\ndouble-sided foam tape .75\"\n4\nextension ladders\n7 pcs\nberings 6205-2RS1\n10 pcs\nPartial deliveries are accepted.\nThis enquiry is not an order.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "3da3a9ead4c296cda4d4948d7c386a6de1f1d0b461dbee80c9e13fdd186caf53",
+    "image_names": [
+      "Req_50658.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Harriet Quist",
+        "is_request": true,
+        "reference": "File: 50658/27",
+        "reply_by": "before the weekend",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "step drills 1/4-3/4  10 nos",
+            "context_text": null,
+            "item_text": "step drills 1/4-3/4",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "step drills 1/4 to 3/4"
+          },
+          {
+            "source_text": "welding gloves 14\" size L  48 pr",
+            "context_text": null,
+            "item_text": "welding gloves 14\" size L",
+            "part_no": null,
+            "qty_text": "48",
+            "uom_text": "pr",
+            "other_text": null,
+            "plain_words": "welding gloves 14 inch size L"
+          },
+          {
+            "source_text": "double-sided foam tape .75\"  4",
+            "context_text": null,
+            "item_text": "double-sided foam tape .75\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "double-sided foam tape 0.75 inch"
+          },
+          {
+            "source_text": "extension ladders  7 pcs",
+            "context_text": null,
+            "item_text": "extension ladders",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "extension ladders"
+          },
+          {
+            "source_text": "berings 6205-2RS1  10 pcs",
+            "context_text": null,
+            "item_text": "berings 6205-2RS1",
+            "part_no": "6205-2RS1",
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "bearings 6205-2RS1"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 14.5,
+        "cost_usd": 0.032471,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "request": {
+    "id": "dev-017",
+    "sender": "\"D. Castellano\" <dcastellano77@mailbox.example>",
+    "subject": "safety stuff for the crew",
+    "date": "Tue, 08 Dec 2026 18:21:00 -0600",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello, writing from home because our mail is down.\n\nWe need for the new crew:\n* ear plugs, corded, 5 boxes\n* disposable nitrile gloves medium, 3 boxes\n* nitrile coated work gloves, small, 2 dozen\n* gloves large, 24 pairs\n* 24 safety glasses\n* 6 fall arrest lanyards\n\nThey start on Monday so a fast answer would help a lot.\n\nDana Castellano\nGranite Peak",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "1f6ab0c8eb25a256b6be7ff1c3b27d36e1daee445f22de39120b61d30058e36c",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Granite Peak",
+        "buyer_person": "Dana Castellano",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "ear plugs, corded, 5 boxes",
+            "context_text": null,
+            "item_text": "ear plugs, corded",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "ear plugs, corded",
+            "word_meanings": []
+          },
+          {
+            "source_text": "disposable nitrile gloves medium, 3 boxes",
+            "context_text": null,
+            "item_text": "disposable nitrile gloves medium",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "disposable nitrile gloves, medium",
+            "word_meanings": []
+          },
+          {
+            "source_text": "nitrile coated work gloves, small, 2 dozen",
+            "context_text": null,
+            "item_text": "nitrile coated work gloves, small",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "dozen",
+            "other_text": null,
+            "plain_words": "nitrile coated work gloves, small",
+            "word_meanings": []
+          },
+          {
+            "source_text": "gloves large, 24 pairs",
+            "context_text": null,
+            "item_text": "gloves large",
+            "part_no": null,
+            "qty_text": "24",
+            "uom_text": "pairs",
+            "other_text": null,
+            "plain_words": "gloves, large",
+            "word_meanings": []
+          },
+          {
+            "source_text": "24 safety glasses",
+            "context_text": null,
+            "item_text": "safety glasses",
+            "part_no": null,
+            "qty_text": "24",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "safety glasses",
+            "word_meanings": []
+          },
+          {
+            "source_text": "6 fall arrest lanyards",
+            "context_text": null,
+            "item_text": "fall arrest lanyards",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "fall arrest lanyards",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hello, writing from home because our mail is down.",
+            "about_items": false
+          },
+          {
+            "text": "We need for the new crew:",
+            "about_items": false
+          },
+          {
+            "text": "They start on Monday so a fast answer would help a lot.",
+            "about_items": false
+          },
+          {
+            "text": "Dana Castellano",
+            "about_items": false
+          },
+          {
+            "text": "Granite Peak",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 20.0,
+        "cost_usd": 0.027957,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

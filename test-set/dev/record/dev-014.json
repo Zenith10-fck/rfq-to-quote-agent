@@ -1,0 +1,219 @@
+{
+ "id": "dev-014",
+ "contact": "Elliot Crane",
+ "company": "Foxglove Millwork",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "Hole saw bi-metal, 1 in",
+    "4"
+   ],
+   "families": [
+    "hole_saw"
+   ],
+   "words": [
+    {
+     "as": "Hole saw bi-metal",
+     "families": [
+      "hole_saw"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1",
+     "as": "1 in"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10192"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "Hole saw bi-metal, 2 in",
+    "4"
+   ],
+   "families": [
+    "hole_saw"
+   ],
+   "words": [
+    {
+     "as": "Hole saw bi-metal",
+     "families": [
+      "hole_saw"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "2",
+     "as": "2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10193"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "Carbide end mill, 4 flute, .25\"",
+    "5"
+   ],
+   "families": [
+    "end_mill"
+   ],
+   "words": [
+    {
+     "as": "Carbide end mill",
+     "families": [
+      "end_mill"
+     ]
+    }
+   ],
+   "attrs": {
+    "flutes": {
+     "value": "4",
+     "as": "4 flute"
+    },
+    "size": {
+     "value": "1/4",
+     "as": ".25\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10189"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "Carbide end mill, 4 flute, 3/4\", TiAlN coated",
+    "2"
+   ],
+   "families": [
+    "end_mill"
+   ],
+   "words": [
+    {
+     "as": "Carbide end mill",
+     "families": [
+      "end_mill"
+     ]
+    }
+   ],
+   "attrs": {
+    "flutes": {
+     "value": "4",
+     "as": "4 flute"
+    },
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [
+    "TiAlN coated"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10191"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "Rubber air hose, 1/2 in ID",
+    "100 feet"
+   ],
+   "families": [
+    "air_hose"
+   ],
+   "words": [
+    {
+     "as": "Rubber air hose",
+     "families": [
+      "air_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "1/2",
+     "as": "1/2 in ID"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10250"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "Cut-off wheels",
+    "50"
+   ],
+   "families": [
+    "cutoff_wheel"
+   ],
+   "words": [
+    {
+     "as": "Cut-off wheels",
+     "families": [
+      "cutoff_wheel"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "50",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10115"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,588 @@
+{
+  "id": "ex1-009",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Quentin Rusk <qrusk@thornbury-steel-erectors.example>",
+  "subject": "Parts for site",
+  "date": "Mon, 11 Jan 2027 09:05:00 -0500",
+  "buyer_company": null,
+  "buyer_person": "Quentin Rusk",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "ptfe tape 1/2\", qty 7 rolls",
+      "item_text": "ptfe tape 1/2\" qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "rolls",
+      "qty": "7",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10143",
+      "unit_price": "8.69",
+      "line_total": "60.83",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10143",
+          "description": "PTFE thread seal tape 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 1/2 in.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.69",
+          "line_total": "60.83",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ptfe tape 1/2\" qty"
+    },
+    {
+      "n": 2,
+      "source_text": "allen bolts m12 x 50, qty 250 ea",
+      "item_text": "allen bolts m12 x 50 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "ea",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10045",
+      "unit_price": "0.38",
+      "line_total": "95.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10045",
+          "description": "Socket head cap screw M12 x 50 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "50",
+              "ours": "50 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 50 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.38",
+          "line_total": "95.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "allen bolts m12 x 50 qty"
+    },
+    {
+      "n": 3,
+      "source_text": "welding filter lenses shade 10 (TP-8080), qty 3 pieces",
+      "item_text": "welding filter lenses shade 10 qty",
+      "context_text": null,
+      "part_no": "TP-8080",
+      "qty_text": "3",
+      "uom_text": "pieces",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10237",
+      "unit_price": "3.28",
+      "line_total": "9.84",
+      "reasons": [],
+      "sentence": "Number TP-8080 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10237",
+          "description": "Welding lens shade 10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "shade",
+              "label": "shade",
+              "written": "shade 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: shade 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.28",
+          "line_total": "9.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "welding filter lenses shade 10 qty |  | TP8080"
+    },
+    {
+      "n": 4,
+      "source_text": "250nos black oxide flat wash. m8",
+      "item_text": "black oxide flat wash. m8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "nos",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "black oxide",
+        "flat",
+        "wash",
+        "m8"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black oxide",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M8. Different: finish or material (buyer wrote black oxide, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "30.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black oxide",
+              "ours": "stainless A2",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M8. Different: finish or material (buyer wrote black oxide, this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "42.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10023",
+          "description": "Flat washer M5 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M5",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black oxide",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m8, this is M5), finish or material (buyer wrote black oxide, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "22.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "black oxide flat wash. m8"
+    },
+    {
+      "n": 5,
+      "source_text": "cobalt drills 1/2, qty 4 pc",
+      "item_text": "cobalt drills 1/2 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pc",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10186",
+      "unit_price": "12.84",
+      "line_total": "51.36",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10186",
+          "description": "Cobalt drill bit 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.84",
+          "line_total": "51.36",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt drills 1/2 qty"
+    },
+    {
+      "n": 6,
+      "source_text": "cobalt drills 3/8, qty 5 dz",
+      "item_text": "cobalt drills 3/8 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "dz",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10185",
+      "unit_price": "6.06",
+      "line_total": "363.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10185",
+          "description": "Cobalt drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "6.06",
+          "line_total": "363.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt drills 3/8 qty"
+    },
+    {
+      "n": 7,
+      "source_text": "grease 14 oz, qty 35 pc",
+      "item_text": "grease 14 oz qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "pc",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Lithium grease cartridge and Moly grease cartridge. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "14 oz",
+              "ours": "14 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 14 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.27",
+          "line_total": "674.45",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "14 oz",
+              "ours": "14 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 14 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.34",
+          "line_total": "676.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease 14 oz qty"
+    },
+    {
+      "n": 8,
+      "source_text": "zerks straight, qty 60 nos",
+      "item_text": "zerks straight qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "nos",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Grease fitting: the thread size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "thread"
+      ],
+      "ask_values": {
+        "thread": [
+          "1/4-28",
+          "1/8 NPT"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10104",
+          "description": "Grease fitting 1/4-28 straight",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "1/4-28",
+              "status": "not_written"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "straight",
+              "ours": "straight",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: angle straight. Not written: thread size (this is 1/4-28).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.52",
+          "line_total": "31.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10105",
+          "description": "Grease fitting 1/8 NPT straight",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "1/8 NPT",
+              "status": "not_written"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "straight",
+              "ours": "straight",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: angle straight. Not written: thread size (this is 1/8 NPT).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.29",
+          "line_total": "17.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "zerks straight qty"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "580.63",
+    "auto": 5,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day,\n\nBelow you find our requirement for January:\n\n  ptfe tape 1/2\", qty 7 rolls\n  allen bolts m12 x 50, qty 250 ea\n  welding filter lenses shade 10 (TP-8080), qty 3 pieces\n  250nos black oxide flat wash. m8\n  cobalt drills 1/2, qty 4 pc\n  cobalt drills 3/8, qty 5 dz\n  grease 14 oz, qty 35 pc\n  zerks straight, qty 60 nos\n\nMany thanks in advance,\nQuentin Rusk\nThornbury Steel Erectors\n(419) 555-0161"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 15.5,
+    "cost_usd": 0.024223,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "request": {
+    "id": "ex1-016",
+    "sender": "Oren Whitlock <oren@maplewick-furniture.example>",
+    "subject": "Inquiry MRO parts",
+    "date": "Thu, 14 Jan 2027 10:03:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi folks,\n\nFirst of all we need 8 bx shaft collars, 3/4 bore, two-piece. Could you check 4 pcs flap dscs, 4-1/2, grit 80 for me? For the new line we are missing 15 nos of flap disks, 4-1/2, grit 60; also 60 pcs bearings, 6208-2RS1. And finally 2 ctn of oil dry.\n\nIf anything is unclear just call me.\n\nRegards,\nOren Whitlock\nMaplewick Furniture Mfg.\n(419) 555-0165",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "be39f95037aa184e5bf8cc070984ed3e676bd00d5c872dc12f5296f6f10ce6c6",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Maplewick Furniture Mfg.",
+        "buyer_person": "Oren Whitlock",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "First of all we need 8 bx shaft collars, 3/4 bore, two-piece.",
+            "context_text": null,
+            "item_text": "shaft collars, 3/4 bore, two-piece",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bx",
+            "other_text": "First of all we need",
+            "plain_words": "shaft collars, 3/4 inch bore, two-piece"
+          },
+          {
+            "source_text": "Could you check 4 pcs flap dscs, 4-1/2, grit 80 for me?",
+            "context_text": null,
+            "item_text": "flap dscs, 4-1/2, grit 80",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pcs",
+            "other_text": "Could you check for me?",
+            "plain_words": "flap discs, 4-1/2 inch, grit 80"
+          },
+          {
+            "source_text": "For the new line we are missing 15 nos of flap disks, 4-1/2, grit 60;",
+            "context_text": null,
+            "item_text": "flap disks, 4-1/2, grit 60",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "nos",
+            "other_text": "For the new line we are missing of",
+            "plain_words": "flap discs, 4-1/2 inch, grit 60"
+          },
+          {
+            "source_text": "also 60 pcs bearings, 6208-2RS1.",
+            "context_text": null,
+            "item_text": "bearings",
+            "part_no": "6208-2RS1",
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": "also",
+            "plain_words": "bearings, 6208-2RS1"
+          },
+          {
+            "source_text": "And finally 2 ctn of oil dry.",
+            "context_text": null,
+            "item_text": "oil dry",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "ctn",
+            "other_text": "And finally of",
+            "plain_words": "oil dry"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 17.4,
+        "cost_usd": 0.023729,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

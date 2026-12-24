@@ -1,0 +1,217 @@
+{
+ "id": "re-026",
+ "contact": "Marlene Stutz",
+ "company": "Ironvale Welding",
+ "instructions": null,
+ "old_items": [
+  "need 6 pkg spiral point tap M6 X 1.0",
+  "need 8 brass compression connector .5\""
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "need 10 ea hi vis vsts XL"
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "hi vis vsts",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "XL",
+     "as": "XL"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need"
+   ],
+   "context": [],
+   "base": "IT-10174"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "need 400 pcs socket head cap bolts M10 X 55"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "socket head cap bolts",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "55",
+     "as": "55"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need",
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10044"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "(60) part # IV8720"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "IV8720"
+   },
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "part"
+   ],
+   "context": [],
+   "base": "IT-10062"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "need 400 pieces flat wash M8"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat wash",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need"
+   ],
+   "context": [],
+   "base": "IT-10027"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "5 dozen cobalt jobber drill bits 0.5\" 135 degree point"
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "cobalt jobber drill bits",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "0.5\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [
+    "135 degree point"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10186"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "need 5 roll foam tape double-sided 0.75\""
+   ],
+   "families": [
+    "foam_tape"
+   ],
+   "words": [
+    {
+     "as": "foam tape double-sided",
+     "families": [
+      "foam_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3/4",
+     "as": "0.75\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need"
+   ],
+   "context": [],
+   "base": "IT-10148"
+  }
+ ],
+ "drawn_text": null
+}

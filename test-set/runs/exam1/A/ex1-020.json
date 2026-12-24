@@ -1,0 +1,556 @@
+{
+  "id": "ex1-020",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0025",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Magnus Ehrling <magnus.ehrling@stonebridge-elevator-service.example>",
+  "subject": "Items for the workshop",
+  "date": "Mon, 18 Jan 2027 09:05:00 -0500",
+  "buyer_company": "Stonebridge Elevator Service",
+  "buyer_person": "Magnus Ehrling",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0025",
+    "name": "Stonebridge Elevator Service",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "STICK WELDING ELECTRODES 1/8\" E7018, QTY 12.5 POUNDS",
+      "item_text": "STICK WELDING ELECTRODES 1/8\" E7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "12.5",
+      "uom_text": "POUNDS",
+      "qty": "12.5",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10231",
+      "unit_price": "2.23",
+      "line_total": "27.88",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10231",
+          "description": "Stick electrode E7018 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8\"",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 1/8 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "2.23",
+          "line_total": "27.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stick welding electrodes 1/8\" e7018"
+    },
+    {
+      "n": 2,
+      "source_text": "5/32\" STICK ELECTRODES E7018, QTY 12.5 LB",
+      "item_text": "5/32\" STICK ELECTRODES E7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "12.5",
+      "uom_text": "LB",
+      "qty": "12.5",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10232",
+      "unit_price": "3.48",
+      "line_total": "43.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10232",
+          "description": "Stick electrode E7018 5/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32\"",
+              "ours": "5/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 5/32 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.48",
+          "line_total": "43.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "5/32\" stick electrodes e7018"
+    },
+    {
+      "n": 3,
+      "source_text": "3/32\" STICK ROD 7018: 6 BOXES",
+      "item_text": "3/32\" STICK ROD 7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "BOXES",
+      "qty": "6",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10230",
+      "unit_price": "3.27",
+      "line_total": "196.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10230",
+          "description": "Stick electrode E7018 3/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "3/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 3/32 in.",
+          "base_uom": "LB",
+          "uom": "BX",
+          "factor": 10,
+          "unit_price": "3.27",
+          "line_total": "196.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "3/32\" stick rod 7018"
+    },
+    {
+      "n": 4,
+      "source_text": "2\" FOIL TAPE / 9 RL",
+      "item_text": "2\" FOIL TAPE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "RL",
+      "qty": "9",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10147",
+      "unit_price": "6.33",
+      "line_total": "56.97",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Material not written. Ours is aluminum.",
+        "Roll length not written. We stock 50 yd only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10147",
+          "description": "Aluminum foil tape 2 in x 50 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "50 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 50 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.33",
+          "line_total": "56.97",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "2\" foil tape"
+    },
+    {
+      "n": 5,
+      "source_text": "SPRAY BTLS 32OZ, QTY 30 PCS",
+      "item_text": "SPRAY BTLS 32OZ",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "PCS",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "spray",
+        "btls",
+        "32oz"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10298",
+          "description": "Spray bottle 32 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "32oz",
+              "ours": "32 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 32 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.31",
+          "line_total": "399.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "spray btls 32oz"
+    },
+    {
+      "n": 6,
+      "source_text": "200 FEET POLYURETHANE TUBING 3/8\" BLACK (63-2141)",
+      "item_text": "POLYURETHANE TUBING 3/8\" BLACK",
+      "context_text": null,
+      "part_no": "(63-2141)",
+      "qty_text": "200",
+      "uom_text": "FEET",
+      "qty": "200",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10258",
+      "unit_price": "4.43",
+      "line_total": "886.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Number (63-2141) is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour black.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.43",
+          "line_total": "886.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "polyurethane tubing 3/8\" black |  | (632141)"
+    },
+    {
+      "n": 7,
+      "source_text": "BRASS PIPE NIPPLES 3/8\" X 2\" / 30 NOS",
+      "item_text": "BRASS PIPE NIPPLES 3/8\" X 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "NOS",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10078",
+      "unit_price": "2.80",
+      "line_total": "84.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10078",
+          "description": "Brass pipe nipple 3/8 in x 2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in, length 2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.80",
+          "line_total": "84.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass pipe nipples 3/8\" x 2\""
+    },
+    {
+      "n": 8,
+      "source_text": "FLAP DSCS 4-1/2\" 40 GRIT CERAMIC, QTY 6 CASES",
+      "item_text": "FLAP DSCS 4-1/2\" 40 GRIT CERAMIC",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "CASES",
+      "qty": "6",
+      "uom": "CS",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "flap",
+        "dscs",
+        "4-1/2\"",
+        "40 grit",
+        "ceramic"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10112",
+          "description": "Flap disc 4-1/2 in 40 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40 grit",
+              "ours": "40 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 40 grit.",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 100,
+          "unit_price": "4.73",
+          "line_total": "2838.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap dscs 4-1/2\" 40 grit ceramic"
+    },
+    {
+      "n": 9,
+      "source_text": "20PCS FLAP DSCS 4-1/2\" GRIT 120",
+      "item_text": "FLAP DSCS 4-1/2\" GRIT 120",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "PCS",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "flap",
+        "dscs",
+        "4-1/2\"",
+        "grit 120"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10114",
+          "description": "Flap disc 4-1/2 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 120",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.87",
+          "line_total": "77.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap dscs 4-1/2\" grit 120"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1294.55",
+    "auto": 6,
+    "choose": 3,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey,\n\nThe enquiry underneath is history, we bought those elsewhere. What we need today is this:\n\n- STICK WELDING ELECTRODES 1/8\" E7018, QTY 12.5 POUNDS\n- 5/32\" STICK ELECTRODES E7018, QTY 12.5 LB\n- 3/32\" STICK ROD 7018: 6 BOXES\n- 2\" FOIL TAPE / 9 RL\n- SPRAY BTLS 32OZ, QTY 30 PCS\n- 200 FEET POLYURETHANE TUBING 3/8\" BLACK (63-2141)\n- BRASS PIPE NIPPLES 3/8\" X 2\" / 30 NOS\n- FLAP DSCS 4-1/2\" 40 GRIT CERAMIC, QTY 6 CASES\n- 20PCS FLAP DSCS 4-1/2\" GRIT 120\n\nHoping for a quick turnaround on this one.\n\nMany thanks in advance,\nMagnus Ehrling\nStonebridge Elevator Service\n\n> -----Original Message-----\n> From: Magnus Ehrling\n> Sent: Wed, 04 Nov 2026 09:05:00 -0500\n> Hi, please let me have a price for:\n> NITRILE DISPOSABLE GLOVES X-LARGE / 7 BX\n> NO. 48 WORM DRIVE CLAMPS: 4 PC"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 32.7,
+    "cost_usd": 0.055181,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

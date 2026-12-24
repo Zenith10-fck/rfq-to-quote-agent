@@ -1,0 +1,267 @@
+{
+  "request": {
+    "id": "re-008",
+    "sender": "Russ Dykstra <russ.dykstra@thornbury-steel-erectors.example>",
+    "subject": "Can I get a price on these",
+    "date": "Fri, 09 Apr 2027 23:36:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nFile is attached. Please send your pricing back by email.\n\nHope the storm missed you guys.\n\nTalk soon,\nRuss Dykstra\nShop Foreman\nThornbury Steel Erectors\n815-555-0196 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "quote_request_83061.pdf",
+        "text": "Thornbury Steel Erectors  Purchase Requisition\n815-555-0196 cell\nQuote #: Q-83061\nDate: April 09, 2027\nPlease provide pricing and lead time for the items listed below.\nLine  Part Description  QTY  U/M  P/N\n1  roller chain boxes, 10-ft  9  boxes\n2  socket head cap screw, M8 x 35mm, grade 14.9  4  box\n3  weld rods, 5/32 in, E7018  8  boxes\n4  tape, 2 in  7  rl\n5  washer, M8  150  pc\n6  flat wash, M8, zinc finish  8  boxes of\n200\n7  hyd. hose line, 3/4 in, SAE 100R2  40  ft\n8  ball vlvs., 1-1/4 in, brass full port  3  boxes\n9  flt washers, M12, stainless  9  boxes  IT-10806\nDo not ship without a PO number.\nEmail quotes to the buyer listed above.",
+        "other_order": "Thornbury Steel Erectors\n815-555-0196 cell\nPurchase Requisition\nQuote #: Q-83061\nDate: April 09, 2027\nPlease provide pricing and lead time for the items listed below.\nLine\nPart Description\nQTY\nU/M\nP/N\n1\nroller chain boxes, 10-ft\n9\nboxes\n2\nsocket head cap screw, M8 x 35mm, grade 14.9\n4\nbox\n3\nweld rods, 5/32 in, E7018\n8\nboxes\n4\ntape, 2 in\n7\nrl\n5\nwasher, M8\n150\npc\n6\nflat wash, M8, zinc finish\n8\nboxes of\n200\n7\nhyd. hose line, 3/4 in, SAE 100R2\n40\nft\n8\nball vlvs., 1-1/4 in, brass full port\n3\nboxes\n9\nflt washers, M12, stainless\n9\nboxes\nIT-10806\nDo not ship without a PO number.\nEmail quotes to the buyer listed above.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "729bbaa420266b8551c4f4c24aa7d9b3ac1dcc3db9d2cff67da75140ceb6775c",
+    "image_names": [
+      "quote_request_83061.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel Erectors",
+        "buyer_person": "Russ Dykstra",
+        "is_request": true,
+        "reference": "Q-83061",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "roller chain boxes, 10-ft 9 boxes",
+            "context_text": null,
+            "item_text": "roller chain boxes, 10-ft",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "Roller chain boxes, 10 foot",
+            "word_meanings": [
+              {
+                "written": "ft",
+                "meaning": "feet"
+              }
+            ]
+          },
+          {
+            "source_text": "socket head cap screw, M8 x 35mm, grade 14.9 4 box",
+            "context_text": null,
+            "item_text": "socket head cap screw, M8 x 35mm, grade 14.9",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "box",
+            "other_text": null,
+            "plain_words": "Socket head cap screw, M8 x 35mm, grade 14.9",
+            "word_meanings": []
+          },
+          {
+            "source_text": "weld rods, 5/32 in, E7018 8 boxes",
+            "context_text": null,
+            "item_text": "weld rods, 5/32 in, E7018",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "Weld rods, 5/32 inch, E7018",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "tape, 2 in 7 rl",
+            "context_text": null,
+            "item_text": "tape, 2 in",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "rl",
+            "other_text": null,
+            "plain_words": "Tape, 2 inch",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "washer, M8 150 pc",
+            "context_text": null,
+            "item_text": "washer, M8",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "Washer, M8",
+            "word_meanings": []
+          },
+          {
+            "source_text": "flat wash, M8, zinc finish 8 boxes of 200",
+            "context_text": null,
+            "item_text": "flat wash, M8, zinc finish",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "boxes of 200",
+            "other_text": null,
+            "plain_words": "Flat washer, M8, zinc finish",
+            "word_meanings": [
+              {
+                "written": "wash",
+                "meaning": "washer"
+              }
+            ]
+          },
+          {
+            "source_text": "hyd. hose line, 3/4 in, SAE 100R2 40 ft",
+            "context_text": null,
+            "item_text": "hyd. hose line, 3/4 in, SAE 100R2",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "Hydraulic hose line, 3/4 inch, SAE 100R2",
+            "word_meanings": [
+              {
+                "written": "hyd.",
+                "meaning": "hydraulic"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "ball vlvs., 1-1/4 in, brass full port 3 boxes",
+            "context_text": null,
+            "item_text": "ball vlvs., 1-1/4 in, brass full port",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "Ball valves, 1-1/4 inch, brass full port",
+            "word_meanings": [
+              {
+                "written": "vlvs.",
+                "meaning": "valves"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "flt washers, M12, stainless 9 boxes IT-10806",
+            "context_text": null,
+            "item_text": "flt washers, M12, stainless",
+            "part_no": "IT-10806",
+            "qty_text": "9",
+            "uom_text": "boxes",
+            "other_text": null,
+            "plain_words": "Flat washers, M12, stainless",
+            "word_meanings": [
+              {
+                "written": "flt",
+                "meaning": "flat"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Can I get a price on these",
+            "about_items": false
+          },
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "File is attached.",
+            "about_items": false
+          },
+          {
+            "text": "Please send your pricing back by email.",
+            "about_items": false
+          },
+          {
+            "text": "Hope the storm missed you guys.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Russ Dykstra",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel Erectors",
+            "about_items": false
+          },
+          {
+            "text": "815-555-0196 cell",
+            "about_items": false
+          },
+          {
+            "text": "Thornbury Steel Erectors  Purchase Requisition",
+            "about_items": false
+          },
+          {
+            "text": "Quote #: Q-83061",
+            "about_items": false
+          },
+          {
+            "text": "Date: April 09, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Please provide pricing and lead time for the items listed below.",
+            "about_items": false
+          },
+          {
+            "text": "Line  Part Description  QTY  U/M  P/N",
+            "about_items": false
+          },
+          {
+            "text": "Do not ship without a PO number.",
+            "about_items": false
+          },
+          {
+            "text": "Email quotes to the buyer listed above.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 78.8,
+        "cost_usd": 0.102318,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

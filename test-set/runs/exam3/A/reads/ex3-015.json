@@ -1,0 +1,162 @@
+{
+  "request": {
+    "id": "ex3-015",
+    "sender": "Finlay Drummond <finlay@copperline-electric-contractors.example>",
+    "subject": "Request for offer",
+    "date": "Thu, 13 May 2027 02:49:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear team,\n\nThank you for the quotation below, we have since ordered those and they have arrived. Could you now please quote for the following:\n\n- 1500 off of socket hd cap screws m8 x 25\n- 250 ea of m8 x 35 socket cap screws\n- 8 pcs of lith grease crtr.\n- 250 pcs of washer m12 bright zinc plated\n- 5 pieces of drills 0.5\" - wanted for week 21\n\nOur order would follow within the week.\n\nAll the best,\nFinlay Drummond\nYard Manager\nCopperline Electric\nTel. +1 812 555 0191\nPlease consider the environment before printing.\n\n> ----- Original message -----\n> From: Finlay Drummond\n> Sent: Sat, 27 Feb 2027 02:49:00 -0500\n> Hello, could you please send me a quotation for the following?\n> m8 spring wshrs zinc plt. : 1000\n> 2 carton of item no. IT-10164",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "87445ea8dce890dda3742d1ce839d7485426b06008a559bd7438666f6a9a99f4",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric",
+        "buyer_person": "Finlay Drummond",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1500 off of socket hd cap screws m8 x 25",
+            "context_text": null,
+            "item_text": "socket hd cap screws m8 x 25",
+            "part_no": null,
+            "qty_text": "1500",
+            "uom_text": "off of",
+            "other_text": null,
+            "plain_words": "socket head cap screws M8 x 25",
+            "word_meanings": [
+              {
+                "written": "hd",
+                "meaning": "head"
+              }
+            ]
+          },
+          {
+            "source_text": "250 ea of m8 x 35 socket cap screws",
+            "context_text": null,
+            "item_text": "m8 x 35 socket cap screws",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "ea of",
+            "other_text": null,
+            "plain_words": "M8 x 35 socket cap screws",
+            "word_meanings": [
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "8 pcs of lith grease crtr.",
+            "context_text": null,
+            "item_text": "lith grease crtr.",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "pcs of",
+            "other_text": null,
+            "plain_words": "lithium grease cartridge",
+            "word_meanings": [
+              {
+                "written": "lith",
+                "meaning": "lithium"
+              },
+              {
+                "written": "crtr.",
+                "meaning": "cartridge"
+              }
+            ]
+          },
+          {
+            "source_text": "250 pcs of washer m12 bright zinc plated",
+            "context_text": null,
+            "item_text": "washer m12 bright zinc plated",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "pcs of",
+            "other_text": null,
+            "plain_words": "washer M12 bright zinc plated",
+            "word_meanings": []
+          },
+          {
+            "source_text": "5 pieces of drills 0.5\" - wanted for week 21",
+            "context_text": null,
+            "item_text": "drills 0.5\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pieces of",
+            "other_text": "wanted for week 21",
+            "plain_words": "drills 0.5 inch",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Dear team,",
+            "about_items": false
+          },
+          {
+            "text": "Thank you for the quotation below, we have since ordered those and they have arrived.",
+            "about_items": false
+          },
+          {
+            "text": "Could you now please quote for the following:",
+            "about_items": false
+          },
+          {
+            "text": "Our order would follow within the week.",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Finlay Drummond",
+            "about_items": false
+          },
+          {
+            "text": "Yard Manager",
+            "about_items": false
+          },
+          {
+            "text": "Copperline Electric",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 812 555 0191",
+            "about_items": false
+          },
+          {
+            "text": "Please consider the environment before printing.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 34.8,
+        "cost_usd": 0.043139,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

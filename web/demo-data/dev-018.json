@@ -1,0 +1,452 @@
+{
+  "id": "dev-018",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0009",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Tallgrass System <erp@tallgrass-equipment-rental.example>",
+  "subject": "INQUIRY 004418",
+  "date": "Wed, 09 Dec 2026 05:00:00 -0600",
+  "buyer_company": "TALLGRASS EQUIPMENT RENTAL INC.",
+  "buyer_person": "Bill Sorensen",
+  "reference": "004418",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0009",
+    "name": "Tallgrass Equipment Rental Inc.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 BLIND RIVET ALUMINUM 3/16 X 1/2 IN 1 BX",
+      "item_text": "BLIND RIVET ALUMINUM 3/16 X 1/2 IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "BX",
+      "qty": "1",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10065",
+      "unit_price": "0.10",
+      "line_total": "50.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10065",
+          "description": "Blind rivet aluminum 3/16 x 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "aluminum",
+              "ours": "aluminum",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16",
+              "ours": "3/16 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: material aluminum, size 3/16 in, length 1/2 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 500,
+          "unit_price": "0.10",
+          "line_total": "50.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "blind rivet aluminum 3/16 x 1/2 in"
+    },
+    {
+      "n": 2,
+      "source_text": "2 SELF DRILLING SCREW #8 X 3/4 IN 2 BX",
+      "item_text": "SELF DRILLING SCREW #8 X 3/4 IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "BX",
+      "qty": "2",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10047",
+      "unit_price": "0.14",
+      "line_total": "70.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Head not written. We stock hex washer head only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10047",
+          "description": "Self-drilling screw #8 x 3/4 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#8",
+              "ours": "8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "3/4 in",
+              "ours": "3/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 8, length 3/4 in. Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 250,
+          "unit_price": "0.14",
+          "line_total": "70.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self drilling screw #8 x 3/4 in"
+    },
+    {
+      "n": 3,
+      "source_text": "3 SELF DRILLING SCREW #8 X 1 IN 500 EA",
+      "item_text": "SELF DRILLING SCREW #8 X 1 IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "500",
+      "uom_text": "EA",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 1 in.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10047",
+          "description": "Self-drilling screw #8 x 3/4 in hex washer head",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#8",
+              "ours": "8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 in",
+              "ours": "3/4 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 8. Different: length (buyer wrote 1 in, this is 3/4 in). Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "70.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10049",
+          "description": "Self-drilling screw #12 x 1 in hex washer head",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#8",
+              "ours": "12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 in",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 1 in. Different: number (buyer wrote #8, this is 12). Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "70.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10046",
+          "description": "Self-drilling screw #8 x 1/2 in hex washer head",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#8",
+              "ours": "8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 in",
+              "ours": "1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 8. Different: length (buyer wrote 1 in, this is 1/2 in). Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.10",
+          "line_total": "50.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self drilling screw #8 x 1 in"
+    },
+    {
+      "n": 4,
+      "source_text": "4 HEX BOLT M10X30 ZINC CLASS 8.8 200 EA",
+      "item_text": "HEX BOLT M10X30 ZINC CLASS 8.8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "EA",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"class 8.8\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "class 8.8"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10007",
+          "description": "Hex bolt M10 x 30 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 30 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.49",
+          "line_total": "98.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m10x30 zinc class 8.8"
+    },
+    {
+      "n": 5,
+      "source_text": "5 HEX BOLT M6X20 ZINC 4 BX OF 50",
+      "item_text": "HEX BOLT M6X20 ZINC",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "BX OF 50",
+      "qty": "4",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "The request says box of 50, ours is a box of 100.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10001",
+          "description": "Hex bolt M6 x 20 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "20 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, length 20 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": null,
+          "unit_price": "0.18",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "The request says box of 50, ours is a box of 100."
+          ]
+        }
+      ],
+      "memory_key": "hex bolt m6x20 zinc"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "120.00",
+    "auto": 2,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "This message was sent by our purchasing system. The inquiry is attached.\n\nContact: Bill Sorensen"
+    },
+    {
+      "kind": "pdf",
+      "name": "INQ004418.PDF",
+      "page": 1,
+      "text": "TALLGRASS EQUIPMENT RENTAL INC.  INQUIRY\nPEORIA IL\nINQUIRY: 004418\nPAGE: 1\nNO  DESCRIPTION  QTY  UNIT\n1  BLIND RIVET ALUMINUM 3/16 X 1/2 IN  1  BX\n2  SELF DRILLING SCREW #8 X 3/4 IN  2  BX\n3  SELF DRILLING SCREW #8 X 1 IN  500  EA\n4  HEX BOLT M10X30 ZINC CLASS 8.8  200  EA\n5  HEX BOLT M6X20 ZINC  4  BX OF 50\nPLEASE QUOTE UNIT PRICE AND LEAD TIME.\nBUYER: B. SORENSEN"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 45.0,
+    "cost_usd": 0.066782,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

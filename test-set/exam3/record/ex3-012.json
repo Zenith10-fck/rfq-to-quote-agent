@@ -1,0 +1,203 @@
+{
+ "id": "ex3-012",
+ "contact": "Aoife Hanrahan",
+ "company": "Thornbury Steel",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "5",
+    "OFF",
+    "WELDG LENS SHADE NR. 10",
+    "TP-8080"
+   ],
+   "families": [
+    "welding_lens"
+   ],
+   "words": [
+    {
+     "as": "WELDG LENS",
+     "families": [
+      "welding_lens"
+     ]
+    }
+   ],
+   "attrs": {
+    "shade": {
+     "value": "10",
+     "as": "SHADE NR. 10"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "TP-8080"
+   },
+   "qty_text": "5",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10237"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "8",
+    "PIECES",
+    "MIG WIRE FOR WELDING ER70S-6",
+    ""
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG WIRE FOR WELDING",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire_type": {
+     "value": "ER70S-6",
+     "as": "ER70S-6"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10228"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "A COUPLE OF",
+    "ROLLS",
+    "ELECTRICAL TAPE",
+    ""
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "ELECTRICAL TAPE",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "A COUPLE OF",
+   "uom_text": "ROLLS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "5",
+    "PCS",
+    "5/16-18 X 2\" CARRIEGE BLT.",
+    ""
+   ],
+   "families": [
+    "carriage_bolt"
+   ],
+   "words": [
+    {
+     "as": "CARRIEGE BLT.",
+     "families": [
+      "carriage_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "5/16-18",
+     "as": "5/16-18"
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "CARRIEGE",
+     "CARRIAGE"
+    ]
+   ],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10053"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "50",
+    "",
+    "STICK ELECTR. 3/32\" E7018",
+    ""
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "STICK ELECTR.",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/32",
+     "as": "3/32\""
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E7018"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10230"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,339 @@
+{
+  "id": "ex3-019",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Hamish Buchan <hamish.buchan@ironvale-welding-supply.example>",
+  "subject": "Request for offer",
+  "date": "Mon, 17 May 2027 19:47:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Hamish Buchan",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "30 ea IV9230, pumice hand cleaner",
+      "item_text": "pumice hand cleaner",
+      "context_text": null,
+      "part_no": "IV9230",
+      "qty_text": "30",
+      "uom_text": "ea",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10219",
+      "unit_price": "16.76",
+      "line_total": "502.80",
+      "reasons": [],
+      "sentence": "Number IV9230 is on file and nothing else written disagrees.",
+      "notes": [
+        "Size not written. We stock 1 gal only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10219",
+          "description": "Pumice hand cleaner 1 gal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "1 gal",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1 gal).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "16.76",
+          "line_total": "502.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pumice hand cleaner |  | IV9230"
+    },
+    {
+      "n": 2,
+      "source_text": "16 nos hole saws, bi-metal 2-1/2 in.",
+      "item_text": "hole saws, bi-metal 2-1/2 in.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "nos",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10194",
+      "unit_price": "8.93",
+      "line_total": "142.88",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10194",
+          "description": "Bi-metal hole saw 2-1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "2-1/2 in.",
+              "ours": "2-1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 2-1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.93",
+          "line_total": "142.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hole saws, bi-metal 2-1/2 in"
+    },
+    {
+      "n": 3,
+      "source_text": "15 ea paint markers",
+      "item_text": "paint markers",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "ea",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Paint marker: the colour is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "color"
+      ],
+      "ask_values": {
+        "color": [
+          "white"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10300",
+          "description": "Paint marker white",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "white",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is white).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.62",
+          "line_total": "39.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "paint markers"
+    },
+    {
+      "n": 4,
+      "source_text": "6 pcs, ergonomic chairs",
+      "item_text": "ergonomic chairs",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "pcs",
+      "qty": "6",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 2 kinds of product: Proof coil chain and Roller chain.",
+      "notes": [
+        "Read \"chairs\" as \"chain\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Proof coil chain",
+          "Roller chain"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10262",
+          "description": "Proof coil chain grade 30 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "30",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "3/16 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: grade (this is 30), size (this is 3/16 in).",
+          "base_uom": "FT",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "2.29",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the foot."
+          ]
+        },
+        {
+          "item_id": "IT-10263",
+          "description": "Proof coil chain grade 30 5/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "30",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "5/16 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: grade (this is 30), size (this is 5/16 in).",
+          "base_uom": "FT",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "4.51",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the foot."
+          ]
+        },
+        {
+          "item_id": "IT-10264",
+          "description": "Proof coil chain grade 30 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": null,
+              "ours": "30",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "3/8 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: grade (this is 30), size (this is 3/8 in).",
+          "base_uom": "FT",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "3.71",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "ergonomic chairs"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "645.68",
+    "auto": 2,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi guys,\n\nMonthly top-up time, I am short of the following:\n\n– 30 ea IV9230, pumice hand cleaner\n– 16 nos hole saws, bi-metal 2-1/2 in.\n– 15 ea paint markers\n– 6 pcs, ergonomic chairs\n\nDelivery to the yard as usual, gate closes at four.\n\nBest regards,\nHamish Buchan\nStorekeeper\nIronvale Welding Supply\nPlease consider the environment before printing."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 18.0,
+    "cost_usd": 0.025619,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

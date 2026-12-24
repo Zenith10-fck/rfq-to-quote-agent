@@ -1,0 +1,248 @@
+{
+ "id": "dev-006",
+ "contact": "Priya Nair",
+ "company": "Ravenglass Bottling Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "Packing tape clear 2 in",
+    "36",
+    "rolls"
+   ],
+   "families": [
+    "packing_tape"
+   ],
+   "words": [
+    {
+     "as": "Packing tape",
+     "families": [
+      "packing_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "clear",
+     "as": "clear"
+    },
+    "width": {
+     "value": "2",
+     "as": "2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "36",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10145"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "Sanding belt 3 x 21, 120 grit",
+    "10",
+    "ea"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "Sanding belt",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3",
+     "as": "3"
+    },
+    "length": {
+     "value": "21",
+     "as": "21"
+    },
+    "grit": {
+     "value": "120",
+     "as": "120 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10122"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "Sanding belt 3 x 21",
+    "10",
+    "ea"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "Sanding belt",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "3",
+     "as": "3"
+    },
+    "length": {
+     "value": "21",
+     "as": "21"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10121"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "Sand paper sheets 180 grit",
+    "2",
+    "packs"
+   ],
+   "families": [
+    "sandpaper_sheet"
+   ],
+   "words": [
+    {
+     "as": "Sand paper sheets",
+     "families": [
+      "sandpaper_sheet"
+     ]
+    }
+   ],
+   "attrs": {
+    "grit": {
+     "value": "180",
+     "as": "180 grit"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "packs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10128"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "RB6439",
+    "Surface cond disc 2 in medium",
+    "50",
+    "ea"
+   ],
+   "families": [
+    "surface_disc"
+   ],
+   "words": [
+    {
+     "as": "Surface cond disc",
+     "families": [
+      "surface_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "2",
+     "as": "2 in"
+    },
+    "grit": {
+     "value": "medium",
+     "as": "medium"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "RB6439"
+   },
+   "qty_text": "50",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10133"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "",
+    "Utility knife blades",
+    "200",
+    "pcs"
+   ],
+   "families": [
+    "utility_blades"
+   ],
+   "words": [
+    {
+     "as": "Utility knife blades",
+     "families": [
+      "utility_blades"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10200"
+  }
+ ],
+ "drawn_text": null
+}

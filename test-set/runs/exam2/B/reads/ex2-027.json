@@ -1,0 +1,126 @@
+{
+  "request": {
+    "id": "ex2-027",
+    "sender": "Wiremu Parata <wparata@maplewick-furniture.example>",
+    "subject": "Spares - please advise",
+    "date": "Mon, 22 Mar 2027 17:38:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Salutations from the shop floor,\n\nPlease revert with your best rates for the undermentioned goods:\n\nwdg anchors .5\"x7\"\n    Qty: 35 off\n\nbearing 6204 sealed\n    Qty: 60 pieces\n\nwork gloves, nitrile coated\n    Qty: 24 pairs - urgent, line is down\n\nball bearing 6208-2RS\n    Qty: 35\n\nball-brgs 6202-2RS\n    Qty: 20 off\n\nset scr. collars 1\"\n    Qty: 2 off\n\n1/8 NPT lubrication nipples\n    Qty: 60 ea. (for machine 4)\n\nIT-10185: cobalt twist drills .5\"\n    Qty: 35 pcs\n\nCollection by our own driver is possible.\n\nKind rgds\nWiremu Parata\nSite foreman\nMaplewick Furniture\nPh. 419.555.0130",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e9cb5ea27d459d8afb7258404a7111f4e4c143b653af8ece9948cdd1f88ae5cf",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Maplewick Furniture",
+        "buyer_person": "Wiremu Parata",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "wdg anchors .5\"x7\"\n    Qty: 35 off",
+            "context_text": null,
+            "item_text": "wdg anchors .5\"x7\"",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "wedge anchors 0.5 inch x 7 inch"
+          },
+          {
+            "source_text": "bearing 6204 sealed\n    Qty: 60 pieces",
+            "context_text": null,
+            "item_text": "bearing 6204 sealed",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "bearing 6204, sealed"
+          },
+          {
+            "source_text": "work gloves, nitrile coated\n    Qty: 24 pairs - urgent, line is down",
+            "context_text": null,
+            "item_text": "work gloves, nitrile coated",
+            "part_no": null,
+            "qty_text": "24",
+            "uom_text": "pairs",
+            "other_text": "urgent, line is down",
+            "plain_words": "work gloves, nitrile coated"
+          },
+          {
+            "source_text": "ball bearing 6208-2RS\n    Qty: 35",
+            "context_text": null,
+            "item_text": "ball bearing 6208-2RS",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "ball bearing 6208-2RS"
+          },
+          {
+            "source_text": "ball-brgs 6202-2RS\n    Qty: 20 off",
+            "context_text": null,
+            "item_text": "ball-brgs 6202-2RS",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "ball bearing 6202-2RS"
+          },
+          {
+            "source_text": "set scr. collars 1\"\n    Qty: 2 off",
+            "context_text": null,
+            "item_text": "set scr. collars 1\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "set screw collars 1 inch"
+          },
+          {
+            "source_text": "1/8 NPT lubrication nipples\n    Qty: 60 ea. (for machine 4)",
+            "context_text": null,
+            "item_text": "1/8 NPT lubrication nipples",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "ea.",
+            "other_text": "(for machine 4)",
+            "plain_words": "1/8 NPT lubrication nipples"
+          },
+          {
+            "source_text": "IT-10185: cobalt twist drills .5\"\n    Qty: 35 pcs",
+            "context_text": null,
+            "item_text": "cobalt twist drills .5\"",
+            "part_no": "IT-10185",
+            "qty_text": "35",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "cobalt twist drills 0.5 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 32.7,
+        "cost_usd": 0.058208,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

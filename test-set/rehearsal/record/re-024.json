@@ -1,0 +1,222 @@
+{
+ "id": "re-024",
+ "contact": "Wade Tillotson",
+ "company": "Redfern Packaging",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "15 pcs drill bit 3/8 in"
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "drill bit",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8 in"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10181"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "8 pcs LED light bulbs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "LED light bulbs",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10172"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "mkg paint 17 oz., 3 ea"
+   ],
+   "families": [
+    "marking_paint"
+   ],
+   "words": [
+    {
+     "as": "mkg paint",
+     "families": [
+      "marking_paint"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "17 oz",
+     "as": "17 oz."
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10220"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "30 pc marking pt yllw 17 oz"
+   ],
+   "families": [
+    "marking_paint"
+   ],
+   "words": [
+    {
+     "as": "marking pt",
+     "families": [
+      "marking_paint"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "yellow",
+     "as": "yllw"
+    },
+    "volume": {
+     "value": "17 oz",
+     "as": "17 oz"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10221"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "8 cotter pin 3/16 in x 2-1/2 in"
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "cotter pin",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16 in"
+    },
+    "length": {
+     "value": "2-1/2",
+     "as": "2-1/2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10064"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "35 pc brass ball vlvs. 3/4 in, your # 15-6082 - can you beat 0.55?"
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "ball vlvs.",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "material": {
+     "value": "brass",
+     "as": "brass"
+    },
+    "size": {
+     "value": "3/4",
+     "as": "3/4 in"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "15-6082"
+   },
+   "qty_text": "35",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [
+    "- can you beat 0.55?"
+   ],
+   "typos": [],
+   "other": [
+    "your"
+   ],
+   "context": [],
+   "base": "IT-10091"
+  }
+ ],
+ "drawn_text": null
+}

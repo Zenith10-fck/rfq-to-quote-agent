@@ -1,0 +1,77 @@
+{
+ "id": "ex2-003",
+ "format": "email",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "customer_unclear"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "hi-vis waistcoats sz 2xl qty: 60 nos",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10175",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "extra large hi vis waistcoats qty: 5 dz",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10174",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "s/drilling screws no 12 x 1in qty: 250 pieces",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10049",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "wdg anchors 1/2in x 5 1/2in eta approved qty: 5 nos",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10060",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 5,
+   "buyer_text": "split cotters 5/32in x 2in qty: 4 piece",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10063",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "pins, cotter 3/16in x 2 1/2in qty: 5 off",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10064",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  }
+ ]
+}

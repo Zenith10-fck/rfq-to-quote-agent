@@ -1,0 +1,79 @@
+{
+ "id": "dev-017",
+ "format": "email",
+ "customer_id": "C0012",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "ear plugs, corded, 5 boxes",
+   "qty": "5",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10168",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "disposable nitrile gloves medium, 3 boxes",
+   "qty": "3",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10163",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "nitrile coated work gloves, small, 2 dozen",
+   "qty": "2",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10150",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "gloves large, 24 pairs",
+   "qty": "24",
+   "uom": "PR",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "four kinds of gloves exist in large"
+  },
+  {
+   "n": 5,
+   "buyer_text": "24 safety glasses",
+   "qty": "24",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "lens"
+   ],
+   "case": "missing_lens",
+   "why": "the lens colour is not written"
+  },
+  {
+   "n": 6,
+   "buyer_text": "6 fall arrest lanyards",
+   "qty": "6",
+   "uom": null,
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  }
+ ]
+}

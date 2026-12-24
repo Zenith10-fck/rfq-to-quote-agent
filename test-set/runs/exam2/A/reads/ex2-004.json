@@ -1,0 +1,106 @@
+{
+  "request": {
+    "id": "ex2-004",
+    "sender": "Bronagh Tully <btully@thornbury-steel-erectors.example>",
+    "subject": "Tender for consumables",
+    "date": "Wed, 03 Mar 2027 14:32:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Quotes Desk,\n\nWe are comparing three suppliers. Our wants are:\n\n(1) ref 89-7413; 30\n(2) 36-4976: plummer blocks, ucp 204 -- 4 doz\n(3) skt cap screws, m8 by 25; 1500 pieces\n(4) part no. 84-5677; 4 ea.\n(5) threaded bars, m12; 2 nos\n(6) TP-5030: compression tee fittings, .5\"; 5 pieces\n\nDo mention validity and packing charges.\n\nWith thanks\nBronagh Tully\nThornbury Steel Erectors\nThink twice before you print this mail.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "38828a0f0617ef8075c24fd7a77d4eef7235fe77124bc38a3a0007b4d52eef83",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel Erectors",
+        "buyer_person": "Bronagh Tully",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "ref 89-7413; 30",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "89-7413",
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": "ref",
+            "plain_words": null
+          },
+          {
+            "source_text": "36-4976: plummer blocks, ucp 204 -- 4 doz",
+            "context_text": null,
+            "item_text": "plummer blocks, ucp 204",
+            "part_no": "36-4976",
+            "qty_text": "4",
+            "uom_text": "doz",
+            "other_text": null,
+            "plain_words": "Plummer blocks, UCP 204"
+          },
+          {
+            "source_text": "skt cap screws, m8 by 25; 1500 pieces",
+            "context_text": null,
+            "item_text": "skt cap screws, m8 by 25",
+            "part_no": null,
+            "qty_text": "1500",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Socket cap screws, M8 by 25"
+          },
+          {
+            "source_text": "part no. 84-5677; 4 ea.",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "84-5677",
+            "qty_text": "4",
+            "uom_text": "ea.",
+            "other_text": "part no.",
+            "plain_words": null
+          },
+          {
+            "source_text": "threaded bars, m12; 2 nos",
+            "context_text": null,
+            "item_text": "threaded bars, m12",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "Threaded bars, M12"
+          },
+          {
+            "source_text": "TP-5030: compression tee fittings, .5\"; 5 pieces",
+            "context_text": null,
+            "item_text": "compression tee fittings, .5\"",
+            "part_no": "TP-5030",
+            "qty_text": "5",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Compression tee fittings, 0.5 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 30.1,
+        "cost_usd": 0.048955,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

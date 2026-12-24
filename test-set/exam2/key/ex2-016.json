@@ -1,0 +1,64 @@
+{
+ "id": "ex2-016",
+ "format": "photo",
+ "customer_id": "C0021",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "SHC screws M8 x 35 zinc plated -> 250 ea.",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "finish_not_stocked",
+   "why": "no active item has this finish"
+  },
+  {
+   "n": 2,
+   "buyer_text": "16ea. - 5/8\" x 1/4NPT hose barb fittings brass",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10103",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "IT-10204: carbide rotary files 1/4\" cyl. shape -> 10 off",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10203",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 4,
+   "buyer_text": "1/4\" carbide burr bits ball type -> 10 ea.",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10204",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "M12 flatwashers Inox, ref IT-10028 -> 250 pcs",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10031",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  }
+ ]
+}

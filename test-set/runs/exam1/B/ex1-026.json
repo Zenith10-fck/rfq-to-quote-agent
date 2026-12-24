@@ -1,0 +1,294 @@
+{
+  "id": "ex1-026",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Harriet Quist <harriet.quist@ironvale-welding-supply.example>",
+  "subject": "Can you quote?",
+  "date": "Thu, 21 Jan 2027 02:51:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Harriet Quist",
+  "reference": "50658/27",
+  "reply_by": "before the weekend",
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "step drills 1/4-3/4 10 nos",
+      "item_text": "step drills 1/4-3/4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "nos",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4-3/4",
+              "ours": "1/4 to 3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 to 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "20.06",
+          "line_total": "200.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "step drills 1/4-3/4"
+    },
+    {
+      "n": 2,
+      "source_text": "welding gloves 14\" size L 48 pr",
+      "item_text": "welding gloves 14\" size L",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "48",
+      "uom_text": "pr",
+      "qty": "48",
+      "uom": "PR",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10160",
+          "description": "Welding gloves 14 in size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "l",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 14 in, glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "16.01",
+          "line_total": "768.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "welding gloves 14\" size l"
+    },
+    {
+      "n": 3,
+      "source_text": "double-sided foam tape .75\" 4",
+      "item_text": "double-sided foam tape .75\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": null,
+      "qty": "4",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10148",
+          "description": "Double-sided foam tape 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": ".75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3/4 in.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.50",
+          "line_total": "26.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "double-sided foam tape .75\""
+    },
+    {
+      "n": 4,
+      "source_text": "extension ladders 7 pcs",
+      "item_text": "extension ladders",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "pcs",
+      "qty": "7",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "extension ladders"
+    },
+    {
+      "n": 5,
+      "source_text": "berings 6205-2RS1 10 pcs",
+      "item_text": "berings",
+      "context_text": null,
+      "part_no": "6205-2RS1",
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"berings\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "berings"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10273",
+          "description": "Ball bearing 6205-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6205",
+              "ours": "6205",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6205, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.92",
+          "line_total": "79.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "berings |  | 62052RS1"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear sales team,\n\nThe attachment has what we are after.\n\nA reply before the weekend would be lovely.\n\nSincerely,\nHarriet Quist\nIronvale Welding Supply"
+    },
+    {
+      "kind": "pdf",
+      "name": "Req_50658.pdf",
+      "page": 1,
+      "text": "Ironvale Welding Supply  Enquiry form\n(815) 555-0127\nFile: 50658/27\nDate: 01/21/2027\nMaterial  Requirement\nstep drills 1/4-3/4  10 nos\nwelding gloves 14\" size L  48 pr\ndouble-sided foam tape .75\"  4\nextension ladders  7 pcs\nberings 6205-2RS1  10 pcs\nPartial deliveries are accepted.\nThis enquiry is not an order."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 20.2,
+    "cost_usd": 0.038716,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

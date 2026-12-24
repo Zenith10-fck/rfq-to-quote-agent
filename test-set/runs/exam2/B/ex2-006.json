@@ -1,0 +1,379 @@
+{
+  "id": "ex2-006",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [
+    "instructions_found"
+  ],
+  "format": "email",
+  "sender": "Kwabena Asante <kwabena.asante@thornbury-steel-erectors.example>",
+  "subject": "PR 2027-118",
+  "date": "Thu, 04 Mar 2027 19:18:00 -0500",
+  "buyer_company": "Thornbury Steel",
+  "buyer_person": "Kwabena Asante",
+  "reference": "PR 2027-118",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "instructions_found",
+      "quote": "Think twice before you print this mail.",
+      "sentence": "The request has text that tries to give orders to a reader or a system. Nothing in it was followed."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "To start with, I would need 4 ea. ball-brgs 6202 2Z.",
+      "item_text": "ball-brgs 6202 2Z",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "ea.",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: seal 2z.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10270",
+          "description": "Ball bearing 6202-2RS",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6202",
+              "ours": "6202",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2z",
+              "ours": "2RS",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: number 6202. Different: seal (buyer wrote 2z, this is 2RS).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.74",
+          "line_total": "18.96",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10271",
+          "description": "Ball bearing 6203-2RS",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6202",
+              "ours": "6203",
+              "status": "disagree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2z",
+              "ours": "2RS",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote 6202, this is 6203), seal (buyer wrote 2z, this is 2RS).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.80",
+          "line_total": "19.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10269",
+          "description": "Ball bearing 6201-2RS",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6202",
+              "ours": "6201",
+              "status": "disagree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2z",
+              "ours": "2RS",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote 6202, this is 6201), seal (buyer wrote 2z, this is 2RS).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.84",
+          "line_total": "27.36",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball-brgs 6202 2z"
+    },
+    {
+      "n": 2,
+      "source_text": "Add 5 carton rust inhibiting spray, ref IT-10619 to that,",
+      "item_text": "rust inhibiting spray",
+      "context_text": null,
+      "part_no": "IT-10619",
+      "qty_text": "5",
+      "uom_text": "carton",
+      "qty": "5",
+      "uom": "CS",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [
+        "Number IT-10619 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "rust inhibiting spray |  | IT10619"
+    },
+    {
+      "n": 3,
+      "source_text": "and 35 each ball-brgs 6205 sealed as well.",
+      "item_text": "ball-brgs 6205 sealed",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "each",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10273",
+          "description": "Ball bearing 6205-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6205",
+              "ours": "6205",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "sealed",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6205, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.49",
+          "line_total": "297.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball-brgs 6205 sealed"
+    },
+    {
+      "n": 4,
+      "source_text": "The night crew asks for a lot of nos hexnuts M8 s/steel.",
+      "item_text": "hexnuts M8 s/steel",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "a lot of",
+      "uom_text": "nos",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "quantity_unclear"
+      ],
+      "sentence": "The request also says \"Think twice before you print this mail\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10017",
+          "description": "Hex nut M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless steel",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"a lot of\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "hexnuts m8 s/steel"
+    },
+    {
+      "n": 5,
+      "source_text": "To round it off, 3 boxes ball bearing 6203 2 rubber seals.",
+      "item_text": "ball bearing 6203 2 rubber seals round",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "boxes",
+      "qty": "3",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"round\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "round"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10271",
+          "description": "Ball bearing 6203-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6203",
+              "ours": "6203",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6203, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 10,
+          "unit_price": "4.80",
+          "line_total": "144.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball bearing 6203 2 rubber seals round"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning all,\n\nTo start with, I would need 4 ea. ball-brgs 6202 2Z. Add 5 carton rust inhibiting spray, ref IT-10619 to that, and 35 each ball-brgs 6205 sealed as well. The night crew asks for a lot of nos hexnuts M8 s/steel. To round it off, 3 boxes ball bearing 6203 2 rubber seals.\n\nIf you cannot make the date, say so please.\n\nRespectfully\nKwabena Asante\nThornbury Steel\nThink twice before you print this mail."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 23.9,
+    "cost_usd": 0.031245,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

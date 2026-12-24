@@ -1,0 +1,90 @@
+{
+ "id": "re-012",
+ "format": "pdf",
+ "customer_id": "C0015",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "4 bx roller chn # 50 10 ft",
+   "qty": "4",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10284",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "400 pieces no. 12 x 1 1/2-inch self drill scrs",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10050",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "200 foot galv wire rope cable 7/16-inch",
+   "qty": "200",
+   "uom": "FT",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "40 ft 1/4-inch wire rope galvanized",
+   "qty": "40",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10261",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "30 silicone slnt black 10 oz",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10215",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "120 feet 1/8-inch galvd wire rope",
+   "qty": "120",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10259",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "3 boxes of 50 ball bearings 6204 rubber sealed",
+   "qty": "3",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pack_size",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

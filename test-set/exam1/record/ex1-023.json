@@ -1,0 +1,183 @@
+{
+ "id": "ex1-023",
+ "contact": "Fiona Drexler",
+ "company": "Fennimore Auto Body Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "carbide rotary burrs .25\" ball shape, qty 60"
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "carbide rotary burrs",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": ".25\""
+    },
+    "shape": {
+     "value": "ball",
+     "as": "ball shape"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10204"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "mask. tape 2\", qty 2 pkg"
+   ],
+   "families": [
+    "masking_tape"
+   ],
+   "words": [
+    {
+     "as": "mask. tape",
+     "families": [
+      "masking_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "pkg",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10137"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "3 IT-10136"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10136"
+   },
+   "qty_text": "3",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10136"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "5 dz cylinder carbide burrs .25\""
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "carbide burrs",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "shape": {
+     "value": "cylinder",
+     "as": "cylinder"
+    },
+    "size": {
+     "value": "1/4",
+     "as": ".25\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10203"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "30 pcs hss drill bits 9/16\""
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "hss drill bits",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "9/16",
+     "as": "9/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10182"
+  }
+ ],
+ "drawn_text": [
+  "Order this wk",
+  "carbide rotary burrs .25\" ball shape, qty 60",
+  "mask. tape 2\", qty 2 pkg",
+  "3 IT-10136",
+  "5 dz cylinder carbide burrs .25\"",
+  "30 pcs hss drill bits 9/16\""
+ ]
+}

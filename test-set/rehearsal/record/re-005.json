@@ -1,0 +1,303 @@
+{
+ "id": "re-005",
+ "contact": "Yolanda Trevino",
+ "company": "Halvorsen Marine",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "12\" 32 TPI hacksaw blade",
+    "35 pc"
+   ],
+   "families": [
+    "hacksaw_blade"
+   ],
+   "words": [
+    {
+     "as": "hacksaw blade",
+     "families": [
+      "hacksaw_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "12",
+     "as": "12\""
+    },
+    "tpi": {
+     "value": "32",
+     "as": "32 TPI"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10197"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "",
+    "pipe plug 1/2\"",
+    "4 boxes of 50"
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "pipe plug",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "boxes",
+   "pack": "50",
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10110"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "pipe plug 3/4\"",
+    "3 boxes"
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "pipe plug",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10111"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "#10 stud ring type wire terminals",
+    "7 cs"
+   ],
+   "families": [
+    "ring_terminal"
+   ],
+   "words": [
+    {
+     "as": "ring type wire terminals",
+     "families": [
+      "ring_terminal"
+     ]
+    }
+   ],
+   "attrs": {
+    "stud": {
+     "value": "#10",
+     "as": "#10 stud"
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10245"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "HM4329",
+    "",
+    "3 pc"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "HM4329"
+   },
+   "qty_text": "3",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10052"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "HM7153",
+    "flap disc 4 1/2\" 120-grit",
+    "10 pieces"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "flap disc",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4 1/2\""
+    },
+    "grit": {
+     "value": "120",
+     "as": "120-grit"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "HM7153"
+   },
+   "qty_text": "10",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10114"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "60-5968",
+    "carriage type bolts 1/4-20 x 1\"",
+    "4 pieces"
+   ],
+   "families": [
+    "carriage_bolt"
+   ],
+   "words": [
+    {
+     "as": "carriage type bolts",
+     "families": [
+      "carriage_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/4-20",
+     "as": "1/4-20"
+    },
+    "length": {
+     "value": "1",
+     "as": "1\""
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "60-5968"
+   },
+   "qty_text": "4",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10051"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "",
+    "JIC adapters -10",
+    "3 pcs"
+   ],
+   "families": [
+    "jic_elbow",
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "JIC adapters",
+     "families": [
+      "jic_elbow",
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "-10"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10086"
+  }
+ ],
+ "drawn_text": null
+}

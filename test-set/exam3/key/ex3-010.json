@@ -1,0 +1,86 @@
+{
+ "id": "ex3-010",
+ "format": "pdf",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "10 PAIR GLOVES, WELDING, 14\" LARGE",
+   "qty": "10",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10160",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "60 V-BELTS, A60",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10280",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "40 FT TUBING, 3/8\"",
+   "qty": "40",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10258",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 4,
+   "buyer_text": "30 PCS VBELTS, A54",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10279",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "8 PCS GREASE CARTRIDGES, 14OZ",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 6,
+   "buyer_text": "4 PIECES ROLLER CHAIN CON. LINKS, #50",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10286",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "4 BX ROLLER CH., #50, 10 FT HALLBROOK MAKE",
+   "qty": "4",
+   "uom": "BX",
+   "decision": "choose",
+   "item_id": "IT-10284",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  }
+ ]
+}

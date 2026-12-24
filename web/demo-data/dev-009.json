@@ -1,0 +1,327 @@
+{
+  "id": "dev-009",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0020",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "pdf",
+  "sender": "Cinderford Foundry Office <office@cinderford-foundry.example>",
+  "subject": "Letter: welding supplies",
+  "date": "Wed, 25 Nov 2026 15:30:00 -0500",
+  "buyer_company": "Cinderford Foundry Co.",
+  "buyer_person": "Leonard Voss",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0020",
+    "name": "Cinderford Foundry Co.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "For our repair shop we would like to receive your best price for",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "For our repair shop we would like to receive your best price for"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "50 lb of E6011 stick electrodes in 1/8\".",
+      "item_text": "E6011 stick electrodes in 1/8\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "lb",
+      "qty": "50",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10229",
+      "unit_price": "3.60",
+      "line_total": "180.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10229",
+          "description": "Stick electrode E6011 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e6011",
+              "ours": "E6011",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8\"",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E6011, size 1/8 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.60",
+          "line_total": "180.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "e6011 stick electrodes in 1/8\""
+    },
+    {
+      "n": 2,
+      "source_text": "10 pounds of ER70S-2 TIG rod, 1/16\",",
+      "item_text": "ER70S-2 TIG rod, 1/16\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pounds",
+      "qty": "10",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10233",
+      "unit_price": "4.61",
+      "line_total": "46.10",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10233",
+          "description": "TIG rod ER70S-2 1/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "rod_type",
+              "label": "rod type",
+              "written": "er70s-2",
+              "ours": "ER70S-2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/16\"",
+              "ours": "1/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: rod type ER70S-2, size 1/16 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "4.61",
+          "line_total": "46.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "er70s-2 tig rod, 1/16\""
+    },
+    {
+      "n": 3,
+      "source_text": "10 of the same TIG rod in 3/32\".",
+      "item_text": "the same TIG rod in 3/32\"",
+      "context_text": "ER70S-2 TIG rod",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word",
+        "unit_unclear"
+      ],
+      "sentence": "We could not check \"same\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "same"
+      ],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10234",
+          "description": "TIG rod ER70S-2 3/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "rod_type",
+              "label": "rod type",
+              "written": "er70s-2",
+              "ours": "ER70S-2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "3/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: rod type ER70S-2, size 3/32 in.",
+          "base_uom": "LB",
+          "uom": null,
+          "factor": null,
+          "unit_price": "4.21",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "No unit was written. We sell it by the pound."
+          ]
+        }
+      ],
+      "memory_key": "the same tig rod in 3/32\" | er70s-2 tig rod"
+    },
+    {
+      "n": 4,
+      "source_text": "Further, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the shelf.",
+      "item_text": "chipping hammers",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10238",
+      "unit_price": "6.31",
+      "line_total": "18.93",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10238",
+          "description": "Chipping hammer spring handle",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.31",
+          "line_total": "18.93",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chipping hammers"
+    },
+    {
+      "n": 5,
+      "source_text": "Further, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the shelf.",
+      "item_text": "tip cleaner sets, whatever you usually have on the shelf",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "a few",
+      "uom_text": null,
+      "qty": null,
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "\"a few\" is not one plain quantity.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10239",
+          "description": "Tip cleaner set",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": 1,
+          "unit_price": "3.69",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"a few\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "tip cleaner sets, whatever you usually have on the shelf"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "245.03",
+    "auto": 3,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear all,\n\nour letter is attached.\n\nCinderford Foundry Co."
+    },
+    {
+      "kind": "pdf",
+      "name": "letter_welding.pdf",
+      "page": 1,
+      "text": "Cinderford Foundry Co.\nCanton, Ohio\n25 November 2026\nNorthgate Supply, Sales Department\nDear Sir or Madam,\nFor our repair shop we would like to receive your best price for 50 lb of E6011 stick electrodes in 1/8\".\nWe also need 10 pounds of ER70S-2 TIG rod, 1/16\", and 10 of the same TIG rod in 3/32\".\nFurther, please include 3 chipping hammers and a few tip cleaner sets, whatever you usually have on the\nshelf.\nWe thank you in advance and look forward to your offer.\nYours faithfully,\nLeonard Voss"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 57.5,
+    "cost_usd": 0.081729,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+ "id": "re-030",
+ "format": "excel",
+ "customer_id": "C0021",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "HOSE CLMP NO. 48 EPDM LINED 35 PCS",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10099",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 2,
+   "buyer_text": "GEAR CLAMPS SIZE #24 EPDM LINED 60",
+   "qty": "60",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10098",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 3,
+   "buyer_text": "100 GRT SANDING BELTS FOR BELT SANDER 6\" X 48\" 2 PC",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "grit_not_stocked",
+   "why": "no active item has this grit"
+  },
+  {
+   "n": 4,
+   "buyer_text": "GEAR TYPE HOSE CLAMPS NO. 16 10 PCS",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10097",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 5,
+   "buyer_text": "GRIND WHLS 7\" 4",
+   "qty": "4",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10120",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "BENCH GRINDER WIRE WHEELS 6\" 10",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10131",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "2X-LARGE HI VIS VSTS 10 EA",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10175",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "OPEN TYPE BALL BRNGS 6203 20 PCS",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "seal_not_stocked",
+   "why": "no active item has this seal"
+  },
+  {
+   "n": 9,
+   "buyer_text": "PALLET TRUCKS 11 PCS",
+   "qty": "11",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 10,
+   "buyer_text": "IT-10777 NYL INSERT LOCK NUTS M12 120 PIECES",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10038",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 11,
+   "buyer_text": "BALL BRNG 6208-2RS 20 EACH",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10275",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 12,
+   "buyer_text": "V-BELTS A54 20 PC",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10279",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 13,
+   "buyer_text": "HYD. HOSE LINE 3/8\" 100-R2 WITH CRIMPED ENDS 75 FOOT",
+   "qty": "75",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10266",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 14,
+   "buyer_text": "HYDRAULIC PRESSURE HOSE 1/2\" 100R2 5000 PSI 100 FOOT",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10267",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 15,
+   "buyer_text": "IT-10897 BALL BEARINGS 6203-2RS 35 EA",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10271",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 16,
+   "buyer_text": "HEX NUT M8 120 PCS",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 17,
+   "buyer_text": "LARGE NITRILE COATED GLVS 2 DOZEN",
+   "qty": "2",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10152",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 18,
+   "buyer_text": "WORK GLOVES WITH NITRILE COATING X-LG 18 PAIRS",
+   "qty": "18",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10153",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 19,
+   "buyer_text": "COMP ELBOWS 1\" 8 PCS",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 20,
+   "buyer_text": "WIRE CUP BRSH 3\" 5 PCS",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10129",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 21,
+   "buyer_text": "45 DEG. ZERK FTG SOME PC",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity",
+    "thread"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: quantity, thread"
+  },
+  {
+   "n": 22,
+   "buyer_text": "COMPRESSION ELBOW, BRASS 1\" 16 EA",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 23,
+   "buyer_text": "COBALT DRILL BIT 3/8\" 135 DEGREE POINT 30 EACH",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10185",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 24,
+   "buyer_text": "BALL TYPE VALVES STAINLESS 16 EA",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "size"
+   ],
+   "case": "missing_size",
+   "why": "what decides the item is not written: size"
+  },
+  {
+   "n": 25,
+   "buyer_text": "TRASH LNRS 55 GAL 150 PCS",
+   "qty": "150",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces_of_pack",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

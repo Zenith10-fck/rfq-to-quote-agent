@@ -1,0 +1,91 @@
+{
+ "id": "ex2-022",
+ "format": "excel",
+ "customer_id": "C0016",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "6 pipe plgs, 1/2\" boxes",
+   "qty": "6",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10110",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "5 HSS twist drills, 1/2\" piece",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10182",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "60 straight male JIC adaptor, -10 nos",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10082",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "6 pkg 23-9539",
+   "qty": "6",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10245",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "5-8 lubrication nipples, 1/8 NPT ea.",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "angle",
+    "quantity"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: angle, quantity"
+  },
+  {
+   "n": 6,
+   "buyer_text": "2 bi-metal h/saws off",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "size"
+   ],
+   "case": "missing_size",
+   "why": "what decides the item is not written: size"
+  },
+  {
+   "n": 7,
+   "buyer_text": "20 HSS jobbers, 5/16\" piece",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10180",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

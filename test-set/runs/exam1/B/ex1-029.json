@@ -1,0 +1,373 @@
+{
+  "id": "ex1-029",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "photo",
+  "sender": "Gregor Haas <gregor@aldermoor-robotics.example>",
+  "subject": "Items for the workshop",
+  "date": "Fri, 22 Jan 2027 15:51:00 -0500",
+  "buyer_company": "Aldermoor Robotics",
+  "buyer_person": "Gregor Haas",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Aldermoor Robotics",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "nitrile coated gloves, lg / 10 to 15 pr",
+      "item_text": "nitrile coated gloves, lg",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "10 to 15",
+      "uom_text": "pr",
+      "qty": null,
+      "uom": "PR",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "\"10 to 15\" is not one plain quantity.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "lg",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.42",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"10 to 15\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "nitrile coated gloves, lg | for monday"
+    },
+    {
+      "n": 2,
+      "source_text": "nitrile coated work gloves, XL (50-4416) / 5 dz",
+      "item_text": "nitrile coated work gloves, XL",
+      "context_text": "for Monday",
+      "part_no": "50-4416",
+      "qty_text": "5",
+      "uom_text": "dz",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number 50-4416 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number 50-4416 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10153",
+          "description": "Nitrile coated work gloves size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size XL.",
+          "base_uom": "PR",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "2.91",
+          "line_total": "174.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nitrile coated work gloves, xl | for monday | 504416"
+    },
+    {
+      "n": 3,
+      "source_text": "laser printer toner / 4 pcs",
+      "item_text": "laser printer toner",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [
+        "Read \"printer\" as \"painter\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "laser printer toner | for monday"
+    },
+    {
+      "n": 4,
+      "source_text": "way lube, 1gal / 4 ea",
+      "item_text": "way lube, 1gal",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "ea",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10218",
+      "unit_price": "27.29",
+      "line_total": "109.16",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10218",
+          "description": "Way oil 1 gal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "1gal",
+              "ours": "1 gal",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1 gal.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "27.29",
+          "line_total": "109.16",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "way lube, 1gal | for monday"
+    },
+    {
+      "n": 5,
+      "source_text": "grease fittings, 1/8 NPT straight / 15 ea",
+      "item_text": "grease fittings, 1/8 NPT straight",
+      "context_text": "for Monday",
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "ea",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10105",
+      "unit_price": "0.28",
+      "line_total": "4.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "1/8 npt: the usual thread for this item. Our description does not give it."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10105",
+          "description": "Grease fitting 1/8 NPT straight",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": "straight",
+              "ours": "straight",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT, angle straight.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.28",
+          "line_total": "4.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease fittings, 1/8 npt straight | for monday"
+    },
+    {
+      "n": 6,
+      "source_text": "connecting links for roller chain, #40 (84-5677) / 20 nos",
+      "item_text": "connecting links for roller chain, #40",
+      "context_text": "for Monday",
+      "part_no": "84-5677",
+      "qty_text": "20",
+      "uom_text": "nos",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 84-5677 is Roller chain connecting link #50, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10286",
+          "description": "Roller chain connecting link #50",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#40",
+              "ours": "50",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: chain size (buyer wrote #40, this is 50).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.32",
+          "line_total": "26.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10285",
+          "description": "Roller chain connecting link #40",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "chain",
+              "label": "chain size",
+              "written": "#40",
+              "ours": "40",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: chain size 40.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.74",
+          "line_total": "14.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "connecting links for roller chain, #40 | for monday | 845677"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "113.36",
+    "auto": 2,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi all,\n\nYou do not know us yet. We opened last autumn and are looking for a regular supplier.\n\nThe list is on the picture.\n\nLead time would be good to know too.\n\nBest,\nGregor Haas\nAldermoor Robotics"
+    },
+    {
+      "kind": "image",
+      "name": "IMG_8892.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 39.3,
+    "cost_usd": 0.079013,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

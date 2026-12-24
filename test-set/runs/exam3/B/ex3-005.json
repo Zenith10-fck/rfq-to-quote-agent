@@ -1,0 +1,1633 @@
+{
+  "id": "ex3-005",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0015",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Meera Pillai <meera.pillai@westmark-plastics.example>",
+  "subject": "Prices for attached / below",
+  "date": "Thu, 06 May 2027 05:31:00 -0500",
+  "buyer_company": "Westmark Plastics Inc.",
+  "buyer_person": "Meera Pillai",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0015",
+    "name": "Westmark Plastics Inc.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "8 | pieces | flap discs 4-1/2\" grit 40",
+      "item_text": "flap discs 4-1/2\" grit 40",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "pieces",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10112",
+      "unit_price": "4.73",
+      "line_total": "37.84",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10112",
+          "description": "Flap disc 4-1/2 in 40 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 40",
+              "ours": "40 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 40 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.73",
+          "line_total": "37.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap discs 4-1/2\" grit 40"
+    },
+    {
+      "n": 2,
+      "source_text": "20 | off | markg paint yellw 17oz",
+      "item_text": "markg paint yellw 17oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "off",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10221",
+      "unit_price": "18.16",
+      "line_total": "363.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"markg\" as \"marking\".",
+        "Read \"yellw\" as \"yellow\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10221",
+          "description": "Marking paint yellow 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yellw",
+              "ours": "yellow",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "17oz",
+              "ours": "17 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour yellow, size 17 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.16",
+          "line_total": "363.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "markg paint yellw 17oz"
+    },
+    {
+      "n": 3,
+      "source_text": "25 | ft | sae100r2 hydraulik hose 1/2\"",
+      "item_text": "sae100r2 hydraulik hose 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "25",
+      "uom_text": "ft",
+      "qty": "25",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10267",
+      "unit_price": "4.60",
+      "line_total": "115.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"hydraulik\" as \"hydraulic\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10267",
+          "description": "Hydraulic hose 100R2 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "sae100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 100R2, size 1/2 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.60",
+          "line_total": "115.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sae100r2 hydraulik hose 1/2\""
+    },
+    {
+      "n": 4,
+      "source_text": "300 | pcs | flat washers, round m8",
+      "item_text": "flat washers, round m8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "pcs",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Flat washer: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "36.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "48.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers, round m8"
+    },
+    {
+      "n": 5,
+      "source_text": "3 | carton | cable ties, plastic 14\" natural",
+      "item_text": "cable ties, plastic 14\" natural",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "carton",
+      "qty": "3",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10244",
+      "unit_price": "3.05",
+      "line_total": "183.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10244",
+          "description": "Cable tie 14 in natural (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "natural",
+              "ours": "natural",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 14 in, colour natural. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 20,
+          "unit_price": "3.05",
+          "line_total": "183.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cable ties, plastic 14\" natural"
+    },
+    {
+      "n": 6,
+      "source_text": "2 | nos | step drills 1/4 to 3/4\"",
+      "item_text": "step drills 1/4 to 3/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "nos",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10202",
+      "unit_price": "20.06",
+      "line_total": "40.12",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4 to 3/4",
+              "ours": "1/4 to 3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 to 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "20.06",
+          "line_total": "40.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "step drills 1/4 to 3/4\""
+    },
+    {
+      "n": 7,
+      "source_text": "7 | cartons | self-drilling screws no. 12x1-1/2\"",
+      "item_text": "self-drilling screws no. 12x1-1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "cartons",
+      "qty": "7",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10050",
+      "unit_price": "0.08",
+      "line_total": "2800.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Head not written. We stock hex washer head only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10050",
+          "description": "Self-drilling screw #12 x 1-1/2 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1-1/2\"",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12, length 1-1/2 in. Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 5000,
+          "unit_price": "0.08",
+          "line_total": "2800.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self-drilling screws no. 12x1-1/2\""
+    },
+    {
+      "n": 8,
+      "source_text": "6 | cartons | spray btles 32oz",
+      "item_text": "spray btles 32oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "cartons",
+      "qty": "6",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10298",
+      "unit_price": "13.31",
+      "line_total": "798.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"btles\" as \"bottle\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10298",
+          "description": "Spray bottle 32 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "32oz",
+              "ours": "32 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 32 oz.",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 10,
+          "unit_price": "13.31",
+          "line_total": "798.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "spray btles 32oz"
+    },
+    {
+      "n": 9,
+      "source_text": "3 | carton | self-drilling screws no. 12x1\"",
+      "item_text": "self-drilling screws no. 12x1\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "carton",
+      "qty": "3",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10049",
+      "unit_price": "0.13",
+      "line_total": "1950.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Head not written. We stock hex washer head only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10049",
+          "description": "Self-drilling screw #12 x 1 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1\"",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12, length 1 in. Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 5000,
+          "unit_price": "0.13",
+          "line_total": "1950.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self-drilling screws no. 12x1\""
+    },
+    {
+      "n": 10,
+      "source_text": "15 | off | spiral point taps m6x1.0",
+      "item_text": "spiral point taps m6x1.0",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "off",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10187",
+      "unit_price": "11.55",
+      "line_total": "173.25",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10187",
+          "description": "Spiral point tap M6 x 1.0",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "pitch",
+              "label": "thread pitch",
+              "written": "1.0",
+              "ours": "1.0",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, thread pitch 1.0.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.55",
+          "line_total": "173.25",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "spiral point taps m6x1.0"
+    },
+    {
+      "n": 11,
+      "source_text": "15 | pcs | bearings 6208",
+      "item_text": "bearings 6208",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Ball bearing: the seal is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "seal"
+      ],
+      "ask_values": {
+        "seal": [
+          "2RS"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10275",
+          "description": "Ball bearing 6208-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6208",
+              "ours": "6208",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": null,
+              "ours": "2RS",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 6208. Not written: seal (this is 2RS).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "141.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearings 6208"
+    },
+    {
+      "n": 12,
+      "source_text": "16 | pcs | bearings 6202 2-rs hallbrook make",
+      "item_text": "bearings 6202 2-rs hallbrook make",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "pcs",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"hallbrook\" and \"make\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "hallbrook",
+        "make"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10270",
+          "description": "Ball bearing 6202-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6202",
+              "ours": "6202",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6202, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.42",
+          "line_total": "70.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearings 6202 2-rs hallbrook make"
+    },
+    {
+      "n": 13,
+      "source_text": "8 | boxes | wedge anchor for concrete 1/2\"x5-1/2\"",
+      "item_text": "wedge anchor for concrete 1/2\"x5-1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "boxes",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10060",
+      "unit_price": "1.89",
+      "line_total": "756.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "5-1/2\"",
+              "ours": "5-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 5-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 50,
+          "unit_price": "1.89",
+          "line_total": "756.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchor for concrete 1/2\"x5-1/2\""
+    },
+    {
+      "n": 14,
+      "source_text": "72-6665 | 150 | ft | hose for hydraulics 3/8\" 100r2",
+      "item_text": "hose for hydraulics 3/8\" 100r2",
+      "context_text": null,
+      "part_no": "72-6665",
+      "qty_text": "150",
+      "uom_text": "ft",
+      "qty": "150",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 72-6665 is Hydraulic hose 100R2 1/2 in, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10267",
+          "description": "Hydraulic hose 100R2 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote 3/8\", this is 1/2 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.60",
+          "line_total": "690.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10266",
+          "description": "Hydraulic hose 100R2 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 100R2, size 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.12",
+          "line_total": "468.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hose for hydraulics 3/8\" 100r2 |  | 726665"
+    },
+    {
+      "n": 15,
+      "source_text": "89-7198 | 30 | ea | wedge anchors 1/2\"x4\"",
+      "item_text": "wedge anchors 1/2\"x4\"",
+      "context_text": null,
+      "part_no": "89-7198",
+      "qty_text": "30",
+      "uom_text": "ea",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 89-7198 is Wedge anchor 1/2 x 5-1/2 in zinc, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "5-1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Different: length (buyer wrote 4\", this is 5-1/2 in). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.89",
+          "line_total": "56.70",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 4 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.19",
+          "line_total": "35.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchors 1/2\"x4\" |  | 897198"
+    },
+    {
+      "n": 16,
+      "source_text": "9 | pcs | bird netting",
+      "item_text": "bird netting",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "pcs",
+      "qty": "9",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "bird netting"
+    },
+    {
+      "n": 17,
+      "source_text": "9 | rls | tape 2\"",
+      "item_text": "tape 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "rls",
+      "qty": "9",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 5 kinds of product: Anti-slip tape, Duct tape, Aluminum foil tape, Masking tape and Packing tape.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.17",
+          "line_total": "82.53",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.88",
+          "line_total": "52.92",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "84.96",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tape 2\""
+    },
+    {
+      "n": 18,
+      "source_text": "4 | pcs | flap discs 4-1/2\" grit 120 zirconium",
+      "item_text": "flap discs 4-1/2\" grit 120 zirconium",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"zirconium\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "zirconium"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10114",
+          "description": "Flap disc 4-1/2 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "grit 120",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.87",
+          "line_total": "15.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap discs 4-1/2\" grit 120 zirconium"
+    },
+    {
+      "n": 19,
+      "source_text": "15 | | ball bearings 6204 sealed",
+      "item_text": "ball bearings 6204 sealed",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": null,
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10272",
+      "unit_price": "3.28",
+      "line_total": "49.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10272",
+          "description": "Ball bearing 6204-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6204",
+              "ours": "6204",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "sealed",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6204, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.28",
+          "line_total": "49.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ball bearings 6204 sealed"
+    },
+    {
+      "n": 20,
+      "source_text": "IT-10113 | 2 | pcs",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "IT-10113",
+      "qty_text": "2",
+      "uom_text": "pcs",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10113",
+      "unit_price": "5.27",
+      "line_total": "10.54",
+      "reasons": [],
+      "sentence": "Number IT-10113 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10113",
+          "description": "Flap disc 4-1/2 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "4-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "60 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 4-1/2 in), grit (this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.27",
+          "line_total": "10.54",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | IT10113"
+    },
+    {
+      "n": 21,
+      "source_text": "3 | | moly grease cartridges",
+      "item_text": "moly grease cartridges",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10209",
+      "unit_price": "18.04",
+      "line_total": "54.12",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Size not written. We stock 14 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.04",
+          "line_total": "54.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "moly grease cartridges"
+    },
+    {
+      "n": 22,
+      "source_text": "80-5075 | 20 | cans",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "80-5075",
+      "qty_text": "20",
+      "uom_text": "cans",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10225",
+      "unit_price": "11.04",
+      "line_total": "220.80",
+      "reasons": [],
+      "sentence": "Number 80-5075 is on file and nothing else written disagrees.",
+      "notes": [
+        "Size not written. We stock 12 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10225",
+          "description": "Rust inhibitor 12 oz aerosol",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "12 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 12 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.04",
+          "line_total": "220.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | 805075"
+    },
+    {
+      "n": 23,
+      "source_text": "15 | ea | compn unions 1/2\"",
+      "item_text": "compn unions 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "ea",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10074",
+      "unit_price": "7.06",
+      "line_total": "105.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"compn\" as \"compression\".",
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.06",
+          "line_total": "105.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compn unions 1/2\""
+    },
+    {
+      "n": 24,
+      "source_text": "7 | pcs | fire blankets",
+      "item_text": "fire blankets",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "pcs",
+      "qty": "7",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "fire blankets"
+    },
+    {
+      "n": 25,
+      "source_text": "IT-10830 | 4 | | bearings 6208-2rs",
+      "item_text": "bearings 6208-2rs",
+      "context_text": null,
+      "part_no": "IT-10830",
+      "qty_text": "4",
+      "uom_text": null,
+      "qty": "4",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number IT-10830 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number IT-10830 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10275",
+          "description": "Ball bearing 6208-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6208",
+              "ours": "6208",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6208, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "37.76",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearings 6208-2rs |  | IT10830"
+    },
+    {
+      "n": 26,
+      "source_text": "IT-10295 | 2 | bags | oil-dry absorbent",
+      "item_text": "oil-dry absorbent",
+      "context_text": null,
+      "part_no": "IT-10295",
+      "qty_text": "2",
+      "uom_text": "bags",
+      "qty": "2",
+      "uom": "BG",
+      "decision": "auto",
+      "item_id": "IT-10295",
+      "unit_price": "9.44",
+      "line_total": "18.88",
+      "reasons": [],
+      "sentence": "Number IT-10295 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10295",
+          "description": "Oil-dry absorbent 40 lb bag",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "40 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: pack size (this is 40 lb).",
+          "base_uom": "EA",
+          "uom": "BG",
+          "factor": 1,
+          "unit_price": "9.44",
+          "line_total": "18.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "oil-dry absorbent |  | IT10295"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "7676.45",
+    "auto": 16,
+    "choose": 5,
+    "ask": 3,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello from the workshop,\n\nPlease find our enquiry attached. We look forward to your quotation.\n\nPlease send it as a PDF, my manager has to sign it.\n\nKind regards,\nMeera Pillai\nWorks Foreman\nWestmark Plastics Inc.\nTel. +1 330 555 0120"
+    },
+    {
+      "kind": "excel",
+      "name": "Copy of list 76198.xlsx, sheet Stores",
+      "page": null,
+      "text": "[Stores row 1]  | Stores requisition\n[Stores row 2]  | Month: May\n[Stores row 3]  |  | Amount\n[Stores row 4]  | Stock code | Qty required | Unit | Description of item\n[Stores row 5]  | Workshop\n[Stores row 6]  |  | 8 | pieces | flap discs 4-1/2\" grit 40\n[Stores row 7]  |  | 20 | off | markg paint yellw 17oz\n[Stores row 8]  |  | 25 | ft | sae100r2 hydraulik hose 1/2\"\n[Stores row 9]  |  | 300 | pcs | flat washers, round m8\n[Stores row 10]  |  | 3 | carton | cable ties, plastic 14\" natural\n[Stores row 11]  |  | 2 | nos | step drills 1/4 to 3/4\"\n[Stores row 13]  | Stores\n[Stores row 14]  |  | 7 | cartons | self-drilling screws no. 12x1-1/2\"\n[Stores row 15]  |  | 6 | cartons | spray btles 32oz\n[Stores row 16]  |  | 3 | carton | self-drilling screws no. 12x1\"\n[Stores row 17]  |  | 15 | off | spiral point taps m6x1.0\n[Stores row 18]  |  | 15 | pcs | bearings 6208\n[Stores row 19]  |  | 16 | pcs | bearings 6202 2-rs hallbrook make\n[Stores row 20]  |  | 8 | boxes | wedge anchor for concrete 1/2\"x5-1/2\"\n[Stores row 21]  | 72-6665 | 150 | ft | hose for hydraulics 3/8\" 100r2\n[Stores row 22]  | 89-7198 | 30 | ea | wedge anchors 1/2\"x4\"\n[Stores row 23]  |  | 9 | pcs | bird netting\n[Stores row 24]  |  | 9 | rls | tape 2\"\n[Stores row 25]  |  | 4 | pcs | flap discs 4-1/2\" grit 120 zirconium\n[Stores row 26]  |  | 15 |  | ball bearings 6204 sealed\n[Stores row 27]  | IT-10113 | 2 | pcs\n[Stores row 28]  |  | 3 |  | moly grease cartridges\n[Stores row 29]  | 80-5075 | 20 | cans\n[Stores row 30]  |  | 15 | ea | compn unions 1/2\"\n[Stores row 31]  |  | 7 | pcs | fire blankets\n[Stores row 32]  | IT-10830 | 4 |  | bearings 6208-2rs\n[Stores row 33]  | IT-10295 | 2 | bags | oil-dry absorbent\n[Stores row 35]  | Prices in US dollars please"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 90.6,
+    "cost_usd": 0.124749,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

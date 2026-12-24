@@ -1,0 +1,134 @@
+{
+ "id": "ex2-002",
+ "format": "excel",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "flower seeds pcs 2",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "clamps, hose No.80 nos 3",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "number_not_stocked",
+   "why": "no active item has this number"
+  },
+  {
+   "n": 3,
+   "buyer_text": "size 24 worm drive clamps for hose dozen 7",
+   "qty": "7",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10098",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "washer M8 Zn pcs 50",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10027",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "compression fitting 1/2\" piece 16",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  },
+  {
+   "n": 6,
+   "buyer_text": "snow shovels pcs 17",
+   "qty": "17",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 7,
+   "buyer_text": "1/2\" twist drill each 16",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10186",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 8,
+   "buyer_text": "tees, compression 1/2\" off 3",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10070",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 9,
+   "buyer_text": "No.16 clamps, hose bx 8",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10097",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 10,
+   "buyer_text": "Washers M12 pieces 120",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10036",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 11,
+   "buyer_text": "Tape 2\" roll 5",
+   "qty": "5",
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  }
+ ]
+}

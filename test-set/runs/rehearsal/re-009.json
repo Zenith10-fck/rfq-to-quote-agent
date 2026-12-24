@@ -1,0 +1,339 @@
+{
+  "id": "re-009",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Denise Pohlman <denise@larkspur-food-machinery.example>",
+  "subject": "Can I get a price on these",
+  "date": "Mon, 12 Apr 2027 20:05:00 -0500",
+  "buyer_company": "Larkspur Food Machinery Ltd.",
+  "buyer_person": "Denise Pohlman",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "10 pieces brass compression union, 1/2 in",
+      "item_text": "brass compression union, 1/2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pieces",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10074",
+      "unit_price": "7.06",
+      "line_total": "70.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.06",
+          "line_total": "70.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass compression union, 1/2 in"
+    },
+    {
+      "n": 2,
+      "source_text": "self-drilling tek screws, no. 12, 75 ea",
+      "item_text": "self-drilling tek screws, no. 12",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "ea",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Self-drilling screw: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "1 in",
+          "1-1/2 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10049",
+          "description": "Self-drilling screw #12 x 1 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "1 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12. Not written: length (this is 1 in), head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "9.75",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10050",
+          "description": "Self-drilling screw #12 x 1-1/2 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "1-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12. Not written: length (this is 1-1/2 in), head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "6.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self-drilling tek screws, no. 12"
+    },
+    {
+      "n": 3,
+      "source_text": "tek scrws, no. 12 x 1 in, 75 each",
+      "item_text": "tek scrws, no. 12 x 1 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "each",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10049",
+      "unit_price": "0.13",
+      "line_total": "9.75",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Head not written. We stock hex washer head only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10049",
+          "description": "Self-drilling screw #12 x 1 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 in",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12, length 1 in. Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "9.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tek scrws, no. 12 x 1 in"
+    },
+    {
+      "n": 4,
+      "source_text": "hex cap bolts, m8 x 40mm, zinc plated, 1500 each",
+      "item_text": "hex cap bolts, m8 x 40mm, zinc plated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1500",
+      "uom_text": "each",
+      "qty": "1500",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"cap\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "cap"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40mm",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.54",
+          "line_total": "810.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex cap bolts, m8 x 40mm, zinc plated"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "80.35",
+    "auto": 2,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hey there,\n\nSorry for the phone picture, the scanner is broken again. Please quote.\n\nHope the storm missed you guys.\n\nTalk soon,\nDenise Pohlman\nPurchasing\nLarkspur Food Machinery Ltd.\n608-555-0145 cell\nOffice hours Monday to Friday 7 to 4."
+    },
+    {
+      "kind": "image",
+      "name": "photo-8395.jpeg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 59.2,
+    "cost_usd": 0.100232,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

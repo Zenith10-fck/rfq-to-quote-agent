@@ -1,0 +1,136 @@
+{
+  "request": {
+    "id": "dev-010",
+    "sender": "Carol Whitten <carol.whitten@dunmore-fabrication.example>",
+    "subject": "RE: your quote from October",
+    "date": "Mon, 30 Nov 2026 09:05:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi,\n\nthanks, that October order arrived and it is all closed. This is a new one:\n\n500 pcs M10 washers zinc\n250 pcs hex bolts M10x50 zinc plated\n20 pcs DF1867\n2 bx safety glasses clear\n\nCarol Whitten\nDunmore Fabrication Co.\n\n> On Mon, 5 Oct 2026 at 10:12, Carol Whitten wrote:\n> Hello, please quote\n> 100 hex nuts M6 zinc\n> 4 boxes dust masks N95\n> Thank you, Carol",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "ab67ed2bfa9d1e385e6b8155152cd2797235fb8133d4cfef926b39f39f46f1e6",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Dunmore Fabrication Co.",
+        "buyer_person": "Carol Whitten",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "500 pcs M10 washers zinc",
+            "context_text": null,
+            "item_text": "M10 washers zinc",
+            "part_no": null,
+            "qty_text": "500",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "M10 zinc washers",
+            "word_meanings": [
+              {
+                "written": "pcs",
+                "meaning": "pieces"
+              }
+            ]
+          },
+          {
+            "source_text": "250 pcs hex bolts M10x50 zinc plated",
+            "context_text": null,
+            "item_text": "hex bolts M10x50 zinc plated",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "M10x50 zinc plated hexagon bolts",
+            "word_meanings": [
+              {
+                "written": "pcs",
+                "meaning": "pieces"
+              },
+              {
+                "written": "hex",
+                "meaning": "hexagon"
+              }
+            ]
+          },
+          {
+            "source_text": "20 pcs DF1867",
+            "context_text": null,
+            "item_text": "DF1867",
+            "part_no": "DF1867",
+            "qty_text": "20",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "DF1867",
+            "word_meanings": [
+              {
+                "written": "pcs",
+                "meaning": "pieces"
+              }
+            ]
+          },
+          {
+            "source_text": "2 bx safety glasses clear",
+            "context_text": null,
+            "item_text": "safety glasses clear",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "bx",
+            "other_text": null,
+            "plain_words": "clear safety glasses",
+            "word_meanings": [
+              {
+                "written": "bx",
+                "meaning": "box"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi,",
+            "about_items": false
+          },
+          {
+            "text": "thanks, that October order arrived and it is all closed.",
+            "about_items": false
+          },
+          {
+            "text": "This is a new one:",
+            "about_items": false
+          },
+          {
+            "text": "Carol Whitten",
+            "about_items": false
+          },
+          {
+            "text": "Dunmore Fabrication Co.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 15.7,
+        "cost_usd": 0.023785,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

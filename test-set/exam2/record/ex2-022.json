@@ -1,0 +1,251 @@
+{
+ "id": "ex2-022",
+ "contact": "Mateus Carvalho",
+ "company": "Brightwater Tool & Die LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "6",
+    "pipe plgs, 1/2\"",
+    "boxes",
+    ""
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "pipe plgs",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10110"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "5",
+    "HSS twist drills, 1/2\"",
+    "piece",
+    ""
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS twist drills",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10182"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "60",
+    "straight male JIC adaptor, -10",
+    "nos",
+    ""
+   ],
+   "families": [
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "straight male JIC adaptor",
+     "families": [
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "-10"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "adaptor",
+     "adapter"
+    ]
+   ],
+   "other": [],
+   "context": [],
+   "base": "IT-10082"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "6",
+    "",
+    "pkg",
+    "23-9539"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "23-9539"
+   },
+   "qty_text": "6",
+   "uom_text": "pkg",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10245"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "5-8",
+    "lubrication nipples, 1/8 NPT",
+    "ea.",
+    ""
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "lubrication nipples",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    }
+   },
+   "number": null,
+   "qty_text": "5-8",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10105"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "2",
+    "bi-metal h/saws",
+    "off",
+    ""
+   ],
+   "families": [
+    "hole_saw"
+   ],
+   "words": [
+    {
+     "as": "bi-metal h/saws",
+     "families": [
+      "hole_saw"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10194"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "20",
+    "HSS jobbers, 5/16\"",
+    "piece",
+    ""
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS jobbers",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/16",
+     "as": "5/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10180"
+  }
+ ],
+ "drawn_text": null
+}

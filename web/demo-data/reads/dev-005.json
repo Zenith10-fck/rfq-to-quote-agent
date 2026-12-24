@@ -1,0 +1,165 @@
+{
+  "request": {
+    "id": "dev-005",
+    "sender": "Nora Petrakis <nora@harlow-fastener-supply.example>",
+    "subject": "Quote needed - fasteners",
+    "date": "Thu, 19 Nov 2026 09:22:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi there,\n\nwe are restocking two bins, could you quote the following.\n\nAll stainless:\n  hex bolts M10 x 30 - 150\n  hex nuts M10 - 150\n  flat washers M10 - 300\n\nAll zinc:\n  hex bolts M10 x 30 - 100\n  split lock washers M10 - 100\n  flat washers M6 - 100\n\nDelivery to Dayton as always.\n\nThanks and have a nice day\nNora Petrakis\nHarlow Fastener Supply Inc.\n410 Mill Road, Dayton",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "18f04d4fb78dbba308064a5e753f5bed7492baf90d40372f663da4d6b75294bf",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Harlow Fastener Supply Inc.",
+        "buyer_person": "Nora Petrakis",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "hex bolts M10 x 30 - 150",
+            "context_text": "All stainless:",
+            "item_text": "hex bolts M10 x 30",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "stainless steel hexagonal bolts M10 x 30",
+            "word_meanings": [
+              {
+                "written": "hex",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "hex nuts M10 - 150",
+            "context_text": "All stainless:",
+            "item_text": "hex nuts M10",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "stainless steel hexagonal nuts M10",
+            "word_meanings": [
+              {
+                "written": "hex",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "flat washers M10 - 300",
+            "context_text": "All stainless:",
+            "item_text": "flat washers M10",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "stainless steel flat washers M10",
+            "word_meanings": []
+          },
+          {
+            "source_text": "hex bolts M10 x 30 - 100",
+            "context_text": "All zinc:",
+            "item_text": "hex bolts M10 x 30",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "zinc plated hexagonal bolts M10 x 30",
+            "word_meanings": [
+              {
+                "written": "hex",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "split lock washers M10 - 100",
+            "context_text": "All zinc:",
+            "item_text": "split lock washers M10",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "zinc plated split lock washers M10",
+            "word_meanings": []
+          },
+          {
+            "source_text": "flat washers M6 - 100",
+            "context_text": "All zinc:",
+            "item_text": "flat washers M6",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "zinc plated flat washers M6",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi there,",
+            "about_items": false
+          },
+          {
+            "text": "we are restocking two bins, could you quote the following.",
+            "about_items": false
+          },
+          {
+            "text": "All stainless:",
+            "about_items": true
+          },
+          {
+            "text": "All zinc:",
+            "about_items": true
+          },
+          {
+            "text": "Delivery to Dayton as always.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks and have a nice day",
+            "about_items": false
+          },
+          {
+            "text": "Nora Petrakis",
+            "about_items": false
+          },
+          {
+            "text": "Harlow Fastener Supply Inc.",
+            "about_items": false
+          },
+          {
+            "text": "410 Mill Road, Dayton",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 25.6,
+        "cost_usd": 0.035305,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

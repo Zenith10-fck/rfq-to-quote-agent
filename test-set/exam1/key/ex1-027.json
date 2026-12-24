@@ -1,0 +1,82 @@
+{
+ "id": "ex1-027",
+ "format": "photo",
+ "customer_id": "C0010",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "300 EA OF ZINC LOCK WASHERS M8",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10034",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "V-BELTS A60 COGGED .... 9 PKG",
+   "qty": "9",
+   "uom": "PK",
+   "decision": "choose",
+   "item_id": "IT-10280",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 3,
+   "buyer_text": "10 TO 15 PCS OF HSS JOBBER DRILL BITS",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity",
+    "size"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: quantity, size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "3/8 CLEAR PVC TUBING: 150 MTR",
+   "qty": "150",
+   "uom": null,
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_metres",
+   "why": "the amount cannot be turned into the unit we sell"
+  },
+  {
+   "n": 5,
+   "buyer_text": "AIR COUPLER SOCKETS 3/8, QTY 15",
+   "qty": "15",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10088",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "400 PCS OF HEX NTS M16",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  }
+ ]
+}

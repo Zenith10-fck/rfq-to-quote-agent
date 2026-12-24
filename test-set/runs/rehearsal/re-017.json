@@ -1,0 +1,440 @@
+{
+  "id": "re-017",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "pdf",
+  "sender": "Kathy Wojcik <kwojcik@big-otter-paddle-company.example>",
+  "subject": "request for pricing",
+  "date": "Mon, 19 Apr 2027 05:16:00 -0500",
+  "buyer_company": "Big Otter Paddle Company",
+  "buyer_person": "Kathy Wojcik",
+  "reference": "WO34339",
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Big Otter Paddle Company",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 polyurethane pneumatic tubing 3/8 in OD blue 100 foot",
+      "item_text": "polyurethane pneumatic tubing 3/8 in OD blue",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "foot",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10257",
+      "unit_price": "3.10",
+      "line_total": "310.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8 in od",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blue",
+              "ours": "blue",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour blue.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.10",
+          "line_total": "310.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "polyurethane pneumatic tubing 3/8 in od blue"
+    },
+    {
+      "n": 2,
+      "source_text": "2 UCP 204 pillow block bearing units 15 pcs",
+      "item_text": "UCP 204 pillow block bearing units",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pcs",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10281",
+      "unit_price": "16.79",
+      "line_total": "251.85",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10281",
+          "description": "Pillow block bearing UCP204",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "ucp 204",
+              "ours": "UCP204",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number UCP204.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "16.79",
+          "line_total": "251.85",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ucp 204 pillow block bearing units"
+    },
+    {
+      "n": 3,
+      "source_text": "3 M12x50mm soc head cap scr 300 ea",
+      "item_text": "M12x50mm soc head cap scr",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "ea",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10045",
+      "unit_price": "0.37",
+      "line_total": "111.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10045",
+          "description": "Socket head cap screw M12 x 50 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "50mm",
+              "ours": "50 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 50 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.37",
+          "line_total": "111.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12x50mm soc head cap scr"
+    },
+    {
+      "n": 4,
+      "source_text": "4 electrical tape rolls 3/4 in wht. 2 roll",
+      "item_text": "electrical tape rolls 3/4 in wht.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "roll",
+      "qty": "2",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10141",
+      "unit_price": "5.45",
+      "line_total": "10.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10141",
+          "description": "Electrical tape 3/4 in white",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "3/4 in",
+              "ours": "3/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "wht",
+              "ours": "white",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3/4 in, colour white.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.45",
+          "line_total": "10.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "electrical tape rolls 3/4 in wht"
+    },
+    {
+      "n": 5,
+      "source_text": "5 49-3921 1/8 inx1 1/2 in cotter pns 3 each",
+      "item_text": "1/8 inx1 1/2 in cotter pns",
+      "context_text": null,
+      "part_no": "49-3921",
+      "qty_text": "3",
+      "uom_text": "each",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 49-3921 is Cotter pin 5/32 x 2 in zinc, but the other words do not fit it. Please check which one is right.",
+      "notes": [
+        "Read \"pns\" as \"pins\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10063",
+          "description": "Cotter pin 5/32 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "5/32 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 1/2 in",
+              "ours": "2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 1/8 in, this is 5/32 in), length (buyer wrote 1 1/2 in, this is 2 in). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.05",
+          "line_total": "0.15",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10062",
+          "description": "Cotter pin 1/8 x 1-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "1/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 1/2 in",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/8 in, length 1-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "0.27",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/8 inx1 1/2 in cotter pns |  | 493921"
+    },
+    {
+      "n": 6,
+      "source_text": "6 MIG welding nozzles 1/2 in 4 boxes of 100",
+      "item_text": "MIG welding nozzles 1/2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "boxes of 100",
+      "qty": "4",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "The request says box of 100, ours is a box of 10.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10236",
+          "description": "MIG nozzle 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": null,
+          "unit_price": "2.67",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "The request says box of 100, ours is a box of 10."
+          ]
+        }
+      ],
+      "memory_key": "mig welding nozzles 1/2 in"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "683.75",
+    "auto": 4,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello,\n\nWe are new to you. A buddy at another shop said you have good stock. What do you need from us to set up an account?\n\nList is attached, please quote when you get a chance.\n\nIf something is back ordered just tell me.\n\nAppreciate it,\nKathy Wojcik\nShop Foreman\nBig Otter Paddle Company\n269-555-0168 cell"
+    },
+    {
+      "kind": "pdf",
+      "name": "quote_request_34339.pdf",
+      "page": 1,
+      "text": "Big Otter Paddle Company  Purchase Requisition\n269-555-0168 cell\nWork Order: WO34339\nDate: April 19, 2027\nPlease provide pricing and lead time for the items listed below.\nLn #  P/N  Item Description  QTY  UOM\n1  polyurethane pneumatic tubing 3/8 in OD blue  100  foot\n2  UCP 204 pillow block bearing units  15  pcs\n3  M12x50mm soc head cap scr  300  ea\n4  electrical tape rolls 3/4 in wht.  2  roll\n5  49-3921  1/8 inx1 1/2 in cotter pns  3  each\n6  MIG welding nozzles 1/2 in  4  boxes of\n100\nDo not ship without a PO number.\nEmail quotes to the buyer listed above."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 43.4,
+    "cost_usd": 0.068599,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

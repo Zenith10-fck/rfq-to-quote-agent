@@ -1,0 +1,380 @@
+{
+  "id": "ex3-016",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "pdf",
+  "sender": "Callum Strachan <callum@halvorsen-marine-repair.example>",
+  "subject": "Material for the slipway",
+  "date": "Thu, 13 May 2027 15:56:00 -0500",
+  "buyer_company": "Halvorsen Marine Repair LLC",
+  "buyer_person": "Callum Strachan",
+  "reference": "36625/SK",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "No / Article no / Item Qty required Unit m",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "No",
+        "Article no",
+        "Item Qty required Unit m"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 IT-10178 drills, hss jobber 3/8\" 5 pcs",
+      "item_text": "drills, hss jobber 3/8\"",
+      "context_text": null,
+      "part_no": "IT-10178",
+      "qty_text": "5",
+      "uom_text": "pcs",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10178 is HSS jobber drill bit 3/16 in, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10178",
+          "description": "HSS jobber drill bit 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/8\", this is 3/16 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.13",
+          "line_total": "35.65",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.27",
+          "line_total": "26.35",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drills, hss jobber 3/8\" |  | IT10178"
+    },
+    {
+      "n": 2,
+      "source_text": "2 flat washers, round m16 inox a2 penny size 5 box",
+      "item_text": "flat washers, round m16 inox a2 penny size",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "box",
+      "qty": "5",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"penny\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "penny"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10032",
+          "description": "Flat washer M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "inox a2",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 200,
+          "unit_price": "0.17",
+          "line_total": "170.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers, round m16 inox a2 penny size"
+    },
+    {
+      "n": 3,
+      "source_text": "3 pvc clear tubing 75 ft",
+      "item_text": "pvc clear tubing",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "ft",
+      "qty": "75",
+      "uom": "FT",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "PVC clear tubing: the inside diameter is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "inner"
+      ],
+      "ask_values": {
+        "inner": [
+          "1/4 in",
+          "3/8 in",
+          "1/2 in",
+          "3/4 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10251",
+          "description": "PVC clear tubing 1/4 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: inside diameter (this is 1/4 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.52",
+          "line_total": "39.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": null,
+              "ours": "3/8 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: inside diameter (this is 3/8 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.71",
+          "line_total": "353.25",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10253",
+          "description": "PVC clear tubing 1/2 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": null,
+              "ours": "1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: inside diameter (this is 1/2 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "1.33",
+          "line_total": "99.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pvc clear tubing"
+    },
+    {
+      "n": 4,
+      "source_text": "4 site fencing 16 pcs",
+      "item_text": "site fencing",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "pcs",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "site fencing"
+    },
+    {
+      "n": 5,
+      "source_text": "5 shaft collars with set screw 1\" balanced 20 off",
+      "item_text": "shaft collars with set screw 1\" balanced",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "off",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"balanced\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "balanced"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10291",
+          "description": "Shaft collar set screw 1 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "1\"",
+              "ours": "1 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: bore size 1 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.41",
+          "line_total": "28.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "shaft collars with set screw 1\" balanced"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 3,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello from the workshop,\n\nCan you price the attached for us?\n\nPlease send it as a PDF, my manager has to sign it.\n\nAll the best,\nCallum Strachan\nHalvorsen Marine Repair LLC"
+    },
+    {
+      "kind": "pdf",
+      "name": "Requisition_stores_36625.pdf",
+      "page": 1,
+      "text": "Halvorsen Marine Repair LLC  Request for Quotation\nTel. +1 814 555 0172\nOur reference: 36625/SK\nDate: 13/05/2027\nPlease quote your best price and delivery for the items below.\nNo.  Article no.  Item  Qty required  Unit m.\n1  IT-10178  drills, hss jobber 3/8\"  5  pcs\n2  flat washers, round m16 inox a2 penny size  5  box\n3  pvc clear tubing  75  ft\n4  site fencing  16  pcs\n5  shaft collars with set screw 1\" balanced  20  off\nPlease confirm receipt of this enquiry by email.\nPrices to be held for 90 days."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 36.9,
+    "cost_usd": 0.059672,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

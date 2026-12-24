@@ -1,0 +1,1004 @@
+{
+ "id": "dev-011",
+ "contact": "Marcus Eldridge",
+ "company": "Pinecrest Hydraulics Corp.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "HEX BOLT M6 X 20 ZINC",
+    "500",
+    "PCS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "length": {
+     "value": "20",
+     "as": "20"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "500",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10001"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "HEX BOLT M6 X 20 STAINLESS",
+    "200",
+    "PCS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "length": {
+     "value": "20",
+     "as": "20"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "STAINLESS"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10002"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "HEX BOLT M6 X 30 ZINC",
+    "1",
+    "CS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "CS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10003"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "HEX BOLT M6 X 25 ZINC",
+    "200",
+    "PCS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10003"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "HEX BOLT M10 X 50 A2",
+    "100",
+    "PCS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "50",
+     "as": "50"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "A2"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10010"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "HEX BOLT M10 X 30",
+    "200",
+    "PCS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10007"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "HEX NUT M6 ZINC",
+    "1000",
+    "PCS"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "HEX NUT",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "1000",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10015"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "NUT M10 ZINC",
+    "400",
+    "PCS"
+   ],
+   "families": [
+    "hex_nut",
+    "nylon_lock_nut"
+   ],
+   "words": [
+    {
+     "as": "NUT",
+     "families": [
+      "hex_nut",
+      "nylon_lock_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10018"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "FLAT WASHER M5 ZINC",
+    "500",
+    "PCS"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "FLAT WASHER",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M5",
+     "as": "M5"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "500",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10023"
+  },
+  {
+   "n": 10,
+   "cells": [
+    "SPLIT LOCK WASHER M6",
+    "500",
+    "PCS"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "SPLIT LOCK WASHER",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    }
+   },
+   "number": null,
+   "qty_text": "500",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10033"
+  },
+  {
+   "n": 11,
+   "cells": [
+    "SPLIT LOCK WASHER M10 STAINLESS",
+    "100",
+    "PCS"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "SPLIT LOCK WASHER",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "STAINLESS"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10035"
+  },
+  {
+   "n": 12,
+   "cells": [
+    "SOCKET HEAD CAP SCREW M4 X 12",
+    "200",
+    "PCS"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "SOCKET HEAD CAP SCREW",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M4",
+     "as": "M4"
+    },
+    "length": {
+     "value": "12",
+     "as": "12"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10039"
+  },
+  {
+   "n": 13,
+   "cells": [
+    "SANDPAPER 9 X 11 120 GRIT",
+    "1",
+    "PK"
+   ],
+   "families": [
+    "sandpaper_sheet"
+   ],
+   "words": [
+    {
+     "as": "SANDPAPER",
+     "families": [
+      "sandpaper_sheet"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "9",
+     "as": "9"
+    },
+    "length": {
+     "value": "11",
+     "as": "11"
+    },
+    "grit": {
+     "value": "120",
+     "as": "120 GRIT"
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "PK",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10127"
+  },
+  {
+   "n": 14,
+   "cells": [
+    "SANDPAPER 9 X 11 80 GRIT",
+    "100",
+    "EA"
+   ],
+   "families": [
+    "sandpaper_sheet"
+   ],
+   "words": [
+    {
+     "as": "SANDPAPER",
+     "families": [
+      "sandpaper_sheet"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "9",
+     "as": "9"
+    },
+    "length": {
+     "value": "11",
+     "as": "11"
+    },
+    "grit": {
+     "value": "80",
+     "as": "80 GRIT"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10126"
+  },
+  {
+   "n": 15,
+   "cells": [
+    "SURFACE CONDITIONING DISC 2\" COARSE",
+    "25",
+    "EA"
+   ],
+   "families": [
+    "surface_disc"
+   ],
+   "words": [
+    {
+     "as": "SURFACE CONDITIONING DISC",
+     "families": [
+      "surface_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "2",
+     "as": "2\""
+    },
+    "grit": {
+     "value": "coarse",
+     "as": "COARSE"
+    }
+   },
+   "number": null,
+   "qty_text": "25",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10132"
+  },
+  {
+   "n": 16,
+   "cells": [
+    "ELECTRICAL TAPE BLUE",
+    "10",
+    "RL"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "ELECTRICAL TAPE",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "blue",
+     "as": "BLUE"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "RL",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10140"
+  },
+  {
+   "n": 17,
+   "cells": [
+    "ANTI-SLIP TAPE 2 IN BLACK",
+    "6",
+    "RL"
+   ],
+   "families": [
+    "antislip_tape"
+   ],
+   "words": [
+    {
+     "as": "ANTI-SLIP TAPE",
+     "families": [
+      "antislip_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2 IN"
+    },
+    "color": {
+     "value": "black",
+     "as": "BLACK"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "RL",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10149"
+  },
+  {
+   "n": 18,
+   "cells": [
+    "CUT RESISTANT GLOVES A4 SIZE M",
+    "24",
+    "PR"
+   ],
+   "families": [
+    "cut_gloves"
+   ],
+   "words": [
+    {
+     "as": "CUT RESISTANT GLOVES",
+     "families": [
+      "cut_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "cut_level": {
+     "value": "A4",
+     "as": "A4"
+    },
+    "glove_size": {
+     "value": "M",
+     "as": "M"
+    }
+   },
+   "number": null,
+   "qty_text": "24",
+   "uom_text": "PR",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "SIZE"
+   ],
+   "context": [],
+   "base": "IT-10157"
+  },
+  {
+   "n": 19,
+   "cells": [
+    "CUT RESISTANT GLOVES A4 SIZE XL",
+    "1",
+    "CS"
+   ],
+   "families": [
+    "cut_gloves"
+   ],
+   "words": [
+    {
+     "as": "CUT RESISTANT GLOVES",
+     "families": [
+      "cut_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "cut_level": {
+     "value": "A4",
+     "as": "A4"
+    },
+    "glove_size": {
+     "value": "XL",
+     "as": "XL"
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "CS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "SIZE"
+   ],
+   "context": [],
+   "base": "IT-10159"
+  },
+  {
+   "n": 20,
+   "cells": [
+    "COBALT DRILL BIT 1/8 IN",
+    "12",
+    "EA"
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "COBALT DRILL BIT",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "12",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10183"
+  },
+  {
+   "n": 21,
+   "cells": [
+    "DRILL BIT 1/8 IN",
+    "12",
+    "EA"
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "DRILL BIT",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "12",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10177"
+  },
+  {
+   "n": 22,
+   "cells": [
+    "PUSH BROOM 24 IN",
+    "4",
+    "EA"
+   ],
+   "families": [
+    "push_broom"
+   ],
+   "words": [
+    {
+     "as": "PUSH BROOM",
+     "families": [
+      "push_broom"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "24",
+     "as": "24 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10297"
+  },
+  {
+   "n": 23,
+   "cells": [
+    "TWO PART EPOXY 50 ML",
+    "6",
+    "EA"
+   ],
+   "families": [
+    "epoxy"
+   ],
+   "words": [
+    {
+     "as": "TWO PART EPOXY",
+     "families": [
+      "epoxy"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "50 ml",
+     "as": "50 ML"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10223"
+  },
+  {
+   "n": 24,
+   "cells": [
+    "ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE",
+    "6",
+    "EA"
+   ],
+   "families": [
+    "anti_seize"
+   ],
+   "words": [
+    {
+     "as": "ANTI-SEIZE COMPOUND",
+     "families": [
+      "anti_seize"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "8 oz",
+     "as": "8 OZ"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [
+    "NICKEL GRADE"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10213"
+  },
+  {
+   "n": 25,
+   "cells": [
+    "EAR PLUGS",
+    "10",
+    "BOX"
+   ],
+   "families": [
+    "ear_plugs"
+   ],
+   "words": [
+    {
+     "as": "EAR PLUGS",
+     "families": [
+      "ear_plugs"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "BOX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10168"
+  }
+ ],
+ "drawn_text": null
+}

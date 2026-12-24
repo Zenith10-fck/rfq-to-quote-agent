@@ -1,0 +1,178 @@
+{
+  "request": {
+    "id": "ex2-016",
+    "sender": "Aroha Tamati <aroha.tamati@sablewood-cabinet.example>",
+    "subject": "Consumables March",
+    "date": "Thu, 11 Mar 2027 22:49:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Salutations from the shop floor,\n\nOld school: pen and paper. Quote please.\n\nI am on site until noon, afterwards only by mail.\n\nYours truly\nAroha Tamati\nSite foreman\nSablewood Cabinet Co.\nPh. 812.555.0175",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "WhatsApp 3840.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "aada89ca1986619369dd7f9d3e2ad248181fa8743ce36089e913c1cf78fffc64",
+    "image_names": [
+      "WhatsApp 3840.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Aroha Tamati",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "SHC screws M8 x 35 zinc plated -> 250 ea.",
+            "context_text": "van stock",
+            "item_text": "SHC screws M8 x 35 zinc plated",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "ea.",
+            "other_text": "->",
+            "plain_words": "Socket head cap screws, M8 x 35mm, zinc plated"
+          },
+          {
+            "source_text": "16ea. - 5/8\" x 1/4NPT hose barb fittings brass",
+            "context_text": "van stock",
+            "item_text": "5/8\" x 1/4NPT hose barb fittings brass",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "ea.",
+            "other_text": "-",
+            "plain_words": "5/8 inch x 1/4 inch NPT hose barb fittings, brass"
+          },
+          {
+            "source_text": "IT-10204: carbide rotary files 1/4\" cyl. shape -> 10 off",
+            "context_text": "van stock",
+            "item_text": "carbide rotary files 1/4\" cyl. shape",
+            "part_no": "IT-10204",
+            "qty_text": "10",
+            "uom_text": "off",
+            "other_text": ": ->",
+            "plain_words": "Carbide rotary files, 1/4 inch, cylindrical shape"
+          },
+          {
+            "source_text": "1/4\" carbide burr bits ball type -> 10 ea.",
+            "context_text": "van stock",
+            "item_text": "1/4\" carbide burr bits ball type",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea.",
+            "other_text": "->",
+            "plain_words": "1/4 inch carbide burr bits, ball type"
+          },
+          {
+            "source_text": "M12 flatwashers Inox, ref IT-10028 -> 250 pcs",
+            "context_text": "van stock",
+            "item_text": "M12 flatwashers Inox",
+            "part_no": "IT-10028",
+            "qty_text": "250",
+            "uom_text": "pcs",
+            "other_text": ", ref ->",
+            "plain_words": "M12 flat washers, stainless steel (Inox)"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 32.6,
+        "cost_usd": 0.049002,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Aroha Tamati",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "partly_unclear",
+        "lines": [
+          {
+            "source_text": "SHC screws M8 x 35 zinc plated -> 250 ea.",
+            "context_text": "van stock",
+            "item_text": "SHC screws M8 x 35 zinc plated",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "ea.",
+            "other_text": "->",
+            "plain_words": "Socket head cap screws, M8 x 35, zinc plated"
+          },
+          {
+            "source_text": "16ea. - 5/8\" x 1/4NPT hose barb fittings brass",
+            "context_text": "van stock",
+            "item_text": "5/8\" x 1/4NPT hose barb fittings brass",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "ea.",
+            "other_text": "-",
+            "plain_words": "5/8 inch by 1/4 NPT hose barb fittings, brass"
+          },
+          {
+            "source_text": "IT-10204: carbide rotary files 1/4\" cyl. shape -> 10 off",
+            "context_text": "van stock",
+            "item_text": "carbide rotary files 1/4\" cyl. shape",
+            "part_no": "IT-10204",
+            "qty_text": "10",
+            "uom_text": "off",
+            "other_text": ": ->",
+            "plain_words": "Carbide rotary files, 1/4 inch, cylindrical shape"
+          },
+          {
+            "source_text": "1/4\" carbide burr bits ball type -> 10 ea.",
+            "context_text": "van stock",
+            "item_text": "1/4\" carbide burr bits ball type",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea.",
+            "other_text": "->",
+            "plain_words": "1/4 inch carbide burr bits, ball type"
+          },
+          {
+            "source_text": "M12 flatwashers Inox, ref IT-10028 -> 250 pcs",
+            "context_text": "van stock",
+            "item_text": "M12 flatwashers Inox",
+            "part_no": "IT-10028",
+            "qty_text": "250",
+            "uom_text": "pcs",
+            "other_text": ", ref ->",
+            "plain_words": "M12 flat washers, stainless steel (Inox)"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 28.6,
+        "cost_usd": 0.050662,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

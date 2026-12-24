@@ -1,0 +1,169 @@
+{
+ "id": "re-003",
+ "contact": "Sheila McNutt",
+ "company": "Stonebridge Elevator",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "60",
+    "pcs",
+    "cotter pns 5/32\" x 2\" zinc"
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "cotter pns",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/32",
+     "as": "5/32\""
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10063"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "9",
+    "rl",
+    "tape"
+   ],
+   "families": [
+    "antislip_tape",
+    "duct_tape",
+    "electrical_tape",
+    "foam_tape",
+    "foil_tape",
+    "masking_tape",
+    "packing_tape",
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "tape",
+     "families": [
+      "antislip_tape",
+      "duct_tape",
+      "electrical_tape",
+      "foam_tape",
+      "foil_tape",
+      "masking_tape",
+      "packing_tape",
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "rl",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "2",
+    "pcs",
+    "1/8 - 1/2 in step drill bit"
+   ],
+   "families": [
+    "step_drill"
+   ],
+   "words": [
+    {
+     "as": "step drill bit",
+     "families": [
+      "step_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8 to 1/2",
+     "as": "1/8 - 1/2 in"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10201"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "30",
+    "each",
+    "24 TPI hacksaw blds."
+   ],
+   "families": [
+    "hacksaw_blade"
+   ],
+   "words": [
+    {
+     "as": "hacksaw blds.",
+     "families": [
+      "hacksaw_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "tpi": {
+     "value": "24",
+     "as": "24 TPI"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10196"
+  }
+ ],
+ "drawn_text": null
+}

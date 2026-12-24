@@ -1,0 +1,198 @@
+{
+  "request": {
+    "id": "ex2-015",
+    "sender": "Vikram Chaudhary <vikram@fennimore-auto-body-supply.example>",
+    "subject": "Price check!!",
+    "date": "Thu, 11 Mar 2027 16:25:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Northgate colleagues,\n\nMy apprentice wrote it down for you.\n\nThe kids have the flu, so forgive any mistakes!\n\nWarm regards\nVikram Chaudhary\nFennimore Auto Body Supply\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "1645.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "f7f30e1c8720368db25d1b818948f846305387eaab2b9b3ef8625473ff85fb7f",
+    "image_names": [
+      "1645.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body Supply",
+        "buyer_person": "Vikram Chaudhary",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "2nos - MIG filler wire 0.035 33lb spool",
+            "context_text": null,
+            "item_text": "MIG filler wire 0.035 33lb spool",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "nos",
+            "other_text": "-",
+            "plain_words": "MIG filler wire, 0.035 inch, 33 lb spool"
+          },
+          {
+            "source_text": "qty 5 pieces: filter lenses for welding helmet shade no. 9",
+            "context_text": null,
+            "item_text": "filter lenses for welding helmet shade no. 9",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pieces",
+            "other_text": "qty :",
+            "plain_words": "Filter lenses for welding helmet, shade number 9"
+          },
+          {
+            "source_text": "qty 3 each: IT-10227: welding wire, MIG .030\" 33-lb spool",
+            "context_text": null,
+            "item_text": "welding wire, MIG .030\" 33-lb spool",
+            "part_no": "IT-10227",
+            "qty_text": "3",
+            "uom_text": "each",
+            "other_text": "qty : :",
+            "plain_words": "Welding wire, MIG, 0.030 inch, 33 lb spool"
+          },
+          {
+            "source_text": "qty 5-8 rls: mask tape 1-1/2in",
+            "context_text": null,
+            "item_text": "mask tape 1-1/2in",
+            "part_no": null,
+            "qty_text": "5-8",
+            "uom_text": "rls",
+            "other_text": "qty :",
+            "plain_words": "Masking tape, 1-1/2 inch"
+          },
+          {
+            "source_text": "qty 60 each: collars for shaft, set screw 1 7/16in bore",
+            "context_text": null,
+            "item_text": "collars for shaft, set screw 1 7/16in bore",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "each",
+            "other_text": "qty :",
+            "plain_words": "Shaft collars with set screw, 1 7/16 inch bore"
+          },
+          {
+            "source_text": "qty 30 pcs: setscrew shaft collars 3/4in bore",
+            "context_text": null,
+            "item_text": "setscrew shaft collars 3/4in bore",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": "qty :",
+            "plain_words": "Setscrew shaft collars, 3/4 inch bore"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 30.9,
+        "cost_usd": 0.049069,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body Supply",
+        "buyer_person": "Vikram Chaudhary",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "2nos - MIG filler wire 0.035 33lb spool",
+            "context_text": "WANTED",
+            "item_text": "MIG filler wire 0.035 33lb spool",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "MIG filler wire, 0.035 inch, 33 lb spool"
+          },
+          {
+            "source_text": "qty 5 pieces: filter lenses for welding helmet shade no. 9",
+            "context_text": "WANTED",
+            "item_text": "filter lenses for welding helmet shade no. 9",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Filter lenses for welding helmet, shade number 9"
+          },
+          {
+            "source_text": "qty 3 each: IT-10227: welding wire, MIG .030\" 33-lb spool",
+            "context_text": "WANTED",
+            "item_text": "welding wire, MIG .030\" 33-lb spool",
+            "part_no": "IT-10227",
+            "qty_text": "3",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "Welding wire, MIG, .030 inch, 33 lb spool"
+          },
+          {
+            "source_text": "qty 5-8 rls: mask tape 1-1/2in",
+            "context_text": "WANTED",
+            "item_text": "mask tape 1-1/2in",
+            "part_no": null,
+            "qty_text": "5-8",
+            "uom_text": "rls",
+            "other_text": null,
+            "plain_words": "Masking tape, 1-1/2 inch"
+          },
+          {
+            "source_text": "qty 60 each: collars for shaft, set screw 1 7/16in bore",
+            "context_text": "WANTED",
+            "item_text": "collars for shaft, set screw 1 7/16in bore",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "Shaft collars, set screw type, 1 7/16 inch bore"
+          },
+          {
+            "source_text": "qty 30 pcs: setscrew shaft collars 3/4in bore",
+            "context_text": "WANTED",
+            "item_text": "setscrew shaft collars 3/4in bore",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Setscrew shaft collars, 3/4 inch bore"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 26.8,
+        "cost_usd": 0.049381,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

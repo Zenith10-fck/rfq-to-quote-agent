@@ -1,0 +1,66 @@
+{
+ "id": "ex2-006",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "4 ea. ball-brgs 6202 2Z",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "seal_not_stocked",
+   "why": "no active item has this seal"
+  },
+  {
+   "n": 2,
+   "buyer_text": "5 carton rust inhibiting spray, ref IT-10619",
+   "qty": "5",
+   "uom": "CS",
+   "decision": "choose",
+   "item_id": "IT-10225",
+   "ask_for": [],
+   "case": "number_unknown",
+   "why": "the number is not on file, the words fit one item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "35 each ball-brgs 6205 sealed",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10273",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "a lot of nos hexnuts M8 s/steel",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 5,
+   "buyer_text": "3 boxes ball bearing 6203 2 rubber seals",
+   "qty": "3",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10271",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+  "id": "ex2-016",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0021",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Aroha Tamati <aroha.tamati@sablewood-cabinet.example>",
+  "subject": "Consumables March",
+  "date": "Thu, 11 Mar 2027 22:49:00 -0500",
+  "buyer_company": "Sablewood Cabinet Co.",
+  "buyer_person": "Aroha Tamati",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0021",
+    "name": "Sablewood Cabinet Co.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "SHC screws M8 x 35 zinc plated -> 250 ea.",
+      "item_text": "SHC screws M8 x 35 zinc plated",
+      "context_text": "van stock",
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "ea.",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: finish or material zinc plated.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35",
+              "ours": "35 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "black oxide",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 35 mm. Different: finish or material (buyer wrote zinc plated, this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.51",
+          "line_total": "127.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10042",
+          "description": "Socket head cap screw M8 x 25 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35",
+              "ours": "25 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "black oxide",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M8. Different: length (buyer wrote 35, this is 25 mm), finish or material (buyer wrote zinc plated, this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.87",
+          "line_total": "217.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10044",
+          "description": "Socket head cap screw M10 x 40 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35",
+              "ours": "40 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "black oxide",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m8, this is M10), length (buyer wrote 35, this is 40 mm), finish or material (buyer wrote zinc plated, this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.58",
+          "line_total": "145.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "shc screws m8 x 35 zinc plated | van stock"
+    },
+    {
+      "n": 2,
+      "source_text": "16ea. - 5/8\" x 1/4NPT hose barb fittings brass",
+      "item_text": "5/8\" x 1/4NPT hose barb fittings brass",
+      "context_text": "van stock",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "ea.",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: thread size 1.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10103",
+          "description": "Brass hose barb 5/8 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "5/8\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1",
+              "ours": "1/4 NPT",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: hose size 5/8 in. Different: thread size (buyer wrote 1, this is 1/4 NPT).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.64",
+          "line_total": "42.24",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10102",
+          "description": "Brass hose barb 1/2 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "5/8\"",
+              "ours": "1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1",
+              "ours": "1/4 NPT",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: hose size (buyer wrote 5/8\", this is 1/2 in), thread size (buyer wrote 1, this is 1/4 NPT).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.32",
+          "line_total": "37.12",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10101",
+          "description": "Brass hose barb 3/8 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "5/8\"",
+              "ours": "3/8 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1",
+              "ours": "1/4 NPT",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: hose size (buyer wrote 5/8\", this is 3/8 in), thread size (buyer wrote 1, this is 1/4 NPT).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.82",
+          "line_total": "29.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "5/8\" x 1/4npt hose barb fittings brass | van stock"
+    },
+    {
+      "n": 3,
+      "source_text": "IT-10204: carbide rotary files 1/4\" cyl. shape -> 10 off",
+      "item_text": "carbide rotary files 1/4\" cyl. shape",
+      "context_text": "van stock",
+      "part_no": "IT-10204",
+      "qty_text": "10",
+      "uom_text": "off",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"cyl\", \"shape\", \"van\" and \"stock\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "cyl",
+        "shape",
+        "van",
+        "stock"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10204",
+          "description": "Carbide burr 1/4 in ball",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": null,
+              "ours": "ball",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Not written: shape (this is ball).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "24.04",
+          "line_total": "240.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carbide rotary files 1/4\" cyl. shape | van stock | IT10204"
+    },
+    {
+      "n": 4,
+      "source_text": "1/4\" carbide burr bits ball type -> 10 ea.",
+      "item_text": "1/4\" carbide burr bits ball type",
+      "context_text": "van stock",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea.",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"bits\", \"van\" and \"stock\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "bits",
+        "van",
+        "stock"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10204",
+          "description": "Carbide burr 1/4 in ball",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "ball",
+              "ours": "ball",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape ball.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "24.04",
+          "line_total": "240.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/4\" carbide burr bits ball type | van stock"
+    },
+    {
+      "n": 5,
+      "source_text": "M12 flatwashers Inox, ref IT-10028 -> 250 pcs",
+      "item_text": "M12 flatwashers Inox",
+      "context_text": "van stock",
+      "part_no": "IT-10028",
+      "qty_text": "250",
+      "uom_text": "pcs",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10028 is Flat washer M8 stainless A2, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M8",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "inox",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material stainless A2. Different: thread size (buyer wrote m12, this is M8).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "42.50",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10031",
+          "description": "Flat washer M12 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "inox",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "30.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12 flatwashers inox | van stock | IT10028"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 3,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Salutations from the shop floor,\n\nOld school: pen and paper. Quote please.\n\nI am on site until noon, afterwards only by mail.\n\nYours truly\nAroha Tamati\nSite foreman\nSablewood Cabinet Co.\nPh. 812.555.0175"
+    },
+    {
+      "kind": "image",
+      "name": "WhatsApp 3840.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 61.2,
+    "cost_usd": 0.099664,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

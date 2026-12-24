@@ -1,0 +1,323 @@
+{
+  "id": "ex3-025",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0025",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Brigitte Oosterhuis <brigitte.oosterhuis@stonebridge-elevator-service.example>",
+  "subject": "Quote for refit job",
+  "date": "Mon, 24 May 2027 02:22:00 -0500",
+  "buyer_company": "Stonebridge Elevator Service",
+  "buyer_person": "Brigitte Oosterhuis",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0025",
+    "name": "Stonebridge Elevator Service",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "20 lb of 5/32\" stick electrodes E7018",
+      "item_text": "5/32\" stick electrodes E7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "lb",
+      "qty": "20",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10232",
+      "unit_price": "3.48",
+      "line_total": "69.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10232",
+          "description": "Stick electrode E7018 5/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/32\"",
+              "ours": "5/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 5/32 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.48",
+          "line_total": "69.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "5/32\" stick electrodes e7018"
+    },
+    {
+      "n": 2,
+      "source_text": "16 ea of burrs in carbide 1/4\" tree form",
+      "item_text": "burrs in carbide 1/4\" tree form",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "ea",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"form\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "form"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10205",
+          "description": "Carbide burr 1/4 in tree",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "tree",
+              "ours": "tree",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape tree.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.50",
+          "line_total": "296.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "burrs in carbide 1/4\" tree form"
+    },
+    {
+      "n": 3,
+      "source_text": "7 cartons of brass ball valves, lever operated 3/4\"",
+      "item_text": "brass ball valves, lever operated 3/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "cartons",
+      "qty": "7",
+      "uom": "CS",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"lever\" and \"operated\" against the catalogue.",
+      "notes": [
+        "Port not written. We stock full port only."
+      ],
+      "unknown_words": [
+        "lever",
+        "operated"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10091",
+          "description": "Ball valve brass 3/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "brass",
+              "ours": "brass",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: material brass, size 3/4 in. Not written: port (this is full port).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 24,
+          "unit_price": "13.50",
+          "line_total": "2268.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass ball valves, lever operated 3/4\""
+    },
+    {
+      "n": 4,
+      "source_text": "5 off of grinding disc 5\"",
+      "item_text": "grinding disc 5\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "off",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size 5\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10119",
+          "description": "Grinding wheel 4-1/2 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5\"",
+              "ours": "4-1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 5\", this is 4-1/2 in). Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.75",
+          "line_total": "13.75",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10120",
+          "description": "Grinding wheel 7 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5\"",
+              "ours": "7 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 5\", this is 7 in). Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.44",
+          "line_total": "22.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grinding disc 5\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "69.60",
+    "auto": 1,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good morning from a rainy yard,\n\nPhoto from our storeman attached, can you please quote?\n\nDelivery to the yard as usual, gate closes at four.\n\nMany thanks,\nBrigitte Oosterhuis\nStonebridge Elevator Service"
+    },
+    {
+      "kind": "image",
+      "name": "20277946.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 63.5,
+    "cost_usd": 0.100799,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

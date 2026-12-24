@@ -1,0 +1,365 @@
+{
+  "id": "ex2-008",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Hiroko Tanabe <hiroko.tanabe@copperline-electric-contractors.example>",
+  "subject": "Tender for consumables",
+  "date": "Fri, 05 Mar 2027 05:19:00 -0500",
+  "buyer_company": "Copperline Electric Contractors",
+  "buyer_person": "Hiroko Tanabe",
+  "reference": null,
+  "reply_by": "before Friday",
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "15 x elbows, compression 3/4 inches",
+      "item_text": "elbows, compression 3/4 inches",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": null,
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10069",
+      "unit_price": "7.44",
+      "line_total": "111.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 inches",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.44",
+          "line_total": "111.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "elbows, compression 3/4 inches"
+    },
+    {
+      "n": 2,
+      "source_text": "qty 30 nos: sander belts 6 inches by 48 inches 120grit alumina",
+      "item_text": "sander belts 6 inches by 48 inches 120grit alumina",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "qty 30",
+      "uom_text": "nos",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"by\" and \"alumina\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "by",
+        "alumina"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10125",
+          "description": "Sanding belt 6 x 48 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 inches",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 inches",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "120grit",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.11",
+          "line_total": "213.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sander belts 6 inches by 48 inches 120grit alumina"
+    },
+    {
+      "n": 3,
+      "source_text": "80-grit sander belts 6 inches by 48 inches -> 60 pieces",
+      "item_text": "80-grit sander belts 6 inches by 48 inches",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pieces",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"by\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "by"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 inches",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 inches",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "80-grit",
+              "ours": "80 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 80 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.90",
+          "line_total": "174.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "80-grit sander belts 6 inches by 48 inches"
+    },
+    {
+      "n": 4,
+      "source_text": "16 x elbows, compression 1/2 inches",
+      "item_text": "elbows, compression 1/2 inches",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": null,
+      "qty": "16",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10068",
+      "unit_price": "7.84",
+      "line_total": "125.44",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10068",
+          "description": "Brass compression elbow 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 inches",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.84",
+          "line_total": "125.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "elbows, compression 1/2 inches"
+    },
+    {
+      "n": 5,
+      "source_text": "10 pcs -> wheelbarrow",
+      "item_text": "wheelbarrow",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "wheelbarrow"
+    },
+    {
+      "n": 6,
+      "source_text": "7bx - disposable gloves, nitrile X-Large",
+      "item_text": "disposable gloves, nitrile X-Large",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "bx",
+      "qty": "7",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10164",
+      "unit_price": "9.58",
+      "line_total": "67.06",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10164",
+          "description": "Disposable nitrile gloves size XL (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: glove size XL. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "9.58",
+          "line_total": "67.06",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "disposable gloves, nitrile x-large"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "304.10",
+    "auto": 3,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear Northgate colleagues,\n\nOld school: pen and paper. Quote please.\n\nCollection by our own driver is possible.\n\nWith thanks\nHiroko Tanabe\nSite foreman\nCopperline Electric Contractors\nPh. 616.555.0136\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    },
+    {
+      "kind": "image",
+      "name": "7649.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 98.7,
+    "cost_usd": 0.132308,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

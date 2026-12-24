@@ -1,0 +1,534 @@
+{
+  "id": "ex3-012",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "excel",
+  "sender": "Aoife Hanrahan <aoife.hanrahan@thornbury-steel-erectors.example>",
+  "subject": "Please quote",
+  "date": "Tue, 11 May 2027 12:54:00 -0500",
+  "buyer_company": "Thornbury Steel",
+  "buyer_person": "Aoife Hanrahan",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "Please tell me what is in stock and what has to be ordered in",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "Please tell me what is in stock and what has to be ordered in"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "5 | OFF | WELDG LENS SHADE NR. 10 | TP-8080",
+      "item_text": "WELDG LENS SHADE NR. 10",
+      "context_text": "Quantity | Unit | Description of item | Stock code",
+      "part_no": "TP-8080",
+      "qty_text": "5",
+      "uom_text": "OFF",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"shade\" against the catalogue.",
+      "notes": [
+        "Read \"weldg\" as \"weld\"."
+      ],
+      "unknown_words": [
+        "shade"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10237",
+          "description": "Welding lens shade 10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "shade",
+              "label": "shade",
+              "written": "nr. 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: shade 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.28",
+          "line_total": "16.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "weldg lens shade nr. 10 | quantity | unit | description of item | stock code | TP8080"
+    },
+    {
+      "n": 2,
+      "source_text": "8 | PIECES | MIG WIRE FOR WELDING ER70S-6",
+      "item_text": "MIG WIRE FOR WELDING ER70S-6",
+      "context_text": "Quantity | Unit | Description of item | Stock code",
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "PIECES",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "MIG wire: the wire size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "wire"
+      ],
+      "ask_values": {
+        "wire": [
+          ".030 in",
+          ".035 in",
+          ".045 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".030 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6. Not written: wire size (this is .030 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "69.51",
+          "line_total": "556.08",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".035 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6. Not written: wire size (this is .035 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "74.09",
+          "line_total": "592.72",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".045 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6. Not written: wire size (this is .045 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "75.40",
+          "line_total": "603.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig wire for welding er70s-6 | quantity | unit | description of item | stock code"
+    },
+    {
+      "n": 3,
+      "source_text": "A COUPLE OF | ROLLS | ELECTRICAL TAPE",
+      "item_text": "ELECTRICAL TAPE",
+      "context_text": "Quantity | Unit | Description of item | Stock code",
+      "part_no": null,
+      "qty_text": "A COUPLE OF",
+      "uom_text": "ROLLS",
+      "qty": null,
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute",
+        "quantity_unclear"
+      ],
+      "sentence": "Electrical tape: the colour is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "color",
+        "quantity"
+      ],
+      "ask_values": {
+        "color": [
+          "black",
+          "red",
+          "blue",
+          "white",
+          "green"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10138",
+          "description": "Electrical tape 3/4 in black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 3/4 in), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.22",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"A COUPLE OF\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10139",
+          "description": "Electrical tape 3/4 in red",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "red",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 3/4 in), colour (this is red).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.94",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"A COUPLE OF\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10140",
+          "description": "Electrical tape 3/4 in blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 3/4 in), colour (this is blue).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.98",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"A COUPLE OF\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "electrical tape | quantity | unit | description of item | stock code"
+    },
+    {
+      "n": 4,
+      "source_text": "5 | PCS | 5/16-18 X 2\" CARRIEGE BLT.",
+      "item_text": "5/16-18 X 2\" CARRIEGE BLT.",
+      "context_text": "Quantity | Unit | Description of item | Stock code",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "PCS",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10053",
+      "unit_price": "0.36",
+      "line_total": "1.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"carriege\" as \"carriage\".",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10053",
+          "description": "Carriage bolt 5/16-18 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "5/16-18",
+              "ours": "5/16-18",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 5/16-18, length 2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.36",
+          "line_total": "1.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "5/16-18 x 2\" carriege blt | quantity | unit | description of item | stock code"
+    },
+    {
+      "n": 5,
+      "source_text": "50 | | STICK ELECTR. 3/32\" E7018",
+      "item_text": "STICK ELECTR. 3/32\" E7018",
+      "context_text": "Quantity | Unit | Description of item | Stock code",
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": null,
+      "qty": "50",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "No unit was written. We sell it by the pound.",
+      "notes": [
+        "Read \"electr\" as \"electrode\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10230",
+          "description": "Stick electrode E7018 3/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "3/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 3/32 in.",
+          "base_uom": "LB",
+          "uom": null,
+          "factor": null,
+          "unit_price": "3.50",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "No unit was written. We sell it by the pound."
+          ]
+        }
+      ],
+      "memory_key": "stick electr. 3/32\" e7018 | quantity | unit | description of item | stock code"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1.80",
+    "auto": 1,
+    "choose": 1,
+    "ask": 3,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good morning from a rainy yard,\n\nEnclosed is our enquiry for the coming month.\n\nPlease tell me what is in stock and what has to be ordered in.\n\nThank you and best regards,\nAoife Hanrahan\nThornbury Steel\nTel. +1 812 555 0190"
+    },
+    {
+      "kind": "excel",
+      "name": "Copy of list 6886.xlsx, sheet Stores",
+      "page": null,
+      "text": "[Stores row 1]  | Workshop stock list\n[Stores row 3]  | Quantity | Unit | Description of item | Stock code\n[Stores row 4]  | 5 | OFF | WELDG LENS SHADE NR. 10 | TP-8080\n[Stores row 5]  | 8 | PIECES | MIG WIRE FOR WELDING ER70S-6\n[Stores row 7]  | A COUPLE OF | ROLLS | ELECTRICAL TAPE\n[Stores row 8]  | 5 | PCS | 5/16-18 X 2\" CARRIEGE BLT.\n[Stores row 9]  | 50 |  | STICK ELECTR. 3/32\" E7018"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 20.4,
+    "cost_usd": 0.031091,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

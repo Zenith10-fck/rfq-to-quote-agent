@@ -1,0 +1,66 @@
+{
+ "id": "ex2-025",
+ "format": "email",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "6PACK - LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING",
+   "qty": "6",
+   "uom": "PK",
+   "decision": "choose",
+   "item_id": "IT-10156",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 2,
+   "buyer_text": "18PAIRS - REF 55-1772",
+   "qty": "18",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10154",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "60 -> LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA",
+   "qty": "60",
+   "uom": null,
+   "decision": "choose",
+   "item_id": "IT-10123",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 4,
+   "buyer_text": "50 PCS - HEXBOLTS, M12 X 60MM",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 5,
+   "buyer_text": "35PCS - SPLIT COTTERS, 1/8IN X 1-1/2IN",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10062",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

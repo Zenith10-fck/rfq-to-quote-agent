@@ -1,0 +1,105 @@
+{
+ "id": "ex3-020",
+ "format": "email",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "customer_unclear"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "M12X40MM HEX. BOLT ... 250 OFF",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "finish"
+   ],
+   "case": "missing_finish",
+   "why": "what decides the item is not written: finish"
+  },
+  {
+   "n": 2,
+   "buyer_text": "BELTS FOR SANDER 6 IN.X48 IN. ... 4 PCS",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "grit"
+   ],
+   "case": "missing_grit",
+   "why": "what decides the item is not written: grit"
+  },
+  {
+   "n": 3,
+   "buyer_text": "6 IN.X48 IN. SANDING BLTS GRIT 80 ... 15 OFF",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10124",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "TRASH LIN. 55GAL ... 8 BX",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10296",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "10 , STEEL P. PLUGS 3/4 IN.",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10111",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "4 PCS, 1/2 IN. PIPE PLGS, STEEL",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10110",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "50 OFF, M12 NYLOC NTS ZN PLATED",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10038",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "STICK ELECTR. 1/8 IN. E7018 ... 5 PIECES",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

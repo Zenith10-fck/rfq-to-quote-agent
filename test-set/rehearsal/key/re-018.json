@@ -1,0 +1,75 @@
+{
+ "id": "re-018",
+ "format": "photo",
+ "customer_id": "C0016",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "sndg belts, 6\" x 48\", 80 grit - 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10124",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "hrd hats, orange, 3",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10172",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "comp elbows, 1\", 10 ea",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "(6 cs) hrd hats, white full brim",
+   "qty": "6",
+   "uom": "CS",
+   "decision": "choose",
+   "item_id": "IT-10171",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 5,
+   "buyer_text": "your # IT-10123, 7 doz",
+   "qty": "7",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10123",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "4 each pumice hd cleaner, 1 gal.",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10219",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

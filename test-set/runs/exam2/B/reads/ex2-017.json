@@ -1,0 +1,158 @@
+{
+  "request": {
+    "id": "ex2-017",
+    "sender": "Baptiste Morel <bmorel@tamarack-loom-works.example>",
+    "subject": "Tender for consumables",
+    "date": "Fri, 12 Mar 2027 08:48:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Northgate colleagues,\n\nYour firm was recommended by a neighbour of ours. Is there a form to become a customer?\n\nMy apprentice wrote it down for you.\n\nRespectfully\nBaptiste Morel\nBuyer\nTamarack Loom Works",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "4699.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "c476b977ff8337222a14575374b24da775d32b085144d4dc85fa802459d2180f",
+    "image_names": [
+      "4699.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Tamarack Loom Works",
+        "buyer_person": "Baptiste Morel",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "concrete mixer; 10 pcs",
+            "context_text": null,
+            "item_text": "concrete mixer",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "concrete mixer"
+          },
+          {
+            "source_text": "Tape; 4 rolls",
+            "context_text": null,
+            "item_text": "Tape",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "tape"
+          },
+          {
+            "source_text": "72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot",
+            "context_text": null,
+            "item_text": "transparent PVC tubing, 1/2\" I.D.",
+            "part_no": "72-2550",
+            "qty_text": "120",
+            "uom_text": "foot",
+            "other_text": null,
+            "plain_words": "transparent PVC tubing, 1/2 inch inner diameter"
+          },
+          {
+            "source_text": "chop saw whls, 14\"; 3 pcs",
+            "context_text": null,
+            "item_text": "chop saw whls, 14\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "chop saw wheels, 14 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 16.6,
+        "cost_usd": 0.03,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Tamarack Loom Works",
+        "buyer_person": "Baptiste Morel",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "concrete mixer; 10 pcs",
+            "context_text": null,
+            "item_text": "concrete mixer",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "concrete mixer"
+          },
+          {
+            "source_text": "Tape; 4 rolls",
+            "context_text": null,
+            "item_text": "Tape",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "tape"
+          },
+          {
+            "source_text": "72-2550: transparent PVC tubing, 1/2\" I.D.; 120 foot",
+            "context_text": null,
+            "item_text": "transparent PVC tubing, 1/2\" I.D.",
+            "part_no": "72-2550",
+            "qty_text": "120",
+            "uom_text": "foot",
+            "other_text": null,
+            "plain_words": "transparent PVC tubing, 1/2 inch inside diameter"
+          },
+          {
+            "source_text": "chop saw whls, 14\"; 3 pcs",
+            "context_text": null,
+            "item_text": "chop saw whls, 14\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "chop saw wheels, 14 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 27.3,
+        "cost_usd": 0.041766,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

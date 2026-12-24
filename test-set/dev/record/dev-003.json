@@ -1,0 +1,230 @@
+{
+ "id": "dev-003",
+ "contact": "Denise Okafor",
+ "company": "Granite Peak Mining Services",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "40",
+    "EA",
+    "JIC ADAPTER MALE STRAIGHT -6"
+   ],
+   "families": [
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "JIC ADAPTER MALE STRAIGHT",
+     "families": [
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "6",
+     "as": "-6"
+    }
+   },
+   "number": null,
+   "qty_text": "40",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10080"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "12",
+    "EA",
+    "JIC ADAPTER MALE 90 DEG ELBOW -8"
+   ],
+   "families": [
+    "jic_elbow"
+   ],
+   "words": [
+    {
+     "as": "JIC ADAPTER MALE 90 DEG ELBOW",
+     "families": [
+      "jic_elbow"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "8",
+     "as": "-8"
+    }
+   },
+   "number": null,
+   "qty_text": "12",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10085"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "10",
+    "EA",
+    "JIC FITTING -6"
+   ],
+   "families": [
+    "jic_elbow",
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "JIC FITTING",
+     "families": [
+      "jic_elbow",
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "6",
+     "as": "-6"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10084"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "250",
+    "FT",
+    "HYD HOSE 100R2 1/4\""
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "HYD HOSE",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "grade": {
+     "value": "100R2",
+     "as": "100R2"
+    },
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "FT",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10265"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "60",
+    "FT",
+    "HYDRAULIC HOSE 1/4 IN"
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "HYDRAULIC HOSE",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "FT",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10265"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "6",
+    "EA",
+    "BALL VALVE 1/2\" S/S"
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "BALL VALVE",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    },
+    "material": {
+     "value": "stainless",
+     "as": "S/S"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10093"
+  }
+ ],
+ "drawn_text": null
+}

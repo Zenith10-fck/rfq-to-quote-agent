@@ -1,0 +1,95 @@
+{
+  "request": {
+    "id": "ex2-013",
+    "sender": "Gurpreet Sandhu <gurpreet.sandhu@maplewick-furniture.example>",
+    "subject": "Buying list week 10",
+    "date": "Wed, 10 Mar 2027 19:02:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Morning all,\n\nSee the enclosure. Our planner needs the figures for his budget.\n\nI am on site until noon, afterwards only by mail.\n\nWith thanks\nGurpreet Sandhu\nMaplewick Furniture Mfg.\nPh. 608.555.0111\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "indent_30407.pdf",
+        "text": "Maplewick Furniture Mfg.  Call for prices\nPh. 608.555.0111\nJob: 30407\nDated: 10.03.2027\nSl.  Particulars  Unit  Pieces/Amt\n1  COMPR. UNIONS 1/2\"  EA.  8\n2  GREASE  PIECE  60\n3  HOSE CLIPS SIZE 80  NOS  16\n4  HSS JOBBERS 3/8\"  5\nSigned: stores department.\nLate offers are not opened.",
+        "other_order": "Maplewick Furniture Mfg.\nPh. 608.555.0111\nCall for prices\nJob: 30407\nDated: 10.03.2027\nSl.\nParticulars\nUnit\nPieces/Amt\n1\nCOMPR. UNIONS 1/2\"\nEA.\n8\n2\nGREASE\nPIECE\n60\n3\nHOSE CLIPS SIZE 80\nNOS\n16\n4\nHSS JOBBERS 3/8\"\n5\nSigned: stores department.\nLate offers are not opened.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "ec29cbcc5f9e997e508b96f0acc79938325701b3795725d148e2b40bdb8438ff",
+    "image_names": [
+      "indent_30407.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Maplewick Furniture Mfg.",
+        "buyer_person": "Gurpreet Sandhu",
+        "is_request": true,
+        "reference": "30407",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1  COMPR. UNIONS 1/2\"  EA.  8",
+            "context_text": null,
+            "item_text": "COMPR. UNIONS 1/2\"",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "EA.",
+            "other_text": "1",
+            "plain_words": "Compression unions, 1/2 inch"
+          },
+          {
+            "source_text": "2  GREASE  PIECE  60",
+            "context_text": null,
+            "item_text": "GREASE",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "PIECE",
+            "other_text": "2",
+            "plain_words": "Grease"
+          },
+          {
+            "source_text": "3  HOSE CLIPS SIZE 80  NOS  16",
+            "context_text": null,
+            "item_text": "HOSE CLIPS SIZE 80",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "NOS",
+            "other_text": "3",
+            "plain_words": "Hose clips, size 80"
+          },
+          {
+            "source_text": "4  HSS JOBBERS 3/8\"  5",
+            "context_text": null,
+            "item_text": "HSS JOBBERS 3/8\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": null,
+            "other_text": "4",
+            "plain_words": "HSS jobber drill bits, 3/8 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 19.9,
+        "cost_usd": 0.038236,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

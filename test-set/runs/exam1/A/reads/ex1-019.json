@@ -1,0 +1,126 @@
+{
+  "request": {
+    "id": "ex1-019",
+    "sender": "Zelda Finch <zelda.finch@stonebridge-elevator-service.example>",
+    "subject": "Enquiry",
+    "date": "Fri, 15 Jan 2027 21:46:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good day,\n\nEverything in zinc:\n1. hex bolts, M8x25, qty 1000\n2. hex hd bolts, M8x40, qty 150 ea\n3. 120 pcs HHCS, M12x60\n\nUnrelated to that:\n1. hydraulic hose, 1/2\", 100R2, qty 7 pcs\n2. ball bearings, 6203-2RS1, qty 5 pcs\n3. ball brgs, 6202, sealed ABEC 5 (60 nos)\n4. berings, 6204-2RS, qty 3 ea\n5. 1500pieces tek screws, #10x3/4\"\n\nSnow is terrible here, hope you all stay warm!\n\nThx,\nZelda Finch\nStonebridge Elevator Service\n(269) 555-0176",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "8b378f97169305664cc4a00c6db8909d8aab655e57fa789d20196aa863f5feda",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Stonebridge Elevator Service",
+        "buyer_person": "Zelda Finch",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "hex bolts, M8x25, qty 1000",
+            "context_text": "Everything in zinc:",
+            "item_text": "hex bolts, M8x25",
+            "part_no": null,
+            "qty_text": "1000",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "zinc hex bolt M8 x 25"
+          },
+          {
+            "source_text": "hex hd bolts, M8x40, qty 150 ea",
+            "context_text": "Everything in zinc:",
+            "item_text": "hex hd bolts, M8x40",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "zinc hex head bolt M8 x 40"
+          },
+          {
+            "source_text": "120 pcs HHCS, M12x60",
+            "context_text": "Everything in zinc:",
+            "item_text": "HHCS, M12x60",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "zinc hex head cap screw M12 x 60"
+          },
+          {
+            "source_text": "hydraulic hose, 1/2\", 100R2, qty 7 pcs",
+            "context_text": "Unrelated to that:",
+            "item_text": "hydraulic hose, 1/2\", 100R2",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "hydraulic hose 1/2 inch 100R2"
+          },
+          {
+            "source_text": "ball bearings, 6203-2RS1, qty 5 pcs",
+            "context_text": "Unrelated to that:",
+            "item_text": "ball bearings, 6203-2RS1",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "ball bearing 6203-2RS1"
+          },
+          {
+            "source_text": "ball brgs, 6202, sealed ABEC 5 (60 nos)",
+            "context_text": "Unrelated to that:",
+            "item_text": "ball brgs, 6202, sealed ABEC 5",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "ball bearing 6202 sealed ABEC 5"
+          },
+          {
+            "source_text": "berings, 6204-2RS, qty 3 ea",
+            "context_text": "Unrelated to that:",
+            "item_text": "berings, 6204-2RS",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "bearing 6204-2RS"
+          },
+          {
+            "source_text": "1500pieces tek screws, #10x3/4\"",
+            "context_text": "Unrelated to that:",
+            "item_text": "tek screws, #10x3/4\"",
+            "part_no": null,
+            "qty_text": "1500",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "tek screw #10 x 3/4 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 25.6,
+        "cost_usd": 0.035947,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

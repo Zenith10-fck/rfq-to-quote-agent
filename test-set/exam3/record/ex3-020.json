@@ -1,0 +1,304 @@
+{
+ "id": "ex3-020",
+ "contact": "Rhys Llewellyn",
+ "company": "Brightwater Tool & Supply LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "M12X40MM HEX. BOLT ... 250 OFF"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX. BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40MM"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10012"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "BELTS FOR SANDER 6 IN.X48 IN. ... 4 PCS"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "BELTS FOR SANDER",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6 IN."
+    },
+    "length": {
+     "value": "48",
+     "as": "48 IN."
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10123"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "6 IN.X48 IN. SANDING BLTS GRIT 80 ... 15 OFF"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "SANDING BLTS",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6 IN."
+    },
+    "length": {
+     "value": "48",
+     "as": "48 IN."
+    },
+    "grit": {
+     "value": "80",
+     "as": "GRIT 80"
+    }
+   },
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10124"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "TRASH LIN. 55GAL ... 8 BX"
+   ],
+   "families": [
+    "trash_liner"
+   ],
+   "words": [
+    {
+     "as": "TRASH LIN.",
+     "families": [
+      "trash_liner"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "55 gal",
+     "as": "55GAL"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "BX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10296"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "10 , STEEL P. PLUGS 3/4 IN."
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "STEEL P. PLUGS",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4 IN."
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10111"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "4 PCS, 1/2 IN. PIPE PLGS, STEEL"
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "PIPE PLGS, STEEL",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 IN."
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10110"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "50 OFF, M12 NYLOC NTS ZN PLATED"
+   ],
+   "families": [
+    "nylon_lock_nut"
+   ],
+   "words": [
+    {
+     "as": "NYLOC NTS",
+     "families": [
+      "nylon_lock_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZN PLATED"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10038"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "STICK ELECTR. 1/8 IN. E7018 ... 5 PIECES"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "STICK ELECTR.",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8 IN."
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E7018"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10231"
+  }
+ ],
+ "drawn_text": null
+}

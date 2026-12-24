@@ -1,0 +1,162 @@
+{
+ "id": "ex3-003",
+ "contact": "Ailbhe Corrigan",
+ "company": "Sablewood Cabinet",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "hex nuts, M16 : 2,000 ea"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    }
+   },
+   "number": null,
+   "qty_text": "2,000",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10021"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "bolts, hexagon head, M8X40, zinc plt. x150"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "bolts, hexagon head",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plt."
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10006"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "clear PVC tubing, 0.5\" ID x300"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "clear PVC tubing",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "1/2",
+     "as": "0.5\" ID"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10253"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "connector compression fitting, 0.5\" : 10 ea"
+   ],
+   "families": [
+    "compression_connector"
+   ],
+   "words": [
+    {
+     "as": "connector compression fitting",
+     "families": [
+      "compression_connector"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "0.5\""
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10076"
+  }
+ ],
+ "drawn_text": [
+  "Shopping list",
+  "hex nuts, M16 : 2,000 ea",
+  "bolts, hexagon head, M8X40, zinc plt. x150",
+  "clear PVC tubing, 0.5\" ID x300",
+  "connector compression fitting, 0.5\" : 10 ea",
+  "thank you"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "dev-005",
+ "format": "email",
+ "customer_id": "C0001",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "hex bolts M10 x 30 - 150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10008",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "hex nuts M10 - 150",
+   "qty": "150",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10019",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "flat washers M10 - 300",
+   "qty": "300",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10030",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "hex bolts M10 x 30 - 100",
+   "qty": "100",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10007",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "split lock washers M10 - 100",
+   "qty": "100",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10035",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "flat washers M6 - 100",
+   "qty": "100",
+   "uom": null,
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "M6 zinc is no longer active; stainless is not the same"
+  }
+ ]
+}

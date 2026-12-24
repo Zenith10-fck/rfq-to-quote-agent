@@ -1,0 +1,42 @@
+{
+ "id": "ex1-025",
+ "format": "excel",
+ "customer_id": "C0021",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "15 pcs pallet jack",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "10 comp. tees 3/4",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10071",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "2 dozen set screw shaft collars 1",
+   "qty": "2",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10291",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

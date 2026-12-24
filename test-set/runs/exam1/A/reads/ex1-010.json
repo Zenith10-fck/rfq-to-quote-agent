@@ -1,0 +1,105 @@
+{
+  "request": {
+    "id": "ex1-010",
+    "sender": "Thandi Moyo <thandi.moyo@westmark-plastics.example>",
+    "subject": "Items for the workshop",
+    "date": "Mon, 11 Jan 2027 17:19:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi all,\n\nYou will find the list enclosed, let me know what it costs.\n\nIf anything is unclear just call me.\n\nThx,\nThandi Moyo\nWestmark Plastics Inc.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "enquiry_67399.pdf",
+        "text": "Westmark Plastics Inc.  BILL OF MATERIALS\n(269) 555-0144\nFile: 67399/27\nDate: 01/11/2027\nMaterial  No. of  Measure\nwedge anchors, 1/2\"  5  pc\nchop saw cut-off wheels, 14\"  3  ea\nfirst aid kits  7  pcs\nwashers, m8, zinc  400  pcs\nsplit lock washers, m12, zp  6  boxes of\n10\nPartial deliveries are accepted.\nThis enquiry is not an order.",
+        "other_order": "Westmark Plastics Inc.\n(269) 555-0144\nBILL OF MATERIALS\nFile: 67399/27\nDate: 01/11/2027\nMaterial\nNo. of\nMeasure\nwedge anchors, 1/2\"\n5\npc\nchop saw cut-off wheels, 14\"\n3\nea\nfirst aid kits\n7\npcs\nwashers, m8, zinc\n400\npcs\nsplit lock washers, m12, zp\n6\nboxes of\n10\nPartial deliveries are accepted.\nThis enquiry is not an order.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "b98f56e70989c92e5e6b36c6d90933edc7ca3efe50ea9e05dc53169a6517c8d1",
+    "image_names": [
+      "enquiry_67399.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Westmark Plastics Inc.",
+        "buyer_person": "Thandi Moyo",
+        "is_request": true,
+        "reference": "67399/27",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "wedge anchors, 1/2\"  5  pc",
+            "context_text": null,
+            "item_text": "wedge anchors, 1/2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "Wedge anchors, 1/2 inch"
+          },
+          {
+            "source_text": "chop saw cut-off wheels, 14\"  3  ea",
+            "context_text": null,
+            "item_text": "chop saw cut-off wheels, 14\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Chop saw cut-off wheels, 14 inch"
+          },
+          {
+            "source_text": "first aid kits  7  pcs",
+            "context_text": null,
+            "item_text": "first aid kits",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "First aid kits"
+          },
+          {
+            "source_text": "washers, m8, zinc  400  pcs",
+            "context_text": null,
+            "item_text": "washers, m8, zinc",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Washers, M8, zinc"
+          },
+          {
+            "source_text": "split lock washers, m12, zp  6  boxes of 10",
+            "context_text": null,
+            "item_text": "split lock washers, m12, zp",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "boxes of 10",
+            "other_text": null,
+            "plain_words": "Split lock washers, M12, zinc plated"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 9.9,
+        "cost_usd": 0.027613,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

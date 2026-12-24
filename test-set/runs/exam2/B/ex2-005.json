@@ -1,0 +1,174 @@
+{
+  "id": "ex2-005",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0016",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Yannick Lemaire <yannick@brightwater-tool-die.example>",
+  "subject": "Buying list week 10",
+  "date": "Wed, 03 Mar 2027 22:16:00 -0500",
+  "buyer_company": "BTD",
+  "buyer_person": "Yannick Lemaire",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0016",
+    "name": "Brightwater Tool & Die LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "| taps, spiral point | | M8 X 1.25 | 30",
+      "item_text": "taps, spiral point | M8 X 1.25",
+      "context_text": "Ident | Product | Remarks | Meas. | Reqd | UOI",
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"ident\", \"meas\" and \"uoi\" against the catalogue.",
+      "notes": [
+        "Read \"ident\" as \"identification\"."
+      ],
+      "unknown_words": [
+        "ident",
+        "meas",
+        "uoi"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10188",
+          "description": "Spiral point tap M8 x 1.25",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "pitch",
+              "label": "thread pitch",
+              "written": "1.25",
+              "ours": "1.25",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, thread pitch 1.25.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.18",
+          "line_total": "215.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "taps, spiral point | m8 x 1.25 | ident | product | remarks | meas. | reqd | uoi"
+    },
+    {
+      "n": 2,
+      "source_text": "76-3639 | | | | 60",
+      "item_text": "76-3639",
+      "context_text": "Ident | Product | Remarks | Meas. | Reqd | UOI",
+      "part_no": "76-3639",
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"ident\", \"meas\" and \"uoi\" against the catalogue.",
+      "notes": [
+        "Read \"ident\" as \"identification\"."
+      ],
+      "unknown_words": [
+        "ident",
+        "meas",
+        "uoi"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10300",
+          "description": "Paint marker white",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "white",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is white).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.70",
+          "line_total": "162.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "76-3639 | ident | product | remarks | meas. | reqd | uoi | 763639"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning all,\n\nKindly go through the enclosed document and give us your rates.\n\nThe kids have the flu, so forgive any mistakes!\n\nYours truly\nYannick Lemaire\nSite foreman\nBTD\nPh. 812.555.0192\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    },
+    {
+      "kind": "excel",
+      "name": "wk10_94519.xlsx, sheet Indent",
+      "page": null,
+      "text": "[Indent row 1] Shopping list workshop\n[Indent row 2] version 2, corrected\n[Indent row 3] Ident | Product | Remarks | Meas. | Reqd | UOI\n[Indent row 4]  | taps, spiral point |  | M8 X 1.25 | 30\n[Indent row 5] 76-3639 |  |  |  | 60\n[Indent row 7] questions to the planner"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 28.1,
+    "cost_usd": 0.04617,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "re-014",
+ "format": "excel",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "5 each hss jobber length drill bits 5/16\" 135 degree point",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10180",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 2,
+   "buyer_text": "60 pcs compression fittings 3/4\"",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10071",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "20 pieces 1/2\" hss drl bits",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10182",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "100 feet galvanized wire rope cable 3/16\"",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10260",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "8 pc drill bits 1/2\"",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10186",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 6,
+   "buyer_text": "2 dozen 1/4\" qc plugs, air",
+   "qty": "2",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10087",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "2 pc 6\" x 48\" sand. belts 100 grit",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "grit_not_stocked",
+   "why": "no active item has this grit"
+  }
+ ]
+}

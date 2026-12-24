@@ -1,0 +1,202 @@
+{
+ "id": "dev-017",
+ "contact": "Dana Castellano",
+ "company": "Granite Peak",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "ear plugs, corded, 5 boxes"
+   ],
+   "families": [
+    "ear_plugs"
+   ],
+   "words": [
+    {
+     "as": "ear plugs",
+     "families": [
+      "ear_plugs"
+     ]
+    }
+   ],
+   "attrs": {
+    "cords": {
+     "value": "corded",
+     "as": "corded"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10168"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "disposable nitrile gloves medium, 3 boxes"
+   ],
+   "families": [
+    "disposable_gloves"
+   ],
+   "words": [
+    {
+     "as": "disposable nitrile gloves",
+     "families": [
+      "disposable_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "M",
+     "as": "medium"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10163"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "nitrile coated work gloves, small, 2 dozen"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile coated work gloves",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "S",
+     "as": "small"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10150"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "gloves large, 24 pairs"
+   ],
+   "families": [
+    "cut_gloves",
+    "disposable_gloves",
+    "leather_gloves",
+    "nitrile_coated_gloves",
+    "welding_gloves"
+   ],
+   "words": [
+    {
+     "as": "gloves",
+     "families": [
+      "cut_gloves",
+      "disposable_gloves",
+      "leather_gloves",
+      "nitrile_coated_gloves",
+      "welding_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "L",
+     "as": "large"
+    }
+   },
+   "number": null,
+   "qty_text": "24",
+   "uom_text": "pairs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10158"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "24 safety glasses"
+   ],
+   "families": [
+    "safety_glasses"
+   ],
+   "words": [
+    {
+     "as": "safety glasses",
+     "families": [
+      "safety_glasses"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "24",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10165"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "6 fall arrest lanyards"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "fall arrest lanyards",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "6",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10161"
+  }
+ ],
+ "drawn_text": null
+}

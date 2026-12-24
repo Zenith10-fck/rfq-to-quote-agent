@@ -1,0 +1,64 @@
+{
+ "id": "ex1-023",
+ "format": "photo",
+ "customer_id": "C0023",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "carbide rotary burrs .25\" ball shape, qty 60",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10204",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "mask. tape 2\", qty 2 pkg",
+   "qty": "2",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10137",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "3 IT-10136",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10136",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 dz cylinder carbide burrs .25\"",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10203",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "30 pcs hss drill bits 9/16\"",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  }
+ ]
+}

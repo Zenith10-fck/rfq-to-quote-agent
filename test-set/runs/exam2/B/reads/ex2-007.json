@@ -1,0 +1,95 @@
+{
+  "request": {
+    "id": "ex2-007",
+    "sender": "Pernille Krogh <pernille.krogh@halvorsen-marine-repair.example>",
+    "subject": "PR 2027-118",
+    "date": "Fri, 05 Mar 2027 00:20:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello there,\n\nHere comes the monthly file.\n\nWarm regards\nPernille Krogh\nBuyer\nHalvorsen Marine\nPh. 616.555.0112\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "Brief-44697.pdf",
+        "text": "Halvorsen Marine\nPh. 616.555.0112\n05 March 2027\nRe: supply of consumables\nTo the sales manager,\nwe refer to your advertisement in the trade paper and invite you to quote as follows.\nTo start with, I would need 7 box screw-on wire connectors yel.. For the machine room please price 15\npcs HM6665: hard-hats orange. The night crew asks for 8 bx trash bags 55 gal.. While you are at it, 15\npiece ref HM7153 please.\nYour quotation should reach us within ten days.\nWe remain, yours truly,\nPernille Krogh",
+        "other_order": "Halvorsen Marine\nPh. 616.555.0112\n05 March 2027\nRe: supply of consumables\nTo the sales manager,\nwe refer to your advertisement in the trade paper and invite you to quote as follows.\nTo start with, I would need 7 box screw-on wire connectors yel.. For the machine room please price 15\npcs HM6665: hard-hats orange. The night crew asks for 8 bx trash bags 55 gal.. While you are at it, 15\npiece ref HM7153 please.\nYour quotation should reach us within ten days.\nWe remain, yours truly,\nPernille Krogh",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "3e6063e2324028f8d10fa0bb599b9f36b56d4079925467bd64ce94b905d9a731",
+    "image_names": [
+      "Brief-44697.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Pernille Krogh",
+        "is_request": true,
+        "reference": "PR 2027-118",
+        "reply_by": "within ten days",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "To start with, I would need 7 box screw-on wire connectors yel..",
+            "context_text": null,
+            "item_text": "box screw-on wire connectors yel.",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "box",
+            "other_text": "To start with, I would need",
+            "plain_words": "Screw-on wire connectors, yellow"
+          },
+          {
+            "source_text": "For the machine room please price 15 pcs HM6665: hard-hats orange.",
+            "context_text": null,
+            "item_text": "hard-hats orange",
+            "part_no": "HM6665",
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": "For the machine room please price",
+            "plain_words": "Orange hard hats, part HM6665"
+          },
+          {
+            "source_text": "The night crew asks for 8 bx trash bags 55 gal..",
+            "context_text": null,
+            "item_text": "trash bags 55 gal.",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bx",
+            "other_text": "The night crew asks for",
+            "plain_words": "Trash bags, 55 gallon"
+          },
+          {
+            "source_text": "While you are at it, 15 piece ref HM7153 please.",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "HM7153",
+            "qty_text": "15",
+            "uom_text": "piece",
+            "other_text": "While you are at it, ref please.",
+            "plain_words": "HM7153"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 44.0,
+        "cost_usd": 0.072822,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

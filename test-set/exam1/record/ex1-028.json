@@ -1,0 +1,142 @@
+{
+ "id": "ex1-028",
+ "contact": "Jolene Tarrant",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "16 pieces of #64 worm drive hose clamps"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "worm drive hose clamps",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "64",
+     "as": "#64"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10097"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "3 box of SHCS M8 x 35"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "SHCS",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "35",
+     "as": "35"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10043"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "3 pc worm drive hose clamps no. 36"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "worm drive hose clamps",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "36",
+     "as": "no. 36"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10097"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "10 no. 79-5398"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "79-5398"
+   },
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "no"
+   ],
+   "context": [],
+   "base": "IT-10194"
+  }
+ ],
+ "drawn_text": null
+}

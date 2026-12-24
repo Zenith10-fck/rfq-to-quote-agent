@@ -1,0 +1,86 @@
+{
+  "request": {
+    "id": "ex1-007",
+    "sender": "Wendell Pryce <wendell@brightwater-tool-supply.example>",
+    "subject": "Requirement list",
+    "date": "Fri, 08 Jan 2027 01:50:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi folks,\n\nWriting for our sister shop today, please make the quote out to the company in my signature.\n\nWhat would these come to?\n\n  sanding belts, 6\"x48\", 120 grit, qty 10 - other supplier quotes 0.62\n  600nos 28-7986\n  sanding belts, 6\"x48\", grit 60, qty 15 each (target price 0.45)\n  4pieces polyurethane tubing, .375\", blue\n\nSnow is terrible here, hope you all stay warm!\n\nBest,\nWendell Pryce\nBrightwater Tool & Die LLC\n(419) 555-0147",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "67f8037d321d50a31ad68573f3d819de23efff8aa1c256100c5d78a2725a112e",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Brightwater Tool & Die LLC",
+        "buyer_person": "Wendell Pryce",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "sanding belts, 6\"x48\", 120 grit, qty 10 - other supplier quotes 0.62",
+            "context_text": null,
+            "item_text": "sanding belts, 6\"x48\", 120 grit",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "other supplier quotes 0.62",
+            "plain_words": "Sanding belts, 6 inch by 48 inch, 120 grit"
+          },
+          {
+            "source_text": "600nos 28-7986",
+            "context_text": null,
+            "item_text": "28-7986",
+            "part_no": "28-7986",
+            "qty_text": "600",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "Item with part number 28-7986"
+          },
+          {
+            "source_text": "sanding belts, 6\"x48\", grit 60, qty 15 each (target price 0.45)",
+            "context_text": null,
+            "item_text": "sanding belts, 6\"x48\", grit 60",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "each",
+            "other_text": "(target price 0.45)",
+            "plain_words": "Sanding belts, 6 inch by 48 inch, 60 grit"
+          },
+          {
+            "source_text": "4pieces polyurethane tubing, .375\", blue",
+            "context_text": null,
+            "item_text": "polyurethane tubing, .375\", blue",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Polyurethane tubing, 0.375 inch, blue"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 21.3,
+        "cost_usd": 0.033666,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "request": {
+    "id": "ex2-030",
+    "sender": "Chidi Anozie <canozie@quickletter.example>",
+    "subject": "for the spring shutdown",
+    "date": "Tue, 23 Mar 2027 23:09:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "G'day,\n\nSent from my own address, I am travelling and the company laptop died.\n\nCould I trouble you for a quotation on the items here:\n\n(1) HX HD BOLTS M12 X 60MM -- 1000 NOS\n(2) BLADES FOR HACKSAW 32 TEETH PER INCH; 8 EA.\n(3) TIES, CABLE 14IN BLK.; 300 PCS\n(4) INSUL. TAPE WHITE COLOUR QUELLMARK BRAND; 9 PKG\n(5) ZERK NIPPLES 1/8 NPT 90DEG; 20 PIECE\n(6) HEX CAP SCREW M12 X 60MM; 120 OFF\n\nCollection by our own driver is possible.\n\nKind rgds\nChidi Anozie\nThornbury Steel",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "39a11053fd8d9d6c1d0ad0d1acd85c53a7ca3f0dd9319d58781f78746ec7bb26",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel",
+        "buyer_person": "Chidi Anozie",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "(1) HX HD BOLTS M12 X 60MM -- 1000 NOS",
+            "context_text": null,
+            "item_text": "HX HD BOLTS M12 X 60MM",
+            "part_no": null,
+            "qty_text": "1000",
+            "uom_text": "NOS",
+            "other_text": "(1) --",
+            "plain_words": "Hex head bolts M12 x 60mm"
+          },
+          {
+            "source_text": "(2) BLADES FOR HACKSAW 32 TEETH PER INCH; 8 EA.",
+            "context_text": null,
+            "item_text": "BLADES FOR HACKSAW 32 TEETH PER INCH",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "EA.",
+            "other_text": "(2)",
+            "plain_words": "Hacksaw blades, 32 teeth per inch"
+          },
+          {
+            "source_text": "(3) TIES, CABLE 14IN BLK.; 300 PCS",
+            "context_text": null,
+            "item_text": "TIES, CABLE 14IN BLK.",
+            "part_no": null,
+            "qty_text": "300",
+            "uom_text": "PCS",
+            "other_text": "(3)",
+            "plain_words": "Cable ties, 14 inch, black"
+          },
+          {
+            "source_text": "(4) INSUL. TAPE WHITE COLOUR QUELLMARK BRAND; 9 PKG",
+            "context_text": null,
+            "item_text": "INSUL. TAPE WHITE COLOUR QUELLMARK BRAND",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "PKG",
+            "other_text": "(4)",
+            "plain_words": "Insulation tape, white colour, Quellmark brand"
+          },
+          {
+            "source_text": "(5) ZERK NIPPLES 1/8 NPT 90DEG; 20 PIECE",
+            "context_text": null,
+            "item_text": "ZERK NIPPLES 1/8 NPT 90DEG",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "PIECE",
+            "other_text": "(5)",
+            "plain_words": "Zerk grease nipples, 1/8 NPT, 90 degree"
+          },
+          {
+            "source_text": "(6) HEX CAP SCREW M12 X 60MM; 120 OFF",
+            "context_text": null,
+            "item_text": "HEX CAP SCREW M12 X 60MM",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "OFF",
+            "other_text": "(6)",
+            "plain_words": "Hex cap screw M12 x 60mm"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 24.7,
+        "cost_usd": 0.032003,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

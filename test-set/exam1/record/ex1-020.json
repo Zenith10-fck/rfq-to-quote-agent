@@ -1,0 +1,353 @@
+{
+ "id": "ex1-020",
+ "contact": "Magnus Ehrling",
+ "company": "Stonebridge Elevator Service",
+ "instructions": null,
+ "old_items": [
+  "NITRILE DISPOSABLE GLOVES X-LARGE / 7 BX",
+  "NO. 48 WORM DRIVE CLAMPS: 4 PC"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "STICK WELDING ELECTRODES 1/8\" E7018, QTY 12.5 POUNDS"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "STICK WELDING ELECTRODES",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8\""
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E7018"
+    }
+   },
+   "number": null,
+   "qty_text": "12.5",
+   "uom_text": "POUNDS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "QTY"
+   ],
+   "context": [],
+   "base": "IT-10231"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "5/32\" STICK ELECTRODES E7018, QTY 12.5 LB"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "STICK ELECTRODES",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/32",
+     "as": "5/32\""
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E7018"
+    }
+   },
+   "number": null,
+   "qty_text": "12.5",
+   "uom_text": "LB",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "QTY"
+   ],
+   "context": [],
+   "base": "IT-10232"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "3/32\" STICK ROD 7018: 6 BOXES"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "STICK ROD",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/32",
+     "as": "3/32\""
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "7018"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "BOXES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10230"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "2\" FOIL TAPE / 9 RL"
+   ],
+   "families": [
+    "foil_tape"
+   ],
+   "words": [
+    {
+     "as": "FOIL TAPE",
+     "families": [
+      "foil_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "RL",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10147"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "SPRAY BTLS 32OZ, QTY 30 PCS"
+   ],
+   "families": [
+    "spray_bottle"
+   ],
+   "words": [
+    {
+     "as": "SPRAY BTLS",
+     "families": [
+      "spray_bottle"
+     ]
+    }
+   ],
+   "attrs": {
+    "volume": {
+     "value": "32 oz",
+     "as": "32OZ"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "QTY"
+   ],
+   "context": [],
+   "base": "IT-10298"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "200 FEET POLYURETHANE TUBING 3/8\" BLACK (63-2141)"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "POLYURETHANE TUBING",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": "3/8\""
+    },
+    "color": {
+     "value": "black",
+     "as": "BLACK"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "63-2141"
+   },
+   "qty_text": "200",
+   "uom_text": "FEET",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10258"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "BRASS PIPE NIPPLES 3/8\" X 2\" / 30 NOS"
+   ],
+   "families": [
+    "pipe_nipple"
+   ],
+   "words": [
+    {
+     "as": "BRASS PIPE NIPPLES",
+     "families": [
+      "pipe_nipple"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10078"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "FLAP DSCS 4-1/2\" 40 GRIT CERAMIC, QTY 6 CASES"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "FLAP DSCS",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4-1/2\""
+    },
+    "grit": {
+     "value": "40",
+     "as": "40 GRIT"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "CASES",
+   "pack": null,
+   "unknown": [
+    "CERAMIC"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "QTY"
+   ],
+   "context": [],
+   "base": "IT-10112"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "20PCS FLAP DSCS 4-1/2\" GRIT 120"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "FLAP DSCS",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4-1/2\""
+    },
+    "grit": {
+     "value": "120",
+     "as": "GRIT 120"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10114"
+  }
+ ],
+ "drawn_text": null
+}

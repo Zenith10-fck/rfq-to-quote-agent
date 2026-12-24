@@ -1,0 +1,99 @@
+{
+ "id": "ex1-019",
+ "format": "email",
+ "customer_id": "C0025",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "hex bolts, M8x25, qty 1000",
+   "qty": "1000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10004",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "hex hd bolts, M8x40, qty 150 ea",
+   "qty": "150",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10006",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "120 pcs HHCS, M12x60",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10013",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "hydraulic hose, 1/2\", 100R2, qty 7 pcs",
+   "qty": "7",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pieces",
+   "why": "the amount cannot be turned into the unit we sell"
+  },
+  {
+   "n": 5,
+   "buyer_text": "ball bearings, 6203-2RS1, qty 5 pcs",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10271",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "ball brgs, 6202, sealed ABEC 5 (60 nos)",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10270",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 7,
+   "buyer_text": "berings, 6204-2RS, qty 3 ea",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10272",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "1500pieces tek screws, #10x3/4\"",
+   "qty": "1500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10048",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

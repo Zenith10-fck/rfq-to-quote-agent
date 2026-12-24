@@ -1,0 +1,315 @@
+{
+  "id": "ex2-028",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Nilufar Rahimi <nilufar.rahimi@larkspur-food-machinery.example>",
+  "subject": "Need your rates",
+  "date": "Tue, 23 Mar 2027 00:04:00 -0500",
+  "buyer_company": "Larkspur Food Machinery Ltd.",
+  "buyer_person": "Nilufar Rahimi",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "10 off wheel brushes, wire 6\"",
+      "item_text": "wheel brushes, wire 6\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "off",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10131",
+      "unit_price": "8.61",
+      "line_total": "86.10",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10131",
+          "description": "Wire wheel 6 in crimped",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 6 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.61",
+          "line_total": "86.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wheel brushes, wire 6\""
+    },
+    {
+      "n": 2,
+      "source_text": "20 off welding lens shade no. 10",
+      "item_text": "welding lens shade no. 10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "off",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10237",
+      "unit_price": "3.06",
+      "line_total": "61.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10237",
+          "description": "Welding lens shade 10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "shade",
+              "label": "shade",
+              "written": "no. 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: shade 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.06",
+          "line_total": "61.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "welding lens shade no. 10"
+    },
+    {
+      "n": 3,
+      "source_text": "4 piece valves, ball 1-1/4\"",
+      "item_text": "valves, ball 1-1/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "piece",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Ball valve: the material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "material"
+      ],
+      "ask_values": {
+        "material": [
+          "brass",
+          "stainless"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10092",
+          "description": "Ball valve brass 1-1/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "brass",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1-1/4\"",
+              "ours": "1-1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1-1/4 in. Not written: material (this is brass), port (this is full port).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.44",
+          "line_total": "57.76",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10094",
+          "description": "Ball valve stainless 1-1/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1-1/4\"",
+              "ours": "1-1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1-1/4 in. Not written: material (this is stainless), port (this is full port).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.62",
+          "line_total": "46.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "valves, ball 1-1/4\""
+    },
+    {
+      "n": 4,
+      "source_text": "5 cs valves, ball 3/4\" brass",
+      "item_text": "valves, ball 3/4\" brass",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "cs",
+      "qty": "5",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10091",
+      "unit_price": "13.50",
+      "line_total": "1620.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Port not written. We stock full port only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10091",
+          "description": "Ball valve brass 3/4 in full port",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": "brass",
+              "ours": "brass",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "port",
+              "label": "port",
+              "written": null,
+              "ours": "full port",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: material brass, size 3/4 in. Not written: port (this is full port).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 24,
+          "unit_price": "13.50",
+          "line_total": "1620.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "valves, ball 3/4\" brass"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1767.30",
+    "auto": 3,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning all,\n\nCould I trouble you for a quotation on the items here:\n\nQty + unit  Wares\n=================\n10 off    wheel brushes, wire 6\"\n20 off    welding lens shade no. 10\n4 piece   valves, ball 1-1/4\"\n5 cs      valves, ball 3/4\" brass\n\nAwaiting your prompt response.\n\nWith thanks\nNilufar Rahimi\nLarkspur Food Machinery Ltd.\nPh. 608.555.0158"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 17.8,
+    "cost_usd": 0.030977,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

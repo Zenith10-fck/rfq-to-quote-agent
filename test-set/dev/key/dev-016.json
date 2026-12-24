@@ -1,0 +1,66 @@
+{
+ "id": "dev-016",
+ "format": "pdf",
+ "customer_id": "C0001",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "MRO-8158 25 EA",
+   "qty": "25",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10116",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "MRO-2207 Heat shrink tubing 1/2 in x 4 ft 10 EA",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10249",
+   "ask_for": [],
+   "case": "own_number_unknown",
+   "why": "their number is not on file, but the words describe one item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "Proof coil chain 3/8 in grade 30 1 roll",
+   "qty": "1",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10264",
+   "ask_for": [],
+   "case": "roll",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "MRO-5489 Socket head cap screw M5 x 16 100 EA",
+   "qty": "100",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10040",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "their number is M4 x 12, the words say M5 x 16"
+  },
+  {
+   "n": 5,
+   "buyer_text": "Proof coil chain 3/16 in grade 30 FT",
+   "qty": null,
+   "uom": "FT",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "the quantity is empty"
+  }
+ ]
+}

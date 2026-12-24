@@ -1,0 +1,73 @@
+{
+  "request": {
+    "id": "ex2-005",
+    "sender": "Yannick Lemaire <yannick@brightwater-tool-die.example>",
+    "subject": "Buying list week 10",
+    "date": "Wed, 03 Mar 2027 22:16:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Morning all,\n\nKindly go through the enclosed document and give us your rates.\n\nThe kids have the flu, so forgive any mistakes!\n\nYours truly\nYannick Lemaire\nSite foreman\nBTD\nPh. 812.555.0192\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "wk10_94519.xlsx, sheet Indent",
+        "text": "[Indent row 1] Shopping list workshop\n[Indent row 2] version 2, corrected\n[Indent row 3] Ident | Product | Remarks | Meas. | Reqd | UOI\n[Indent row 4]  | taps, spiral point |  | M8 X 1.25 | 30\n[Indent row 5] 76-3639 |  |  |  | 60\n[Indent row 7] questions to the planner",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "79421f1185252534b0b412843656ac19cf2a0c7668184cb81e3798f2bb668b45",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "BTD",
+        "buyer_person": "Yannick Lemaire",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "  | taps, spiral point |  | M8 X 1.25 | 30",
+            "context_text": "Ident | Product | Remarks | Meas. | Reqd | UOI",
+            "item_text": "taps, spiral point | M8 X 1.25",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Taps, spiral point, M8 x 1.25"
+          },
+          {
+            "source_text": " 76-3639 |  |  |  | 60",
+            "context_text": "Ident | Product | Remarks | Meas. | Reqd | UOI",
+            "item_text": "76-3639",
+            "part_no": "76-3639",
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "76-3639"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 28.1,
+        "cost_usd": 0.04617,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

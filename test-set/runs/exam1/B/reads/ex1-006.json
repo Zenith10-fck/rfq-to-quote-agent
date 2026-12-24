@@ -1,0 +1,116 @@
+{
+  "request": {
+    "id": "ex1-006",
+    "sender": "Caspar Neville <caspar@ironvale-welding-supply.example>",
+    "subject": "Inquiry MRO parts",
+    "date": "Thu, 07 Jan 2027 21:39:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "To whom it may concern,\n\nWe are looking for the material below:\n\nMaterial                                    No. of    UoM\nsplit pins 0.125\" x 1.5\"                    35\ngarden rakes                                7         pcs\nmig welding wire .035\" er70s-6 33 lb spool  5         pc\ngrease nipples 1/8 npt 45 deg               10        pcs\nstick rod 5/32\" e6013                       25        lb\nring terms 16-14 awg #10                    3         packs\nsafety helmets white (needed by the 21st)   10\n\nA reply before the weekend would be lovely.\n\nRegards,\nCaspar Neville\nIronvale Welding Supply",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "807898d7f1086b380923800197aa2e3c13f0a8c86501c933719b23ce8c4b1fe8",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Caspar Neville",
+        "reference": null,
+        "reply_by": "A reply before the weekend would be lovely.",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "split pins 0.125\" x 1.5\"                    35",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "split pins 0.125\" x 1.5\"",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "split pins 0.125 inch x 1.5 inch"
+          },
+          {
+            "source_text": "garden rakes                                7         pcs",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "garden rakes",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "garden rakes"
+          },
+          {
+            "source_text": "mig welding wire .035\" er70s-6 33 lb spool  5         pc",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "mig welding wire .035\" er70s-6 33 lb spool",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "MIG welding wire 0.035 inch ER70S-6, 33 lb spool"
+          },
+          {
+            "source_text": "grease nipples 1/8 npt 45 deg               10        pcs",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "grease nipples 1/8 npt 45 deg",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "grease nipples 1/8 NPT 45 degree"
+          },
+          {
+            "source_text": "stick rod 5/32\" e6013                       25        lb",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "stick rod 5/32\" e6013",
+            "part_no": null,
+            "qty_text": "25",
+            "uom_text": "lb",
+            "other_text": null,
+            "plain_words": "stick rod 5/32 inch E6013"
+          },
+          {
+            "source_text": "ring terms 16-14 awg #10                    3         packs",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "ring terms 16-14 awg #10",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "packs",
+            "other_text": null,
+            "plain_words": "ring terminals 16-14 AWG #10"
+          },
+          {
+            "source_text": "safety helmets white (needed by the 21st)   10",
+            "context_text": "Material                                    No. of    UoM",
+            "item_text": "safety helmets white",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": "(needed by the 21st)",
+            "plain_words": "safety helmets, white"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 23.4,
+        "cost_usd": 0.042718,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

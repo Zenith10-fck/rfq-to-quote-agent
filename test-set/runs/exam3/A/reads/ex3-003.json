@@ -1,0 +1,284 @@
+{
+  "request": {
+    "id": "ex3-003",
+    "sender": "Ailbhe Corrigan <acorrigan@sablewood-cabinet.example>",
+    "subject": "Stock top-up",
+    "date": "Wed, 05 May 2027 13:09:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good day to you,\n\nPhoto from our storeman attached, can you please quote?\n\nI am on leave from Monday, please copy my colleague in the reply.\n\nKind regards,\nAilbhe Corrigan\nWorks Foreman\nSablewood Cabinet\nTel. +1 616 555 0140",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "list_9809.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "cbb039372eee08118c379b011c2695bc06d558a5e1dff839be681ac3f7f7c58c",
+    "image_names": [
+      "list_9809.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet",
+        "buyer_person": "Ailbhe Corrigan",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "hex nuts, M16 : 2,000 ea",
+            "context_text": null,
+            "item_text": "hex nuts, M16",
+            "part_no": null,
+            "qty_text": "2,000",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Hexagon nuts, M16",
+            "word_meanings": [
+              {
+                "written": "hex",
+                "meaning": "hexagon"
+              }
+            ]
+          },
+          {
+            "source_text": "bolts, hexagon head, M8X40, zinc plt. x150",
+            "context_text": null,
+            "item_text": "bolts, hexagon head, M8X40, zinc plt.",
+            "part_no": null,
+            "qty_text": "x150",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hexagon head bolts, M8x40, zinc plated",
+            "word_meanings": [
+              {
+                "written": "plt.",
+                "meaning": "plated"
+              }
+            ]
+          },
+          {
+            "source_text": "clear PVC tubing, 0.5\" ID x300",
+            "context_text": null,
+            "item_text": "clear PVC tubing, 0.5\" ID",
+            "part_no": null,
+            "qty_text": "x300",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Clear PVC tubing, 0.5 inch inside diameter",
+            "word_meanings": [
+              {
+                "written": "ID",
+                "meaning": "inside diameter"
+              }
+            ]
+          },
+          {
+            "source_text": "connector compression fitting, 0.5\" : 10 ea",
+            "context_text": null,
+            "item_text": "connector compression fitting, 0.5\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Compression fitting connector, 0.5 inch",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Shopping list",
+            "about_items": false
+          },
+          {
+            "text": "thank you",
+            "about_items": false
+          },
+          {
+            "text": "Good day to you,",
+            "about_items": false
+          },
+          {
+            "text": "Photo from our storeman attached, can you please quote?",
+            "about_items": false
+          },
+          {
+            "text": "I am on leave from Monday, please copy my colleague in the reply.",
+            "about_items": false
+          },
+          {
+            "text": "Kind regards,",
+            "about_items": false
+          },
+          {
+            "text": "Ailbhe Corrigan",
+            "about_items": false
+          },
+          {
+            "text": "Works Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Sablewood Cabinet",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 616 555 0140",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 29.5,
+        "cost_usd": 0.063554,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet",
+        "buyer_person": "Ailbhe Corrigan",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "hex nuts, M16 : 2,000 ea",
+            "context_text": null,
+            "item_text": "hex nuts, M16",
+            "part_no": null,
+            "qty_text": "2,000",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Hexagon nut, M16",
+            "word_meanings": [
+              {
+                "written": "hex",
+                "meaning": "hexagon"
+              }
+            ]
+          },
+          {
+            "source_text": "bolts, hexagon head, M8X40, zinc plt. x150",
+            "context_text": null,
+            "item_text": "bolts, hexagon head, M8X40, zinc plt.",
+            "part_no": null,
+            "qty_text": "x150",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Hexagon head bolt, M8x40, zinc plated",
+            "word_meanings": [
+              {
+                "written": "plt.",
+                "meaning": "plated"
+              }
+            ]
+          },
+          {
+            "source_text": "clear PVC tubing, 0.5\" ID x300",
+            "context_text": null,
+            "item_text": "clear PVC tubing, 0.5\" ID",
+            "part_no": null,
+            "qty_text": "x300",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Clear polyvinyl chloride tubing, 0.5 inch inside diameter",
+            "word_meanings": [
+              {
+                "written": "PVC",
+                "meaning": "polyvinyl chloride"
+              },
+              {
+                "written": "ID",
+                "meaning": "inside diameter"
+              }
+            ]
+          },
+          {
+            "source_text": "connector compression fitting, 0.5\" : 10 ea",
+            "context_text": null,
+            "item_text": "connector compression fitting, 0.5\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Compression fitting connector, 0.5 inch",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good day to you,",
+            "about_items": false
+          },
+          {
+            "text": "Photo from our storeman attached, can you please quote?",
+            "about_items": false
+          },
+          {
+            "text": "I am on leave from Monday, please copy my colleague in the reply.",
+            "about_items": false
+          },
+          {
+            "text": "Kind regards,",
+            "about_items": false
+          },
+          {
+            "text": "Ailbhe Corrigan",
+            "about_items": false
+          },
+          {
+            "text": "Works Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Sablewood Cabinet",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 616 555 0140",
+            "about_items": false
+          },
+          {
+            "text": "Shopping list",
+            "about_items": false
+          },
+          {
+            "text": "thank you",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 28.1,
+        "cost_usd": 0.044449,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

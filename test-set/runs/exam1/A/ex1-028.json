@@ -1,0 +1,401 @@
+{
+  "id": "ex1-028",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Jolene Tarrant <jtarrant@ironvale-welding-supply.example>",
+  "subject": "Requirement list",
+  "date": "Fri, 22 Jan 2027 05:06:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Jolene Tarrant",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "Please also look at 16 pieces of #64 worm drive hose clamps,",
+      "item_text": "#64 worm drive hose clamps of",
+      "context_text": null,
+      "part_no": "#64",
+      "qty_text": "16",
+      "uom_text": "pieces",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: number #64.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10099",
+          "description": "Hose clamp worm drive #48 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#64",
+              "ours": "48",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote #64, this is 48). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.71",
+          "line_total": "11.36",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10098",
+          "description": "Hose clamp worm drive #24 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#64",
+              "ours": "24",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote #64, this is 24). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.66",
+          "line_total": "10.56",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10097",
+          "description": "Hose clamp worm drive #16 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#64",
+              "ours": "16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote #64, this is 16). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.30",
+          "line_total": "20.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "#64 worm drive hose clamps of |  | #64"
+    },
+    {
+      "n": 2,
+      "source_text": "plus 3 box of SHCS M8 x 35.",
+      "item_text": "SHCS M8 x 35 of",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "box",
+      "qty": "3",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10043",
+      "unit_price": "0.48",
+      "line_total": "144.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "35",
+              "ours": "35 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 35 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 100,
+          "unit_price": "0.48",
+          "line_total": "144.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "shcs m8 x 35 of"
+    },
+    {
+      "n": 3,
+      "source_text": "Could you check 3 pc worm drive hose clamps no. 36 for me?",
+      "item_text": "worm drive hose clamps no. 36",
+      "context_text": null,
+      "part_no": "no. 36",
+      "qty_text": "3",
+      "uom_text": "pc",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The number is written differently in the request.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10099",
+          "description": "Hose clamp worm drive #48 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 36",
+              "ours": "48",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote no. 36, this is 48). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.71",
+          "line_total": "2.13",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10098",
+          "description": "Hose clamp worm drive #24 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 36",
+              "ours": "24",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote no. 36, this is 24). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.66",
+          "line_total": "1.98",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10097",
+          "description": "Hose clamp worm drive #16 stainless",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "no. 36",
+              "ours": "16",
+              "status": "disagree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote no. 36, this is 16). Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.30",
+          "line_total": "3.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "worm drive hose clamps no. 36 |  | NO.36"
+    },
+    {
+      "n": 4,
+      "source_text": "And finally 10 no. 79-5398.",
+      "item_text": "no. 79-5398",
+      "context_text": null,
+      "part_no": "no. 79-5398",
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The number is written differently in the request.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10194",
+          "description": "Bi-metal hole saw 2-1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "2-1/2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 2-1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.93",
+          "line_total": "89.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "no. 79-5398 |  | NO.795398"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "144.00",
+    "auto": 1,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi folks,\n\nYou will find the list enclosed, let me know what it costs.\n\nSincerely,\nJolene Tarrant\nIronvale Welding Supply\n(814) 555-0179"
+    },
+    {
+      "kind": "pdf",
+      "name": "letter_10220.pdf",
+      "page": 1,
+      "text": "Ironvale Welding Supply\n(814) 555-0179\nJanuary 22, 2027\nSubject: enquiry\nLadies and gentlemen,\nour workshop is preparing the spring season. We would be glad to have your offer.\nPlease also look at 16 pieces of #64 worm drive hose clamps, plus 3 box of SHCS M8 x 35. Could you\ncheck 3 pc worm drive hose clamps no. 36 for me? And finally 10 no. 79-5398.\nKindly mention how long your offer stays valid.\nWith best regards,\nJolene Tarrant"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 83.3,
+    "cost_usd": 0.097676,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

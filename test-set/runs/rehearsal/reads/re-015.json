@@ -1,0 +1,111 @@
+{
+  "request": {
+    "id": "re-015",
+    "sender": "Becky Holloman <bholloman@sablewood-cabinet.example>",
+    "subject": "request for pricing",
+    "date": "Fri, 16 Apr 2027 02:52:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good morning team,\n\nOur storeroom is getting low, please quote these for me:\n\nSTEP BIT 1/4 TO 3/4\n    QUANTITY: 20\n\nM8X25 HEX HEAD CAP SCREWS ZINC PLTD\n    QUANTITY: 3 DZ\n\nI will cut a PO as soon as I have your numbers.\n\nTalk soon,\nBecky Holloman\nShop Foreman\nSablewood Cabinet Co.\n814-555-0152 cell",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "bb83abac1394567d4de130cc99d3db28f3c626955dd6c538c5fad0ecd68e2514",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Becky Holloman",
+        "reference": null,
+        "reply_by": null,
+        "is_request": true,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "STEP BIT 1/4 TO 3/4\n    QUANTITY: 20",
+            "context_text": null,
+            "item_text": "STEP BIT 1/4 TO 3/4",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": null,
+            "other_text": "QUANTITY:",
+            "plain_words": "step drill bit 1/4 inch to 3/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "M8X25 HEX HEAD CAP SCREWS ZINC PLTD\n    QUANTITY: 3 DZ",
+            "context_text": null,
+            "item_text": "M8X25 HEX HEAD CAP SCREWS ZINC PLTD",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "DZ",
+            "other_text": "QUANTITY:",
+            "plain_words": "M8 x 25mm hex head cap screws, zinc plated",
+            "word_meanings": [
+              {
+                "written": "PLTD",
+                "meaning": "plated"
+              },
+              {
+                "written": "DZ",
+                "meaning": "dozen"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good morning team,",
+            "about_items": false
+          },
+          {
+            "text": "Our storeroom is getting low, please quote these for me:",
+            "about_items": false
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Becky Holloman",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Sablewood Cabinet Co.",
+            "about_items": false
+          },
+          {
+            "text": "814-555-0152 cell",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 16.8,
+        "cost_usd": 0.023318,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

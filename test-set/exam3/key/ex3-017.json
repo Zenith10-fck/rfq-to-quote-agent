@@ -1,0 +1,53 @@
+{
+ "id": "ex3-017",
+ "format": "pdf",
+ "customer_id": "C0025",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "nuts, hexagon, m16 50 pieces",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10021",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 2,
+   "buyer_text": "flat washrs., m8 2000 pcs",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10027",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 3,
+   "buyer_text": "hex. bolt, m12x60 75 ea",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10013",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  },
+  {
+   "n": 4,
+   "buyer_text": "hex. bolt, m12x40 300 pcs",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10011",
+   "ask_for": [],
+   "case": "heading_applies",
+   "why": "the finish is written once for all these lines"
+  }
+ ]
+}

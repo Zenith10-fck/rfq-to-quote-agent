@@ -1,0 +1,303 @@
+{
+ "id": "ex2-019",
+ "contact": "Jarmila Novotna",
+ "company": "Larkspur Food Machinery Ltd.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "qty 1000 pieces: flat w/shers M16 AISI 304"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat w/shers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "AISI 304"
+    }
+   },
+   "number": null,
+   "qty_text": "1000",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10032"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "qty 8 dozen: bolts, cariage 1/4-20 x 1\" zinc plated"
+   ],
+   "families": [
+    "carriage_bolt"
+   ],
+   "words": [
+    {
+     "as": "bolts, cariage",
+     "families": [
+      "carriage_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/4-20",
+     "as": "1/4-20"
+    },
+    "length": {
+     "value": "1",
+     "as": "1\""
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "cariage",
+     "carriage"
+    ]
+   ],
+   "other": [
+    "qty",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10051"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "qty 16 pieces: twist drill 3/8"
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "twist drill",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10181"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "qty 75 piece: hex socket head cap screws M8x35 blackened quality 10.9"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "hex socket head cap screws",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "35",
+     "as": "35"
+    },
+    "finish": {
+     "value": "black oxide",
+     "as": "blackened"
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [
+    "quality 10.9"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10043"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "qty 60 nos: carr bolts 1/4-20 x 2\" bright zinc"
+   ],
+   "families": [
+    "carriage_bolt"
+   ],
+   "words": [
+    {
+     "as": "carr bolts",
+     "families": [
+      "carriage_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/4-20",
+     "as": "1/4-20"
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "bright zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10052"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "qty 16 off: flap sanding discs 4-1/2 40-grit"
+   ],
+   "families": [
+    "flap_disc"
+   ],
+   "words": [
+    {
+     "as": "flap sanding discs",
+     "families": [
+      "flap_disc"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "4-1/2",
+     "as": "4-1/2"
+    },
+    "grit": {
+     "value": "40",
+     "as": "40-grit"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10112"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "qty 7 pcs: 3/8 hydraul. hose 100 R2"
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "hydraul. hose",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    },
+    "grade": {
+     "value": "100R2",
+     "as": "100 R2"
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10266"
+  }
+ ],
+ "drawn_text": null
+}

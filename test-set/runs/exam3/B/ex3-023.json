@@ -1,0 +1,360 @@
+{
+  "id": "ex3-023",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0008",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Kirsty Abercrombie <kirsty.abercrombie@ironvale-welding-supply.example>",
+  "subject": "Offer wanted",
+  "date": "Thu, 20 May 2027 17:29:00 -0500",
+  "buyer_company": "Ironvale Welding Supply",
+  "buyer_person": "Kirsty Abercrombie",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0008",
+    "name": "Ironvale Welding Supply",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "IV2463 | wedge anchors 1/2 in.x5 1/2 in. bright zinc plated | 3 pieces",
+      "item_text": "wedge anchors 1/2 in.x5 1/2 in. bright zinc plated",
+      "context_text": null,
+      "part_no": "IV2463",
+      "qty_text": "3",
+      "uom_text": "pieces",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10060",
+      "unit_price": "1.89",
+      "line_total": "5.67",
+      "reasons": [],
+      "sentence": "Number IV2463 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in.",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "5 1/2 in.",
+              "ours": "5-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bright zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 5-1/2 in, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.89",
+          "line_total": "5.67",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchors 1/2 in.x5 1/2 in. bright zinc plated |  | IV2463"
+    },
+    {
+      "n": 2,
+      "source_text": "1-1/2 in. masking tape | 7 rls",
+      "item_text": "1-1/2 in. masking tape",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "rls",
+      "qty": "7",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10136",
+      "unit_price": "8.98",
+      "line_total": "62.86",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Roll length not written. We stock 60 yd only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10136",
+          "description": "Masking tape 1-1/2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "1-1/2 in.",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 1-1/2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.98",
+          "line_total": "62.86",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1-1/2 in. masking tape"
+    },
+    {
+      "n": 3,
+      "source_text": "paint markr white | 5 off",
+      "item_text": "paint markr white",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "off",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10300",
+      "unit_price": "2.62",
+      "line_total": "13.10",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"markr\" as \"marker\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10300",
+          "description": "Paint marker white",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "white",
+              "ours": "white",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour white.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.62",
+          "line_total": "13.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "paint markr white"
+    },
+    {
+      "n": 4,
+      "source_text": "40 grit sanding belts 6 in.x48 in. | 2 ea",
+      "item_text": "40 grit sanding belts 6 in.x48 in.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "ea",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: grit 40 grit.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40 grit",
+              "ours": "60 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 40 grit, this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.91",
+          "line_total": "3.82",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10124",
+          "description": "Sanding belt 6 x 48 in 80 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40 grit",
+              "ours": "80 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 40 grit, this is 80 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.81",
+          "line_total": "5.62",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10125",
+          "description": "Sanding belt 6 x 48 in 120 grit",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6 in.",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48 in.",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "40 grit",
+              "ours": "120 grit",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in. Different: grit (buyer wrote 40 grit, this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.90",
+          "line_total": "13.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "40 grit sanding belts 6 in.x48 in"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "81.63",
+    "auto": 3,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear team,\n\nEnclosed is our enquiry for the coming month.\n\nPlease tell me what is in stock and what has to be ordered in.\n\nThanks and regards,\nKirsty Abercrombie\nPurchasing Officer\nIronvale Welding Supply\nThis email may contain confidential information."
+    },
+    {
+      "kind": "excel",
+      "name": "Copy of list 73534.xlsx, sheet May",
+      "page": null,
+      "text": "[May row 1]  | Refit material list\n[May row 3]  | Slipway 2\n[May row 4]  | Item no. | Description of item | Qty required\n[May row 5]  | IV2463 | wedge anchors 1/2 in.x5 1/2 in. bright zinc plated | 3 pieces\n[May row 6]  |  | 1-1/2 in. masking tape | 7 rls\n[May row 7]  |  | paint markr white | 5 off\n[May row 8]  |  | 40 grit sanding belts 6 in.x48 in. | 2 ea\n[May row 10]  | Prices in US dollars please"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 32.6,
+    "cost_usd": 0.040167,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

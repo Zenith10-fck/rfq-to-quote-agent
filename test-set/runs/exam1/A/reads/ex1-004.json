@@ -1,0 +1,76 @@
+{
+  "request": {
+    "id": "ex1-004",
+    "sender": "Delia Fontaine <dfontaine@larkspur-food-machinery.example>",
+    "subject": "Items for the workshop",
+    "date": "Wed, 06 Jan 2027 11:56:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi all,\n\nI was asked to collect prices for this:\n\n  male straight JIC adapters dash 10, qty 30\n  100ft clear hose 3/8 in ID\n  1500ea hex cap screws M12 x 40mm\n\nLead time would be good to know too.\n\nSincerely,\nDelia Fontaine\nLarkspur Food Machinery Ltd.\n(608) 555-0172",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "aa666adba8fe67a1a1ae7b357f35cefe8b45ed2468e77f0f458cb7b4f7c01fe2",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Larkspur Food Machinery Ltd.",
+        "buyer_person": "Delia Fontaine",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "male straight JIC adapters dash 10, qty 30",
+            "context_text": null,
+            "item_text": "male straight JIC adapters dash 10",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": null,
+            "other_text": "qty",
+            "plain_words": "Male straight JIC adapter dash 10"
+          },
+          {
+            "source_text": "100ft clear hose 3/8 in ID",
+            "context_text": null,
+            "item_text": "clear hose 3/8 in ID",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "Clear hose, 3/8 inch ID"
+          },
+          {
+            "source_text": "1500ea hex cap screws M12 x 40mm",
+            "context_text": null,
+            "item_text": "hex cap screws M12 x 40mm",
+            "part_no": null,
+            "qty_text": "1500",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Hex cap screws M12 x 40mm"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 17.3,
+        "cost_usd": 0.02944,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

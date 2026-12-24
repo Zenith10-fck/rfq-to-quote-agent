@@ -1,0 +1,407 @@
+{
+ "id": "ex2-002",
+ "contact": "Esra Yildirim",
+ "company": "Ironvale Welding",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "flower seeds",
+    "pcs",
+    "2"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "flower seeds",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10028"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "clamps, hose No.80",
+    "nos",
+    "3"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "clamps, hose",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "80",
+     "as": "No.80"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10099"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "size 24 worm drive clamps for hose",
+    "dozen",
+    "7"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "worm drive clamps for hose",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "24",
+     "as": "size 24"
+    }
+   },
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10098"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "washer M8 Zn",
+    "pcs",
+    "50"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washer",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "Zn"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10027"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "compression fitting 1/2\"",
+    "piece",
+    "16"
+   ],
+   "families": [
+    "compression_connector",
+    "compression_elbow",
+    "compression_tee",
+    "compression_union"
+   ],
+   "words": [
+    {
+     "as": "compression fitting",
+     "families": [
+      "compression_connector",
+      "compression_elbow",
+      "compression_tee",
+      "compression_union"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "snow shovels",
+    "pcs",
+    "17"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "snow shovels",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "17",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10214"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "1/2\" twist drill",
+    "each",
+    "16"
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "twist drill",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10186"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "tees, compression 1/2\"",
+    "off",
+    "3"
+   ],
+   "families": [
+    "compression_tee"
+   ],
+   "words": [
+    {
+     "as": "tees, compression",
+     "families": [
+      "compression_tee"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10070"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "No.16 clamps, hose",
+    "bx",
+    "8"
+   ],
+   "families": [
+    "hose_clamp"
+   ],
+   "words": [
+    {
+     "as": "clamps, hose",
+     "families": [
+      "hose_clamp"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "16",
+     "as": "No.16"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10097"
+  },
+  {
+   "n": 10,
+   "cells": [
+    "Washers M12",
+    "pieces",
+    "120"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "Washers",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10036"
+  },
+  {
+   "n": 11,
+   "cells": [
+    "Tape 2\"",
+    "roll",
+    "5"
+   ],
+   "families": [
+    "antislip_tape",
+    "duct_tape",
+    "electrical_tape",
+    "foam_tape",
+    "foil_tape",
+    "masking_tape",
+    "packing_tape",
+    "ptfe_tape"
+   ],
+   "words": [
+    {
+     "as": "Tape",
+     "families": [
+      "antislip_tape",
+      "duct_tape",
+      "electrical_tape",
+      "foam_tape",
+      "foil_tape",
+      "masking_tape",
+      "packing_tape",
+      "ptfe_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10137"
+  }
+ ],
+ "drawn_text": null
+}

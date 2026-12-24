@@ -1,0 +1,252 @@
+{
+  "request": {
+    "id": "ex3-020",
+    "sender": "Rhys Llewellyn <rhys@fennimore-auto-body-supply.example>",
+    "subject": "Stock top-up",
+    "date": "Tue, 18 May 2027 16:52:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi Northgate team,\n\nI am looking after the purchasing for our sister company at the moment, the quotation should be addressed to them.\n\nCould you please send us a quotation for the following items:\n\n  M12X40MM HEX. BOLT ... 250 OFF\n  BELTS FOR SANDER 6 IN.X48 IN. ... 4 PCS\n  6 IN.X48 IN. SANDING BLTS GRIT 80 ... 15 OFF\n  TRASH LIN. 55GAL ... 8 BX\n  10 , STEEL P. PLUGS 3/4 IN.\n  4 PCS, 1/2 IN. PIPE PLGS, STEEL\n  50 OFF, M12 NYLOC NTS ZN PLATED\n  STICK ELECTR. 1/8 IN. E7018 ... 5 PIECES\n\nGive me a ring if you are not sure about anything.\n\nThank you and best regards,\nRhys Llewellyn\nPurchasing Officer\nBrightwater Tool & Supply LLC\nTel. +1 608 555 0124",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e20855dafcf2f01d863792175fd2410b73ddf1f96109e2ec236f140ced6bad93",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Supply LLC",
+        "buyer_person": "Rhys Llewellyn",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "M12X40MM HEX. BOLT ... 250 OFF",
+            "context_text": null,
+            "item_text": "M12X40MM HEX. BOLT",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "OFF",
+            "other_text": "...",
+            "plain_words": "M12 x 40mm hexagon bolt",
+            "word_meanings": [
+              {
+                "written": "HEX.",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "BELTS FOR SANDER 6 IN.X48 IN. ... 4 PCS",
+            "context_text": null,
+            "item_text": "BELTS FOR SANDER 6 IN.X48 IN.",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "PCS",
+            "other_text": "...",
+            "plain_words": "sanding belts for sander, 6 inches x 48 inches",
+            "word_meanings": [
+              {
+                "written": "IN.",
+                "meaning": "inches"
+              },
+              {
+                "written": "PCS",
+                "meaning": "pieces"
+              }
+            ]
+          },
+          {
+            "source_text": "6 IN.X48 IN. SANDING BLTS GRIT 80 ... 15 OFF",
+            "context_text": null,
+            "item_text": "6 IN.X48 IN. SANDING BLTS GRIT 80",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "OFF",
+            "other_text": "...",
+            "plain_words": "sanding belts, 6 inches x 48 inches, grit 80",
+            "word_meanings": [
+              {
+                "written": "IN.",
+                "meaning": "inches"
+              },
+              {
+                "written": "BLTS",
+                "meaning": "belts"
+              }
+            ]
+          },
+          {
+            "source_text": "TRASH LIN. 55GAL ... 8 BX",
+            "context_text": null,
+            "item_text": "TRASH LIN. 55GAL",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "BX",
+            "other_text": "...",
+            "plain_words": "trash liners, 55 gallon",
+            "word_meanings": [
+              {
+                "written": "LIN.",
+                "meaning": "liners"
+              },
+              {
+                "written": "GAL",
+                "meaning": "gallon"
+              },
+              {
+                "written": "BX",
+                "meaning": "boxes"
+              }
+            ]
+          },
+          {
+            "source_text": "10 , STEEL P. PLUGS 3/4 IN.",
+            "context_text": null,
+            "item_text": "STEEL P. PLUGS 3/4 IN.",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": ",",
+            "plain_words": "steel pipe plugs, 3/4 inch",
+            "word_meanings": [
+              {
+                "written": "P.",
+                "meaning": "pipe"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "4 PCS, 1/2 IN. PIPE PLGS, STEEL",
+            "context_text": null,
+            "item_text": "1/2 IN. PIPE PLGS, STEEL",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "PCS",
+            "other_text": ",",
+            "plain_words": "steel pipe plugs, 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "PCS",
+                "meaning": "pieces"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              },
+              {
+                "written": "PLGS",
+                "meaning": "plugs"
+              }
+            ]
+          },
+          {
+            "source_text": "50 OFF, M12 NYLOC NTS ZN PLATED",
+            "context_text": null,
+            "item_text": "M12 NYLOC NTS ZN PLATED",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "OFF",
+            "other_text": ",",
+            "plain_words": "M12 nylon locking nuts, zinc plated",
+            "word_meanings": [
+              {
+                "written": "NYLOC",
+                "meaning": "nylon locking"
+              },
+              {
+                "written": "NTS",
+                "meaning": "nuts"
+              },
+              {
+                "written": "ZN",
+                "meaning": "zinc"
+              }
+            ]
+          },
+          {
+            "source_text": "STICK ELECTR. 1/8 IN. E7018 ... 5 PIECES",
+            "context_text": null,
+            "item_text": "STICK ELECTR. 1/8 IN. E7018",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "PIECES",
+            "other_text": "...",
+            "plain_words": "stick electrodes, 1/8 inch, E7018",
+            "word_meanings": [
+              {
+                "written": "ELECTR.",
+                "meaning": "electrode"
+              },
+              {
+                "written": "IN.",
+                "meaning": "inch"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi Northgate team,",
+            "about_items": false
+          },
+          {
+            "text": "I am looking after the purchasing for our sister company at the moment, the quotation should be addressed to them.",
+            "about_items": false
+          },
+          {
+            "text": "Could you please send us a quotation for the following items:",
+            "about_items": false
+          },
+          {
+            "text": "Give me a ring if you are not sure about anything.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you and best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Rhys Llewellyn",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing Officer",
+            "about_items": false
+          },
+          {
+            "text": "Brightwater Tool & Supply LLC",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 608 555 0124",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 32.8,
+        "cost_usd": 0.046861,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "dev-020",
+ "format": "photo",
+ "customer_id": "C0004",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "o-rings dash 222 - 50 pcs",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10288",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "electrical tape red - 6 rolls",
+   "qty": "6",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10139",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "electrical tape yellow - 6 rolls",
+   "qty": "6",
+   "uom": "RL",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "colour_not_stocked",
+   "why": "yellow is not one of the colours in stock"
+  },
+  {
+   "n": 4,
+   "buyer_text": "strut channel - 4 pcs",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  }
+ ]
+}

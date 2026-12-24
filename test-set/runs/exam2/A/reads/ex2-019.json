@@ -1,0 +1,116 @@
+{
+  "request": {
+    "id": "ex2-019",
+    "sender": "Jarmila Novotna <jarmila.novotna@larkspur-food-machinery.example>",
+    "subject": "Your best offer",
+    "date": "Mon, 15 Mar 2027 17:00:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Northgate colleagues,\n\nThe tool crib asks me to order, but first I need your prices:\n\n• qty 1000 pieces: flat w/shers M16 AISI 304\n• qty 8 dozen: bolts, cariage 1/4-20 x 1\" zinc plated\n• qty 16 pieces: twist drill 3/8\n• qty 75 piece: hex socket head cap screws M8x35 blackened quality 10.9\n• qty 60 nos: carr bolts 1/4-20 x 2\" bright zinc\n• qty 16 off: flap sanding discs 4-1/2 40-grit\n• qty 7 pcs: 3/8 hydraul. hose 100 R2\n\nI am on site until noon, afterwards only by mail.\n\nTa\nJarmila Novotna\nBuyer\nLarkspur Food Machinery Ltd.\nThis message is meant for the addressee only. If you got it by mistake, please delete it.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "4ff0624085bc37356f4bb8121994707a08c1b5b1daa2c398e32f71961a7118c9",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Larkspur Food Machinery Ltd.",
+        "buyer_person": "Jarmila Novotna",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "qty 1000 pieces: flat w/shers M16 AISI 304",
+            "context_text": null,
+            "item_text": "flat w/shers M16 AISI 304",
+            "part_no": null,
+            "qty_text": "1000",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "flat washers M16 AISI 304"
+          },
+          {
+            "source_text": "qty 8 dozen: bolts, cariage 1/4-20 x 1\" zinc plated",
+            "context_text": null,
+            "item_text": "bolts, cariage 1/4-20 x 1\" zinc plated",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "dozen",
+            "other_text": null,
+            "plain_words": "carriage bolts 1/4-20 x 1 inch zinc plated"
+          },
+          {
+            "source_text": "qty 16 pieces: twist drill 3/8",
+            "context_text": null,
+            "item_text": "twist drill 3/8",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "twist drill 3/8"
+          },
+          {
+            "source_text": "qty 75 piece: hex socket head cap screws M8x35 blackened quality 10.9",
+            "context_text": null,
+            "item_text": "hex socket head cap screws M8x35 blackened quality 10.9",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "hex socket head cap screws M8x35 blackened grade 10.9"
+          },
+          {
+            "source_text": "qty 60 nos: carr bolts 1/4-20 x 2\" bright zinc",
+            "context_text": null,
+            "item_text": "carr bolts 1/4-20 x 2\" bright zinc",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "carriage bolts 1/4-20 x 2 inch bright zinc"
+          },
+          {
+            "source_text": "qty 16 off: flap sanding discs 4-1/2 40-grit",
+            "context_text": null,
+            "item_text": "flap sanding discs 4-1/2 40-grit",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "flap sanding discs 4-1/2 inch 40 grit"
+          },
+          {
+            "source_text": "qty 7 pcs: 3/8 hydraul. hose 100 R2",
+            "context_text": null,
+            "item_text": "3/8 hydraul. hose 100 R2",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "3/8 inch hydraulic hose 100 R2"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 25.0,
+        "cost_usd": 0.046258,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

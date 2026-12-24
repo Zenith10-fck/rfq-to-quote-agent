@@ -1,0 +1,205 @@
+{
+ "id": "dev-016",
+ "contact": "Theo Marchetti",
+ "company": "Harlow Fastener",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "MRO-8158",
+    "",
+    "25",
+    "EA"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "MRO-8158"
+   },
+   "qty_text": "25",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10116"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "MRO-2207",
+    "Heat shrink tubing 1/2 in x 4 ft",
+    "10",
+    "EA"
+   ],
+   "families": [
+    "heat_shrink"
+   ],
+   "words": [
+    {
+     "as": "Heat shrink tubing",
+     "families": [
+      "heat_shrink"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 in"
+    },
+    "length": {
+     "value": "4",
+     "as": "4 ft"
+    }
+   },
+   "number": {
+    "kind": "badown",
+    "as": "MRO-2207"
+   },
+   "qty_text": "10",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10249"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "Proof coil chain 3/8 in grade 30",
+    "1",
+    "roll"
+   ],
+   "families": [
+    "proof_chain"
+   ],
+   "words": [
+    {
+     "as": "Proof coil chain",
+     "families": [
+      "proof_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8 in"
+    },
+    "grade": {
+     "value": "30",
+     "as": "grade 30"
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10264"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "MRO-5489",
+    "Socket head cap screw M5 x 16",
+    "100",
+    "EA"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "Socket head cap screw",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M5",
+     "as": "M5"
+    },
+    "length": {
+     "value": "16",
+     "as": "16"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "MRO-5489"
+   },
+   "qty_text": "100",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10040"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "",
+    "Proof coil chain 3/16 in grade 30",
+    "",
+    "FT"
+   ],
+   "families": [
+    "proof_chain"
+   ],
+   "words": [
+    {
+     "as": "Proof coil chain",
+     "families": [
+      "proof_chain"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16 in"
+    },
+    "grade": {
+     "value": "30",
+     "as": "grade 30"
+    }
+   },
+   "number": null,
+   "qty_text": null,
+   "uom_text": "FT",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10262"
+  }
+ ],
+ "drawn_text": null
+}

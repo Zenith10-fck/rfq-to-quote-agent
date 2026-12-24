@@ -1,0 +1,186 @@
+{
+ "id": "re-001",
+ "contact": "Lorraine Pickett",
+ "company": "Halvorsen Marine",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "a bunch of pcs split lock washer M8"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "split lock washer",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "a bunch of",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10034"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "10 HM6820 / hacksaw replacement blades 12\" 18-TPI"
+   ],
+   "families": [
+    "hacksaw_blade"
+   ],
+   "words": [
+    {
+     "as": "hacksaw replacement blades",
+     "families": [
+      "hacksaw_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "12",
+     "as": "12\""
+    },
+    "tpi": {
+     "value": "18",
+     "as": "18-TPI"
+    }
+   },
+   "number": {
+    "kind": "own",
+    "as": "HM6820"
+   },
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10195"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "(250) ZP splt lock washers M12"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "splt lock washers",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "finish": {
+     "value": "zinc",
+     "as": "ZP"
+    },
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10036"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "grease cartridges - 2 pc"
+   ],
+   "families": [
+    "lithium_grease",
+    "moly_grease"
+   ],
+   "words": [
+    {
+     "as": "grease cartridges",
+     "families": [
+      "lithium_grease",
+      "moly_grease"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10208"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "89-7413 / pillow block bearing UCP205, 3"
+   ],
+   "families": [
+    "pillow_block"
+   ],
+   "words": [
+    {
+     "as": "pillow block bearing",
+     "families": [
+      "pillow_block"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "UCP205",
+     "as": "UCP205"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "89-7413"
+   },
+   "qty_text": "3",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10282"
+  }
+ ],
+ "drawn_text": null
+}

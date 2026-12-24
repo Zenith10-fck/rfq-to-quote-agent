@@ -1,0 +1,460 @@
+{
+  "request": {
+    "id": "dev-011",
+    "sender": "Marcus Eldridge <m.eldridge@pinecrest-hydraulics.example>",
+    "subject": "Annual price check",
+    "date": "Tue, 01 Dec 2026 16:20:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good afternoon,\n\nattached is our yearly list, please fill in your prices or send a quote, whichever is easier for you.\n\nMarcus Eldridge\nPinecrest Hydraulics Corp.\nPhone 419-555-0177 ext 12",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "PRICE CHECK 2027.xlsx, sheet LIST",
+        "text": "[LIST row 1] PINECREST HYDRAULICS - PRICE CHECK\n[LIST row 2] Supplier: Northgate\n[LIST row 3] NO. | DESCRIPTION OF GOODS | ANNUAL | UM\n[LIST row 4]  | FASTENERS\n[LIST row 5] 1 | HEX BOLT M6 X 20 ZINC | 500 | PCS\n[LIST row 6] 2 | HEX BOLT M6 X 20 STAINLESS | 200 | PCS\n[LIST row 7] 3 | HEX BOLT M6 X 30 ZINC | 1 | CS\n[LIST row 8] 4 | HEX BOLT M6 X 25 ZINC | 200 | PCS\n[LIST row 9] 5 | HEX BOLT M10 X 50 A2 | 100 | PCS\n[LIST row 10] 6 | HEX BOLT M10 X 30 | 200 | PCS\n[LIST row 11] 7 | HEX NUT M6 ZINC | 1000 | PCS\n[LIST row 12] 8 | NUT M10 ZINC | 400 | PCS\n[LIST row 13] 9 | FLAT WASHER M5 ZINC | 500 | PCS\n[LIST row 14] 10 | SPLIT LOCK WASHER M6 | 500 | PCS\n[LIST row 15] 11 | SPLIT LOCK WASHER M10 STAINLESS | 100 | PCS\n[LIST row 16] 12 | SOCKET HEAD CAP SCREW M4 X 12 | 200 | PCS\n[LIST row 18]  | SHOP\n[LIST row 19] 13 | SANDPAPER 9 X 11 120 GRIT | 1 | PK\n[LIST row 20] 14 | SANDPAPER 9 X 11 80 GRIT | 100 | EA\n[LIST row 21] 15 | SURFACE CONDITIONING DISC 2\" COARSE | 25 | EA\n[LIST row 22] 16 | ELECTRICAL TAPE BLUE | 10 | RL\n[LIST row 23] 17 | ANTI-SLIP TAPE 2 IN BLACK | 6 | RL\n[LIST row 24] 18 | CUT RESISTANT GLOVES A4 SIZE M | 24 | PR\n[LIST row 25] 19 | CUT RESISTANT GLOVES A4 SIZE XL | 1 | CS\n[LIST row 26] 20 | COBALT DRILL BIT 1/8 IN | 12 | EA\n[LIST row 27] 21 | DRILL BIT 1/8 IN | 12 | EA\n[LIST row 28] 22 | PUSH BROOM 24 IN | 4 | EA\n[LIST row 29] 23 | TWO PART EPOXY 50 ML | 6 | EA\n[LIST row 30] 24 | ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE | 6 | EA\n[LIST row 31] 25 | EAR PLUGS | 10 | BOX",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "PRICE CHECK 2027.xlsx, sheet notes",
+        "text": "[notes row 1] prices valid for one year please",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "3ba971b35f1a42f6f7899998cbef25b5fe6fef0d33004954d92ac6d1f31f28c0",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Pinecrest Hydraulics Corp.",
+        "buyer_person": "Marcus Eldridge",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 | HEX BOLT M6 X 20 ZINC | 500 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX BOLT M6 X 20 ZINC",
+            "part_no": null,
+            "qty_text": "500",
+            "uom_text": "PCS",
+            "other_text": "1",
+            "plain_words": "Hexagonal bolt M6 x 20 zinc",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "2 | HEX BOLT M6 X 20 STAINLESS | 200 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX BOLT M6 X 20 STAINLESS",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "PCS",
+            "other_text": "2",
+            "plain_words": "Hexagonal bolt M6 x 20 stainless",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "3 | HEX BOLT M6 X 30 ZINC | 1 | CS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX BOLT M6 X 30 ZINC",
+            "part_no": null,
+            "qty_text": "1",
+            "uom_text": "CS",
+            "other_text": "3",
+            "plain_words": "Hexagonal bolt M6 x 30 zinc",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "4 | HEX BOLT M6 X 25 ZINC | 200 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX BOLT M6 X 25 ZINC",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "PCS",
+            "other_text": "4",
+            "plain_words": "Hexagonal bolt M6 x 25 zinc",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "5 | HEX BOLT M10 X 50 A2 | 100 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX BOLT M10 X 50 A2",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "PCS",
+            "other_text": "5",
+            "plain_words": "Hexagonal bolt M10 x 50 A2",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "6 | HEX BOLT M10 X 30 | 200 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX BOLT M10 X 30",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "PCS",
+            "other_text": "6",
+            "plain_words": "Hexagonal bolt M10 x 30",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "7 | HEX NUT M6 ZINC | 1000 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "HEX NUT M6 ZINC",
+            "part_no": null,
+            "qty_text": "1000",
+            "uom_text": "PCS",
+            "other_text": "7",
+            "plain_words": "Hexagonal nut M6 zinc",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "hexagonal"
+              }
+            ]
+          },
+          {
+            "source_text": "8 | NUT M10 ZINC | 400 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "NUT M10 ZINC",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "PCS",
+            "other_text": "8",
+            "plain_words": "Nut M10 zinc",
+            "word_meanings": []
+          },
+          {
+            "source_text": "9 | FLAT WASHER M5 ZINC | 500 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "FLAT WASHER M5 ZINC",
+            "part_no": null,
+            "qty_text": "500",
+            "uom_text": "PCS",
+            "other_text": "9",
+            "plain_words": "Flat washer M5 zinc",
+            "word_meanings": []
+          },
+          {
+            "source_text": "10 | SPLIT LOCK WASHER M6 | 500 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "SPLIT LOCK WASHER M6",
+            "part_no": null,
+            "qty_text": "500",
+            "uom_text": "PCS",
+            "other_text": "10",
+            "plain_words": "Split lock washer M6",
+            "word_meanings": []
+          },
+          {
+            "source_text": "11 | SPLIT LOCK WASHER M10 STAINLESS | 100 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "SPLIT LOCK WASHER M10 STAINLESS",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "PCS",
+            "other_text": "11",
+            "plain_words": "Split lock washer M10 stainless",
+            "word_meanings": []
+          },
+          {
+            "source_text": "12 | SOCKET HEAD CAP SCREW M4 X 12 | 200 | PCS",
+            "context_text": "FASTENERS",
+            "item_text": "SOCKET HEAD CAP SCREW M4 X 12",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "PCS",
+            "other_text": "12",
+            "plain_words": "Socket head cap screw M4 x 12",
+            "word_meanings": []
+          },
+          {
+            "source_text": "13 | SANDPAPER 9 X 11 120 GRIT | 1 | PK",
+            "context_text": "SHOP",
+            "item_text": "SANDPAPER 9 X 11 120 GRIT",
+            "part_no": null,
+            "qty_text": "1",
+            "uom_text": "PK",
+            "other_text": "13",
+            "plain_words": "Sandpaper 9 x 11 120 grit",
+            "word_meanings": []
+          },
+          {
+            "source_text": "14 | SANDPAPER 9 X 11 80 GRIT | 100 | EA",
+            "context_text": "SHOP",
+            "item_text": "SANDPAPER 9 X 11 80 GRIT",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "EA",
+            "other_text": "14",
+            "plain_words": "Sandpaper 9 x 11 80 grit",
+            "word_meanings": []
+          },
+          {
+            "source_text": "15 | SURFACE CONDITIONING DISC 2\" COARSE | 25 | EA",
+            "context_text": "SHOP",
+            "item_text": "SURFACE CONDITIONING DISC 2\" COARSE",
+            "part_no": null,
+            "qty_text": "25",
+            "uom_text": "EA",
+            "other_text": "15",
+            "plain_words": "Surface conditioning disc 2 inch coarse",
+            "word_meanings": []
+          },
+          {
+            "source_text": "16 | ELECTRICAL TAPE BLUE | 10 | RL",
+            "context_text": "SHOP",
+            "item_text": "ELECTRICAL TAPE BLUE",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "RL",
+            "other_text": "16",
+            "plain_words": "Electrical tape blue",
+            "word_meanings": []
+          },
+          {
+            "source_text": "17 | ANTI-SLIP TAPE 2 IN BLACK | 6 | RL",
+            "context_text": "SHOP",
+            "item_text": "ANTI-SLIP TAPE 2 IN BLACK",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "RL",
+            "other_text": "17",
+            "plain_words": "Anti-slip tape 2 inch black",
+            "word_meanings": [
+              {
+                "written": "IN",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "18 | CUT RESISTANT GLOVES A4 SIZE M | 24 | PR",
+            "context_text": "SHOP",
+            "item_text": "CUT RESISTANT GLOVES A4 SIZE M",
+            "part_no": null,
+            "qty_text": "24",
+            "uom_text": "PR",
+            "other_text": "18",
+            "plain_words": "Cut resistant gloves A4 size medium",
+            "word_meanings": [
+              {
+                "written": "M",
+                "meaning": "medium"
+              }
+            ]
+          },
+          {
+            "source_text": "19 | CUT RESISTANT GLOVES A4 SIZE XL | 1 | CS",
+            "context_text": "SHOP",
+            "item_text": "CUT RESISTANT GLOVES A4 SIZE XL",
+            "part_no": null,
+            "qty_text": "1",
+            "uom_text": "CS",
+            "other_text": "19",
+            "plain_words": "Cut resistant gloves A4 size extra large",
+            "word_meanings": [
+              {
+                "written": "XL",
+                "meaning": "extra large"
+              }
+            ]
+          },
+          {
+            "source_text": "20 | COBALT DRILL BIT 1/8 IN | 12 | EA",
+            "context_text": "SHOP",
+            "item_text": "COBALT DRILL BIT 1/8 IN",
+            "part_no": null,
+            "qty_text": "12",
+            "uom_text": "EA",
+            "other_text": "20",
+            "plain_words": "Cobalt drill bit 1/8 inch",
+            "word_meanings": [
+              {
+                "written": "IN",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "21 | DRILL BIT 1/8 IN | 12 | EA",
+            "context_text": "SHOP",
+            "item_text": "DRILL BIT 1/8 IN",
+            "part_no": null,
+            "qty_text": "12",
+            "uom_text": "EA",
+            "other_text": "21",
+            "plain_words": "Drill bit 1/8 inch",
+            "word_meanings": [
+              {
+                "written": "IN",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "22 | PUSH BROOM 24 IN | 4 | EA",
+            "context_text": "SHOP",
+            "item_text": "PUSH BROOM 24 IN",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "EA",
+            "other_text": "22",
+            "plain_words": "Push broom 24 inch",
+            "word_meanings": [
+              {
+                "written": "IN",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "23 | TWO PART EPOXY 50 ML | 6 | EA",
+            "context_text": "SHOP",
+            "item_text": "TWO PART EPOXY 50 ML",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "EA",
+            "other_text": "23",
+            "plain_words": "Two part epoxy 50 milliliters",
+            "word_meanings": [
+              {
+                "written": "ML",
+                "meaning": "milliliters"
+              }
+            ]
+          },
+          {
+            "source_text": "24 | ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE | 6 | EA",
+            "context_text": "SHOP",
+            "item_text": "ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "EA",
+            "other_text": "24",
+            "plain_words": "Anti-seize compound 8 ounces nickel grade",
+            "word_meanings": [
+              {
+                "written": "OZ",
+                "meaning": "ounces"
+              }
+            ]
+          },
+          {
+            "source_text": "25 | EAR PLUGS | 10 | BOX",
+            "context_text": "SHOP",
+            "item_text": "EAR PLUGS",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "BOX",
+            "other_text": "25",
+            "plain_words": "Ear plugs",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Annual price check",
+            "about_items": false
+          },
+          {
+            "text": "Good afternoon,",
+            "about_items": false
+          },
+          {
+            "text": "attached is our yearly list, please fill in your prices or send a quote, whichever is easier for you.",
+            "about_items": false
+          },
+          {
+            "text": "Marcus Eldridge",
+            "about_items": false
+          },
+          {
+            "text": "Pinecrest Hydraulics Corp.",
+            "about_items": false
+          },
+          {
+            "text": "Phone 419-555-0177 ext 12",
+            "about_items": false
+          },
+          {
+            "text": "PINECREST HYDRAULICS - PRICE CHECK",
+            "about_items": false
+          },
+          {
+            "text": "Supplier: Northgate",
+            "about_items": false
+          },
+          {
+            "text": "NO. | DESCRIPTION OF GOODS | ANNUAL | UM",
+            "about_items": true
+          },
+          {
+            "text": "FASTENERS",
+            "about_items": true
+          },
+          {
+            "text": "SHOP",
+            "about_items": true
+          },
+          {
+            "text": "prices valid for one year please",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 87.1,
+        "cost_usd": 0.115963,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

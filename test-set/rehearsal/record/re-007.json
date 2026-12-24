@@ -1,0 +1,269 @@
+{
+ "id": "re-007",
+ "contact": "Tina Bergeron",
+ "company": "Ironvale Welding Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "bi-metal hole saw 2.5\" - 30 pc"
+   ],
+   "families": [
+    "hole_saw"
+   ],
+   "words": [
+    {
+     "as": "bi-metal hole saw",
+     "families": [
+      "hole_saw"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "2-1/2",
+     "as": "2.5\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10194"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "ball bearing 6205-2RS - 10 pieces"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball bearing",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6205",
+     "as": "6205"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10273"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "hi-vis safety vest lrg - 10"
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "hi-vis safety vest",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "L",
+     "as": "lrg"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10173"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "all-thread rod M12 X 1m - 10 pc"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "all-thread rod",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "1",
+     "as": "1m"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10056"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "ball bearings 6202-2RS - 20 pcs"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball bearings",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6202",
+     "as": "6202"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2RS"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10270"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "tape for masking 2\" - 9 rolls"
+   ],
+   "families": [
+    "masking_tape"
+   ],
+   "words": [
+    {
+     "as": "tape for masking",
+     "families": [
+      "masking_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "rolls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10137"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "silicone sealer gray 10 oz - 60 pcs"
+   ],
+   "families": [
+    "silicone_sealant"
+   ],
+   "words": [
+    {
+     "as": "silicone sealer",
+     "families": [
+      "silicone_sealant"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "grey",
+     "as": "gray"
+    },
+    "volume": {
+     "value": "10 oz",
+     "as": "10 oz"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10216"
+  }
+ ],
+ "drawn_text": [
+  "Truck 12",
+  "bi-metal hole saw 2.5\" - 30 pc",
+  "ball bearing 6205-2RS - 10 pieces",
+  "hi-vis safety vest lrg - 10",
+  "all-thread rod M12 X 1m - 10 pc",
+  "ball bearings 6202-2RS - 20 pcs",
+  "tape for masking 2\" - 9 rolls",
+  "silicone sealer gray 10 oz - 60 pcs",
+  "Thanks!"
+ ]
+}

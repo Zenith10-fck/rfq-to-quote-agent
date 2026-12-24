@@ -1,0 +1,99 @@
+{
+ "id": "re-027",
+ "format": "email",
+ "customer_id": "C0017",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "connecting links, roller chain # 40, 15 pcs",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10285",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "(3 pcs) spir. point taps M8 x 1.25",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10188",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "(2 pkg) leather work gloves, driver medium",
+   "qty": "2",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10154",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "(6 dozen) your # IT-10048",
+   "qty": "6",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10048",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "(5 ea) welding lns #10 shade",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10237",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "10 pcs roller chain conn. links # 50",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10286",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "(3 ea) 1/8 NPT straight grease ftgs",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10105",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "(10 pair) leathar driver glove size large",
+   "qty": "10",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10155",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

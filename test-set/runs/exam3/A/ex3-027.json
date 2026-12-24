@@ -1,0 +1,401 @@
+{
+  "id": "ex3-027",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0016",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Wim Brouwers <wbrouwers@brightwater-tool-die.example>",
+  "subject": "RFQ workshop consumables May",
+  "date": "Mon, 24 May 2027 19:20:00 -0500",
+  "buyer_company": "BTD",
+  "buyer_person": "Wim Brouwers",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0016",
+    "name": "Brightwater Tool & Die LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "16 pieces, MIG nozzles, 1/2\"",
+      "item_text": "MIG nozzles, 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "pieces",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10236",
+      "unit_price": "2.67",
+      "line_total": "42.72",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10236",
+          "description": "MIG nozzle 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.67",
+          "line_total": "42.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig nozzles, 1/2\""
+    },
+    {
+      "n": 2,
+      "source_text": "pipe nipples in brass, 1/2\" x 2\" : 30",
+      "item_text": "pipe nipples in brass, 1/2\" x 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10079",
+      "unit_price": "1.42",
+      "line_total": "42.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10079",
+          "description": "Brass pipe nipple 1/2 in x 2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.42",
+          "line_total": "42.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pipe nipples in brass, 1/2\" x 2\""
+    },
+    {
+      "n": 3,
+      "source_text": "brass pipe nipps, 3/8\" x 2\" (no. IT-10078) ... 30 nos",
+      "item_text": "brass pipe nipps, 3/8\" x 2\" no 10078",
+      "context_text": null,
+      "part_no": "IT-10078",
+      "qty_text": "30",
+      "uom_text": "nos",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"no\" and \"10078\" against the catalogue.",
+      "notes": [
+        "Read \"nipps\" as \"nip\"."
+      ],
+      "unknown_words": [
+        "no",
+        "10078"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10078",
+          "description": "Brass pipe nipple 3/8 in x 2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in, length 2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.89",
+          "line_total": "86.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass pipe nipps, 3/8\" x 2\" no 10078 |  | IT10078"
+    },
+    {
+      "n": 4,
+      "source_text": "step dr. bits, 1/8-1/2\" : 16",
+      "item_text": "step dr. bits, 1/8-1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": null,
+      "qty": "16",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"dr\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "dr"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10201",
+          "description": "Step drill bit 1/8 to 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8-1/2",
+              "ours": "1/8 to 1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 to 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.79",
+          "line_total": "316.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "step dr. bits, 1/8-1/2\""
+    },
+    {
+      "n": 5,
+      "source_text": "self-drilling screws, #10 x 4\" : 1000 off",
+      "item_text": "self-drilling screws, #10 x 4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1000",
+      "uom_text": "off",
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 4\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10048",
+          "description": "Self-drilling screw #10 x 3/4 in hex washer head",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#10",
+              "ours": "10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "3/4 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 10. Different: length (buyer wrote 4\", this is 3/4 in). Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "140.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10050",
+          "description": "Self-drilling screw #12 x 1-1/2 in hex washer head",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#10",
+              "ours": "12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "1-1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote #10, this is 12), length (buyer wrote 4\", this is 1-1/2 in). Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "80.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10049",
+          "description": "Self-drilling screw #12 x 1 in hex washer head",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#10",
+              "ours": "12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4\"",
+              "ours": "1 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: number (buyer wrote #10, this is 12), length (buyer wrote 4\", this is 1 in). Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.13",
+          "line_total": "130.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self-drilling screws, #10 x 4\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "85.32",
+    "auto": 2,
+    "choose": 2,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi guys,\n\nCould you please send us a quotation for the following items:\n\n– 16 pieces, MIG nozzles, 1/2\"\n– pipe nipples in brass, 1/2\" x 2\" : 30\n– brass pipe nipps, 3/8\" x 2\" (no. IT-10078) ... 30 nos\n– step dr. bits, 1/8-1/2\" : 16\n– self-drilling screws, #10 x 4\" : 1000 off\n\nDelivery to the yard as usual, gate closes at four.\n\nThanks and regards,\nWim Brouwers\nPurchasing Officer\nBTD\nTel. +1 269 555 0154\nSent from Outlook for Android"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 26.4,
+    "cost_usd": 0.036891,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

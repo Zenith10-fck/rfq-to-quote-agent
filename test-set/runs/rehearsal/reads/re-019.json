@@ -1,0 +1,152 @@
+{
+  "request": {
+    "id": "re-019",
+    "sender": "Anita Sorrell <anita.sorrell@fennimore-auto-body-supply.example>",
+    "subject": "Parts quote please",
+    "date": "Tue, 20 Apr 2027 03:33:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nFirst off I need 60 pcs silicone sealer clear 10oz. Go ahead and add 9 cs chop saw whl 14 in too. For the truck I could use 5 pc grind whls 4 1/2 in plus 30 pcs MIG cntct tips .045\".\n\nIf something is back ordered just tell me.\n\nThank you,\nAnita Sorrell\nFennimore Auto Body Supply\n815-555-0118 cell",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "c3d2c6dafd915fce4fada08d9edf2fde0e66f3196cd4ebdbc3b9567d51e9bca3",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body Supply",
+        "buyer_person": "Anita Sorrell",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "First off I need 60 pcs silicone sealer clear 10oz.",
+            "context_text": null,
+            "item_text": "silicone sealer clear 10oz",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": "First off I need",
+            "plain_words": "silicone sealer, clear, 10 ounce",
+            "word_meanings": [
+              {
+                "written": "oz",
+                "meaning": "ounce"
+              }
+            ]
+          },
+          {
+            "source_text": "Go ahead and add 9 cs chop saw whl 14 in too.",
+            "context_text": null,
+            "item_text": "chop saw whl 14 in",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "cs",
+            "other_text": "Go ahead and add too.",
+            "plain_words": "chop saw wheel, 14 inch",
+            "word_meanings": [
+              {
+                "written": "whl",
+                "meaning": "wheel"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "For the truck I could use 5 pc grind whls 4 1/2 in",
+            "context_text": "For the truck",
+            "item_text": "grind whls 4 1/2 in",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pc",
+            "other_text": "For the truck I could use",
+            "plain_words": "grinding wheels, 4 1/2 inch",
+            "word_meanings": [
+              {
+                "written": "grind",
+                "meaning": "grinding"
+              },
+              {
+                "written": "whls",
+                "meaning": "wheels"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "plus 30 pcs MIG cntct tips .045\".",
+            "context_text": null,
+            "item_text": "MIG cntct tips .045\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": "plus",
+            "plain_words": "MIG contact tips, .045 inch",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "Metal Inert Gas"
+              },
+              {
+                "written": "cntct",
+                "meaning": "contact"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "If something is back ordered just tell me.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you,",
+            "about_items": false
+          },
+          {
+            "text": "Anita Sorrell",
+            "about_items": false
+          },
+          {
+            "text": "Fennimore Auto Body Supply",
+            "about_items": false
+          },
+          {
+            "text": "815-555-0118 cell",
+            "about_items": false
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 25.3,
+        "cost_usd": 0.032892,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

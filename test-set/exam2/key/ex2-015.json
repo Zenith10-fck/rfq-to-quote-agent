@@ -1,0 +1,77 @@
+{
+ "id": "ex2-015",
+ "format": "photo",
+ "customer_id": "C0023",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "2nos - MIG filler wire 0.035 33lb spool",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10227",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 2,
+   "buyer_text": "qty 5 pieces: filter lenses for welding helmet shade no. 9",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "shade_not_stocked",
+   "why": "no active item has this shade"
+  },
+  {
+   "n": 3,
+   "buyer_text": "qty 3 each: IT-10227: welding wire, MIG .030\" 33-lb spool",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10226",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 4,
+   "buyer_text": "qty 5-8 rls: mask tape 1-1/2in",
+   "qty": null,
+   "uom": "RL",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity"
+   ],
+   "case": "missing_quantity",
+   "why": "there is no plain number"
+  },
+  {
+   "n": 5,
+   "buyer_text": "qty 60 each: collars for shaft, set screw 1 7/16in bore",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "bore_not_stocked",
+   "why": "no active item has this bore"
+  },
+  {
+   "n": 6,
+   "buyer_text": "qty 30 pcs: setscrew shaft collars 3/4in bore",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10290",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

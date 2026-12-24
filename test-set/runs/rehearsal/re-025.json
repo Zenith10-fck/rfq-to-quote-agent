@@ -1,0 +1,361 @@
+{
+  "id": "re-025",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "pdf",
+  "sender": "Connie Labarge <clabarge@maplewick-furniture.example>",
+  "subject": "pricing on a few things",
+  "date": "Mon, 26 Apr 2027 02:42:00 -0500",
+  "buyer_company": "Maplewick Furniture Mfg.",
+  "buyer_person": "Connie Labarge",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "Attached you will find our request",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "Attached you will find our request"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "Go ahead and add 60 pcs of recipricating saw blade 9\" for metal cutting too.",
+      "item_text": "recipricating saw blade 9\" for metal cutting",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pcs",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"cutting\" against the catalogue.",
+      "notes": [
+        "Read \"recipricating\" as \"reciprocating\"."
+      ],
+      "unknown_words": [
+        "cutting"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10198",
+          "description": "Reciprocating saw blade 9 in metal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for metal",
+              "ours": "metal",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 9 in, material to cut metal.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.83",
+          "line_total": "169.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "recipricating saw blade 9\" for metal cutting"
+    },
+    {
+      "n": 2,
+      "source_text": "Then please quote me 120 pcs of hex nuts M16.",
+      "item_text": "hex nuts M16",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "pcs",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex nut: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "22.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "9.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nuts m16"
+    },
+    {
+      "n": 3,
+      "source_text": "I am also looking for 75 foot polyurethane pneumatic tubing .375\" blk.",
+      "item_text": "polyurethane pneumatic tubing .375\" blk",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "foot",
+      "qty": "75",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10258",
+      "unit_price": "4.43",
+      "line_total": "332.25",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": ".375\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blk",
+              "ours": "black",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour black.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.43",
+          "line_total": "332.25",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "polyurethane pneumatic tubing .375\" blk"
+    },
+    {
+      "n": 4,
+      "source_text": "Last thing is 8 pieces 78-3067 / recip. blades 9\" wood.",
+      "item_text": "recip. blades 9\" wood",
+      "context_text": null,
+      "part_no": "78-3067",
+      "qty_text": "8",
+      "uom_text": "pieces",
+      "qty": "8",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 78-3067 is Reciprocating saw blade 9 in metal, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10198",
+          "description": "Reciprocating saw blade 9 in metal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "wood",
+              "ours": "metal",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: length 9 in. Different: material to cut (buyer wrote wood, this is metal).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.83",
+          "line_total": "22.64",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "wood",
+              "ours": "wood",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 9 in, material to cut wood.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.71",
+          "line_total": "21.68",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "recip. blades 9\" wood |  | 783067"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "332.25",
+    "auto": 1,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good morning team,\n\nAttached you will find our request. Please include lead times.\n\nI will cut a PO as soon as I have your numbers.\n\nTalk soon,\nConnie Labarge\nShop Foreman\nMaplewick Furniture Mfg.\n608-555-0132 cell"
+    },
+    {
+      "kind": "pdf",
+      "name": "Quotation request 72240.pdf",
+      "page": 1,
+      "text": "Maplewick Furniture Mfg.\n608-555-0132 cell\nMonday, April 26, 2027\nRe: Quotation request\nDear Sales Department,\nwe are updating our vendor list for this year and would like to include your company. Please send us a\nwritten quotation.\nGo ahead and add 60 pcs of recipricating saw blade 9\" for metal cutting too. Then please quote me 120\npcs of hex nuts M16. I am also looking for 75 foot polyurethane pneumatic tubing .375\" blk. Last thing is\n8 pieces 78-3067 / recip. blades 9\" wood.\nPlease also send us your terms and your current freight schedule.\nSincerely yours,\nConnie Labarge"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 48.2,
+    "cost_usd": 0.073325,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

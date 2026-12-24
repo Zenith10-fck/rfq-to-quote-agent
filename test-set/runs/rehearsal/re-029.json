@@ -1,0 +1,622 @@
+{
+  "id": "re-029",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Darlene Hobbs <darlene@larkspur-food-machinery.example>",
+  "subject": "need pricing today if possible",
+  "date": "Wed, 28 Apr 2027 09:55:00 -0500",
+  "buyer_company": "Larkspur Machinery",
+  "buyer_person": "Darlene Hobbs",
+  "reference": null,
+  "reply_by": "need pricing today if possible",
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "8 box wire twist connectors",
+      "item_text": "wire twist connectors",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "box",
+      "qty": "8",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Wire connector: the colour is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "color"
+      ],
+      "ask_values": {
+        "color": [
+          "yellow"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10247",
+          "description": "Wire connector yellow (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "yellow",
+              "status": "not_written"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: colour (this is yellow), pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "5.06",
+          "line_total": "40.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire twist connectors"
+    },
+    {
+      "n": 2,
+      "source_text": "3 anti-spat. spray",
+      "item_text": "anti-spat. spray",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10240",
+      "unit_price": "5.94",
+      "line_total": "17.82",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"anti-spat.\" as \"anti-spatter\".",
+        "Size not written. We stock 16 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10240",
+          "description": "Anti-spatter spray 16 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "16 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 16 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.94",
+          "line_total": "17.82",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "anti-spat. spray"
+    },
+    {
+      "n": 3,
+      "source_text": "15 ea 0.25\" carbide brrs tree",
+      "item_text": "0.25\" carbide brrs tree",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "ea",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10205",
+      "unit_price": "18.50",
+      "line_total": "277.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"brrs\" as \"burr\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10205",
+          "description": "Carbide burr 1/4 in tree",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.25\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "tree",
+              "ours": "tree",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape tree.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.50",
+          "line_total": "277.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "0.25\" carbide brrs tree"
+    },
+    {
+      "n": 4,
+      "source_text": "30 each 0.25\" carbide burr ball",
+      "item_text": "0.25\" carbide burr ball",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "each",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10204",
+      "unit_price": "22.43",
+      "line_total": "672.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10204",
+          "description": "Carbide burr 1/4 in ball",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.25\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "ball",
+              "ours": "ball",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape ball.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "22.43",
+          "line_total": "672.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "0.25\" carbide burr ball"
+    },
+    {
+      "n": 5,
+      "source_text": "4 each .25\" carbide die grinder burrs cylinder",
+      "item_text": ".25\" carbide die grinder burrs cylinder",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "each",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10203",
+      "unit_price": "17.79",
+      "line_total": "71.16",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10203",
+          "description": "Carbide burr 1/4 in cylinder",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".25\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "cylinder",
+              "ours": "cylinder",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape cylinder.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.79",
+          "line_total": "71.16",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "25\" carbide die grinder burrs cylinder"
+    },
+    {
+      "n": 6,
+      "source_text": "40 lbs stick rods 3/32\" E7014",
+      "item_text": "stick rods 3/32\" E7014",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "lbs",
+      "qty": "40",
+      "uom": "LB",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: electrode type e7014.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10230",
+          "description": "Stick electrode E7018 3/32 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7014",
+              "ours": "E7018",
+              "status": "disagree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "3/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/32 in. Different: electrode type (buyer wrote e7014, this is E7018).",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.27",
+          "line_total": "130.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10229",
+          "description": "Stick electrode E6011 1/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7014",
+              "ours": "E6011",
+              "status": "disagree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "1/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: electrode type (buyer wrote e7014, this is E6011), size (buyer wrote 3/32\", this is 1/8 in).",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.49",
+          "line_total": "139.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10231",
+          "description": "Stick electrode E7018 1/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e7014",
+              "ours": "E7018",
+              "status": "disagree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "1/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: electrode type (buyer wrote e7014, this is E7018), size (buyer wrote 3/32\", this is 1/8 in).",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "2.23",
+          "line_total": "89.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stick rods 3/32\" e7014"
+    },
+    {
+      "n": 7,
+      "source_text": "10 lb .125\" stick electrod 7018",
+      "item_text": ".125\" stick electrod 7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "lb",
+      "qty": "10",
+      "uom": "LB",
+      "decision": "auto",
+      "item_id": "IT-10231",
+      "unit_price": "2.23",
+      "line_total": "22.30",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"electrod\" as \"electrode\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10231",
+          "description": "Stick electrode E7018 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".125\"",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 1/8 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "2.23",
+          "line_total": "22.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "125\" stick electrod 7018"
+    },
+    {
+      "n": 8,
+      "source_text": "2 pieces utility marking paint white 17oz",
+      "item_text": "utility marking paint white 17oz",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "pieces",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"utility\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "utility"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10220",
+          "description": "Marking paint white 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "white",
+              "ours": "white",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "17oz",
+              "ours": "17 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour white, size 17 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.81",
+          "line_total": "27.62",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "utility marking paint white 17oz"
+    },
+    {
+      "n": 9,
+      "source_text": "10-12 lbs weld rods 3/32\" 7018",
+      "item_text": "weld rods 3/32\" 7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10-12",
+      "uom_text": "lbs",
+      "qty": null,
+      "uom": "LB",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word",
+        "quantity_unclear"
+      ],
+      "sentence": "We could not check \"weld\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "weld"
+      ],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10230",
+          "description": "Stick electrode E7018 3/32 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/32\"",
+              "ours": "3/32 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 3/32 in.",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "3.27",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"10-12\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "weld rods 3/32\" 7018"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1061.68",
+    "auto": 5,
+    "choose": 1,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello,\n\nI need a price on each of these for our PO system:\n\nQty Needed  Unit      Material Description\n------------------------------------------\n8         box       wire twist connectors\n3                   anti-spat. spray\n15        ea        0.25\" carbide brrs tree\n30        each      0.25\" carbide burr ball\n4         each      .25\" carbide die grinder burrs cylinder\n40        lbs       stick rods 3/32\" E7014\n10        lb        .125\" stick electrod 7018\n2         pieces    utility marking paint white 17oz\n10-12     lbs       weld rods 3/32\" 7018\n\nI will cut a PO as soon as I have your numbers.\n\nThank you,\nDarlene Hobbs\nLarkspur Machinery\n419-555-0137 cell"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 51.0,
+    "cost_usd": 0.06301,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

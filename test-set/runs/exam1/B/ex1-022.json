@@ -1,0 +1,278 @@
+{
+  "id": "ex1-022",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0015",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Birgit Snow <bsnow@westmark-plastics.example>",
+  "subject": "Prices wanted",
+  "date": "Tue, 19 Jan 2027 14:45:00 -0500",
+  "buyer_company": "Westmark Plastics Inc.",
+  "buyer_person": "Birgit Snow",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0015",
+    "name": "Westmark Plastics Inc.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "stl pipe plugs 1/2\", qty 10 (needed by the 21st)",
+      "item_text": "stl pipe plugs 1/2\" qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10110",
+      "unit_price": "1.30",
+      "line_total": "13.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10110",
+          "description": "Steel pipe plug 1/2 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.30",
+          "line_total": "13.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "stl pipe plugs 1/2\" qty"
+    },
+    {
+      "n": 2,
+      "source_text": "4pcs hi-vis safety vests size XL",
+      "item_text": "hi-vis safety vests size XL",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10174",
+      "unit_price": "7.65",
+      "line_total": "30.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10174",
+          "description": "Hi-vis safety vest size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size XL.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.65",
+          "line_total": "30.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hi-vis safety vests size xl"
+    },
+    {
+      "n": 3,
+      "source_text": "male 90 deg elbow JIC adapters -10, qty 2 (target price 0.45)",
+      "item_text": "male 90 deg elbow JIC adapters -10 qty",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10086",
+      "unit_price": "2.72",
+      "line_total": "5.44",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10086",
+          "description": "JIC hydraulic adapter male 90 deg elbow -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.72",
+          "line_total": "5.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "male 90 deg elbow jic adapters -10 qty"
+    },
+    {
+      "n": 4,
+      "source_text": "30nos IT-10102 brass hose barbs 5/8\" x 1/4 NPT",
+      "item_text": "brass hose barbs 5/8\" x 1/4 NPT",
+      "context_text": null,
+      "part_no": "IT-10102",
+      "qty_text": "30",
+      "uom_text": "nos",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10102 is Brass hose barb 1/2 in x 1/4 NPT, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10102",
+          "description": "Brass hose barb 1/2 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "5/8\"",
+              "ours": "1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1/4 npt",
+              "ours": "1/4 NPT",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size 1/4 NPT. Different: hose size (buyer wrote 5/8\", this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.16",
+          "line_total": "64.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10103",
+          "description": "Brass hose barb 5/8 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "5/8\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1/4 npt",
+              "ours": "1/4 NPT",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: hose size 5/8 in, thread size 1/4 NPT.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.46",
+          "line_total": "73.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass hose barbs 5/8\" x 1/4 npt |  | IT10102"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "49.04",
+    "auto": 3,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "To whom it may concern,\n\nI was asked to collect prices for this:\n\n- stl pipe plugs 1/2\", qty 10 (needed by the 21st)\n- 4pcs hi-vis safety vests size XL\n- male 90 deg elbow JIC adapters -10, qty 2 (target price 0.45)\n- 30nos IT-10102 brass hose barbs 5/8\" x 1/4 NPT\n\nFreight to our dock, usual terms.\n\nBest,\nBirgit Snow\nWestmark Plastics Inc."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 14.2,
+    "cost_usd": 0.021291,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

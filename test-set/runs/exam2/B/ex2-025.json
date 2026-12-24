@@ -1,0 +1,351 @@
+{
+  "id": "ex2-025",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Olumide Bakare <olumide@halvorsen-marine-repair.example>",
+  "subject": "Your best offer",
+  "date": "Fri, 19 Mar 2027 19:21:00 -0500",
+  "buyer_company": "Halvorsen Marine",
+  "buyer_person": "Olumide Bakare",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "6PACK - LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING",
+      "item_text": "LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "PACK",
+      "qty": "6",
+      "uom": "PK",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"winter\" and \"lining\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "winter",
+        "lining"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10156",
+          "description": "Leather driver gloves size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size XL.",
+          "base_uom": "PR",
+          "uom": "PK",
+          "factor": 6,
+          "unit_price": "11.80",
+          "line_total": "424.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "leather driving gloves, extra large winter lining"
+    },
+    {
+      "n": 2,
+      "source_text": "18PAIRS - REF 55-1772",
+      "item_text": "REF 55-1772",
+      "context_text": null,
+      "part_no": "55-1772",
+      "qty_text": "18",
+      "uom_text": "PAIRS",
+      "qty": "18",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10154",
+      "unit_price": "10.23",
+      "line_total": "184.14",
+      "reasons": [],
+      "sentence": "Number 55-1772 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10154",
+          "description": "Leather driver gloves size M",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "M",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is M).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "10.23",
+          "line_total": "184.14",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ref 55-1772 |  | 551772"
+    },
+    {
+      "n": 3,
+      "source_text": "60 -> LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA",
+      "item_text": "LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"alumina\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "alumina"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6in",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48in",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "60grit",
+              "ours": "60 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 60 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.05",
+          "line_total": "123.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "linisher belts, 6in x 48in, 60grit alumina"
+    },
+    {
+      "n": 4,
+      "source_text": "50 PCS - HEXBOLTS, M12 X 60MM",
+      "item_text": "HEXBOLTS, M12 X 60MM",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "PCS",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10013",
+          "description": "Hex bolt M12 x 60 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60mm",
+              "ours": "60 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 60 mm. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.74",
+          "line_total": "37.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hexbolts, m12 x 60mm"
+    },
+    {
+      "n": 5,
+      "source_text": "35PCS - SPLIT COTTERS, 1/8IN X 1-1/2IN",
+      "item_text": "SPLIT COTTERS, 1/8IN X 1-1/2IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "PCS",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"split\" against the catalogue.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [
+        "split"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10062",
+          "description": "Cotter pin 1/8 x 1-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8in",
+              "ours": "1/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1-1/2in",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/8 in, length 1-1/2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "3.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split cotters, 1/8in x 1-1/2in"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "184.14",
+    "auto": 1,
+    "choose": 3,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Morning all,\n\nWe are comparing three suppliers. Our wants are:\n\n• 6PACK - LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING\n• 18PAIRS - REF 55-1772\n• 60 -> LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA\n• 50 PCS - HEXBOLTS, M12 X 60MM\n• 35PCS - SPLIT COTTERS, 1/8IN X 1-1/2IN\n\nWarm regards\nOlumide Bakare\nHalvorsen Marine\nPh. 608.555.0196\nThis message is meant for the addressee only. If you got it by mistake, please delete it."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 32.4,
+    "cost_usd": 0.055198,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

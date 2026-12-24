@@ -1,0 +1,295 @@
+{
+  "id": "re-013",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Curtis Mabry <curtis@maplewick-furniture.example>",
+  "subject": "Quote needed - line down",
+  "date": "Wed, 14 Apr 2027 21:23:00 -0500",
+  "buyer_company": "Maplewick Furniture Mfg.",
+  "buyer_person": "Curtis Mabry",
+  "reference": "WO58869",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 HEX BTS, M8 X 25 2,000 PIECES",
+      "item_text": "HEX BTS, M8 X 25",
+      "context_text": "One note, all of the hardware on there is 304 stainless.",
+      "part_no": null,
+      "qty_text": "2,000",
+      "uom_text": "PIECES",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10005",
+      "unit_price": "0.22",
+      "line_total": "440.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"BTS\" as \"BOLTS\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10005",
+          "description": "Hex bolt M8 x 25 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "304 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.22",
+          "line_total": "440.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bts, m8 x 25 | one note, all of the hardware on there is 304 stainless."
+    },
+    {
+      "n": 2,
+      "source_text": "2 HEX CAP BOLTS, M12 X 40 2,000",
+      "item_text": "HEX CAP BOLTS, M12 X 40",
+      "context_text": "One note, all of the hardware on there is 304 stainless.",
+      "part_no": null,
+      "qty_text": "2,000",
+      "uom_text": null,
+      "qty": "2000",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"cap\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "cap"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10012",
+          "description": "Hex bolt M12 x 40 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "304 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.33",
+          "line_total": "660.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex cap bolts, m12 x 40 | one note, all of the hardware on there is 304 stainless."
+    },
+    {
+      "n": 3,
+      "source_text": "3 HEX NUT, M8 150",
+      "item_text": "HEX NUT, M8",
+      "context_text": "One note, all of the hardware on there is 304 stainless.",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10017",
+      "unit_price": "0.12",
+      "line_total": "18.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10017",
+          "description": "Hex nut M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "304 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nut, m8 | one note, all of the hardware on there is 304 stainless."
+    },
+    {
+      "n": 4,
+      "source_text": "4 FLT WASHERS, M16 400 PC",
+      "item_text": "FLT WASHERS, M16",
+      "context_text": "One note, all of the hardware on there is 304 stainless.",
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "PC",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10032",
+      "unit_price": "0.16",
+      "line_total": "64.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"flt\" as \"flat\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10032",
+          "description": "Flat washer M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "304 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "64.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flt washers, m16 | one note, all of the hardware on there is 304 stainless."
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "522.00",
+    "auto": 3,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello,\n\nList is attached, please quote when you get a chance.\n\nOne note, all of the hardware on there is 304 stainless.\n\nLet me know the lead time and what shipping would run us.\n\nAppreciate it,\nCurtis Mabry\nMaplewick Furniture Mfg.\n419-555-0181 cell"
+    },
+    {
+      "kind": "pdf",
+      "name": "quote_request_58869.pdf",
+      "page": 1,
+      "text": "Maplewick Furniture Mfg.  Storeroom Requisition\n419-555-0181 cell\nWork Order: WO58869\nDate: April 14, 2027\nPrices should be good for 60 days.\nLn #  Part Description  Qty  Unit\n1  HEX BTS, M8 X 25  2,000  PIECES\n2  HEX CAP BOLTS, M12 X 40  2,000\n3  HEX NUT, M8  150\n4  FLT WASHERS, M16  400  PC\nVendor must confirm receipt of this request.\nAll shipments must include a packing slip."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 36.2,
+    "cost_usd": 0.057835,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

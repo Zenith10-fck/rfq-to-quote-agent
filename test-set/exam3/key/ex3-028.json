@@ -1,0 +1,112 @@
+{
+ "id": "ex3-028",
+ "format": "excel",
+ "customer_id": "C0017",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "leather gloves for drivers medium Hallbrook make 30 pair",
+   "qty": "30",
+   "uom": "PR",
+   "decision": "choose",
+   "item_id": "IT-10154",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 2,
+   "buyer_text": "leath. driver gloves size XL 30 pr",
+   "qty": "30",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10156",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "grinding wheels 2 pieces",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "size"
+   ],
+   "case": "missing_size",
+   "why": "what decides the item is not written: size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "silicone sealant grey 60 pieces",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10216",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 5,
+   "buyer_text": "chop saw wheels 14\" 5 off",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10118",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 6,
+   "buyer_text": "72-2550 PVC clear tubing 3/8\" 75 ft",
+   "qty": "75",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10252",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 7,
+   "buyer_text": "hi-vis safety vests XL 2",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10174",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "silicone joint sealant black 20 off",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10215",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 9,
+   "buyer_text": "cable ties, plastic 20\" black 4 bags",
+   "qty": "4",
+   "uom": "BG",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "length_not_stocked",
+   "why": "no active item has this length"
+  }
+ ]
+}

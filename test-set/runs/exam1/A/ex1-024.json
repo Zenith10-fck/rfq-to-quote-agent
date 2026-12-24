@@ -1,0 +1,289 @@
+{
+  "id": "ex1-024",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Ivan Sobol <isobol@redfern-packaging-systems.example>",
+  "subject": "Requirement list",
+  "date": "Wed, 20 Jan 2027 09:15:00 -0500",
+  "buyer_company": "Redfern Packaging Systems LLC",
+  "buyer_person": "Ivan Sobol",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | | 4 | doz | yellow 17oz marking spray paint",
+      "item_text": "yellow 17oz marking spray paint",
+      "context_text": "Seq | Reference | Volume | Per | Text",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "doz",
+      "qty": "4",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"seq\", \"reference\", \"volume\" and \"text\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "seq",
+        "reference",
+        "volume",
+        "text"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10221",
+          "description": "Marking paint yellow 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yellow",
+              "ours": "yellow",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "17oz",
+              "ours": "17 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour yellow, size 17 oz.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "18.16",
+          "line_total": "871.68",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "yellow 17oz marking spray paint | seq | reference | volume | per | text"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | IT-10077 | 6 | cartons | comp. connectors 3/4 in",
+      "item_text": "comp. connectors 3/4 in",
+      "context_text": "Seq | Reference | Volume | Per | Text",
+      "part_no": "IT-10077",
+      "qty_text": "6",
+      "uom_text": "cartons",
+      "qty": "6",
+      "uom": "CS",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"seq\", \"reference\", \"volume\" and \"text\" against the catalogue.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [
+        "seq",
+        "reference",
+        "volume",
+        "text"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10077",
+          "description": "Brass compression connector 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4 in",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 100,
+          "unit_price": "3.23",
+          "line_total": "1938.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "comp. connectors 3/4 in | seq | reference | volume | per | text | IT10077"
+    },
+    {
+      "n": 3,
+      "source_text": "3 | | 60 | | white 17 oz marking paint",
+      "item_text": "white 17 oz marking paint",
+      "context_text": "Seq | Reference | Volume | Per | Text",
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"seq\", \"reference\", \"volume\" and \"text\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "seq",
+        "reference",
+        "volume",
+        "text"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10220",
+          "description": "Marking paint white 17 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "white",
+              "ours": "white",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "17 oz",
+              "ours": "17 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour white, size 17 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "13.81",
+          "line_total": "828.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "white 17 oz marking paint | seq | reference | volume | per | text"
+    },
+    {
+      "n": 4,
+      "source_text": "4 | | 5 | pcs | quick disconnect plugs 1/4 in",
+      "item_text": "quick disconnect plugs 1/4 in",
+      "context_text": "Seq | Reference | Volume | Per | Text",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pcs",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"seq\", \"reference\", \"volume\" and \"text\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "seq",
+        "reference",
+        "volume",
+        "text"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10087",
+          "description": "Pneumatic quick coupler plug 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4 in",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.05",
+          "line_total": "10.25",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "quick disconnect plugs 1/4 in | seq | reference | volume | per | text"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "To whom it may concern,\n\nYou will find the list enclosed, let me know what it costs.\n\nBest,\nIvan Sobol\nRedfern Packaging Systems LLC\n(269) 555-0190"
+    },
+    {
+      "kind": "excel",
+      "name": "needs38663.xlsx, sheet Tabelle1",
+      "page": null,
+      "text": "[Tabelle1 row 1] Material needed\n[Tabelle1 row 3] Seq | Reference | Volume | Per | Text\n[Tabelle1 row 4] 1 |  | 4 | doz | yellow 17oz marking spray paint\n[Tabelle1 row 5] 2 | IT-10077 | 6 | cartons | comp. connectors 3/4 in\n[Tabelle1 row 6] 3 |  | 60 |  | white 17 oz marking paint\n[Tabelle1 row 7] 4 |  | 5 | pcs | quick disconnect plugs 1/4 in"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 15.2,
+    "cost_usd": 0.022811,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

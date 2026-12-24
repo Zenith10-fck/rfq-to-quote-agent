@@ -1,0 +1,127 @@
+{
+  "request": {
+    "id": "ex3-029",
+    "sender": "Deepak Kulkarni <deepak@quillfeather-printing-works.example>",
+    "subject": "Please quote",
+    "date": "Wed, 26 May 2027 03:56:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear team,\n\nI need a cost for these before the end of the week:\n\n– tee compression fitting, 3/4 inch : 5\n– ball valv., 1-1/4 inch, brass full port : 4\n– 30 pcs, shaft collr, 3/4 inch\n\nPlease tell me what is in stock and what has to be ordered in.\n\nBest regards,\nDeepak Kulkarni\nStorekeeper\nQuillfeather Printing Works\nTel. +1 616 555 0141\nSent from Outlook for Android",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "37f8d008afff7d4e17c01460797608550ab48f482d92fc5d422e1ca296a36e03",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Quillfeather Printing Works",
+        "buyer_person": "Deepak Kulkarni",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "before the end of the week",
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "– tee compression fitting, 3/4 inch : 5",
+            "context_text": null,
+            "item_text": "tee compression fitting, 3/4 inch",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": null,
+            "other_text": "–",
+            "plain_words": "Tee compression fitting, 3/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "– ball valv., 1-1/4 inch, brass full port : 4",
+            "context_text": null,
+            "item_text": "ball valv., 1-1/4 inch, brass full port",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": "–",
+            "plain_words": "Ball valve, 1-1/4 inch, brass, full port",
+            "word_meanings": [
+              {
+                "written": "valv.",
+                "meaning": "valve"
+              }
+            ]
+          },
+          {
+            "source_text": "30 pcs, shaft collr, 3/4 inch",
+            "context_text": null,
+            "item_text": "shaft collr, 3/4 inch",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Shaft collar, 3/4 inch",
+            "word_meanings": [
+              {
+                "written": "collr",
+                "meaning": "collar"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Dear team,",
+            "about_items": false
+          },
+          {
+            "text": "I need a cost for these before the end of the week:",
+            "about_items": false
+          },
+          {
+            "text": "Please tell me what is in stock and what has to be ordered in.",
+            "about_items": true
+          },
+          {
+            "text": "Best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Deepak Kulkarni",
+            "about_items": false
+          },
+          {
+            "text": "Storekeeper",
+            "about_items": false
+          },
+          {
+            "text": "Quillfeather Printing Works",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 616 555 0141",
+            "about_items": false
+          },
+          {
+            "text": "Sent from Outlook for Android",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 22.5,
+        "cost_usd": 0.030259,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

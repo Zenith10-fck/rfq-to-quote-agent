@@ -1,0 +1,310 @@
+{
+  "id": "dev-020",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0004",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Odette Marsh <o.marsh@kessler-machine-works.example>",
+  "subject": "Note from the night shift",
+  "date": "Fri, 11 Dec 2026 06:45:00 -0500",
+  "buyer_company": "KMW",
+  "buyer_person": "Odette Marsh",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0004",
+    "name": "Kessler Machine Works",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "o-rings dash 222 - 50 pcs",
+      "item_text": "o-rings dash 222",
+      "context_text": "We are out of:",
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "pcs",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10288",
+      "unit_price": "0.27",
+      "line_total": "13.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Material not written. We stock Buna-N only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10288",
+          "description": "O-ring Buna-N dash 222",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "Buna-N",
+              "status": "not_written"
+            },
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "dash 222",
+              "ours": "222",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 222. Not written: material (this is Buna-N).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.27",
+          "line_total": "13.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "o-rings dash 222 | we are out of:"
+    },
+    {
+      "n": 2,
+      "source_text": "electrical tape red - 6 rolls",
+      "item_text": "electrical tape red",
+      "context_text": "We are out of:",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "rolls",
+      "qty": "6",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10139",
+      "unit_price": "8.94",
+      "line_total": "53.64",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Width not written. We stock 3/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10139",
+          "description": "Electrical tape 3/4 in red",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "red",
+              "ours": "red",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour red. Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.94",
+          "line_total": "53.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "electrical tape red | we are out of:"
+    },
+    {
+      "n": 3,
+      "source_text": "electrical tape yellow - 6 rolls",
+      "item_text": "electrical tape yellow",
+      "context_text": "We are out of:",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "rolls",
+      "qty": "6",
+      "uom": "RL",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: colour yellow.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10138",
+          "description": "Electrical tape 3/4 in black",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yellow",
+              "ours": "black",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: colour (buyer wrote yellow, this is black). Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.22",
+          "line_total": "37.32",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10139",
+          "description": "Electrical tape 3/4 in red",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yellow",
+              "ours": "red",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: colour (buyer wrote yellow, this is red). Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.94",
+          "line_total": "53.64",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10140",
+          "description": "Electrical tape 3/4 in blue",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "yellow",
+              "ours": "blue",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: colour (buyer wrote yellow, this is blue). Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.98",
+          "line_total": "35.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "electrical tape yellow | we are out of:"
+    },
+    {
+      "n": 4,
+      "source_text": "strut channel - 4 pcs",
+      "item_text": "strut channel",
+      "context_text": "We are out of:",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "strut channel | we are out of:"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "67.14",
+    "auto": 2,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good morning,\nthe night shift left this on my desk. Can you quote it?\n\nOdette Marsh\nKMW"
+    },
+    {
+      "kind": "image",
+      "name": "nightshift.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 43.1,
+    "cost_usd": 0.065849,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "request": {
+    "id": "ex1-018",
+    "sender": "Farrah Dunne <fdunne@sablewood-cabinet.example>",
+    "subject": "Items for the workshop",
+    "date": "Fri, 15 Jan 2027 05:58:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey,\n\nSnapped this in the workshop, can you work out a price?\n\nFreight to our dock, usual terms.\n\nMany thanks in advance,\nFarrah Dunne\nSablewood Cabinet Co.\n(616) 555-0117",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "scan4650.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "03db2d8d633f7560b38a2e14311d24dc56f17d95041dc09319cd59df3d5c2b08",
+    "image_names": [
+      "scan4650.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Farrah Dunne",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "for Monday",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "roller chain #40 10 inch / 9 box",
+            "context_text": "for Monday",
+            "item_text": "roller chain #40 10 inch",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "box",
+            "other_text": null,
+            "plain_words": "Roller chain, size #40, 10 inch"
+          },
+          {
+            "source_text": "leather drivers gloves lg / 18 pr",
+            "context_text": "for Monday",
+            "item_text": "leather drivers gloves lg",
+            "part_no": null,
+            "qty_text": "18",
+            "uom_text": "pr",
+            "other_text": null,
+            "plain_words": "Leather drivers gloves, large"
+          },
+          {
+            "source_text": "rlr chain #50 10 inch / 3 cs",
+            "context_text": "for Monday",
+            "item_text": "rlr chain #50 10 inch",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "cs",
+            "other_text": null,
+            "plain_words": "Roller chain, size #50, 10 inch"
+          },
+          {
+            "source_text": "leather driver gloves medium / 6 pr",
+            "context_text": "for Monday",
+            "item_text": "leather driver gloves medium",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "pr",
+            "other_text": null,
+            "plain_words": "Leather driver gloves, medium"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 19.4,
+        "cost_usd": 0.032137,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Farrah Dunne",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "roller chain #40 10 inch / 9 box",
+            "context_text": "for Monday",
+            "item_text": "roller chain #40 10 inch",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "box",
+            "other_text": null,
+            "plain_words": "Roller chain, #40, 10 inch, 9 boxes"
+          },
+          {
+            "source_text": "leather drivers gloves lg / 18 pr",
+            "context_text": "for Monday",
+            "item_text": "leather drivers gloves lg",
+            "part_no": null,
+            "qty_text": "18",
+            "uom_text": "pr",
+            "other_text": null,
+            "plain_words": "Leather driver's gloves, size large, 18 pairs"
+          },
+          {
+            "source_text": "rlr chain #50 10 inch / 3 cs",
+            "context_text": "for Monday",
+            "item_text": "rlr chain #50 10 inch",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "cs",
+            "other_text": null,
+            "plain_words": "Roller chain, #50, 10 inch, 3 cases"
+          },
+          {
+            "source_text": "leather driver gloves medium / 6 pr",
+            "context_text": "for Monday",
+            "item_text": "leather driver gloves medium",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "pr",
+            "other_text": null,
+            "plain_words": "Leather driver gloves, medium, 6 pairs"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 21.8,
+        "cost_usd": 0.036071,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "request": {
+    "id": "ex2-018",
+    "sender": "Liesel Brandt <liesel.brandt@halvorsen-marine-repair.example>",
+    "subject": "Your best offer",
+    "date": "Mon, 15 Mar 2027 04:19:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear Sir/Madam,\n\nHere comes the monthly file.\n\nIf you cannot make the date, say so please.\n\nYours truly\nLiesel Brandt\nHalvorsen Marine Repair LLC\nPh. 616.555.0158\nThink twice before you print this mail.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "wants_35408.pdf",
+        "text": "Halvorsen Marine Repair LLC  Works order materials\nPh. 616.555.0158\nDoc: 35408-A\nDated: 15.03.2027\nIdent  Wares  UOI  Pieces/Amt\nquick coupler .5\"  off  3\nstepped drill bits 1/4 thru 3/4  piece  3\nHM6665  60\nairline coupler sockets 0.375\"  nos  5\nstepped drill bits  nos  between 10\nand 20\nGoods to be marked with our indent number.\nLate offers are not opened.",
+        "other_order": "Halvorsen Marine Repair LLC\nPh. 616.555.0158\nWorks order materials\nDoc: 35408-A\nDated: 15.03.2027\nIdent\nWares\nUOI\nPieces/Amt\nquick coupler .5\"\noff\n3\nstepped drill bits 1/4 thru 3/4\npiece\n3\nHM6665\n60\nairline coupler sockets 0.375\"\nnos\n5\nstepped drill bits\nnos\nbetween 10\nand 20\nGoods to be marked with our indent number.\nLate offers are not opened.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "15ce3ac645ccc380bb18fc3e476028c2e812c4816df173dd5fd41ca89ab30a4d",
+    "image_names": [
+      "wants_35408.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine Repair LLC",
+        "buyer_person": "Liesel Brandt",
+        "is_request": true,
+        "reference": "35408-A",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "quick coupler .5\"  off  3",
+            "context_text": null,
+            "item_text": "quick coupler .5\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "quick coupler, 0.5 inch"
+          },
+          {
+            "source_text": "stepped drill bits 1/4 thru 3/4  piece  3",
+            "context_text": null,
+            "item_text": "stepped drill bits 1/4 thru 3/4",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "stepped drill bits, 1/4 inch through 3/4 inch"
+          },
+          {
+            "source_text": "HM6665  60",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "HM6665",
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": null
+          },
+          {
+            "source_text": "airline coupler sockets 0.375\"  nos  5",
+            "context_text": null,
+            "item_text": "airline coupler sockets 0.375\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "airline coupler sockets, 0.375 inch"
+          },
+          {
+            "source_text": "stepped drill bits  nos  between 10 and 20",
+            "context_text": null,
+            "item_text": "stepped drill bits",
+            "part_no": null,
+            "qty_text": "between 10 and 20",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "stepped drill bits"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 33.9,
+        "cost_usd": 0.052685,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

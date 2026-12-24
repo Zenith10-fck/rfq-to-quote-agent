@@ -1,0 +1,101 @@
+{
+ "id": "ex2-027",
+ "format": "email",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "wdg anchors .5\"x7\" Qty: 35 off",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "length_not_stocked",
+   "why": "no active item has this length"
+  },
+  {
+   "n": 2,
+   "buyer_text": "bearing 6204 sealed Qty: 60 pieces",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10272",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "work gloves, nitrile coated Qty: 24 pairs - urgent, line is down",
+   "qty": "24",
+   "uom": "PR",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "glove_size"
+   ],
+   "case": "missing_glove_size",
+   "why": "what decides the item is not written: glove_size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "ball bearing 6208-2RS Qty: 35",
+   "qty": "35",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10275",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "ball-brgs 6202-2RS Qty: 20 off",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10270",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "set scr. collars 1\" Qty: 2 off",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10291",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "1/8 NPT lubrication nipples Qty: 60 ea. (for machine 4)",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "angle"
+   ],
+   "case": "missing_angle",
+   "why": "what decides the item is not written: angle"
+  },
+  {
+   "n": 8,
+   "buyer_text": "IT-10185: cobalt twist drills .5\" Qty: 35 pcs",
+   "qty": "35",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10186",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  }
+ ]
+}

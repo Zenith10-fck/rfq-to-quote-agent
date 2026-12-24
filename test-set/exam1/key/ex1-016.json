@@ -1,0 +1,64 @@
+{
+ "id": "ex1-016",
+ "format": "email",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "8 bx shaft collars, 3/4 bore, two-piece",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "choose",
+   "item_id": "IT-10290",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 2,
+   "buyer_text": "4 pcs flap dscs, 4-1/2, grit 80",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "grit_not_stocked",
+   "why": "no active item has this grit"
+  },
+  {
+   "n": 3,
+   "buyer_text": "15 nos of flap disks, 4-1/2, grit 60",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10113",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "60 pcs bearings, 6208-2RS1",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10275",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "2 ctn of oil dry",
+   "qty": "2",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10295",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

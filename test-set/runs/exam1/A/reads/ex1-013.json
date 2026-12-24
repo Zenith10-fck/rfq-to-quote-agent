@@ -1,0 +1,93 @@
+{
+  "request": {
+    "id": "ex1-013",
+    "sender": "Conrad Yeo <conrad.yeo@halvorsen-marine-repair.example>",
+    "subject": "Pricing request",
+    "date": "Tue, 12 Jan 2027 17:50:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Greetings,\n\nYou will find the list enclosed, let me know what it costs.\n\nLead time would be good to know too.\n\nRegards,\nConrad Yeo\nHalvorsen Marine Repair LLC",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "Book58642.xlsx, sheet stock",
+        "text": "[stock row 1] Shop supplies Q1\n[stock row 3] status: open\n[stock row 4] Pos | Item code | Volume | Per | Article\n[stock row 5] 1 |  | 48 | pairs | lthr driver gloves, size XL\n[stock row 6] 2 | IT-10260 | 25 | feet | galv wire rope, 1/8 in\n[stock row 7] 3 |  | 100 | feet | galvanized wire rope, 1/4 in\n[stock row 8] 4 |  | 5 | pc | bimetal holesaws",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "6681484c693828da23cd7b68c278f5498273c0566336c7fac83f5f7d79b19348",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine Repair LLC",
+        "buyer_person": "Conrad Yeo",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 |  | 48 | pairs | lthr driver gloves, size XL",
+            "context_text": null,
+            "item_text": "lthr driver gloves, size XL",
+            "part_no": null,
+            "qty_text": "48",
+            "uom_text": "pairs",
+            "other_text": "1",
+            "plain_words": "leather driver gloves, size extra large"
+          },
+          {
+            "source_text": "2 | IT-10260 | 25 | feet | galv wire rope, 1/8 in",
+            "context_text": null,
+            "item_text": "galv wire rope, 1/8 in",
+            "part_no": "IT-10260",
+            "qty_text": "25",
+            "uom_text": "feet",
+            "other_text": "2",
+            "plain_words": "galvanized wire rope, 1/8 inch"
+          },
+          {
+            "source_text": "3 |  | 100 | feet | galvanized wire rope, 1/4 in",
+            "context_text": null,
+            "item_text": "galvanized wire rope, 1/4 in",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "feet",
+            "other_text": "3",
+            "plain_words": "galvanized wire rope, 1/4 inch"
+          },
+          {
+            "source_text": "4 |  | 5 | pc | bimetal holesaws",
+            "context_text": null,
+            "item_text": "bimetal holesaws",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pc",
+            "other_text": "4",
+            "plain_words": "bimetal hole saws"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 16.1,
+        "cost_usd": 0.022023,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

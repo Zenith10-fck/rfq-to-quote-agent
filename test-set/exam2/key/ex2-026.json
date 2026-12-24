@@ -1,0 +1,77 @@
+{
+ "id": "ex2-026",
+ "format": "pdf",
+ "customer_id": "C0015",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "arc welding electrodes 5/32 inches type 7018 lb 10",
+   "qty": "10",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10232",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "arc rods 3/32 inches type 7018 lbs 20",
+   "qty": "20",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10230",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "connectors, compression 3/4 inches dozen 8",
+   "qty": "8",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10077",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "straight male JIC adaptor size -12 pcs 10",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10083",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "socket cap head screws M12 by 60mm off 150",
+   "qty": "150",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "length_not_stocked",
+   "why": "no active item has this length"
+  },
+  {
+   "n": 6,
+   "buyer_text": "connectors, compression 1/2 inches dz 2",
+   "qty": "2",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10076",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

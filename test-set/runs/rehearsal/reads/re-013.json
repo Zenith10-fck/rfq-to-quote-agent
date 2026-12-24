@@ -1,0 +1,175 @@
+{
+  "request": {
+    "id": "re-013",
+    "sender": "Curtis Mabry <curtis@maplewick-furniture.example>",
+    "subject": "Quote needed - line down",
+    "date": "Wed, 14 Apr 2027 21:23:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello,\n\nList is attached, please quote when you get a chance.\n\nOne note, all of the hardware on there is 304 stainless.\n\nLet me know the lead time and what shipping would run us.\n\nAppreciate it,\nCurtis Mabry\nMaplewick Furniture Mfg.\n419-555-0181 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "quote_request_58869.pdf",
+        "text": "Maplewick Furniture Mfg.  Storeroom Requisition\n419-555-0181 cell\nWork Order: WO58869\nDate: April 14, 2027\nPrices should be good for 60 days.\nLn #  Part Description  Qty  Unit\n1  HEX BTS, M8 X 25  2,000  PIECES\n2  HEX CAP BOLTS, M12 X 40  2,000\n3  HEX NUT, M8  150\n4  FLT WASHERS, M16  400  PC\nVendor must confirm receipt of this request.\nAll shipments must include a packing slip.",
+        "other_order": "Maplewick Furniture Mfg.\n419-555-0181 cell\nStoreroom Requisition\nWork Order: WO58869\nDate: April 14, 2027\nPrices should be good for 60 days.\nLn #\nPart Description\nQty\nUnit\n1\nHEX BTS, M8 X 25\n2,000\nPIECES\n2\nHEX CAP BOLTS, M12 X 40\n2,000\n3\nHEX NUT, M8\n150\n4\nFLT WASHERS, M16\n400\nPC\nVendor must confirm receipt of this request.\nAll shipments must include a packing slip.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "d321d294f3b9285da8af9a45ed09fc4bc4cf2d794c2426bbd7ca1dfc91960d9a",
+    "image_names": [
+      "quote_request_58869.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Maplewick Furniture Mfg.",
+        "buyer_person": "Curtis Mabry",
+        "is_request": true,
+        "reference": "WO58869",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1  HEX BTS, M8 X 25  2,000  PIECES",
+            "context_text": "One note, all of the hardware on there is 304 stainless.",
+            "item_text": "HEX BTS, M8 X 25",
+            "part_no": null,
+            "qty_text": "2,000",
+            "uom_text": "PIECES",
+            "other_text": "1",
+            "plain_words": "Hex bolts, M8 x 25, 304 stainless steel",
+            "word_meanings": [
+              {
+                "written": "BTS",
+                "meaning": "BOLTS"
+              }
+            ]
+          },
+          {
+            "source_text": "2  HEX CAP BOLTS, M12 X 40  2,000",
+            "context_text": "One note, all of the hardware on there is 304 stainless.",
+            "item_text": "HEX CAP BOLTS, M12 X 40",
+            "part_no": null,
+            "qty_text": "2,000",
+            "uom_text": null,
+            "other_text": "2",
+            "plain_words": "Hex cap bolts, M12 x 40, 304 stainless steel",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3  HEX NUT, M8  150",
+            "context_text": "One note, all of the hardware on there is 304 stainless.",
+            "item_text": "HEX NUT, M8",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": null,
+            "other_text": "3",
+            "plain_words": "Hex nut, M8, 304 stainless steel",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4  FLT WASHERS, M16  400  PC",
+            "context_text": "One note, all of the hardware on there is 304 stainless.",
+            "item_text": "FLT WASHERS, M16",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "PC",
+            "other_text": "4",
+            "plain_words": "Flat washers, M16, 304 stainless steel",
+            "word_meanings": [
+              {
+                "written": "FLT",
+                "meaning": "FLAT"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Quote needed - line down",
+            "about_items": false
+          },
+          {
+            "text": "List is attached, please quote when you get a chance.",
+            "about_items": false
+          },
+          {
+            "text": "One note, all of the hardware on there is 304 stainless.",
+            "about_items": true
+          },
+          {
+            "text": "Let me know the lead time and what shipping would run us.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Curtis Mabry",
+            "about_items": false
+          },
+          {
+            "text": "Maplewick Furniture Mfg.",
+            "about_items": false
+          },
+          {
+            "text": "419-555-0181 cell",
+            "about_items": false
+          },
+          {
+            "text": "Maplewick Furniture Mfg.  Storeroom Requisition",
+            "about_items": false
+          },
+          {
+            "text": "419-555-0181 cell",
+            "about_items": false
+          },
+          {
+            "text": "Work Order: WO58869",
+            "about_items": false
+          },
+          {
+            "text": "Date: April 14, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Prices should be good for 60 days.",
+            "about_items": false
+          },
+          {
+            "text": "Ln #  Part Description  Qty  Unit",
+            "about_items": false
+          },
+          {
+            "text": "Vendor must confirm receipt of this request.",
+            "about_items": false
+          },
+          {
+            "text": "All shipments must include a packing slip.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 36.2,
+        "cost_usd": 0.057835,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

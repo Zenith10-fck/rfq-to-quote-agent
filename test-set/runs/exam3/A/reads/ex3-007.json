@@ -1,0 +1,186 @@
+{
+  "request": {
+    "id": "ex3-007",
+    "sender": "Lachlan Whitford <lwhitford@quillfeather-printing-works.example>",
+    "subject": "Supplies for site, prices please",
+    "date": "Thu, 06 May 2027 20:59:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi guys,\n\nEnclosed is our enquiry for the coming month.\n\nWas good to meet your driver last time.\n\nThank you and best regards,\nLachlan Whitford\nQuillfeather Printing Works\nPlease consider the environment before printing.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "consumables_May_3368.xlsx, sheet Enquiry list",
+        "text": "[Enquiry list row 1] ENQUIRY FOR CONSUMABLES\n[Enquiry list row 2] Prepared by stores\n[Enquiry list row 4] Item | Quantity req | UoM | Material\n[Enquiry list row 5] Workshop\n[Enquiry list row 6] 1 | 400 | pieces | washers, M8, BZP\n[Enquiry list row 7] 2 | 35 | ea | 61-2776\n[Enquiry list row 9] Stores\n[Enquiry list row 10] 3 | 5 | pieces | 59-8613 MIG wire for welding, .035, 33 lbs spool\n[Enquiry list row 11] 4 | 100 | mtr | PU pneumatic tubing, 0.375\" OD, black\n[Enquiry list row 12] 5 | 4 | ea | MIG wire, 0.030\", 33 lbs spool\n[Enquiry list row 14] Please return by email",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "d5184f471da9104a02e98c314066dfea3d012ab942b48131ce70256e4b8ae643",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Quillfeather Printing Works",
+        "buyer_person": "Lachlan Whitford",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "1 | 400 | pieces | washers, M8, BZP",
+            "context_text": null,
+            "item_text": "washers, M8, BZP",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": "pieces",
+            "other_text": "1",
+            "plain_words": "washers, M8 size, bright zinc plated",
+            "word_meanings": [
+              {
+                "written": "BZP",
+                "meaning": "Bright Zinc Plated"
+              }
+            ]
+          },
+          {
+            "source_text": "2 | 35 | ea | 61-2776",
+            "context_text": null,
+            "item_text": "61-2776",
+            "part_no": "61-2776",
+            "qty_text": "35",
+            "uom_text": "ea",
+            "other_text": "2",
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "3 | 5 | pieces | 59-8613 MIG wire for welding, .035, 33 lbs spool",
+            "context_text": null,
+            "item_text": "MIG wire for welding, .035, 33 lbs spool",
+            "part_no": "59-8613",
+            "qty_text": "5",
+            "uom_text": "pieces",
+            "other_text": "3",
+            "plain_words": "MIG welding wire, 0.035 inch diameter, 33 lbs spool",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "Metal Inert Gas"
+              }
+            ]
+          },
+          {
+            "source_text": "4 | 100 | mtr | PU pneumatic tubing, 0.375\" OD, black",
+            "context_text": null,
+            "item_text": "PU pneumatic tubing, 0.375\" OD, black",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "mtr",
+            "other_text": "4",
+            "plain_words": "polyurethane pneumatic tubing, 0.375 inch outer diameter, black",
+            "word_meanings": [
+              {
+                "written": "PU",
+                "meaning": "Polyurethane"
+              },
+              {
+                "written": "OD",
+                "meaning": "Outer Diameter"
+              }
+            ]
+          },
+          {
+            "source_text": "5 | 4 | ea | MIG wire, 0.030\", 33 lbs spool",
+            "context_text": null,
+            "item_text": "MIG wire, 0.030\", 33 lbs spool",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "ea",
+            "other_text": "5",
+            "plain_words": "MIG welding wire, 0.030 inch diameter, 33 lbs spool",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "Metal Inert Gas"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "ENQUIRY FOR CONSUMABLES",
+            "about_items": false
+          },
+          {
+            "text": "Prepared by stores",
+            "about_items": false
+          },
+          {
+            "text": "Item | Quantity req | UoM | Material",
+            "about_items": false
+          },
+          {
+            "text": "Workshop",
+            "about_items": false
+          },
+          {
+            "text": "Stores",
+            "about_items": false
+          },
+          {
+            "text": "Please return by email",
+            "about_items": false
+          },
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "Enclosed is our enquiry for the coming month.",
+            "about_items": false
+          },
+          {
+            "text": "Was good to meet your driver last time.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you and best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Lachlan Whitford",
+            "about_items": false
+          },
+          {
+            "text": "Quillfeather Printing Works",
+            "about_items": false
+          },
+          {
+            "text": "Please consider the environment before printing.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 37.4,
+        "cost_usd": 0.068055,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

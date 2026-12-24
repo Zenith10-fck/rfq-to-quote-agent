@@ -1,0 +1,116 @@
+{
+  "request": {
+    "id": "ex2-023",
+    "sender": "Ximena Duarte <xduarte@copperline-electric-contractors.example>",
+    "subject": "Need your rates",
+    "date": "Thu, 18 Mar 2027 10:33:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "G'day,\n\nzinc - no substitutes:\n=> 75 NOS - WASHERS, FLAT M8\n=> 1000 NOS - HEXBOLTS M8*40\n=> 250 PIECE - HEXNUTS M16\n\nBlock two:\n=> 3 EACH - .75\" CMP TEES\n=> .5\"*2\" BRASS PIPE NIPS -- 35\n=> 9 DOZEN - HSS BITS 3/16\"\n=> .125\" ARC WELDING ELECTRODES E-7018; 5 PIECES\n\nCollection by our own driver is possible.\n\nRespectfully\nXimena Duarte\nProcurement executive\nCopperline Electric",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "3b6de0f144ba1010054a72656f62abe26b08ecac8d32e6650debe6de11a02372",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Copperline Electric",
+        "buyer_person": "Ximena Duarte",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "=> 75 NOS - WASHERS, FLAT M8",
+            "context_text": "zinc - no substitutes:",
+            "item_text": "WASHERS, FLAT M8",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "NOS",
+            "other_text": null,
+            "plain_words": "Flat washers, M8, zinc, no substitutes"
+          },
+          {
+            "source_text": "=> 1000 NOS - HEXBOLTS M8*40",
+            "context_text": "zinc - no substitutes:",
+            "item_text": "HEXBOLTS M8*40",
+            "part_no": null,
+            "qty_text": "1000",
+            "uom_text": "NOS",
+            "other_text": null,
+            "plain_words": "Hex bolts, M8 x 40mm, zinc, no substitutes"
+          },
+          {
+            "source_text": "=> 250 PIECE - HEXNUTS M16",
+            "context_text": "zinc - no substitutes:",
+            "item_text": "HEXNUTS M16",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "PIECE",
+            "other_text": null,
+            "plain_words": "Hex nuts, M16, zinc, no substitutes"
+          },
+          {
+            "source_text": "=> 3 EACH - .75\" CMP TEES",
+            "context_text": "Block two:",
+            "item_text": ".75\" CMP TEES",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "EACH",
+            "other_text": null,
+            "plain_words": "0.75 inch CMP tees"
+          },
+          {
+            "source_text": "=> .5\"*2\" BRASS PIPE NIPS -- 35",
+            "context_text": "Block two:",
+            "item_text": ".5\"*2\" BRASS PIPE NIPS",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": null,
+            "other_text": "--",
+            "plain_words": "0.5 inch x 2 inch brass pipe nipples"
+          },
+          {
+            "source_text": "=> 9 DOZEN - HSS BITS 3/16\"",
+            "context_text": "Block two:",
+            "item_text": "HSS BITS 3/16\"",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "DOZEN",
+            "other_text": null,
+            "plain_words": "High speed steel (HSS) drill bits, 3/16 inch"
+          },
+          {
+            "source_text": "=> .125\" ARC WELDING ELECTRODES E-7018; 5 PIECES",
+            "context_text": "Block two:",
+            "item_text": ".125\" ARC WELDING ELECTRODES E-7018",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "PIECES",
+            "other_text": ";",
+            "plain_words": "0.125 inch arc welding electrodes, E-7018"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 40.9,
+        "cost_usd": 0.049191,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

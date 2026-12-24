@@ -1,0 +1,365 @@
+{
+  "id": "ex3-011",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0016",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Johan Pretorius <jpretorius@brightwater-tool-die.example>",
+  "subject": "RFQ workshop consumables May",
+  "date": "Tue, 11 May 2027 00:42:00 -0500",
+  "buyer_company": "Brightwater Tool & Die LLC",
+  "buyer_person": "Johan Pretorius",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0016",
+    "name": "Brightwater Tool & Die LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "Our fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and 20 lbs floor sweep compound.",
+      "item_text": "brass h/barbs 5/8\"X1/4 NPT asked",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pcs",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"asked\" against the catalogue.",
+      "notes": [
+        "Read \"h/barbs\" as \"hose barbs\"."
+      ],
+      "unknown_words": [
+        "asked"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10103",
+          "description": "Brass hose barb 5/8 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "5/8\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1/4 npt",
+              "ours": "1/4 NPT",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: hose size 5/8 in, thread size 1/4 NPT.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.54",
+          "line_total": "12.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass h/barbs 5/8\"x1/4 npt asked"
+    },
+    {
+      "n": 2,
+      "source_text": "Our fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and 20 lbs floor sweep compound.",
+      "item_text": "floor sweep compound asked",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "lbs",
+      "qty": "20",
+      "uom": "LB",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"asked\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "asked"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10294",
+          "description": "Floor sweep compound",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "1.44",
+          "line_total": "28.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "floor sweep compound asked"
+    },
+    {
+      "n": 3,
+      "source_text": "I would also like a price for 4 pack of brass hose barbs 1/2\"X1/4\" NPT.",
+      "item_text": "brass hose barbs 1/2\"X1/4\" NPT",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "pack",
+      "qty": "4",
+      "uom": "PK",
+      "decision": "auto",
+      "item_id": "IT-10102",
+      "unit_price": "2.23",
+      "line_total": "89.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10102",
+          "description": "Brass hose barb 1/2 in x 1/4 NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "barb",
+              "label": "hose size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "npt",
+              "label": "thread size",
+              "written": "1/4\" npt",
+              "ours": "1/4 NPT",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: hose size 1/2 in, thread size 1/4 NPT.",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 10,
+          "unit_price": "2.23",
+          "line_total": "89.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass hose barbs 1/2\"x1/4\" npt"
+    },
+    {
+      "n": 4,
+      "source_text": "The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.",
+      "item_text": "tape rolls for masking 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15-20",
+      "uom_text": "rls",
+      "qty": null,
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "\"15-20\" is not one plain quantity.",
+      "notes": [
+        "Roll length not written. We stock 60 yd only."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.73",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"15-20\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "tape rolls for masking 2\""
+    },
+    {
+      "n": 5,
+      "source_text": "The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.",
+      "item_text": "zerk grease nipples 1/8 NPT strgt",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "dozen",
+      "qty": "6",
+      "uom": "DZ",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Grease fitting: the angle is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "angle"
+      ],
+      "ask_values": {
+        "angle": [
+          "straight",
+          "45 deg"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10105",
+          "description": "Grease fitting 1/8 NPT straight",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": null,
+              "ours": "straight",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Not written: angle (this is straight).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.28",
+          "line_total": "20.16",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10106",
+          "description": "Grease fitting 1/8 NPT 45 deg",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/8 npt",
+              "ours": "1/8 NPT",
+              "status": "agree"
+            },
+            {
+              "attribute": "angle",
+              "label": "angle",
+              "written": null,
+              "ours": "45 deg",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/8 NPT. Not written: angle (this is 45 deg).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.39",
+          "line_total": "28.08",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "zerk grease nipples 1/8 npt strgt"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "89.20",
+    "auto": 1,
+    "choose": 2,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day to you,\n\nOur fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and 20 lbs floor sweep compound. I would also like a price for 4 pack of brass hose barbs 1/2\"X1/4\" NPT. The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.\n\nDelivery to the yard as usual, gate closes at four.\n\nBest regards,\nJohan Pretorius\nStorekeeper\nBrightwater Tool & Die LLC\nTel. +1 608 555 0141"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 48.6,
+    "cost_usd": 0.059465,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

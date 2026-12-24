@@ -1,0 +1,92 @@
+{
+ "id": "ex1-011",
+ "format": "pdf",
+ "customer_id": "C0016",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "IT-10056 threaded rods M16x1 m 16 each",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10057",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 2,
+   "buyer_text": "M12x1 meter threaded rods 60 pieces",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10056",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 3,
+   "buyer_text": "100R2 hydr hose .75\" 150 ft",
+   "qty": "150",
+   "uom": "FT",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 4,
+   "buyer_text": "nitrile dipped work gloves 6 pr",
+   "qty": "6",
+   "uom": "PR",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "glove_size"
+   ],
+   "case": "missing_glove_size",
+   "why": "what decides the item is not written: glove_size"
+  },
+  {
+   "n": 5,
+   "buyer_text": "hydraulic hose .375\" R2 300 feet",
+   "qty": "300",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10266",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "zn HHCS M8 2,000 pcs",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "length"
+   ],
+   "case": "missing_length",
+   "why": "what decides the item is not written: length"
+  },
+  {
+   "n": 7,
+   "buyer_text": "M8 SHCS 150 pcs",
+   "qty": "150",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "length"
+   ],
+   "case": "missing_length",
+   "why": "what decides the item is not written: length"
+  }
+ ]
+}

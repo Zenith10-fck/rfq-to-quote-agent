@@ -1,0 +1,316 @@
+{
+  "id": "dev-002",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0004",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Raymond Pike <rpike@kessler-machine-works.example>",
+  "subject": "Bearings for the gearbox rebuild",
+  "date": "Tue, 17 Nov 2026 10:40:00 -0500",
+  "buyer_company": "Kessler Machine Works",
+  "buyer_person": "Raymond Pike",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0004",
+    "name": "Kessler Machine Works",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as 20 pcs of the 6200-2RS bearing.",
+      "item_text": "bearings 6206 sealed",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": null,
+      "qty": "40",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10274",
+      "unit_price": "9.54",
+      "line_total": "381.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10274",
+          "description": "Ball bearing 6206-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6206",
+              "ours": "6206",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "sealed",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6206, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.54",
+          "line_total": "381.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearings 6206 sealed"
+    },
+    {
+      "n": 2,
+      "source_text": "We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as 20 pcs of the 6200-2RS bearing.",
+      "item_text": "6200-2RS bearing",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10268",
+      "unit_price": "4.33",
+      "line_total": "86.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10268",
+          "description": "Ball bearing 6200-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6200",
+              "ours": "6200",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": "2rs",
+              "ours": "2RS",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number 6200, seal 2RS.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.33",
+          "line_total": "86.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "6200-2rs bearing"
+    },
+    {
+      "n": 3,
+      "source_text": "My fitter also asked for a bearing 6201, 6 pcs while we are at it.",
+      "item_text": "bearing 6201 asked",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "pcs",
+      "qty": "6",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Ball bearing: the seal is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "seal"
+      ],
+      "ask_values": {
+        "seal": [
+          "2RS"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10269",
+          "description": "Ball bearing 6201-2RS",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "6201",
+              "ours": "6201",
+              "status": "agree"
+            },
+            {
+              "attribute": "seal",
+              "label": "seal",
+              "written": null,
+              "ours": "2RS",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 6201. Not written: seal (this is 2RS).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.84",
+          "line_total": "41.04",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bearing 6201 asked"
+    },
+    {
+      "n": 4,
+      "source_text": "One more thing, we have an old compressor here that takes 2 V-belts, size A48. Do you still carry those?",
+      "item_text": "V-belts, size A48",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "V-belt A48 fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10276",
+          "description": "V-belt A30",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a48",
+              "ours": "A30",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: belt number (buyer wrote a48, this is A30).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.83",
+          "line_total": "15.66",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10277",
+          "description": "V-belt A36",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a48",
+              "ours": "A36",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: belt number (buyer wrote a48, this is A36).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.02",
+          "line_total": "12.04",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10279",
+          "description": "V-belt A54",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a48",
+              "ours": "A54",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: belt number (buyer wrote a48, this is A54).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.73",
+          "line_total": "13.46",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "v-belts, size a48"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "468.20",
+    "auto": 2,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello Northgate team,\n\nHope you had a good weekend. We are rebuilding two gearboxes next month and I will need 40 bearings 6206 sealed as well as 20 pcs of the 6200-2RS bearing. My fitter also asked for a bearing 6201, 6 pcs while we are at it.\n\nOne more thing, we have an old compressor here that takes 2 V-belts, size A48. Do you still carry those?\n\nKind regards,\nRaymond Pike\nMaintenance lead, Kessler Machine Works"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 57.2,
+    "cost_usd": 0.065877,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

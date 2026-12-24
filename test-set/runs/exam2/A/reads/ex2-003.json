@@ -1,0 +1,106 @@
+{
+  "request": {
+    "id": "ex2-003",
+    "sender": "Agnieszka Wrobel <agnieszka.wrobel@copperline-electric-contractors.example>",
+    "subject": "Tender for consumables",
+    "date": "Tue, 02 Mar 2027 17:34:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good evening,\n\nI help out at another firm this month, the paperwork should carry the name you see at the end.\n\nWe are comparing three suppliers. Our wants are:\n\nhi-vis waistcoats sz 2xl\n    qty: 60 nos\n\nextra large hi vis waistcoats\n    qty: 5 dz\n\ns/drilling screws no 12 x 1in\n    qty: 250 pieces\n\nwdg anchors 1/2in x 5 1/2in eta approved\n    qty: 5 nos\n\nsplit cotters 5/32in x 2in\n    qty: 4 piece\n\npins, cotter 3/16in x 2 1/2in\n    qty: 5 off\n\nThe kids have the flu, so forgive any mistakes!\n\nWarm regards\nAgnieszka Wrobel\nFennimore Auto Body Supply\nPh. 812.555.0129",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "b6d06f157d6ab48b84d912678b488be66148f851b5847e06cbae60edd836eeeb",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "{\"value\": \"Fennimore Auto Body Supply\"}",
+        "buyer_person": "Agnieszka Wrobel",
+        "reference": null,
+        "reply_by": null,
+        "is_request": true,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "hi-vis waistcoats sz 2xl\n    qty: 60 nos",
+            "context_text": null,
+            "item_text": "hi-vis waistcoats sz 2xl",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "Hi-visibility waistcoat, size 2XL"
+          },
+          {
+            "source_text": "extra large hi vis waistcoats\n    qty: 5 dz",
+            "context_text": null,
+            "item_text": "extra large hi vis waistcoats",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "Extra large hi-visibility waistcoats"
+          },
+          {
+            "source_text": "s/drilling screws no 12 x 1in\n    qty: 250 pieces",
+            "context_text": null,
+            "item_text": "s/drilling screws no 12 x 1in",
+            "part_no": null,
+            "qty_text": "250",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "Self-drilling screws, No. 12 x 1 inch"
+          },
+          {
+            "source_text": "wdg anchors 1/2in x 5 1/2in eta approved\n    qty: 5 nos",
+            "context_text": null,
+            "item_text": "wdg anchors 1/2in x 5 1/2in eta approved",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "Wedge anchors, 1/2 inch x 5 1/2 inch, ETA approved"
+          },
+          {
+            "source_text": "split cotters 5/32in x 2in\n    qty: 4 piece",
+            "context_text": null,
+            "item_text": "split cotters 5/32in x 2in",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "Split cotter pins, 5/32 inch x 2 inch"
+          },
+          {
+            "source_text": "pins, cotter 3/16in x 2 1/2in\n    qty: 5 off",
+            "context_text": null,
+            "item_text": "pins, cotter 3/16in x 2 1/2in",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "Cotter pins, 3/16 inch x 2 1/2 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 17.4,
+        "cost_usd": 0.025461,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

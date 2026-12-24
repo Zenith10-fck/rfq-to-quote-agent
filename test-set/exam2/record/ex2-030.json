@@ -1,0 +1,230 @@
+{
+ "id": "ex2-030",
+ "contact": "Chidi Anozie",
+ "company": "Thornbury Steel",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "HX HD BOLTS M12 X 60MM -- 1000 NOS"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HX HD BOLTS",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "60",
+     "as": "60MM"
+    }
+   },
+   "number": null,
+   "qty_text": "1000",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10013"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "BLADES FOR HACKSAW 32 TEETH PER INCH; 8 EA."
+   ],
+   "families": [
+    "hacksaw_blade"
+   ],
+   "words": [
+    {
+     "as": "BLADES FOR HACKSAW",
+     "families": [
+      "hacksaw_blade"
+     ]
+    }
+   ],
+   "attrs": {
+    "tpi": {
+     "value": "32",
+     "as": "32 TEETH PER INCH"
+    }
+   },
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "EA.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10197"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "TIES, CABLE 14IN BLK.; 300 PCS"
+   ],
+   "families": [
+    "cable_tie"
+   ],
+   "words": [
+    {
+     "as": "TIES, CABLE",
+     "families": [
+      "cable_tie"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "14",
+     "as": "14IN"
+    },
+    "color": {
+     "value": "black",
+     "as": "BLK."
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10243"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "INSUL. TAPE WHITE COLOUR QUELLMARK BRAND; 9 PKG"
+   ],
+   "families": [
+    "electrical_tape"
+   ],
+   "words": [
+    {
+     "as": "INSUL. TAPE",
+     "families": [
+      "electrical_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "white",
+     "as": "WHITE COLOUR"
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "PKG",
+   "pack": null,
+   "unknown": [
+    "QUELLMARK BRAND"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10141"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "ZERK NIPPLES 1/8 NPT 90DEG; 20 PIECE"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "ZERK NIPPLES",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    },
+    "angle": {
+     "value": "90 deg",
+     "as": "90DEG"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "PIECE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10107"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "HEX CAP SCREW M12 X 60MM; 120 OFF"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX CAP SCREW",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "60",
+     "as": "60MM"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "OFF",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10013"
+  }
+ ],
+ "drawn_text": null
+}

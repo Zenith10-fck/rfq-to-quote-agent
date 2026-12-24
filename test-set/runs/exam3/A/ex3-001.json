@@ -1,0 +1,564 @@
+{
+  "id": "ex3-001",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0018",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "email",
+  "sender": "Catriona Muir <cmuir@thornbury-steel-erectors.example>",
+  "subject": "Please quote",
+  "date": "Mon, 03 May 2027 23:56:00 -0500",
+  "buyer_company": "Thornbury Steel Erectors",
+  "buyer_person": "Catriona Muir",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0018",
+    "name": "Thornbury Steel Erectors",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "The following all in A2 stainless",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "The following all in A2 stainless"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "BOLTS, HEXAGON HEAD M8 X 25 ... 2000 PCS",
+      "item_text": "BOLTS, HEXAGON HEAD M8 X 25",
+      "context_text": "The following all in A2 stainless:",
+      "part_no": null,
+      "qty_text": "2000",
+      "uom_text": "PCS",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10005",
+      "unit_price": "0.24",
+      "line_total": "480.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10005",
+          "description": "Hex bolt M8 x 25 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a2 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.24",
+          "line_total": "480.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bolts, hexagon head m8 x 25 | the following all in a2 stainless:"
+    },
+    {
+      "n": 2,
+      "source_text": "M8 NUTS, HEXAGON ... 150",
+      "item_text": "M8 NUTS, HEXAGON",
+      "context_text": "The following all in A2 stainless:",
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10017",
+      "unit_price": "0.12",
+      "line_total": "18.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10017",
+          "description": "Hex nut M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a2 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "18.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 nuts, hexagon | the following all in a2 stainless:"
+    },
+    {
+      "n": 3,
+      "source_text": "75 PIECES, NUTS, HEXAGON M16",
+      "item_text": "NUTS, HEXAGON M16",
+      "context_text": "The following all in A2 stainless:",
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "PIECES",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10022",
+      "unit_price": "0.08",
+      "line_total": "6.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a2 stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "6.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nuts, hexagon m16 | the following all in a2 stainless:"
+    },
+    {
+      "n": 4,
+      "source_text": "M8 FLAT WASHERS, ROUND INOX A2 ... 50 PCS",
+      "item_text": "M8 FLAT WASHERS, ROUND INOX A2",
+      "context_text": "For the workshop:",
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": "PCS",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10028",
+      "unit_price": "0.17",
+      "line_total": "8.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "inox a2",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "8.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 flat washers, round inox a2 | for the workshop:"
+    },
+    {
+      "n": 5,
+      "source_text": "FLAT WASHERS, ROUND M12 A2 ... 1000",
+      "item_text": "FLAT WASHERS, ROUND M12 A2",
+      "context_text": "For the workshop:",
+      "part_no": null,
+      "qty_text": "1000",
+      "uom_text": null,
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10031",
+      "unit_price": "0.12",
+      "line_total": "120.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10031",
+          "description": "Flat washer M12 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a2",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "120.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washers, round m12 a2 | for the workshop:"
+    },
+    {
+      "n": 6,
+      "source_text": "JIC FITTINGS DASH 10, PLS 16 PCS",
+      "item_text": "JIC FITTINGS DASH 10",
+      "context_text": "For the workshop:",
+      "part_no": null,
+      "qty_text": "16",
+      "uom_text": "PCS",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: JIC adapter, male 90 degree elbow and JIC adapter, male straight. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10082",
+          "description": "JIC hydraulic adapter male straight -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "dash 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.65",
+          "line_total": "202.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10086",
+          "description": "JIC hydraulic adapter male 90 deg elbow -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "dash 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.91",
+          "line_total": "46.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic fittings dash 10 | for the workshop:"
+    },
+    {
+      "n": 7,
+      "source_text": "1/2\" QUICK COUPLER SOCKETS ... 35 NOS",
+      "item_text": "1/2\" QUICK COUPLER SOCKETS",
+      "context_text": "For the workshop:",
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "NOS",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10089",
+      "unit_price": "5.45",
+      "line_total": "190.75",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10089",
+          "description": "Pneumatic quick coupler socket 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.45",
+          "line_total": "190.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "1/2\" quick coupler sockets | for the workshop:"
+    },
+    {
+      "n": 8,
+      "source_text": "TP-7233, 3/8\" QUICK COUP. SOCKETS ... 60",
+      "item_text": "3/8\" QUICK COUP. SOCKETS",
+      "context_text": "For the workshop:",
+      "part_no": "TP-7233",
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10088",
+      "unit_price": "8.33",
+      "line_total": "499.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"coup\" as \"coupler\".",
+        "Number TP-7233 is not on file. Matched by the words."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10088",
+          "description": "Pneumatic quick coupler socket 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.33",
+          "line_total": "499.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "3/8\" quick coup. sockets | for the workshop: | TP7233"
+    },
+    {
+      "n": 9,
+      "source_text": "POLYURETH. TUBE 3/8\" OD BLUE ... 300 FT",
+      "item_text": "POLYURETH. TUBE 3/8\" OD BLUE",
+      "context_text": "For the workshop:",
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "FT",
+      "qty": "300",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10257",
+      "unit_price": "3.22",
+      "line_total": "966.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"polyureth\" as \"polyurethane\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8\" od",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blue",
+              "ours": "blue",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour blue.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.22",
+          "line_total": "966.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "polyureth. tube 3/8\" od blue | for the workshop:"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "2289.05",
+    "auto": 8,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day to you,\n\nThe following all in A2 stainless:\n1. BOLTS, HEXAGON HEAD M8 X 25 ... 2000 PCS\n2. M8 NUTS, HEXAGON ... 150\n3. 75 PIECES, NUTS, HEXAGON M16\n\nFor the workshop:\n1. M8 FLAT WASHERS, ROUND INOX A2 ... 50 PCS\n2. FLAT WASHERS, ROUND M12 A2 ... 1000\n3. JIC FITTINGS DASH 10, PLS 16 PCS\n4. 1/2\" QUICK COUPLER SOCKETS ... 35 NOS\n5. TP-7233, 3/8\" QUICK COUP. SOCKETS ... 60\n6. POLYURETH. TUBE 3/8\" OD BLUE ... 300 FT\n\nGive me a ring if you are not sure about anything.\n\nKind regards,\nCatriona Muir\nProject Engineer\nThornbury Steel Erectors\nTel. +1 814 555 0159\nThis email may contain confidential information."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 49.2,
+    "cost_usd": 0.079812,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

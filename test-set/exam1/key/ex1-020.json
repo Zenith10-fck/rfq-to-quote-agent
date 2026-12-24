@@ -1,0 +1,108 @@
+{
+ "id": "ex1-020",
+ "format": "email",
+ "customer_id": "C0025",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "STICK WELDING ELECTRODES 1/8\" E7018, QTY 12.5 POUNDS",
+   "qty": "12.5",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10231",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "5/32\" STICK ELECTRODES E7018, QTY 12.5 LB",
+   "qty": "12.5",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10232",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "3/32\" STICK ROD 7018: 6 BOXES",
+   "qty": "6",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10230",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "2\" FOIL TAPE / 9 RL",
+   "qty": "9",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10147",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 5,
+   "buyer_text": "SPRAY BTLS 32OZ, QTY 30 PCS",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10298",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "200 FEET POLYURETHANE TUBING 3/8\" BLACK (63-2141)",
+   "qty": "200",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10258",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "BRASS PIPE NIPPLES 3/8\" X 2\" / 30 NOS",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10078",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "FLAP DSCS 4-1/2\" 40 GRIT CERAMIC, QTY 6 CASES",
+   "qty": "6",
+   "uom": "CS",
+   "decision": "choose",
+   "item_id": "IT-10112",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 9,
+   "buyer_text": "20PCS FLAP DSCS 4-1/2\" GRIT 120",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10114",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

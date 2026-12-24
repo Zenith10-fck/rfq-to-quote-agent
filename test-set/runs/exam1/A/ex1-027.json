@@ -1,0 +1,474 @@
+{
+  "id": "ex1-027",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Xenia Kaur <xkaur@copperline-electric-contractors.example>",
+  "subject": "RFQ - January stock",
+  "date": "Thu, 21 Jan 2027 08:19:00 -0500",
+  "buyer_company": "Copperline Electric",
+  "buyer_person": "Xenia Kaur",
+  "reference": null,
+  "reply_by": "Need asap",
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "300 EA OF ZINC LOCK WASHERS M8",
+      "item_text": "ZINC LOCK WASHERS M8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "EA",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10034",
+      "unit_price": "0.09",
+      "line_total": "27.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "27.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "zinc lock washers m8"
+    },
+    {
+      "n": 2,
+      "source_text": "V-BELTS A60 COGGED .... 9 PKG",
+      "item_text": "V-BELTS A60 COGGED",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "PKG",
+      "qty": "9",
+      "uom": "PK",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"cogged\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "cogged"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10280",
+          "description": "V-belt A60",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a60",
+              "ours": "A60",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A60.",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 5,
+          "unit_price": "8.46",
+          "line_total": "380.70",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "v-belts a60 cogged"
+    },
+    {
+      "n": 3,
+      "source_text": "10 TO 15 PCS OF HSS JOBBER DRILL BITS",
+      "item_text": "HSS JOBBER DRILL BITS",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10 TO 15",
+      "uom_text": "PCS",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute",
+        "quantity_unclear"
+      ],
+      "sentence": "HSS jobber drill bit: the size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size",
+        "quantity"
+      ],
+      "ask_values": {
+        "size": [
+          "1/8 in",
+          "3/16 in",
+          "1/4 in",
+          "5/16 in",
+          "3/8 in",
+          "1/2 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10177",
+          "description": "HSS jobber drill bit 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/8 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.43",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"10 TO 15\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10178",
+          "description": "HSS jobber drill bit 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "3/16 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 3/16 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.86",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"10 TO 15\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10179",
+          "description": "HSS jobber drill bit 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.08",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"10 TO 15\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "hss jobber drill bits"
+    },
+    {
+      "n": 4,
+      "source_text": "3/8 CLEAR PVC TUBING: 150 MTR",
+      "item_text": "3/8 CLEAR PVC TUBING",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "MTR",
+      "qty": "150",
+      "uom": "M",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a metre into our unit for this item. We sell it by the foot.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "M",
+          "factor": null,
+          "unit_price": "4.53",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a metre into our unit for this item. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "3/8 clear pvc tubing"
+    },
+    {
+      "n": 5,
+      "source_text": "AIR COUPLER SOCKETS 3/8, QTY 15",
+      "item_text": "AIR COUPLER SOCKETS 3/8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": null,
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10088",
+      "unit_price": "8.01",
+      "line_total": "120.15",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10088",
+          "description": "Pneumatic quick coupler socket 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.01",
+          "line_total": "120.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "air coupler sockets 3/8"
+    },
+    {
+      "n": 6,
+      "source_text": "400 PCS OF HEX NTS M16",
+      "item_text": "HEX NTS M16",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "PCS",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [],
+      "unknown_words": [
+        "hex",
+        "nts",
+        "m16"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "80.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "32.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nts m16"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "147.15",
+    "auto": 2,
+    "choose": 2,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi folks,\n\nThis is from the foreman, please quote what he wrote.\n\nIf anything is unclear just call me.\n\nRegards,\nXenia Kaur\nCopperline Electric"
+    },
+    {
+      "kind": "image",
+      "name": "IMG_1487.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 61.0,
+    "cost_usd": 0.095261,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

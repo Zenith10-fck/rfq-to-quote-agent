@@ -1,0 +1,197 @@
+{
+ "id": "re-020",
+ "contact": "Vince Pagliaro",
+ "company": "Thornbury Steel Erectors",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "120 ft tubing, 3/8 in"
+   ],
+   "families": [
+    "pu_tubing",
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "tubing",
+     "families": [
+      "pu_tubing",
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner/outer": {
+     "value": "3/8",
+     "as": "3/8 in"
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10252"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "5 box your # TP-5819"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "TP-5819"
+   },
+   "qty_text": "5",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "your"
+   ],
+   "context": [],
+   "base": "IT-10283"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "5 dz of wedge ancs, 1/2 inx4 in"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge ancs",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 in"
+    },
+    "length": {
+     "value": "4",
+     "as": "4 in"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10059"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "5 each wedge anchors for concrete, 1/2 inx5-1/2 in, zinc pltd"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge anchors for concrete",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2 in"
+    },
+    "length": {
+     "value": "5-1/2",
+     "as": "5-1/2 in"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc pltd"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10060"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "300 pieces of soket head cap bolts, M8x25mm"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "soket head cap bolts",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25mm"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [
+    [
+     "soket",
+     "socket"
+    ]
+   ],
+   "other": [
+    "of",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10042"
+  }
+ ],
+ "drawn_text": null
+}

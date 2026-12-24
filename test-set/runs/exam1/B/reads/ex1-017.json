@@ -1,0 +1,45 @@
+{
+  "request": {
+    "id": "ex1-017",
+    "sender": "Ulrich Benn <ubenn@thornbury-steel-erectors.example>",
+    "subject": "New delivery address",
+    "date": "Thu, 14 Jan 2027 22:33:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello,\n\nplease note that our loading dock has moved to the north side of the building. Drivers should use the gate next to the water tower.\n\nNothing else changes.\n\nRegards,\nUlrich Benn\nThornbury Steel Erectors\n(330) 555-0128",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "c9dc6da3d0f3b9eba2da08c770ae913af1683869a1e22ec543772c3405ef43ea",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thornbury Steel Erectors",
+        "buyer_person": "Ulrich Benn",
+        "instructions_quote": null,
+        "is_request": false,
+        "legibility": "clear",
+        "lines": [],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 4.2,
+        "cost_usd": 0.006753,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "request": {
+    "id": "ex3-011",
+    "sender": "Johan Pretorius <jpretorius@brightwater-tool-die.example>",
+    "subject": "RFQ workshop consumables May",
+    "date": "Tue, 11 May 2027 00:42:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good day to you,\n\nOur fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and 20 lbs floor sweep compound. I would also like a price for 4 pack of brass hose barbs 1/2\"X1/4\" NPT. The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.\n\nDelivery to the yard as usual, gate closes at four.\n\nBest regards,\nJohan Pretorius\nStorekeeper\nBrightwater Tool & Die LLC\nTel. +1 608 555 0141",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "05f4342e4ab0c38913c2c681d31e42a4630f1adaea4206ce583d646427aca4f2",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Brightwater Tool & Die LLC",
+        "buyer_person": "Johan Pretorius",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "Our fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and 20 lbs floor sweep compound.",
+            "context_text": null,
+            "item_text": "brass h/barbs 5/8\"X1/4 NPT",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pcs",
+            "other_text": "Our fitters have asked for and 20 lbs floor sweep compound.",
+            "plain_words": "brass hose barbs 5/8 inch by 1/4 inch NPT",
+            "word_meanings": [
+              {
+                "written": "h/barbs",
+                "meaning": "hose barbs"
+              },
+              {
+                "written": "NPT",
+                "meaning": "National Pipe Thread"
+              }
+            ]
+          },
+          {
+            "source_text": "Our fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and 20 lbs floor sweep compound.",
+            "context_text": null,
+            "item_text": "floor sweep compound",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "lbs",
+            "other_text": "Our fitters have asked for 5 pcs brass h/barbs 5/8\"X1/4 NPT and.",
+            "plain_words": "floor sweep compound",
+            "word_meanings": []
+          },
+          {
+            "source_text": "I would also like a price for 4 pack of brass hose barbs 1/2\"X1/4\" NPT.",
+            "context_text": null,
+            "item_text": "brass hose barbs 1/2\"X1/4\" NPT",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "pack",
+            "other_text": "I would also like a price for of.",
+            "plain_words": "brass hose barbs 1/2 inch by 1/4 inch NPT",
+            "word_meanings": [
+              {
+                "written": "NPT",
+                "meaning": "National Pipe Thread"
+              }
+            ]
+          },
+          {
+            "source_text": "The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.",
+            "context_text": null,
+            "item_text": "tape rolls for masking 2\"",
+            "part_no": null,
+            "qty_text": "15-20",
+            "uom_text": "rls",
+            "other_text": "The boat needs and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.",
+            "plain_words": "masking tape rolls 2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested 6 dozen of zerk grease nipples 1/8 NPT strgt.",
+            "context_text": null,
+            "item_text": "zerk grease nipples 1/8 NPT strgt",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "dozen",
+            "other_text": "The boat needs 15-20 rls tape rolls for masking 2\", and the crew has requested of.",
+            "plain_words": "zerk grease nipples 1/8 NPT straight",
+            "word_meanings": [
+              {
+                "written": "NPT",
+                "meaning": "National Pipe Thread"
+              },
+              {
+                "written": "strgt",
+                "meaning": "straight"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Good day to you,",
+            "about_items": false
+          },
+          {
+            "text": "Delivery to the yard as usual, gate closes at four.",
+            "about_items": false
+          },
+          {
+            "text": "Best regards,",
+            "about_items": false
+          },
+          {
+            "text": "Johan Pretorius",
+            "about_items": false
+          },
+          {
+            "text": "Storekeeper",
+            "about_items": false
+          },
+          {
+            "text": "Brightwater Tool & Die LLC",
+            "about_items": false
+          },
+          {
+            "text": "Tel. +1 608 555 0141",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 48.6,
+        "cost_usd": 0.059465,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

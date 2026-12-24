@@ -1,0 +1,195 @@
+{
+ "id": "ex3-007",
+ "contact": "Lachlan Whitford",
+ "company": "Quillfeather Printing Works",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "400",
+    "pieces",
+    "washers, M8, BZP"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washers",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "BZP"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10027"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "35",
+    "ea",
+    "61-2776"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "61-2776"
+   },
+   "qty_text": "35",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10220"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "5",
+    "pieces",
+    "59-8613 MIG wire for welding, .035, 33 lbs spool"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG wire for welding",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".035",
+     "as": ".035"
+    },
+    "spool": {
+     "value": "33 lb",
+     "as": "33 lbs spool"
+    }
+   },
+   "number": {
+    "kind": "old",
+    "as": "59-8613"
+   },
+   "qty_text": "5",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10227"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "100",
+    "mtr",
+    "PU pneumatic tubing, 0.375\" OD, black"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "PU pneumatic tubing",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "3/8",
+     "as": "0.375\" OD"
+    },
+    "color": {
+     "value": "black",
+     "as": "black"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "mtr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10258"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "4",
+    "ea",
+    "MIG wire, 0.030\", 33 lbs spool"
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG wire",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "wire": {
+     "value": ".030",
+     "as": "0.030\""
+    },
+    "spool": {
+     "value": "33 lb",
+     "as": "33 lbs spool"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10226"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,525 @@
+{
+  "id": "ex2-024",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "pdf",
+  "sender": "Siobhan Keane <siobhan@osprey-lane-clockmakers.example>",
+  "subject": "Need your rates",
+  "date": "Fri, 19 Mar 2027 01:52:00 -0500",
+  "buyer_company": "Osprey Lane Clockmakers",
+  "buyer_person": "Siobhan Keane",
+  "reference": "49128",
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Osprey Lane Clockmakers",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "PTFE SEALING TAPE .5\" ROLL 4",
+      "item_text": "PTFE SEALING TAPE .5\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "ROLL",
+      "qty": "4",
+      "uom": "RL",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": ".5\"",
+              "ours": "2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: width (buyer wrote .5\", this is 2 in). Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.45",
+          "line_total": "37.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": ".5\"",
+              "ours": "2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: width (buyer wrote .5\", this is 2 in). Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.06",
+          "line_total": "24.24",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ptfe sealing tape .5\""
+    },
+    {
+      "n": 2,
+      "source_text": "M16 BY 1 METRE STUDDING 30",
+      "item_text": "M16 BY 1 METRE STUDDING",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10057",
+      "unit_price": "8.22",
+      "line_total": "246.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10057",
+          "description": "Threaded rod M16 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 metre",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.22",
+          "line_total": "246.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m16 by 1 metre studding"
+    },
+    {
+      "n": 3,
+      "source_text": ".625\" BY 6\" WDG ANCHORS 35",
+      "item_text": ".625\" BY 6\" WDG ANCHORS",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10061",
+      "unit_price": "1.51",
+      "line_total": "52.85",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"wdg\" as \"wedge\".",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10061",
+          "description": "Wedge anchor 5/8 x 6 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".625\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 5/8 in, length 6 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.51",
+          "line_total": "52.85",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "625\" by 6\" wdg anchors"
+    },
+    {
+      "n": 4,
+      "source_text": "LITH. GREASE CASE 3",
+      "item_text": "LITH. GREASE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "CASE",
+      "qty": "3",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10208",
+      "unit_price": "18.53",
+      "line_total": "333.54",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"lith\" as \"lithium\".",
+        "Size not written. We stock 14 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 6,
+          "unit_price": "18.53",
+          "line_total": "333.54",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "lith. grease"
+    },
+    {
+      "n": 5,
+      "source_text": "H/SAW BLADES PIECE 4",
+      "item_text": "H/SAW BLADES",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "PIECE",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 3 items: Hacksaw blade and Reciprocating saw blade. Please choose. We could not check \"h\" and \"saw blades\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "h",
+        "saw blades"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10195",
+          "description": "Hacksaw blade 12 in 18 TPI",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "12 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "tpi",
+              "label": "teeth per inch",
+              "written": null,
+              "ours": "18 TPI",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: length (this is 12 in), teeth per inch (this is 18 TPI).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.52",
+          "line_total": "6.08",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10198",
+          "description": "Reciprocating saw blade 9 in metal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "9 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": null,
+              "ours": "metal",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: length (this is 9 in), material to cut (this is metal).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.92",
+          "line_total": "11.68",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "9 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": null,
+              "ours": "wood",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: length (this is 9 in), material to cut (this is wood).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.79",
+          "line_total": "11.16",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "h/saw blades"
+    },
+    {
+      "n": 6,
+      "source_text": "STUDDING M12 BY 1.0 M PCS 2",
+      "item_text": "STUDDING M12 BY 1.0 M",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "PCS",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10056",
+      "unit_price": "7.97",
+      "line_total": "15.94",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10056",
+          "description": "Threaded rod M12 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1.0 m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.97",
+          "line_total": "15.94",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "studding m12 by 1.0 m"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "648.93",
+    "auto": 4,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Salutations from the shop floor,\n\nYour firm was recommended by a neighbour of ours. Is there a form to become a customer?\n\nSee the enclosure. Our planner needs the figures for his budget.\n\nDo mention validity and packing charges.\n\nWarm regards\nSiobhan Keane\nSite foreman\nOsprey Lane Clockmakers"
+    },
+    {
+      "kind": "pdf",
+      "name": "wants_49128.pdf",
+      "page": 1,
+      "text": "Osprey Lane Clockmakers  Stores Indent\nPh. 815.555.0110\nJob: 49128\nDated: 19.03.2027\nPlease insert your rate and return the sheet to us.\nParticulars  Packing  Pieces/Amt\nPTFE SEALING TAPE .5\"  ROLL  4\nM16 BY 1 METRE STUDDING  30\n.625\" BY 6\" WDG ANCHORS  35\nLITH. GREASE  CASE  3\nH/SAW BLADES  PIECE  4\nSTUDDING M12 BY 1.0 M  PCS  2\nLate offers are not opened.\nSigned: stores department."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 27.9,
+    "cost_usd": 0.045217,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

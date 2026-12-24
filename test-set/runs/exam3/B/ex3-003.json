@@ -1,0 +1,315 @@
+{
+  "id": "ex3-003",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0021",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Ailbhe Corrigan <acorrigan@sablewood-cabinet.example>",
+  "subject": "Stock top-up",
+  "date": "Wed, 05 May 2027 13:09:00 -0500",
+  "buyer_company": "Sablewood Cabinet",
+  "buyer_person": "Ailbhe Corrigan",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0021",
+    "name": "Sablewood Cabinet Co.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "hex nuts, M16 : 2,000 ea",
+      "item_text": "hex nuts, M16",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2,000",
+      "uom_text": "ea",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex nut: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.21",
+          "line_total": "420.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10022",
+          "description": "Hex nut M16 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "160.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nuts, m16"
+    },
+    {
+      "n": 2,
+      "source_text": "bolts, hexagon head, M8X40, zinc plt. x150",
+      "item_text": "bolts, hexagon head, M8X40, zinc plt.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "x150",
+      "uom_text": null,
+      "qty": "150",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10006",
+      "unit_price": "0.58",
+      "line_total": "87.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plt",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.58",
+          "line_total": "87.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bolts, hexagon head, m8x40, zinc plt"
+    },
+    {
+      "n": 3,
+      "source_text": "clear PVC tubing, 0.5\" ID x300",
+      "item_text": "clear PVC tubing, 0.5\" ID",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "x300",
+      "uom_text": null,
+      "qty": "300",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "No unit was written. We sell it by the foot.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10253",
+          "description": "PVC clear tubing 1/2 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "0.5\" id",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 1/2 in.",
+          "base_uom": "FT",
+          "uom": null,
+          "factor": null,
+          "unit_price": "1.33",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "No unit was written. We sell it by the foot."
+          ]
+        }
+      ],
+      "memory_key": "clear pvc tubing, 0.5\" id"
+    },
+    {
+      "n": 4,
+      "source_text": "connector compression fitting, 0.5\" : 10 ea",
+      "item_text": "connector compression fitting, 0.5\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10076",
+      "unit_price": "6.64",
+      "line_total": "66.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10076",
+          "description": "Brass compression connector 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "0.5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.64",
+          "line_total": "66.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "connector compression fitting, 0.5\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "153.40",
+    "auto": 2,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day to you,\n\nPhoto from our storeman attached, can you please quote?\n\nI am on leave from Monday, please copy my colleague in the reply.\n\nKind regards,\nAilbhe Corrigan\nWorks Foreman\nSablewood Cabinet\nTel. +1 616 555 0140"
+    },
+    {
+      "kind": "image",
+      "name": "list_9809.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 58.2,
+    "cost_usd": 0.093809,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "ex3-013",
+ "format": "pdf",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "5 roll ptfe tpe 1/2\"",
+   "qty": "5",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10143",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "7 roll IT-10144",
+   "qty": "7",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10144",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "200 ft galvanized wire rope 1/4",
+   "qty": "200",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10261",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "75 ft wire rope, galv 3/8",
+   "qty": "75",
+   "uom": "FT",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  },
+  {
+   "n": 5,
+   "buyer_text": "120 pcs hex hd bolt M16 x 60 zinc plated",
+   "qty": "120",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "thread_not_stocked",
+   "why": "no active item has this thread"
+  },
+  {
+   "n": 6,
+   "buyer_text": "30 BZP bolts, carriage type 1/4-20 x 2\"",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10052",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "5 dz bolts, hexagon head M12 x 40 bright zinc plated",
+   "qty": "5",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10011",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

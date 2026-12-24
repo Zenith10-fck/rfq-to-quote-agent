@@ -1,0 +1,192 @@
+{
+ "id": "ex2-025",
+ "contact": "Olumide Bakare",
+ "company": "Halvorsen Marine",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "6PACK - LEATHER DRIVING GLOVES, EXTRA LARGE WINTER LINING"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "LEATHER DRIVING GLOVES",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "EXTRA LARGE"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "PACK",
+   "pack": null,
+   "unknown": [
+    "WINTER LINING"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10156"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "18PAIRS - REF 55-1772"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "old",
+    "as": "55-1772"
+   },
+   "qty_text": "18",
+   "uom_text": "PAIRS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "REF"
+   ],
+   "context": [],
+   "base": "IT-10154"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "60 -> LINISHER BELTS, 6IN X 48IN, 60GRIT ALUMINA"
+   ],
+   "families": [
+    "sanding_belt"
+   ],
+   "words": [
+    {
+     "as": "LINISHER BELTS",
+     "families": [
+      "sanding_belt"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "6",
+     "as": "6IN"
+    },
+    "length": {
+     "value": "48",
+     "as": "48IN"
+    },
+    "grit": {
+     "value": "60",
+     "as": "60GRIT"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [
+    "ALUMINA"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10123"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "50 PCS - HEXBOLTS, M12 X 60MM"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEXBOLTS",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "60",
+     "as": "60MM"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10013"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "35PCS - SPLIT COTTERS, 1/8IN X 1-1/2IN"
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "SPLIT COTTERS",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8IN"
+    },
+    "length": {
+     "value": "1-1/2",
+     "as": "1-1/2IN"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "PCS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10062"
+  }
+ ],
+ "drawn_text": null
+}

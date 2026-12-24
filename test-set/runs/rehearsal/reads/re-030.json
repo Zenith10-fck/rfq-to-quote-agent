@@ -1,0 +1,486 @@
+{
+  "request": {
+    "id": "re-030",
+    "sender": "Shelby Nordquist <snordquist@sablewood-cabinet.example>",
+    "subject": "quote request - shop restock",
+    "date": "Wed, 28 Apr 2027 17:27:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nSee attached for the quote request from our storeroom. Our PO goes out Friday.\n\nThanks!\nShelby Nordquist\nPurchasing\nSablewood Cabinet Co.\n608-555-0139 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "restock 61566.xlsx, sheet Quote",
+        "text": "[Quote row 1] PM parts\n[Quote row 3] Building 3\n[Quote row 4]  |  | How much\n[Quote row 5] P/N | Description | QTY | UOM\n[Quote row 6] Crib A\n[Quote row 7]  | HOSE CLMP NO. 48 EPDM LINED | 35 | PCS\n[Quote row 9] Crib B\n[Quote row 10]  | GEAR CLAMPS SIZE #24 EPDM LINED | 60\n[Quote row 11]  | 100 GRT SANDING BELTS FOR BELT SANDER 6\" X 48\" | 2 | PC\n[Quote row 12]  | GEAR TYPE HOSE CLAMPS NO. 16 | 10 | PCS\n[Quote row 13]  | GRIND WHLS 7\" | 4\n[Quote row 14]  | BENCH GRINDER WIRE WHEELS 6\" | 10\n[Quote row 15]  | 2X-LARGE HI VIS VSTS | 10 | EA\n[Quote row 16]  | OPEN TYPE BALL BRNGS 6203 | 20 | PCS\n[Quote row 17]  | PALLET TRUCKS | 11 | PCS\n[Quote row 18] IT-10777 | NYL INSERT LOCK NUTS M12 | 120 | PIECES\n[Quote row 19]  | BALL BRNG 6208-2RS | 20 | EACH\n[Quote row 20]  | V-BELTS A54 | 20 | PC\n[Quote row 21]  | HYD. HOSE LINE 3/8\" 100-R2 WITH CRIMPED ENDS | 75 | FOOT\n[Quote row 22]  | HYDRAULIC PRESSURE HOSE 1/2\" 100R2 5000 PSI | 100 | FOOT\n[Quote row 23] IT-10897 | BALL BEARINGS 6203-2RS | 35 | EA\n[Quote row 24]  | HEX NUT M8 | 120 | PCS\n[Quote row 25]  | LARGE NITRILE COATED GLVS | 2 | DOZEN\n[Quote row 26]  | WORK GLOVES WITH NITRILE COATING X-LG | 18 | PAIRS\n[Quote row 27]  | COMP ELBOWS 1\" | 8 | PCS\n[Quote row 28]  | WIRE CUP BRSH 3\" | 5 | PCS\n[Quote row 29]  | 45 DEG. ZERK FTG | SOME | PC\n[Quote row 30]  | COMPRESSION ELBOW, BRASS 1\" | 16 | EA\n[Quote row 31]  | COBALT DRILL BIT 3/8\" 135 DEGREE POINT | 30 | EACH\n[Quote row 32]  | BALL TYPE VALVES STAINLESS | 16 | EA\n[Quote row 33]  | TRASH LNRS 55 GAL | 150 | PCS\n[Quote row 35] Any questions call the storeroom",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "de55bbe5a72b286f4f97d2a01ccbb50c1f6c4fc3df0c1845d418228cba02b5ed",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Sablewood Cabinet Co.",
+        "buyer_person": "Shelby Nordquist",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "Friday",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "| HOSE CLMP NO. 48 EPDM LINED | 35 | PCS",
+            "context_text": null,
+            "item_text": "HOSE CLMP NO. 48 EPDM LINED",
+            "part_no": null,
+            "qty_text": "35",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Hose clamp No. 48 EPDM lined",
+            "word_meanings": [
+              {
+                "written": "CLMP",
+                "meaning": "CLAMP"
+              }
+            ]
+          },
+          {
+            "source_text": "| GEAR CLAMPS SIZE #24 EPDM LINED | 60",
+            "context_text": null,
+            "item_text": "GEAR CLAMPS SIZE #24 EPDM LINED",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Gear clamps size #24 EPDM lined",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| 100 GRT SANDING BELTS FOR BELT SANDER 6\" X 48\" | 2 | PC",
+            "context_text": null,
+            "item_text": "100 GRT SANDING BELTS FOR BELT SANDER 6\" X 48\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "PC",
+            "other_text": null,
+            "plain_words": "100 grit sanding belts for belt sander 6 x 48 inch",
+            "word_meanings": [
+              {
+                "written": "GRT",
+                "meaning": "GRIT"
+              }
+            ]
+          },
+          {
+            "source_text": "| GEAR TYPE HOSE CLAMPS NO. 16 | 10 | PCS",
+            "context_text": null,
+            "item_text": "GEAR TYPE HOSE CLAMPS NO. 16",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Gear type hose clamps No. 16",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| GRIND WHLS 7\" | 4",
+            "context_text": null,
+            "item_text": "GRIND WHLS 7\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Grind wheels 7 inch",
+            "word_meanings": [
+              {
+                "written": "WHLS",
+                "meaning": "WHEELS"
+              }
+            ]
+          },
+          {
+            "source_text": "| BENCH GRINDER WIRE WHEELS 6\" | 10",
+            "context_text": null,
+            "item_text": "BENCH GRINDER WIRE WHEELS 6\"",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Bench grinder wire wheels 6 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| 2X-LARGE HI VIS VSTS | 10 | EA",
+            "context_text": null,
+            "item_text": "2X-LARGE HI VIS VSTS",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "2X-Large high visibility vests",
+            "word_meanings": [
+              {
+                "written": "HI",
+                "meaning": "HIGH"
+              },
+              {
+                "written": "VIS",
+                "meaning": "VISIBILITY"
+              },
+              {
+                "written": "VSTS",
+                "meaning": "VESTS"
+              }
+            ]
+          },
+          {
+            "source_text": "| OPEN TYPE BALL BRNGS 6203 | 20 | PCS",
+            "context_text": null,
+            "item_text": "OPEN TYPE BALL BRNGS 6203",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Open type ball bearings 6203",
+            "word_meanings": [
+              {
+                "written": "BRNGS",
+                "meaning": "BEARINGS"
+              }
+            ]
+          },
+          {
+            "source_text": "| PALLET TRUCKS | 11 | PCS",
+            "context_text": null,
+            "item_text": "PALLET TRUCKS",
+            "part_no": null,
+            "qty_text": "11",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Pallet trucks",
+            "word_meanings": []
+          },
+          {
+            "source_text": "IT-10777 | NYL INSERT LOCK NUTS M12 | 120 | PIECES",
+            "context_text": null,
+            "item_text": "NYL INSERT LOCK NUTS M12",
+            "part_no": "IT-10777",
+            "qty_text": "120",
+            "uom_text": "PIECES",
+            "other_text": null,
+            "plain_words": "Nylon insert lock nuts M12",
+            "word_meanings": [
+              {
+                "written": "NYL",
+                "meaning": "NYLON"
+              }
+            ]
+          },
+          {
+            "source_text": "| BALL BRNG 6208-2RS | 20 | EACH",
+            "context_text": null,
+            "item_text": "BALL BRNG 6208-2RS",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "EACH",
+            "other_text": null,
+            "plain_words": "Ball bearing 6208-2RS",
+            "word_meanings": [
+              {
+                "written": "BRNG",
+                "meaning": "BEARING"
+              }
+            ]
+          },
+          {
+            "source_text": "| V-BELTS A54 | 20 | PC",
+            "context_text": null,
+            "item_text": "V-BELTS A54",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "PC",
+            "other_text": null,
+            "plain_words": "V-belts A54",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| HYD. HOSE LINE 3/8\" 100-R2 WITH CRIMPED ENDS | 75 | FOOT",
+            "context_text": null,
+            "item_text": "HYD. HOSE LINE 3/8\" 100-R2 WITH CRIMPED ENDS",
+            "part_no": null,
+            "qty_text": "75",
+            "uom_text": "FOOT",
+            "other_text": null,
+            "plain_words": "Hydraulic hose line 3/8 inch 100-R2 with crimped ends",
+            "word_meanings": [
+              {
+                "written": "HYD.",
+                "meaning": "HYDRAULIC"
+              }
+            ]
+          },
+          {
+            "source_text": "| HYDRAULIC PRESSURE HOSE 1/2\" 100R2 5000 PSI | 100 | FOOT",
+            "context_text": null,
+            "item_text": "HYDRAULIC PRESSURE HOSE 1/2\" 100R2 5000 PSI",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "FOOT",
+            "other_text": null,
+            "plain_words": "Hydraulic pressure hose 1/2 inch 100R2 5000 PSI",
+            "word_meanings": [
+              {
+                "written": "PSI",
+                "meaning": "POUNDS PER SQUARE INCH"
+              }
+            ]
+          },
+          {
+            "source_text": "IT-10897 | BALL BEARINGS 6203-2RS | 35 | EA",
+            "context_text": null,
+            "item_text": "BALL BEARINGS 6203-2RS",
+            "part_no": "IT-10897",
+            "qty_text": "35",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "Ball bearings 6203-2RS",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| HEX NUT M8 | 120 | PCS",
+            "context_text": null,
+            "item_text": "HEX NUT M8",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Hexagon nut M8",
+            "word_meanings": [
+              {
+                "written": "HEX",
+                "meaning": "HEXAGON"
+              }
+            ]
+          },
+          {
+            "source_text": "| LARGE NITRILE COATED GLVS | 2 | DOZEN",
+            "context_text": null,
+            "item_text": "LARGE NITRILE COATED GLVS",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "DOZEN",
+            "other_text": null,
+            "plain_words": "Large nitrile coated gloves",
+            "word_meanings": [
+              {
+                "written": "GLVS",
+                "meaning": "GLOVES"
+              }
+            ]
+          },
+          {
+            "source_text": "| WORK GLOVES WITH NITRILE COATING X-LG | 18 | PAIRS",
+            "context_text": null,
+            "item_text": "WORK GLOVES WITH NITRILE COATING X-LG",
+            "part_no": null,
+            "qty_text": "18",
+            "uom_text": "PAIRS",
+            "other_text": null,
+            "plain_words": "Work gloves with nitrile coating extra large",
+            "word_meanings": [
+              {
+                "written": "X-LG",
+                "meaning": "EXTRA LARGE"
+              }
+            ]
+          },
+          {
+            "source_text": "| COMP ELBOWS 1\" | 8 | PCS",
+            "context_text": null,
+            "item_text": "COMP ELBOWS 1\"",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Compression elbows 1 inch",
+            "word_meanings": [
+              {
+                "written": "COMP",
+                "meaning": "COMPRESSION"
+              }
+            ]
+          },
+          {
+            "source_text": "| WIRE CUP BRSH 3\" | 5 | PCS",
+            "context_text": null,
+            "item_text": "WIRE CUP BRSH 3\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Wire cup brush 3 inch",
+            "word_meanings": [
+              {
+                "written": "BRSH",
+                "meaning": "BRUSH"
+              }
+            ]
+          },
+          {
+            "source_text": "| 45 DEG. ZERK FTG | SOME | PC",
+            "context_text": null,
+            "item_text": "45 DEG. ZERK FTG",
+            "part_no": null,
+            "qty_text": "SOME",
+            "uom_text": "PC",
+            "other_text": null,
+            "plain_words": "45 degree zerk fitting",
+            "word_meanings": [
+              {
+                "written": "DEG.",
+                "meaning": "DEGREE"
+              },
+              {
+                "written": "FTG",
+                "meaning": "FITTING"
+              }
+            ]
+          },
+          {
+            "source_text": "| COMPRESSION ELBOW, BRASS 1\" | 16 | EA",
+            "context_text": null,
+            "item_text": "COMPRESSION ELBOW, BRASS 1\"",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "Compression elbow, brass 1 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| COBALT DRILL BIT 3/8\" 135 DEGREE POINT | 30 | EACH",
+            "context_text": null,
+            "item_text": "COBALT DRILL BIT 3/8\" 135 DEGREE POINT",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "EACH",
+            "other_text": null,
+            "plain_words": "Cobalt drill bit 3/8 inch 135 degree point",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| BALL TYPE VALVES STAINLESS | 16 | EA",
+            "context_text": null,
+            "item_text": "BALL TYPE VALVES STAINLESS",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "Ball type valves stainless",
+            "word_meanings": []
+          },
+          {
+            "source_text": "| TRASH LNRS 55 GAL | 150 | PCS",
+            "context_text": null,
+            "item_text": "TRASH LNRS 55 GAL",
+            "part_no": null,
+            "qty_text": "150",
+            "uom_text": "PCS",
+            "other_text": null,
+            "plain_words": "Trash liners 55 gallon",
+            "word_meanings": [
+              {
+                "written": "LNRS",
+                "meaning": "LINERS"
+              },
+              {
+                "written": "GAL",
+                "meaning": "GALLON"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "See attached for the quote request from our storeroom.",
+            "about_items": false
+          },
+          {
+            "text": "Our PO goes out Friday.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Shelby Nordquist",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing",
+            "about_items": false
+          },
+          {
+            "text": "Sablewood Cabinet Co.",
+            "about_items": false
+          },
+          {
+            "text": "608-555-0139 cell",
+            "about_items": false
+          },
+          {
+            "text": "PM parts",
+            "about_items": false
+          },
+          {
+            "text": "Building 3",
+            "about_items": false
+          },
+          {
+            "text": " |  | How much",
+            "about_items": false
+          },
+          {
+            "text": "P/N | Description | QTY | UOM",
+            "about_items": false
+          },
+          {
+            "text": "Crib A",
+            "about_items": false
+          },
+          {
+            "text": "Crib B",
+            "about_items": false
+          },
+          {
+            "text": "Any questions call the storeroom",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 98.7,
+        "cost_usd": 0.131254,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

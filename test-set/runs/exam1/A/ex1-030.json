@@ -1,0 +1,368 @@
+{
+  "id": "ex1-030",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0019",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Yusuf Adair <yusuf.adair@maplewick-furniture.example>",
+  "subject": "Pricing request",
+  "date": "Mon, 25 Jan 2027 13:40:00 -0500",
+  "buyer_company": "Maplewick Furniture Mfg.",
+  "buyer_person": "Yusuf Adair",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0019",
+    "name": "Maplewick Furniture Mfg.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "office desks: 13 pcs",
+      "item_text": "office desks",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "13",
+      "uom_text": "pcs",
+      "qty": "13",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "office desks"
+    },
+    {
+      "n": 2,
+      "source_text": "mig wire .030 .... 15 ea",
+      "item_text": "mig wire .030",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "ea",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10226",
+      "unit_price": "64.83",
+      "line_total": "972.45",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Wire type not written. We stock ER70S-6 only.",
+        "Spool size not written. We stock 33 lb only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".030",
+              "ours": ".030 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: wire size .030 in. Not written: wire type (this is ER70S-6), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "64.83",
+          "line_total": "972.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig wire .030"
+    },
+    {
+      "n": 3,
+      "source_text": "52-8500 spiral pt taps M6 x 1.0: 4 pcs",
+      "item_text": "spiral pt taps M6 x 1.0",
+      "context_text": null,
+      "part_no": "52-8500",
+      "qty_text": "4",
+      "uom_text": "pcs",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10187",
+      "unit_price": "11.55",
+      "line_total": "46.20",
+      "reasons": [],
+      "sentence": "Number 52-8500 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10187",
+          "description": "Spiral point tap M6 x 1.0",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "pitch",
+              "label": "thread pitch",
+              "written": "1.0",
+              "ours": "1.0",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, thread pitch 1.0.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.55",
+          "line_total": "46.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "spiral pt taps m6 x 1.0 |  | 528500"
+    },
+    {
+      "n": 4,
+      "source_text": "cup brushes 4\"",
+      "item_text": "cup brushes 4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": null,
+      "uom_text": null,
+      "qty": null,
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "No quantity was written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10130",
+          "description": "Wire cup brush 4 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4\"",
+              "ours": "4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4 in.",
+          "base_uom": "EA",
+          "uom": null,
+          "factor": 1,
+          "unit_price": "15.36",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "No quantity was written."
+          ]
+        }
+      ],
+      "memory_key": "cup brushes 4\""
+    },
+    {
+      "n": 5,
+      "source_text": "floor sweep compound: 11 ea",
+      "item_text": "floor sweep compound",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "11",
+      "uom_text": "ea",
+      "qty": "11",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a piece into our unit for this item. We sell it by the pound.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10294",
+          "description": "Floor sweep compound",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "LB",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "1.40",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the pound."
+          ]
+        }
+      ],
+      "memory_key": "floor sweep compound"
+    },
+    {
+      "n": 6,
+      "source_text": "wedge anch. 5/8\" x 6\" seismic rated (7 doz) (target price 0.45)",
+      "item_text": "wedge anch. 5/8\" x 6\" seismic rated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "doz",
+      "qty": "7",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "product_unclear"
+      ],
+      "sentence": "We could not tell which product is meant. These are the closest ones we found.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [
+        "wedge",
+        "anch",
+        "5/8\"",
+        "6\"",
+        "seismic",
+        "rated"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10061",
+          "description": "Wedge anchor 5/8 x 6 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/8\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 5/8 in, length 6 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "1.46",
+          "line_total": "122.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anch. 5/8\" x 6\" seismic rated"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1018.65",
+    "auto": 2,
+    "choose": 1,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi folks,\n\nOur stock is running low on the following:\n\n  office desks: 13 pcs\n  mig wire .030 .... 15 ea\n  52-8500 spiral pt taps M6 x 1.0: 4 pcs\n  cup brushes 4\"\n  floor sweep compound: 11 ea\n  wedge anch. 5/8\" x 6\" seismic rated (7 doz) (target price 0.45)\n\nLead time would be good to know too.\n\nCheers,\nYusuf Adair\nMaplewick Furniture Mfg.\n(269) 555-0146"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 18.4,
+    "cost_usd": 0.026009,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

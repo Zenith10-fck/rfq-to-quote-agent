@@ -1,0 +1,159 @@
+{
+  "id": "re-015",
+  "status": "ready",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0021",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Becky Holloman <bholloman@sablewood-cabinet.example>",
+  "subject": "request for pricing",
+  "date": "Fri, 16 Apr 2027 02:52:00 -0500",
+  "buyer_company": "Sablewood Cabinet Co.",
+  "buyer_person": "Becky Holloman",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0021",
+    "name": "Sablewood Cabinet Co.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "STEP BIT 1/4 TO 3/4 QUANTITY: 20",
+      "item_text": "STEP BIT 1/4 TO 3/4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": null,
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10202",
+      "unit_price": "21.51",
+      "line_total": "430.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10202",
+          "description": "Step drill bit 1/4 to 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4 to 3/4",
+              "ours": "1/4 to 3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 to 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "21.51",
+          "line_total": "430.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "step bit 1/4 to 3/4"
+    },
+    {
+      "n": 2,
+      "source_text": "M8X25 HEX HEAD CAP SCREWS ZINC PLTD QUANTITY: 3 DZ",
+      "item_text": "M8X25 HEX HEAD CAP SCREWS ZINC PLTD",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "DZ",
+      "qty": "3",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10004",
+      "unit_price": "0.68",
+      "line_total": "24.48",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10004",
+          "description": "Hex bolt M8 x 25 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc pltd",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.68",
+          "line_total": "24.48",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8x25 hex head cap screws zinc pltd"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "454.68",
+    "auto": 2,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good morning team,\n\nOur storeroom is getting low, please quote these for me:\n\nSTEP BIT 1/4 TO 3/4\n    QUANTITY: 20\n\nM8X25 HEX HEAD CAP SCREWS ZINC PLTD\n    QUANTITY: 3 DZ\n\nI will cut a PO as soon as I have your numbers.\n\nTalk soon,\nBecky Holloman\nShop Foreman\nSablewood Cabinet Co.\n814-555-0152 cell"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 16.8,
+    "cost_usd": 0.023318,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

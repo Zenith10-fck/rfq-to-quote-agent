@@ -1,0 +1,171 @@
+{
+  "request": {
+    "id": "dev-016",
+    "sender": "Harlow Purchasing <purchasing@harlow-fastener-supply.example>",
+    "subject": "Request 7731",
+    "date": "Mon, 07 Dec 2026 09:33:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Please see attached request 7731.\n\nTheo Marchetti\nHarlow Fastener",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "REQ7731.pdf",
+        "text": "Harlow Fastener  Purchase request\nPurchasing department\nRequest: 7731\nDayton, OH\nIssued: 12/07/2026\nOur part  Description  Qty  UOM\nMRO-8158  25  EA\nMRO-2207  Heat shrink tubing 1/2 in x 4 ft  10  EA\nProof coil chain 3/8 in grade 30  1  roll\nMRO-5489  Socket head cap screw M5 x 16  100  EA\nProof coil chain 3/16 in grade 30  FT\nBuyer: Theo Marchetti",
+        "other_order": "Harlow Fastener\nPurchasing department\nDayton, OH\nPurchase request\nRequest: 7731\nIssued: 12/07/2026\nOur part\nDescription\nQty\nUOM\nMRO-8158\n25\nEA\nMRO-2207\nHeat shrink tubing 1/2 in x 4 ft\n10\nEA\nProof coil chain 3/8 in grade 30\n1\nroll\nMRO-5489\nSocket head cap screw M5 x 16\n100\nEA\nProof coil chain 3/16 in grade 30\nFT\nBuyer: Theo Marchetti",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "82ade34c01f369e7833033651bff352125b0ef2db83b69060fced66ec15e29cd",
+    "image_names": [
+      "REQ7731.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Harlow Fastener",
+        "buyer_person": "Theo Marchetti",
+        "is_request": true,
+        "reference": "7731",
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "MRO-8158  25  EA",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "MRO-8158",
+            "qty_text": "25",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "MRO-2207  Heat shrink tubing 1/2 in x 4 ft  10  EA",
+            "context_text": null,
+            "item_text": "Heat shrink tubing 1/2 in x 4 ft",
+            "part_no": "MRO-2207",
+            "qty_text": "10",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "Heat shrink tubing, 1/2 inch by 4 feet",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              },
+              {
+                "written": "ft",
+                "meaning": "feet"
+              }
+            ]
+          },
+          {
+            "source_text": "Proof coil chain 3/8 in grade 30  1  roll",
+            "context_text": null,
+            "item_text": "Proof coil chain 3/8 in grade 30",
+            "part_no": null,
+            "qty_text": "1",
+            "uom_text": "roll",
+            "other_text": null,
+            "plain_words": "Proof coil chain, 3/8 inch, grade 30",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "MRO-5489  Socket head cap screw M5 x 16  100  EA",
+            "context_text": null,
+            "item_text": "Socket head cap screw M5 x 16",
+            "part_no": "MRO-5489",
+            "qty_text": "100",
+            "uom_text": "EA",
+            "other_text": null,
+            "plain_words": "Socket head cap screw, M5 x 16",
+            "word_meanings": []
+          },
+          {
+            "source_text": "Proof coil chain 3/16 in grade 30  FT",
+            "context_text": null,
+            "item_text": "Proof coil chain 3/16 in grade 30",
+            "part_no": null,
+            "qty_text": null,
+            "uom_text": "FT",
+            "other_text": null,
+            "plain_words": "Proof coil chain, 3/16 inch, grade 30",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Please see attached request 7731.",
+            "about_items": false
+          },
+          {
+            "text": "Theo Marchetti",
+            "about_items": false
+          },
+          {
+            "text": "Harlow Fastener",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing department",
+            "about_items": false
+          },
+          {
+            "text": "Dayton, OH",
+            "about_items": false
+          },
+          {
+            "text": "Purchase request",
+            "about_items": false
+          },
+          {
+            "text": "Request: 7731",
+            "about_items": false
+          },
+          {
+            "text": "Issued: 12/07/2026",
+            "about_items": false
+          },
+          {
+            "text": "Our part  Description  Qty  UOM",
+            "about_items": true
+          },
+          {
+            "text": "Buyer: Theo Marchetti",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 23.7,
+        "cost_usd": 0.046254,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

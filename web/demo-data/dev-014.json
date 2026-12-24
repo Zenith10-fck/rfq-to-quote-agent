@@ -1,0 +1,469 @@
+{
+  "id": "dev-014",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "pdf",
+  "sender": "Elliot Crane <elliot@foxglove-millwork.example>",
+  "subject": "First order with you?",
+  "date": "Thu, 03 Dec 2026 14:44:00 -0500",
+  "buyer_company": "Foxglove Millwork",
+  "buyer_person": "Elliot Crane",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Foxglove Millwork",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "Hole saw bi-metal, 1 in 4",
+      "item_text": "Hole saw bi-metal, 1 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": null,
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10192",
+      "unit_price": "7.65",
+      "line_total": "30.60",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10192",
+          "description": "Bi-metal hole saw 1 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1 in",
+              "ours": "1 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.65",
+          "line_total": "30.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hole saw bi-metal, 1 in"
+    },
+    {
+      "n": 2,
+      "source_text": "Hole saw bi-metal, 2 in 4",
+      "item_text": "Hole saw bi-metal, 2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": null,
+      "qty": "4",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Bi-metal hole saw 2 in fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10194",
+          "description": "Bi-metal hole saw 2-1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "2 in",
+              "ours": "2-1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 2 in, this is 2-1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "9.21",
+          "line_total": "36.84",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10192",
+          "description": "Bi-metal hole saw 1 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "2 in",
+              "ours": "1 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 2 in, this is 1 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.65",
+          "line_total": "30.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hole saw bi-metal, 2 in"
+    },
+    {
+      "n": 3,
+      "source_text": "Carbide end mill, 4 flute, .25\" 5",
+      "item_text": "Carbide end mill, 4 flute, .25\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": null,
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10189",
+      "unit_price": "32.99",
+      "line_total": "164.95",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10189",
+          "description": "Carbide end mill 4 flute 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "flutes",
+              "label": "flutes",
+              "written": "4 flute",
+              "ours": "4",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".25\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: flutes 4, size 1/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "32.99",
+          "line_total": "164.95",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carbide end mill, 4 flute, .25\""
+    },
+    {
+      "n": 4,
+      "source_text": "Carbide end mill, 4 flute, 3/4\", TiAlN coated 2",
+      "item_text": "Carbide end mill, 4 flute, 3/4\", TiAlN coated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"tialn\" and \"coated\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "tialn",
+        "coated"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10191",
+          "description": "Carbide end mill 4 flute 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "flutes",
+              "label": "flutes",
+              "written": "4 flute",
+              "ours": "4",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: flutes 4, size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "50.90",
+          "line_total": "101.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carbide end mill, 4 flute, 3/4\", tialn coated"
+    },
+    {
+      "n": 5,
+      "source_text": "Rubber air hose, 1/2 in ID 100 feet",
+      "item_text": "Rubber air hose, 1/2 in ID",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "feet",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10250",
+      "unit_price": "3.20",
+      "line_total": "320.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10250",
+          "description": "Rubber air hose 1/2 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "1/2 in id",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 1/2 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.20",
+          "line_total": "320.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "rubber air hose, 1/2 in id"
+    },
+    {
+      "n": 6,
+      "source_text": "Cut-off wheels 50",
+      "item_text": "Cut-off wheels",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": null,
+      "qty": "50",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 2 kinds of product: Chop saw cut-off wheel and Cut-off wheel.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size"
+      ],
+      "ask_values": {
+        "size": [
+          "4-1/2 in",
+          "5 in",
+          "6 in",
+          "14 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10115",
+          "description": "Cut-off wheel 4-1/2 x .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "4-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": ".045 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 4-1/2 in), thickness (this is .045 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.20",
+          "line_total": "310.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10116",
+          "description": "Cut-off wheel 5 x .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "5 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": ".045 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 5 in), thickness (this is .045 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.32",
+          "line_total": "116.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10117",
+          "description": "Cut-off wheel 6 x .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "6 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": ".045 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 6 in), thickness (this is .045 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.47",
+          "line_total": "223.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cut-off wheels"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "515.55",
+    "auto": 3,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi,\n\nwe have not bought from you before, a friend gave me your address. Our list is in the PDF. Do you need anything to open an account?\n\nElliot Crane\nFoxglove Millwork"
+    },
+    {
+      "kind": "pdf",
+      "name": "foxglove-list.pdf",
+      "page": 1,
+      "text": "Foxglove Millwork  Material list\nAsheville, North Carolina\nDate: December 3, 2026\nItem  Quantity\nHole saw bi-metal, 1 in  4\nHole saw bi-metal, 2 in  4\nCarbide end mill, 4 flute, .25\"  5\nCarbide end mill, 4 flute, 3/4\", TiAlN coated  2\nRubber air hose, 1/2 in ID  100 feet\nCut-off wheels  50\nPlease quote delivery time as well."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 45.7,
+    "cost_usd": 0.066202,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

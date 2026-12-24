@@ -1,0 +1,274 @@
+{
+ "id": "ex2-023",
+ "contact": "Ximena Duarte",
+ "company": "Copperline Electric",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "75 NOS - WASHERS, FLAT M8"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "WASHERS, FLAT",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "zinc - no substitutes:"
+   ],
+   "base": "IT-10027"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "1000 NOS - HEXBOLTS M8*40"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEXBOLTS",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "1000",
+   "uom_text": "NOS",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "zinc - no substitutes:"
+   ],
+   "base": "IT-10006"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "250 PIECE - HEXNUTS M16"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "HEXNUTS",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "PIECE",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "zinc - no substitutes:"
+   ],
+   "base": "IT-10021"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "3 EACH - .75\" CMP TEES"
+   ],
+   "families": [
+    "compression_tee"
+   ],
+   "words": [
+    {
+     "as": "CMP TEES",
+     "families": [
+      "compression_tee"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": ".75\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "EACH",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10071"
+  },
+  {
+   "n": 5,
+   "cells": [
+    ".5\"*2\" BRASS PIPE NIPS -- 35"
+   ],
+   "families": [
+    "pipe_nipple"
+   ],
+   "words": [
+    {
+     "as": "BRASS PIPE NIPS",
+     "families": [
+      "pipe_nipple"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": ".5\""
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10079"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "9 DOZEN - HSS BITS 3/16\""
+   ],
+   "families": [
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "HSS BITS",
+     "families": [
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16\""
+    }
+   },
+   "number": null,
+   "qty_text": "9",
+   "uom_text": "DOZEN",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10178"
+  },
+  {
+   "n": 7,
+   "cells": [
+    ".125\" ARC WELDING ELECTRODES E-7018; 5 PIECES"
+   ],
+   "families": [
+    "stick_electrode"
+   ],
+   "words": [
+    {
+     "as": "ARC WELDING ELECTRODES",
+     "families": [
+      "stick_electrode"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": ".125\""
+    },
+    "electrode": {
+     "value": "E7018",
+     "as": "E-7018"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "PIECES",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10231"
+  }
+ ],
+ "drawn_text": null
+}

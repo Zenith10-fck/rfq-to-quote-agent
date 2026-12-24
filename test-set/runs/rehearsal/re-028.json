@@ -1,0 +1,581 @@
+{
+  "id": "re-028",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Lamar Gaines <lgaines@redfern-packaging-systems.example>",
+  "subject": "pricing on a few things",
+  "date": "Wed, 28 Apr 2027 05:07:00 -0500",
+  "buyer_company": "Redfern Packaging",
+  "buyer_person": "Lamar Gaines",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "need 600 pcs M16 hex nut",
+      "item_text": "M16 hex nut",
+      "context_text": "zinc for all of these:",
+      "part_no": null,
+      "qty_text": "600",
+      "uom_text": "pcs",
+      "qty": "600",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10021",
+      "unit_price": "0.19",
+      "line_total": "114.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.19",
+          "line_total": "114.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m16 hex nut | zinc for all of these:"
+    },
+    {
+      "n": 2,
+      "source_text": "need 120 ea flat round washers M8",
+      "item_text": "flat round washers M8",
+      "context_text": "zinc for all of these:",
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "ea",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10027",
+      "unit_price": "0.12",
+      "line_total": "14.40",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "14.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat round washers m8 | zinc for all of these:"
+    },
+    {
+      "n": 3,
+      "source_text": "need 120 each M8 x 40 hex hd cap scrs",
+      "item_text": "M8 x 40 hex hd cap scrs",
+      "context_text": "zinc for all of these:",
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "each",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10006",
+      "unit_price": "0.54",
+      "line_total": "64.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.54",
+          "line_total": "64.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 x 40 hex hd cap scrs | zinc for all of these:"
+    },
+    {
+      "n": 4,
+      "source_text": "(30 pcs) zn plated wedge ancs 5/8\" x 6\"",
+      "item_text": "zn plated wedge ancs 5/8\" x 6\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10061",
+      "unit_price": "1.46",
+      "line_total": "43.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"ancs\" as \"anchors\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10061",
+          "description": "Wedge anchor 5/8 x 6 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "5/8\"",
+              "ours": "5/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 5/8 in, length 6 in, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.46",
+          "line_total": "43.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "zn plated wedge ancs 5/8\" x 6\""
+    },
+    {
+      "n": 5,
+      "source_text": "aluminum foil sealing tape, 8 roll",
+      "item_text": "aluminum foil sealing tape",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "roll",
+      "qty": "8",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Aluminum foil tape: the width is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "width"
+      ],
+      "ask_values": {
+        "width": [
+          "2 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10147",
+          "description": "Aluminum foil tape 2 in x 50 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "50 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 2 in), roll length (this is 50 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.33",
+          "line_total": "50.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "aluminum foil sealing tape"
+    },
+    {
+      "n": 6,
+      "source_text": "need 20 cans p/n RP-4325",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "RP-4325",
+      "qty_text": "20",
+      "uom_text": "cans",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10217",
+      "unit_price": "26.85",
+      "line_total": "537.00",
+      "reasons": [],
+      "sentence": "Number RP-4325 is on file and nothing else written disagrees.",
+      "notes": [
+        "Size not written. We stock 11 oz only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10217",
+          "description": "Contact cleaner 11 oz aerosol",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "11 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 11 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "26.85",
+          "line_total": "537.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | RP4325"
+    },
+    {
+      "n": 7,
+      "source_text": "need 5 ea 33 pound spool MIG wire spools .035\"",
+      "item_text": "33 pound spool MIG wire spools .035\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "ea",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"spool\" against the catalogue.",
+      "notes": [
+        "Wire type not written. We stock ER70S-6 only."
+      ],
+      "unknown_words": [
+        "spool"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".035\"",
+              "ours": ".035 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 pound",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .035 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "69.10",
+          "line_total": "345.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "33 pound spool mig wire spools .035\""
+    },
+    {
+      "n": 8,
+      "source_text": "need 5 box brass threaded pipe nipples 3/8\" x 2\"",
+      "item_text": "brass threaded pipe nipples 3/8\" x 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "box",
+      "qty": "5",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"zinc for all of these\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10078",
+          "description": "Brass pipe nipple 3/8 in x 2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in, length 2 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 25,
+          "unit_price": "2.80",
+          "line_total": "350.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "brass threaded pipe nipples 3/8\" x 2\""
+    },
+    {
+      "n": 9,
+      "source_text": "need 15 pc part # RP-3177",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "RP-3177",
+      "qty_text": "15",
+      "uom_text": "pc",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10226",
+      "unit_price": "64.83",
+      "line_total": "972.45",
+      "reasons": [],
+      "sentence": "Number RP-3177 is on file and nothing else written disagrees.",
+      "notes": [
+        "Wire type not written. We stock ER70S-6 only.",
+        "Spool size not written. We stock 33 lb only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".030 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: wire type (this is ER70S-6), wire size (this is .030 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "64.83",
+          "line_total": "972.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | RP3177"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1746.45",
+    "auto": 6,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi y'all,\n\nzinc for all of these:\n- need 600 pcs M16 hex nut\n- need 120 ea flat round washers M8\n- need 120 each M8 x 40 hex hd cap scrs\n\nAlso need:\n- (30 pcs) zn plated wedge ancs 5/8\" x 6\"\n- aluminum foil sealing tape, 8 roll\n- need 20 cans p/n RP-4325\n- need 5 ea 33 pound spool MIG wire spools .035\"\n- need 5 box brass threaded pipe nipples 3/8\" x 2\"\n- need 15 pc part # RP-3177\n\nWill call is fine too, one of us is in town every Thursday.\n\nTalk soon,\nLamar Gaines\nRedfern Packaging\n616-555-0127 cell\nSent from my iPhone"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 63.8,
+    "cost_usd": 0.072946,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

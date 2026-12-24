@@ -1,0 +1,79 @@
+{
+ "id": "ex2-024",
+ "format": "pdf",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "PTFE SEALING TAPE .5\" ROLL 4",
+   "qty": "4",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10143",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "M16 BY 1 METRE STUDDING 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10057",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": ".625\" BY 6\" WDG ANCHORS 35",
+   "qty": "35",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10061",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "LITH. GREASE CASE 3",
+   "qty": "3",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "H/SAW BLADES PIECE 4",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "tpi"
+   ],
+   "case": "missing_tpi",
+   "why": "what decides the item is not written: tpi"
+  },
+  {
+   "n": 6,
+   "buyer_text": "STUDDING M12 BY 1.0 M PCS 2",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10056",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

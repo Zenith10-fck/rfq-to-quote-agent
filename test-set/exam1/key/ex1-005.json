@@ -1,0 +1,66 @@
+{
+ "id": "ex1-005",
+ "format": "pdf",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "30 pcs silicone sealant",
+   "qty": "30",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "color"
+   ],
+   "case": "missing_color",
+   "why": "what decides the item is not written: color"
+  },
+  {
+   "n": 2,
+   "buyer_text": "HM8476 2 cartons",
+   "qty": "2",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10244",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "60 nos silicone caulk grey",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10216",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "16 silicone sealant black 10 oz",
+   "qty": "16",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10215",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "39-8480 5 nos",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  }
+ ]
+}

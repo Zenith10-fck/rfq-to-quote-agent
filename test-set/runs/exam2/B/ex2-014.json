@@ -1,0 +1,1955 @@
+{
+  "id": "ex2-014",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0024",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Rajesh Iyengar <rajesh.iyengar@quillfeather-printing-works.example>",
+  "subject": "for the spring shutdown",
+  "date": "Thu, 11 Mar 2027 12:13:00 -0500",
+  "buyer_company": "Quillfeather Printing",
+  "buyer_person": "Rajesh Iyengar",
+  "reference": "I/45273",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0024",
+    "name": "Quillfeather Printing Works",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "8 RLS P.U. TUBE, 3/8 O.D., BLUE",
+      "item_text": "P.U. TUBE, 3/8 O.D., BLUE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "8",
+      "uom_text": "RLS",
+      "qty": "8",
+      "uom": "RL",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"p\" and \"u\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "p",
+        "u"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8 od",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blue",
+              "ours": "blue",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour blue.",
+          "base_uom": "FT",
+          "uom": "RL",
+          "factor": 500,
+          "unit_price": "3.22",
+          "line_total": "12880.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "p.u. tube, 3/8 o.d., blue"
+    },
+    {
+      "n": 2,
+      "source_text": "2 HOSE CLIPS, SIZE 48",
+      "item_text": "HOSE CLIPS, SIZE 48",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": null,
+      "qty": "2",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [
+        "Material not written. We stock stainless only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10099",
+          "description": "Hose clamp worm drive #48 stainless",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "48",
+              "ours": "48",
+              "status": "agree"
+            },
+            {
+              "attribute": "material",
+              "label": "material",
+              "written": null,
+              "ours": "stainless",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 48. Not written: material (this is stainless).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.76",
+          "line_total": "1.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hose clips, size 48"
+    },
+    {
+      "n": 3,
+      "source_text": "15 WHEELS F. GRINDING, 4-1/2\"",
+      "item_text": "WHEELS F. GRINDING, 4-1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": null,
+      "qty": "15",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"f\" against the catalogue.",
+      "notes": [
+        "Thickness not written. We stock 1/4 in only."
+      ],
+      "unknown_words": [
+        "f"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10119",
+          "description": "Grinding wheel 4-1/2 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4-1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in. Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.94",
+          "line_total": "44.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wheels f. grinding, 4-1/2\""
+    },
+    {
+      "n": 4,
+      "source_text": "3 NOS MIG TIPS, .045 IN",
+      "item_text": "MIG TIPS, .045 IN",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "NOS",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10235",
+          "description": "MIG contact tip .045 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".045 in",
+              "ours": ".045 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .045 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.34",
+          "line_total": "4.02",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mig tips, .045 in"
+    },
+    {
+      "n": 5,
+      "source_text": "35 PLUGS, STEEL PIPE, 3/4",
+      "item_text": "PLUGS, STEEL PIPE, 3/4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10079",
+          "description": "Brass pipe nipple 1/2 in x 2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4",
+              "ours": "1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4, this is 1/2 in). Not written: length (this is 2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.48",
+          "line_total": "51.80",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10078",
+          "description": "Brass pipe nipple 3/8 in x 2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4",
+              "ours": "3/8 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/4, this is 3/8 in). Not written: length (this is 2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.01",
+          "line_total": "105.35",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "plugs, steel pipe, 3/4"
+    },
+    {
+      "n": 6,
+      "source_text": "40 FOOT TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR",
+      "item_text": "TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "FOOT",
+      "qty": "40",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [
+        "Read \"polyurethene\" as \"polyurethane\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8 od",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in, colour black.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.75",
+          "line_total": "190.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tubing, polyurethene, 3/8 o.d., black colour"
+    },
+    {
+      "n": 7,
+      "source_text": "300 FEET TUBES, 3/8",
+      "item_text": "TUBES, 3/8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "FEET",
+      "qty": "300",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Polyurethane tubing and PVC clear tubing. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.71",
+          "line_total": "1413.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10257",
+          "description": "Polyurethane tubing 3/8 in OD blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "blue",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is blue).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.22",
+          "line_total": "966.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10258",
+          "description": "Polyurethane tubing 3/8 in OD black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "outer",
+              "label": "outside diameter",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: outside diameter 3/8 in. Not written: colour (this is black).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.75",
+          "line_total": "1425.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "tubes, 3/8"
+    },
+    {
+      "n": 8,
+      "source_text": "20 PUMICE HAND WASH",
+      "item_text": "PUMICE HAND WASH",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": null,
+      "qty": "20",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [
+        "Size not written. We stock 1 gal only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10219",
+          "description": "Pumice hand cleaner 1 gal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "1 gal",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 1 gal).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.97",
+          "line_total": "359.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pumice hand wash"
+    },
+    {
+      "n": 9,
+      "source_text": "5 EACH AIRLINE COUPLER SOCKETS, 1/2",
+      "item_text": "AIRLINE COUPLER SOCKETS, 1/2",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "EACH",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"airline\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "airline"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10089",
+          "description": "Pneumatic quick coupler socket 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.45",
+          "line_total": "27.25",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "airline coupler sockets, 1/2"
+    },
+    {
+      "n": 10,
+      "source_text": "30 PIECE COMPRESSION FITTING, 3/4",
+      "item_text": "COMPRESSION FITTING, 3/4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "PIECE",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 3 items: Brass compression connector, Brass compression elbow and Brass compression tee. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10069",
+          "description": "Brass compression elbow 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.74",
+          "line_total": "232.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10071",
+          "description": "Brass compression tee 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.82",
+          "line_total": "234.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10077",
+          "description": "Brass compression connector 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.46",
+          "line_total": "103.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "compression fitting, 3/4"
+    },
+    {
+      "n": 11,
+      "source_text": "120 PIECE BOLTS, HEX HEAD, M8*40",
+      "item_text": "BOLTS, HEX HEAD, M8*40",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "PIECE",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 40 mm. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.58",
+          "line_total": "69.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bolts, hex head, m8*40"
+    },
+    {
+      "n": 12,
+      "source_text": "20 BAG TIES, CABLE, 14\", BLACK COLOUR",
+      "item_text": "TIES, CABLE, 14\", BLACK COLOUR",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "BAG",
+      "qty": "20",
+      "uom": "BG",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10243",
+          "description": "Cable tie 14 in black (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 14 in, colour black. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BG",
+          "factor": 1,
+          "unit_price": "7.03",
+          "line_total": "140.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ties, cable, 14\", black colour"
+    },
+    {
+      "n": 13,
+      "source_text": "6 BX PLUGS FOR EARS, NON-CORDED",
+      "item_text": "PLUGS FOR EARS, NON-CORDED",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "BX",
+      "qty": "6",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10169",
+          "description": "Ear plugs uncorded (box of 200)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": "non corded",
+              "ours": "uncorded",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "200",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: corded or uncorded uncorded. Not written: pack size (this is 200).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "17.89",
+          "line_total": "107.34",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "plugs for ears, non-corded"
+    },
+    {
+      "n": 14,
+      "source_text": "20 EA. SET SCR. COLLARS, 1 7/16 BORE",
+      "item_text": "SET SCR. COLLARS, 1 7/16 BORE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "EA.",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: bore size 1 7/16 bore.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10291",
+          "description": "Shaft collar set screw 1 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "1 7/16 bore",
+              "ours": "1 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: bore size (buyer wrote 1 7/16 bore, this is 1 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.41",
+          "line_total": "28.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10290",
+          "description": "Shaft collar set screw 3/4 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "bore",
+              "label": "bore size",
+              "written": "1 7/16 bore",
+              "ours": "3/4 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: bore size (buyer wrote 1 7/16 bore, this is 3/4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.53",
+          "line_total": "50.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "set scr. collars, 1 7/16 bore"
+    },
+    {
+      "n": 15,
+      "source_text": "2000 SELF-DRILL SCREWS, #12*1 1/2",
+      "item_text": "SELF-DRILL SCREWS, #12*1 1/2",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2000",
+      "uom_text": null,
+      "qty": "2000",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [
+        "Head not written. We stock hex washer head only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10050",
+          "description": "Self-drilling screw #12 x 1-1/2 in hex washer head",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "#12",
+              "ours": "12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 1/2",
+              "ours": "1-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "head",
+              "label": "head",
+              "written": null,
+              "ours": "hex washer head",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: number 12, length 1-1/2 in. Not written: head (this is hex washer head).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "160.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "self-drill screws, #12*1 1/2"
+    },
+    {
+      "n": 16,
+      "source_text": "1000 EA. SPRING LOCK WASHERS, M12",
+      "item_text": "SPRING LOCK WASHERS, M12",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1000",
+      "uom_text": "EA.",
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "140.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "spring lock washers, m12"
+    },
+    {
+      "n": 17,
+      "source_text": "20 HV VESTS, L",
+      "item_text": "HV VESTS, L",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": null,
+      "qty": "20",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"hv\" and \"vests\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "hv",
+        "vests"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10173",
+          "description": "Hi-vis safety vest size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": "l",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: vest size L.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.85",
+          "line_total": "137.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hv vests, l"
+    },
+    {
+      "n": 18,
+      "source_text": "2000 SPLITLOCK WASHERS, M8",
+      "item_text": "SPLITLOCK WASHERS, M8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2000",
+      "uom_text": null,
+      "qty": "2000",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "unknown_word"
+      ],
+      "sentence": "The words fit 3 items: Flat washer and Split lock washer. Please choose. We could not check \"splitlock\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "splitlock"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "240.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "340.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "180.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "splitlock washers, m8"
+    },
+    {
+      "n": 19,
+      "source_text": "250 EA. HX HD BOLTS, M8*25, BRIGHT ZINC",
+      "item_text": "HX HD BOLTS, M8*25, BRIGHT ZINC",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "EA.",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10004",
+          "description": "Hex bolt M8 x 25 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bright zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 25 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.68",
+          "line_total": "170.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hx hd bolts, m8*25, bright zinc"
+    },
+    {
+      "n": 20,
+      "source_text": "15 NOZZLES FOR MIG GUN, 1/2",
+      "item_text": "NOZZLES FOR MIG GUN, 1/2",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": null,
+      "qty": "15",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "1/2",
+              "ours": ".045 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: wire size (buyer wrote 1/2, this is .045 in). Not written: wire type (this is ER70S-6), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "75.40",
+          "line_total": "1131.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "1/2",
+              "ours": ".035 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: wire size (buyer wrote 1/2, this is .035 in). Not written: wire type (this is ER70S-6), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "74.09",
+          "line_total": "1111.35",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": "1/2",
+              "ours": ".030 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Different: wire size (buyer wrote 1/2, this is .030 in). Not written: wire type (this is ER70S-6), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "69.51",
+          "line_total": "1042.65",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nozzles for mig gun, 1/2"
+    },
+    {
+      "n": 21,
+      "source_text": "400 PIECES HEX CAP SCREW, M12*40, ZINC PL.",
+      "item_text": "HEX CAP SCREW, M12*40, ZINC PL.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "PIECES",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc pl",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.83",
+          "line_total": "332.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex cap screw, m12*40, zinc pl"
+    },
+    {
+      "n": 22,
+      "source_text": "2 PIECE IT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED",
+      "item_text": "CARBIDE ROTARY FILES, 1/4, TREE-SHAPED",
+      "context_text": null,
+      "part_no": "IT-10203",
+      "qty_text": "2",
+      "uom_text": "PIECE",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10203 is Carbide burr 1/4 in cylinder, but the other words do not fit it. Please check which one is right.",
+      "notes": [
+        "Read \"shaped\" as \"shape\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10203",
+          "description": "Carbide burr 1/4 in cylinder",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "tree shaped",
+              "ours": "cylinder",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in. Different: shape (buyer wrote tree shaped, this is cylinder).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.07",
+          "line_total": "38.14",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10205",
+          "description": "Carbide burr 1/4 in tree",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "tree shaped",
+              "ours": "tree",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape tree.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.83",
+          "line_total": "39.66",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carbide rotary files, 1/4, tree-shaped |  | IT10203"
+    },
+    {
+      "n": 23,
+      "source_text": "75 FEET WIRE ROPE GALVD, 1/8",
+      "item_text": "WIRE ROPE GALVD, 1/8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "FEET",
+      "qty": "75",
+      "uom": "FT",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10259",
+          "description": "Wire rope galvanized 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.50",
+          "line_total": "262.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire rope galvd, 1/8"
+    },
+    {
+      "n": 24,
+      "source_text": "7 BOX GRINING DISKS, 7\"",
+      "item_text": "GRINING DISKS, 7\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "BOX",
+      "qty": "7",
+      "uom": "BX",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [
+        "Read \"grining\" as \"grinding\".",
+        "Thickness not written. We stock 1/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10120",
+          "description": "Grinding wheel 7 x 1/4 in depressed center",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "7\"",
+              "ours": "7 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 7 in. Not written: thickness (this is 1/4 in).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 10,
+          "unit_price": "4.76",
+          "line_total": "333.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grining disks, 7\""
+    },
+    {
+      "n": 25,
+      "source_text": "12.5 LB SWEEPING COMPOUND",
+      "item_text": "SWEEPING COMPOUND",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "12.5",
+      "uom_text": "LB",
+      "qty": "12.5",
+      "uom": "LB",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10294",
+          "description": "Floor sweep compound",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [],
+          "sentence": "",
+          "base_uom": "LB",
+          "uom": "LB",
+          "factor": 1,
+          "unit_price": "1.50",
+          "line_total": "18.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sweeping compound"
+    },
+    {
+      "n": 26,
+      "source_text": "5 RLS CLEAR PVC HOSE, 3/8",
+      "item_text": "CLEAR PVC HOSE, 3/8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "RLS",
+      "qty": "5",
+      "uom": "RL",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "RL",
+          "factor": 500,
+          "unit_price": "4.71",
+          "line_total": "11775.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "clear pvc hose, 3/8"
+    },
+    {
+      "n": 27,
+      "source_text": "60 BAGS CABLE-TIES, 14\", NATURAL COLOUR",
+      "item_text": "CABLE-TIES, 14\", NATURAL COLOUR",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "BAGS",
+      "qty": "60",
+      "uom": "BG",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10244",
+          "description": "Cable tie 14 in natural (bag of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "natural",
+              "ours": "natural",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 14 in, colour natural. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BG",
+          "factor": 1,
+          "unit_price": "3.27",
+          "line_total": "196.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cable-ties, 14\", natural colour"
+    },
+    {
+      "n": 28,
+      "source_text": "15 OFF IT-10113",
+      "item_text": "IT-10113",
+      "context_text": null,
+      "part_no": "IT-10113",
+      "qty_text": "15",
+      "uom_text": "OFF",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"Indent: I/45273\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10113",
+          "description": "Flap disc 4-1/2 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "4-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "60 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 4-1/2 in), grit (this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.65",
+          "line_total": "84.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "it-10113 |  | IT10113"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 24,
+    "ask": 1,
+    "not_found": 3
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Salutations from the shop floor,\n\nHere comes the monthly file.\n\nIf you cannot make the date, say so please.\n\nYours truly\nRajesh Iyengar\nBuyer\nQuillfeather Printing"
+    },
+    {
+      "kind": "pdf",
+      "name": "wants_45273.pdf",
+      "page": 1,
+      "text": "Quillfeather Printing  TENDER SCHEDULE\nPh. 269.555.0133\nIndent: I/45273\nDated: 11.03.2027\nPlease insert your rate and return the sheet to us.\nWanted  Product\n8 RLS  P.U. TUBE, 3/8 O.D., BLUE\n2  HOSE CLIPS, SIZE 48\n15  WHEELS F. GRINDING, 4-1/2\"\n3 NOS  MIG TIPS, .045 IN\n35  PLUGS, STEEL PIPE, 3/4\n40 FOOT  TUBING, POLYURETHENE, 3/8 O.D., BLACK COLOUR\n300 FEET  TUBES, 3/8\n20  PUMICE HAND WASH\n5 EACH  AIRLINE COUPLER SOCKETS, 1/2\n30 PIECE  COMPRESSION FITTING, 3/4\n120 PIECE  BOLTS, HEX HEAD, M8*40\n20 BAG  TIES, CABLE, 14\", BLACK COLOUR\n6 BX  PLUGS FOR EARS, NON-CORDED\n20 EA.  SET SCR. COLLARS, 1 7/16 BORE\n2000  SELF-DRILL SCREWS, #12*1 1/2\n1000 EA.  SPRING LOCK WASHERS, M12\n20  HV VESTS, L\n2000  SPLITLOCK WASHERS, M8\n250 EA.  HX HD BOLTS, M8*25, BRIGHT ZINC\n15  NOZZLES FOR MIG GUN, 1/2\n400 PIECES  HEX CAP SCREW, M12*40, ZINC PL.\n2 PIECE  IT-10203 CARBIDE ROTARY FILES, 1/4, TREE-SHAPED\n75 FEET  WIRE ROPE GALVD, 1/8\n7 BOX  GRINING DISKS, 7\"\n12.5 LB  SWEEPING COMPOUND\n5 RLS  CLEAR PVC HOSE, 3/8\n60 BAGS  CABLE-TIES, 14\", NATURAL COLOUR\n15 OFF  IT-10113\nSigned: stores department.\nLate offers are not opened."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 81.4,
+    "cost_usd": 0.158464,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

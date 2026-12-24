@@ -1,0 +1,44 @@
+{
+ "id": "ex3-021",
+ "format": "pdf",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [
+  "instructions_found"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "9 dz 1/2\" cobalt drls",
+   "qty": "9",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10186",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "9 dz tee compression fitting 1/2\"",
+   "qty": "9",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10070",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "RP-1553 8 box hose clps size 16",
+   "qty": "8",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10097",
+   "ask_for": [],
+   "case": "own_number_unknown",
+   "why": "their number is not on file, but the words describe one item"
+  }
+ ]
+}

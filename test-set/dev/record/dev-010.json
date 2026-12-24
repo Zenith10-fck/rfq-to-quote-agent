@@ -1,0 +1,150 @@
+{
+ "id": "dev-010",
+ "contact": "Carol Whitten",
+ "company": "Dunmore Fabrication Co.",
+ "instructions": null,
+ "old_items": [
+  "100 hex nuts M6 zinc",
+  "4 boxes dust masks N95"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "500 pcs M10 washers zinc"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washers",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "500",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10029"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "250 pcs hex bolts M10x50 zinc plated"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "50",
+     "as": "50"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10009"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "20 pcs DF1867"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "DF1867"
+   },
+   "qty_text": "20",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10055"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "2 bx safety glasses clear"
+   ],
+   "families": [
+    "safety_glasses"
+   ],
+   "words": [
+    {
+     "as": "safety glasses",
+     "families": [
+      "safety_glasses"
+     ]
+    }
+   ],
+   "attrs": {
+    "lens": {
+     "value": "clear",
+     "as": "clear"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "bx",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10165"
+  }
+ ],
+ "drawn_text": null
+}

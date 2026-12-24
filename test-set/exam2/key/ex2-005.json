@@ -1,0 +1,31 @@
+{
+ "id": "ex2-005",
+ "format": "excel",
+ "customer_id": "C0016",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "taps, spiral point M8 X 1.25 30",
+   "qty": "30",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10188",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "76-3639 60",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10300",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "ex1-004",
+ "contact": "Delia Fontaine",
+ "company": "Larkspur Food Machinery Ltd.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "male straight JIC adapters dash 10, qty 30"
+   ],
+   "families": [
+    "jic_straight"
+   ],
+   "words": [
+    {
+     "as": "male straight JIC adapters",
+     "families": [
+      "jic_straight"
+     ]
+    }
+   ],
+   "attrs": {
+    "dash": {
+     "value": "10",
+     "as": "dash 10"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10082"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "100ft clear hose 3/8 in ID"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "clear hose",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "3/8",
+     "as": "3/8 in ID"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10252"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "1500ea hex cap screws M12 x 40mm"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex cap screws",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40mm"
+    }
+   },
+   "number": null,
+   "qty_text": "1500",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10012"
+  }
+ ],
+ "drawn_text": null
+}

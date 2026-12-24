@@ -1,0 +1,476 @@
+{
+  "id": "ex1-023",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0023",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Fiona Drexler <fiona.drexler@fennimore-auto-body-supply.example>",
+  "subject": "quote pls",
+  "date": "Wed, 20 Jan 2027 03:36:00 -0500",
+  "buyer_company": "Fennimore Auto Body Supply",
+  "buyer_person": "Fiona Drexler",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0023",
+    "name": "Fennimore Auto Body Supply",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "carbide rotary burrs .25\" ball shape, qty 60",
+      "item_text": "carbide rotary burrs .25\" ball shape",
+      "context_text": "Order this wk",
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": null,
+      "qty": "60",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unknown_word"
+      ],
+      "sentence": "Two reads of the picture differ: \"carbide rotary burrs .25\" ball shape, qty 60\" and \"carbide rotary burrs .25\" ball shape, qty 60\". We could not check \"wk\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "wk"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10204",
+          "description": "Carbide burr 1/4 in ball",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".25\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "ball shape",
+              "ours": "ball",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape ball.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "23.12",
+          "line_total": "1387.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carbide rotary burrs .25\" ball shape | order this wk"
+    },
+    {
+      "n": 2,
+      "source_text": "mask. tape 2\", qty 2 pkg",
+      "item_text": "mask. tape 2\"",
+      "context_text": "Order this wk",
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "pkg",
+      "qty": "2",
+      "uom": "PK",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products",
+        "reading_unclear"
+      ],
+      "sentence": "The words can mean 5 kinds of product: Anti-slip tape, Duct tape, Aluminum foil tape, Masking tape and Packing tape. Two reads of the picture differ: \"mask. tape 2\", qty 2 pkg\" and \"mask. tape 2\", qty 2 pkg\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Duct tape",
+          "Masking tape",
+          "Packing tape",
+          "Aluminum foil tape",
+          "Anti-slip tape"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10134",
+          "description": "Duct tape 2 in x 60 yd silver",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "silver",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is silver).",
+          "base_uom": "RL",
+          "uom": "PK",
+          "factor": null,
+          "unit_price": "9.45",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a pack into our unit for this item. We sell it by the roll."
+          ]
+        },
+        {
+          "item_id": "IT-10135",
+          "description": "Duct tape 2 in x 60 yd black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": null,
+              "ours": "black",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd), colour (this is black).",
+          "base_uom": "RL",
+          "uom": "PK",
+          "factor": 6,
+          "unit_price": "6.06",
+          "line_total": "72.72",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10137",
+          "description": "Masking tape 2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 2 in. Not written: roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "PK",
+          "factor": 6,
+          "unit_price": "9.73",
+          "line_total": "116.76",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "mask. tape 2\" | order this wk"
+    },
+    {
+      "n": 3,
+      "source_text": "3 IT-10136",
+      "item_text": "",
+      "context_text": "Order this wk",
+      "part_no": "IT-10136",
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unknown_word"
+      ],
+      "sentence": "Two reads of the picture differ: \"3 IT-10136\" and \"3 1T-10136\". We could not check \"wk\" against the catalogue.",
+      "notes": [
+        "Roll length not written. We stock 60 yd only."
+      ],
+      "unknown_words": [
+        "wk"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10136",
+          "description": "Masking tape 1-1/2 in x 60 yd",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "1-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "60 yd",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 1-1/2 in), roll length (this is 60 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "9.26",
+          "line_total": "27.78",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " | order this wk | IT10136"
+    },
+    {
+      "n": 4,
+      "source_text": "5 dz cylinder carbide burrs .25\"",
+      "item_text": "cylinder carbide burrs .25\"",
+      "context_text": "Order this wk",
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "dz",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unknown_word"
+      ],
+      "sentence": "Two reads of the picture differ: \"5 dz cylinder carbide burrs .25\"\" and \"5 dz cylinder carbide burrs .25\"\". We could not check \"wk\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "wk"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10203",
+          "description": "Carbide burr 1/4 in cylinder",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".25\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "shape",
+              "label": "shape",
+              "written": "cylinder",
+              "ours": "cylinder",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in, shape cylinder.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "18.34",
+          "line_total": "1100.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cylinder carbide burrs .25\" | order this wk"
+    },
+    {
+      "n": 5,
+      "source_text": "30 pcs hss drill bits 9/16\"",
+      "item_text": "hss drill bits 9/16\"",
+      "context_text": "Order this wk",
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "pcs",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "Two reads of the picture differ: \"30 pcs hss drill bits 9/16\"\" and \"30 pcs hss drill bits 9/16\"\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10182",
+          "description": "HSS jobber drill bit 1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "9/16\"",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 9/16\", this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.71",
+          "line_total": "231.30",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10181",
+          "description": "HSS jobber drill bit 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "9/16\"",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 9/16\", this is 3/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.07",
+          "line_total": "152.10",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10180",
+          "description": "HSS jobber drill bit 5/16 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "9/16\"",
+              "ours": "5/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 9/16\", this is 5/16 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.92",
+          "line_total": "267.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss drill bits 9/16\" | order this wk"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear sales team,\n\nSnapped this in the workshop, can you work out a price?\n\nFreight to our dock, usual terms.\n\nRegards,\nFiona Drexler\nFennimore Auto Body Supply\n(269) 555-0188"
+    },
+    {
+      "kind": "image",
+      "name": "photo 2891.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 73.3,
+    "cost_usd": 0.143976,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+ "id": "dev-019",
+ "contact": "Ingrid Falk",
+ "company": "Oakhaven Conveyor Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "cable ties",
+    "4 in",
+    "black",
+    "2",
+    "cs"
+   ],
+   "families": [
+    "cable_tie"
+   ],
+   "words": [
+    {
+     "as": "cable ties",
+     "families": [
+      "cable_tie"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "4",
+     "as": "4 in"
+    },
+    "color": {
+     "value": "black",
+     "as": "black"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10241"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "cable ties",
+    "11 in",
+    "natural",
+    "2",
+    "cs"
+   ],
+   "families": [
+    "cable_tie"
+   ],
+   "words": [
+    {
+     "as": "cable ties",
+     "families": [
+      "cable_tie"
+     ]
+    }
+   ],
+   "attrs": {
+    "length": {
+     "value": "11",
+     "as": "11 in"
+    },
+    "color": {
+     "value": "natural",
+     "as": "natural"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "cs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10242"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "clear hose",
+    "3/4\"",
+    "",
+    "100",
+    "ft"
+   ],
+   "families": [
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "clear hose",
+     "families": [
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner": {
+     "value": "3/4",
+     "as": "3/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10254"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "polyurethane tubing",
+    "1/4\" OD",
+    "blue",
+    "1",
+    "roll"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "polyurethane tubing",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "1/4",
+     "as": "1/4\" OD"
+    },
+    "color": {
+     "value": "blue",
+     "as": "blue"
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10255"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "polyurethane tubing",
+    "1/4\" OD",
+    "",
+    "50",
+    "ft"
+   ],
+   "families": [
+    "pu_tubing"
+   ],
+   "words": [
+    {
+     "as": "polyurethane tubing",
+     "families": [
+      "pu_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "outer": {
+     "value": "1/4",
+     "as": "1/4\" OD"
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10256"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "tubing",
+    "1/4\"",
+    "",
+    "60",
+    "ft"
+   ],
+   "families": [
+    "pu_tubing",
+    "pvc_tubing"
+   ],
+   "words": [
+    {
+     "as": "tubing",
+     "families": [
+      "pu_tubing",
+      "pvc_tubing"
+     ]
+    }
+   ],
+   "attrs": {
+    "inner/outer": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10251"
+  }
+ ],
+ "drawn_text": null
+}

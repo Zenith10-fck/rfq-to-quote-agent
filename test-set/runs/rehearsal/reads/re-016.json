@@ -1,0 +1,183 @@
+{
+  "request": {
+    "id": "re-016",
+    "sender": "Dale Huckaby <dale.huckaby@copperline-electric-contractors.example>",
+    "subject": "Parts quote please",
+    "date": "Fri, 16 Apr 2027 21:28:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hey there,\n\nAttached is what we need for the next PM cycle.\n\nSame ship-to as our last order.\n\nThanks so much,\nDale Huckaby\nShop Foreman\nCopperline Electric\n812-555-0148 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "pdf",
+        "name": "RFQ_24681.pdf",
+        "text": "Copperline Electric  Storeroom Requisition\n812-555-0148 cell\nReq #: 24681\nDate: April 16, 2027\nPlease provide pricing and lead time for the items listed below.\nLine  QTY  U/M  Material Description\n1  15  pcs  MIG wire spools .023 ER70S-6\n2  2  case  ear plugs for hearing protection no cords\n3  9  elec tp 3/4\" grn.\n4  30  each  brass nipple 1/2\"\nEmail quotes to the buyer listed above.\nVendor must confirm receipt of this request.",
+        "other_order": "Copperline Electric\n812-555-0148 cell\nStoreroom Requisition\nReq #: 24681\nDate: April 16, 2027\nPlease provide pricing and lead time for the items listed below.\nLine\nQTY\nU/M\nMaterial Description\n1\n15\npcs\nMIG wire spools .023 ER70S-6\n2\n2\ncase\near plugs for hearing protection no cords\n3\n9\nelec tp 3/4\" grn.\n4\n30\neach\nbrass nipple 1/2\"\nEmail quotes to the buyer listed above.\nVendor must confirm receipt of this request.",
+        "page": 1
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "a52a2e2e53cb9bdfd597ef0551acd4dd7195d0591036ad29e0d4d3c8bdababd5",
+    "image_names": [
+      "RFQ_24681.pdf, page 1"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Copperline Electric",
+        "buyer_person": "Dale Huckaby",
+        "is_request": true,
+        "reference": "24681",
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "1  15  pcs  MIG wire spools .023 ER70S-6",
+            "context_text": null,
+            "item_text": "MIG wire spools .023 ER70S-6",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": "1",
+            "plain_words": "MIG welding wire spools, .023 diameter, ER70S-6",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "Metal Inert Gas"
+              }
+            ]
+          },
+          {
+            "source_text": "2  2  case  ear plugs for hearing protection no cords",
+            "context_text": null,
+            "item_text": "ear plugs for hearing protection no cords",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "case",
+            "other_text": "2",
+            "plain_words": "ear plugs for hearing protection without cords",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3  9  elec tp 3/4\" grn.",
+            "context_text": null,
+            "item_text": "elec tp 3/4\" grn.",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": null,
+            "other_text": "3",
+            "plain_words": "electrical tape 3/4 inch green",
+            "word_meanings": [
+              {
+                "written": "elec",
+                "meaning": "electrical"
+              },
+              {
+                "written": "tp",
+                "meaning": "tape"
+              },
+              {
+                "written": "grn.",
+                "meaning": "green"
+              }
+            ]
+          },
+          {
+            "source_text": "4  30  each  brass nipple 1/2\"",
+            "context_text": null,
+            "item_text": "brass nipple 1/2\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "each",
+            "other_text": "4",
+            "plain_words": "brass nipple 1/2 inch",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hey there,",
+            "about_items": false
+          },
+          {
+            "text": "Attached is what we need for the next PM cycle.",
+            "about_items": false
+          },
+          {
+            "text": "Same ship-to as our last order.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks so much,",
+            "about_items": false
+          },
+          {
+            "text": "Dale Huckaby",
+            "about_items": false
+          },
+          {
+            "text": "Shop Foreman",
+            "about_items": false
+          },
+          {
+            "text": "Copperline Electric",
+            "about_items": false
+          },
+          {
+            "text": "812-555-0148 cell",
+            "about_items": false
+          },
+          {
+            "text": "Copperline Electric  Storeroom Requisition",
+            "about_items": false
+          },
+          {
+            "text": "812-555-0148 cell",
+            "about_items": false
+          },
+          {
+            "text": "Req #: 24681",
+            "about_items": false
+          },
+          {
+            "text": "Date: April 16, 2027",
+            "about_items": false
+          },
+          {
+            "text": "Please provide pricing and lead time for the items listed below.",
+            "about_items": false
+          },
+          {
+            "text": "Line  QTY  U/M  Material Description",
+            "about_items": false
+          },
+          {
+            "text": "Email quotes to the buyer listed above.",
+            "about_items": false
+          },
+          {
+            "text": "Vendor must confirm receipt of this request.",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 38.3,
+        "cost_usd": 0.059014,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

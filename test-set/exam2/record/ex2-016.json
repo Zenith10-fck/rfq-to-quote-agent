@@ -1,0 +1,218 @@
+{
+ "id": "ex2-016",
+ "contact": "Aroha Tamati",
+ "company": "Sablewood Cabinet Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "SHC screws M8 x 35 zinc plated -> 250 ea."
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "SHC screws",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "35",
+     "as": "35"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10043"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "16ea. - 5/8\" x 1/4NPT hose barb fittings brass"
+   ],
+   "families": [
+    "hose_barb"
+   ],
+   "words": [
+    {
+     "as": "hose barb fittings brass",
+     "families": [
+      "hose_barb"
+     ]
+    }
+   ],
+   "attrs": {
+    "barb": {
+     "value": "5/8",
+     "as": "5/8\""
+    },
+    "npt": {
+     "value": "1/4",
+     "as": "1/4NPT"
+    }
+   },
+   "number": null,
+   "qty_text": "16",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10103"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "IT-10204: carbide rotary files 1/4\" cyl. shape -> 10 off"
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "carbide rotary files",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    },
+    "shape": {
+     "value": "cylinder",
+     "as": "cyl. shape"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10204"
+   },
+   "qty_text": "10",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10203"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "1/4\" carbide burr bits ball type -> 10 ea."
+   ],
+   "families": [
+    "carbide_burr"
+   ],
+   "words": [
+    {
+     "as": "carbide burr bits",
+     "families": [
+      "carbide_burr"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    },
+    "shape": {
+     "value": "ball",
+     "as": "ball type"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10204"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "M12 flatwashers Inox, ref IT-10028 -> 250 pcs"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flatwashers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "Inox"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10028"
+   },
+   "qty_text": "250",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "ref"
+   ],
+   "context": [],
+   "base": "IT-10031"
+  }
+ ],
+ "drawn_text": [
+  "van stock",
+  "SHC screws M8 x 35 zinc plated -> 250 ea.",
+  "16ea. - 5/8\" x 1/4NPT hose barb fittings brass",
+  "IT-10204: carbide rotary files 1/4\" cyl. shape -> 10 off",
+  "1/4\" carbide burr bits ball type -> 10 ea.",
+  "M12 flatwashers Inox, ref IT-10028 -> 250 pcs"
+ ]
+}

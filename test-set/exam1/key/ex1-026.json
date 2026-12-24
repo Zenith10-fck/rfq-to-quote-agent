@@ -1,0 +1,64 @@
+{
+ "id": "ex1-026",
+ "format": "pdf",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "step drills 1/4-3/4 10 nos",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10202",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "welding gloves 14\" size L 48 pr",
+   "qty": "48",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10160",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "double-sided foam tape .75\" 4",
+   "qty": "4",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10148",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "extension ladders 7 pcs",
+   "qty": "7",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "berings 6205-2RS1 10 pcs",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10273",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

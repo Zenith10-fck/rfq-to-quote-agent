@@ -1,0 +1,186 @@
+{
+ "id": "ex3-017",
+ "contact": "Sanne Kuipers",
+ "company": "Stonebridge Elevator Service",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "nuts, hexagon, m16",
+    "50 pieces"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "nuts, hexagon",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "m16"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "50",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "All items in zinc plated please."
+   ],
+   "base": "IT-10021"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "flat washrs., m8",
+    "2000 pcs"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washrs.",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "2000",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "All items in zinc plated please."
+   ],
+   "base": "IT-10027"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "hex. bolt, m12x60",
+    "75 ea"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex. bolt",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "length": {
+     "value": "60",
+     "as": "60"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "75",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "All items in zinc plated please."
+   ],
+   "base": "IT-10013"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "hex. bolt, m12x40",
+    "300 pcs"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex. bolt",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc plated",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "All items in zinc plated please."
+   ],
+   "base": "IT-10011"
+  }
+ ],
+ "drawn_text": null
+}

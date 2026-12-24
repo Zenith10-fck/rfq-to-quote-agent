@@ -1,0 +1,204 @@
+{
+ "id": "ex3-018",
+ "contact": "Devika Menon",
+ "company": "BTS",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "10 pcs",
+    "IT-10068"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "ours",
+    "as": "IT-10068"
+   },
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10068"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "wire rope, galvanised, 3/16 inch",
+    "150 ft",
+    ""
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "wire rope, galvanised",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16 inch"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10260"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "instant coffee",
+    "4 pcs",
+    ""
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "instant coffee",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10174"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "hi-vis safety vests, large",
+    "35 pcs",
+    ""
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "hi-vis safety vests",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "L",
+     "as": "large"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10173"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "nylon insert lock nuts, M12, stainless",
+    "150 nos",
+    ""
+   ],
+   "families": [
+    "nylon_lock_nut"
+   ],
+   "words": [
+    {
+     "as": "nylon insert lock nuts",
+     "families": [
+      "nylon_lock_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10038"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "wire rope, galv, 1/8 inch",
+    "100 foot",
+    ""
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "wire rope, galv",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8 inch"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "foot",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10259"
+  }
+ ],
+ "drawn_text": null
+}

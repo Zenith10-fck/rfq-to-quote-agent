@@ -1,0 +1,53 @@
+{
+ "id": "ex3-025",
+ "format": "photo",
+ "customer_id": "C0025",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "20 lb of 5/32\" stick electrodes E7018",
+   "qty": "20",
+   "uom": "LB",
+   "decision": "auto",
+   "item_id": "IT-10232",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "16 ea of burrs in carbide 1/4\" tree form",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10205",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "7 cartons of brass ball valves, lever operated 3/4\"",
+   "qty": "7",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10091",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 off of grinding disc 5\"",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "no active item has this size"
+  }
+ ]
+}

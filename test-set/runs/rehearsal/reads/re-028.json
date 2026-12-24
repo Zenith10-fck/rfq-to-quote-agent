@@ -1,0 +1,215 @@
+{
+  "request": {
+    "id": "re-028",
+    "sender": "Lamar Gaines <lgaines@redfern-packaging-systems.example>",
+    "subject": "pricing on a few things",
+    "date": "Wed, 28 Apr 2027 05:07:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nzinc for all of these:\n- need 600 pcs M16 hex nut\n- need 120 ea flat round washers M8\n- need 120 each M8 x 40 hex hd cap scrs\n\nAlso need:\n- (30 pcs) zn plated wedge ancs 5/8\" x 6\"\n- aluminum foil sealing tape, 8 roll\n- need 20 cans p/n RP-4325\n- need 5 ea 33 pound spool MIG wire spools .035\"\n- need 5 box brass threaded pipe nipples 3/8\" x 2\"\n- need 15 pc part # RP-3177\n\nWill call is fine too, one of us is in town every Thursday.\n\nTalk soon,\nLamar Gaines\nRedfern Packaging\n616-555-0127 cell\nSent from my iPhone",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "142a81f7cf94bbdad15f95d35e2f9e74f9a5b149b690e81acb176fb6a398604c",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging",
+        "buyer_person": "Lamar Gaines",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "need 600 pcs M16 hex nut",
+            "context_text": "zinc for all of these:",
+            "item_text": "M16 hex nut",
+            "part_no": null,
+            "qty_text": "600",
+            "uom_text": "pcs",
+            "other_text": "need",
+            "plain_words": "M16 hex nut, zinc plated",
+            "word_meanings": []
+          },
+          {
+            "source_text": "need 120 ea flat round washers M8",
+            "context_text": "zinc for all of these:",
+            "item_text": "flat round washers M8",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "ea",
+            "other_text": "need",
+            "plain_words": "M8 flat round washer, zinc plated",
+            "word_meanings": []
+          },
+          {
+            "source_text": "need 120 each M8 x 40 hex hd cap scrs",
+            "context_text": "zinc for all of these:",
+            "item_text": "M8 x 40 hex hd cap scrs",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "each",
+            "other_text": "need",
+            "plain_words": "M8 x 40 hex head cap screw, zinc plated",
+            "word_meanings": [
+              {
+                "written": "hd",
+                "meaning": "head"
+              },
+              {
+                "written": "scrs",
+                "meaning": "screws"
+              }
+            ]
+          },
+          {
+            "source_text": "(30 pcs) zn plated wedge ancs 5/8\" x 6\"",
+            "context_text": null,
+            "item_text": "zn plated wedge ancs 5/8\" x 6\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "zinc plated wedge anchor 5/8 inch x 6 inch",
+            "word_meanings": [
+              {
+                "written": "zn",
+                "meaning": "zinc"
+              },
+              {
+                "written": "ancs",
+                "meaning": "anchors"
+              }
+            ]
+          },
+          {
+            "source_text": "aluminum foil sealing tape, 8 roll",
+            "context_text": null,
+            "item_text": "aluminum foil sealing tape",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "roll",
+            "other_text": null,
+            "plain_words": "aluminum foil sealing tape",
+            "word_meanings": []
+          },
+          {
+            "source_text": "need 20 cans p/n RP-4325",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "RP-4325",
+            "qty_text": "20",
+            "uom_text": "cans",
+            "other_text": "need p/n",
+            "plain_words": "part number RP-4325",
+            "word_meanings": [
+              {
+                "written": "p/n",
+                "meaning": "part number"
+              }
+            ]
+          },
+          {
+            "source_text": "need 5 ea 33 pound spool MIG wire spools .035\"",
+            "context_text": null,
+            "item_text": "33 pound spool MIG wire spools .035\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "ea",
+            "other_text": "need",
+            "plain_words": "MIG welding wire spool, 33 pound, .035 inch",
+            "word_meanings": [
+              {
+                "written": "MIG",
+                "meaning": "metal inert gas"
+              }
+            ]
+          },
+          {
+            "source_text": "need 5 box brass threaded pipe nipples 3/8\" x 2\"",
+            "context_text": null,
+            "item_text": "brass threaded pipe nipples 3/8\" x 2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "box",
+            "other_text": "need",
+            "plain_words": "brass threaded pipe nipple 3/8 inch x 2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "need 15 pc part # RP-3177",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "RP-3177",
+            "qty_text": "15",
+            "uom_text": "pc",
+            "other_text": "need part #",
+            "plain_words": "part number RP-3177",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "pricing on a few things",
+            "about_items": false
+          },
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "zinc for all of these:",
+            "about_items": true
+          },
+          {
+            "text": "Also need:",
+            "about_items": false
+          },
+          {
+            "text": "Will call is fine too, one of us is in town every Thursday.",
+            "about_items": false
+          },
+          {
+            "text": "Talk soon,",
+            "about_items": false
+          },
+          {
+            "text": "Lamar Gaines",
+            "about_items": false
+          },
+          {
+            "text": "Redfern Packaging",
+            "about_items": false
+          },
+          {
+            "text": "616-555-0127 cell",
+            "about_items": false
+          },
+          {
+            "text": "Sent from my iPhone",
+            "about_items": false
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 63.8,
+        "cost_usd": 0.072946,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

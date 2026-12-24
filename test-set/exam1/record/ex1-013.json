@@ -1,0 +1,152 @@
+{
+ "id": "ex1-013",
+ "contact": "Conrad Yeo",
+ "company": "Halvorsen Marine Repair LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "48",
+    "pairs",
+    "lthr driver gloves, size XL"
+   ],
+   "families": [
+    "leather_gloves"
+   ],
+   "words": [
+    {
+     "as": "lthr driver gloves",
+     "families": [
+      "leather_gloves"
+     ]
+    }
+   ],
+   "attrs": {
+    "glove_size": {
+     "value": "XL",
+     "as": "size XL"
+    }
+   },
+   "number": null,
+   "qty_text": "48",
+   "uom_text": "pairs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10156"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "IT-10260",
+    "25",
+    "feet",
+    "galv wire rope, 1/8 in"
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "galv wire rope",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/8",
+     "as": "1/8 in"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10260"
+   },
+   "qty_text": "25",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10259"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "100",
+    "feet",
+    "galvanized wire rope, 1/4 in"
+   ],
+   "families": [
+    "wire_rope"
+   ],
+   "words": [
+    {
+     "as": "galvanized wire rope",
+     "families": [
+      "wire_rope"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4 in"
+    }
+   },
+   "number": null,
+   "qty_text": "100",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10261"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "5",
+    "pc",
+    "bimetal holesaws"
+   ],
+   "families": [
+    "hole_saw"
+   ],
+   "words": [
+    {
+     "as": "bimetal holesaws",
+     "families": [
+      "hole_saw"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10194"
+  }
+ ],
+ "drawn_text": null
+}

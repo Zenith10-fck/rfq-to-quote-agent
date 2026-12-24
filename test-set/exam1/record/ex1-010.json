@@ -1,0 +1,188 @@
+{
+ "id": "ex1-010",
+ "contact": "Thandi Moyo",
+ "company": "Westmark Plastics Inc.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "wedge anchors, 1/2\"",
+    "5",
+    "pc"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge anchors",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10060"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "chop saw cut-off wheels, 14\"",
+    "3",
+    "ea"
+   ],
+   "families": [
+    "chop_saw_wheel"
+   ],
+   "words": [
+    {
+     "as": "chop saw cut-off wheels",
+     "families": [
+      "chop_saw_wheel"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "14",
+     "as": "14\""
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10118"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "first aid kits",
+    "7",
+    "pcs"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "first aid kits",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "7",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10182"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "washers, m8, zinc",
+    "400",
+    "pcs"
+   ],
+   "families": [
+    "flat_washer",
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "washers",
+     "families": [
+      "flat_washer",
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "m8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "400",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10034"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "split lock washers, m12, zp",
+    "6",
+    "boxes of 10"
+   ],
+   "families": [
+    "split_lock_washer"
+   ],
+   "words": [
+    {
+     "as": "split lock washers",
+     "families": [
+      "split_lock_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "m12"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zp"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "boxes",
+   "pack": "10",
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10036"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,461 @@
+{
+  "id": "dev-006",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0022",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Priya Nair <p.nair@ravenglass-bottling.example>",
+  "subject": "Maintenance store refill",
+  "date": "Fri, 20 Nov 2026 11:15:00 -0600",
+  "buyer_company": "Ravenglass Bottling Co.",
+  "buyer_person": "Priya Nair",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0022",
+    "name": "Ravenglass Bottling Co.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "| Packing tape clear 2 in | 36 | rolls",
+      "item_text": "Packing tape clear 2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "36",
+      "uom_text": "rolls",
+      "qty": "36",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10145",
+      "unit_price": "7.57",
+      "line_total": "272.52",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Roll length not written. We stock 110 yd only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10145",
+          "description": "Packing tape 2 in x 110 yd clear",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "roll_length",
+              "label": "roll length",
+              "written": null,
+              "ours": "110 yd",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "clear",
+              "ours": "clear",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 2 in, colour clear. Not written: roll length (this is 110 yd).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "7.57",
+          "line_total": "272.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "packing tape clear 2 in"
+    },
+    {
+      "n": 2,
+      "source_text": "| Sanding belt 3 x 21, 120 grit | 10 | ea",
+      "item_text": "Sanding belt 3 x 21, 120 grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10122",
+      "unit_price": "2.15",
+      "line_total": "21.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10122",
+          "description": "Sanding belt 3 x 21 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "3",
+              "ours": "3 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "21",
+              "ours": "21 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "120 grit",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3 in, length 21 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.15",
+          "line_total": "21.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sanding belt 3 x 21, 120 grit"
+    },
+    {
+      "n": 3,
+      "source_text": "| Sanding belt 3 x 21 | 10 | ea",
+      "item_text": "Sanding belt 3 x 21",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Sanding belt: the grit is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "grit"
+      ],
+      "ask_values": {
+        "grit": [
+          "60 grit",
+          "120 grit"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10121",
+          "description": "Sanding belt 3 x 21 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "3",
+              "ours": "3 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "21",
+              "ours": "21 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "60 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 3 in, length 21 in. Not written: grit (this is 60 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.26",
+          "line_total": "72.60",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10122",
+          "description": "Sanding belt 3 x 21 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "3",
+              "ours": "3 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "21",
+              "ours": "21 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": null,
+              "ours": "120 grit",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: width 3 in, length 21 in. Not written: grit (this is 120 grit).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.15",
+          "line_total": "21.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sanding belt 3 x 21"
+    },
+    {
+      "n": 4,
+      "source_text": "| Sand paper sheets 180 grit | 2 | packs",
+      "item_text": "Sand paper sheets 180 grit",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "packs",
+      "qty": "2",
+      "uom": "PK",
+      "decision": "auto",
+      "item_id": "IT-10128",
+      "unit_price": "0.44",
+      "line_total": "44.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Width not written. We stock 9 in only.",
+        "Length not written. We stock 11 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10128",
+          "description": "Sandpaper sheet 9 x 11 in 180 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "9 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "11 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "180 grit",
+              "ours": "180 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grit 180 grit. Not written: width (this is 9 in), length (this is 11 in).",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 50,
+          "unit_price": "0.44",
+          "line_total": "44.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sand paper sheets 180 grit"
+    },
+    {
+      "n": 5,
+      "source_text": "RB6439 | Surface cond disc 2 in medium | 50 | ea",
+      "item_text": "Surface cond disc 2 in medium",
+      "context_text": null,
+      "part_no": "RB6439",
+      "qty_text": "50",
+      "uom_text": "ea",
+      "qty": "50",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10133",
+      "unit_price": "1.37",
+      "line_total": "68.50",
+      "reasons": [],
+      "sentence": "Number RB6439 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10133",
+          "description": "Surface conditioning disc 2 in medium",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "medium",
+              "ours": "medium",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 2 in, grit medium.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.37",
+          "line_total": "68.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "surface cond disc 2 in medium |  | RB6439"
+    },
+    {
+      "n": 6,
+      "source_text": "| Utility knife blades | 200 | pcs",
+      "item_text": "Utility knife blades",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "pcs",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "We cannot change a piece into our unit for this item. We sell it by the dispenser of 100.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10200",
+          "description": "Utility knife blades (dispenser of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "14.50",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the dispenser of 100."
+          ]
+        }
+      ],
+      "memory_key": "utility knife blades"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "406.52",
+    "auto": 4,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi,\n\nplease see the sheet for what we need this month. Prices without freight are fine.\n\nPriya Nair\nRavenglass Bottling Co."
+    },
+    {
+      "kind": "excel",
+      "name": "store_refill_nov.xlsx, sheet Nov",
+      "page": null,
+      "text": "[Nov row 1] Ravenglass Bottling Co.\n[Nov row 2] Maintenance store, monthly refill\n[Nov row 4] Our code | What we need | How many | U/M\n[Nov row 5]  | Packing tape clear 2 in | 36 | rolls\n[Nov row 6]  | Sanding belt 3 x 21, 120 grit | 10 | ea\n[Nov row 7]  | Sanding belt 3 x 21 | 10 | ea\n[Nov row 9]  | Sand paper sheets 180 grit | 2 | packs\n[Nov row 10] RB6439 | Surface cond disc 2 in medium | 50 | ea\n[Nov row 11]  | Utility knife blades | 200 | pcs"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 49.7,
+    "cost_usd": 0.058447,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

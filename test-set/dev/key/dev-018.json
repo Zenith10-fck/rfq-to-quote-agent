@@ -1,0 +1,66 @@
+{
+ "id": "dev-018",
+ "format": "pdf",
+ "customer_id": "C0009",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "BLIND RIVET ALUMINUM 3/16 X 1/2 IN 1 BX",
+   "qty": "1",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10065",
+   "ask_for": [],
+   "case": "box",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "SELF DRILLING SCREW #8 X 3/4 IN 2 BX",
+   "qty": "2",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10047",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "SELF DRILLING SCREW #8 X 1 IN 500 EA",
+   "qty": "500",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "size_not_stocked",
+   "why": "#8 is stocked in 1/2 and 3/4"
+  },
+  {
+   "n": 4,
+   "buyer_text": "HEX BOLT M10X30 ZINC CLASS 8.8 200 EA",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10007",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "strength is not something the catalogue records"
+  },
+  {
+   "n": 5,
+   "buyer_text": "HEX BOLT M6X20 ZINC 4 BX OF 50",
+   "qty": "4",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "pack_size_differs",
+   "why": "our box holds 100, the buyer writes 50"
+  }
+ ]
+}

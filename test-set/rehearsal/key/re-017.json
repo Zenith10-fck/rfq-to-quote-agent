@@ -1,0 +1,79 @@
+{
+ "id": "re-017",
+ "format": "pdf",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "polyurethane pneumatic tubing 3/8 in OD blue 100 foot",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10257",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "UCP 204 pillow block bearing units 15 pcs",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10281",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "M12x50mm soc head cap scr 300 ea",
+   "qty": "300",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10045",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "electrical tape rolls 3/4 in wht. 2 roll",
+   "qty": "2",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10141",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "49-3921 1/8 inx1 1/2 in cotter pns 3 each",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10062",
+   "ask_for": [],
+   "case": "number_conflict",
+   "why": "the number and the words are two different items"
+  },
+  {
+   "n": 6,
+   "buyer_text": "MIG welding nozzles 1/2 in 4 boxes of 100",
+   "qty": "4",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pack_size",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

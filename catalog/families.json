@@ -1,0 +1,2156 @@
+{
+ "hex_bolt": {
+  "label": "Hex bolt",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M6",
+     "M8",
+     "M10",
+     "M12"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "20",
+     "30",
+     "25",
+     "40",
+     "50",
+     "60"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc",
+     "stainless A2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 13
+ },
+ "hex_nut": {
+  "label": "Hex nut",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M5",
+     "M6",
+     "M8",
+     "M10",
+     "M12",
+     "M16"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "stainless A2",
+     "zinc"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 9
+ },
+ "flat_washer": {
+  "label": "Flat washer",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M5",
+     "M6",
+     "M8",
+     "M10",
+     "M12",
+     "M16"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc",
+     "stainless A2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 10
+ },
+ "split_lock_washer": {
+  "label": "Split lock washer",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M6",
+     "M8",
+     "M10",
+     "M12"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 4
+ },
+ "nylon_lock_nut": {
+  "label": "Nylon insert lock nut",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M10",
+     "M12"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "socket_cap_screw": {
+  "label": "Socket head cap screw",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M4",
+     "M5",
+     "M6",
+     "M8",
+     "M10",
+     "M12"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "12",
+     "16",
+     "30",
+     "25",
+     "35",
+     "40",
+     "50"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "black oxide"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 7
+ },
+ "self_drilling_screw": {
+  "label": "Self-drilling screw",
+  "attributes": {
+   "number": {
+    "label": "number",
+    "values": [
+     "8",
+     "10",
+     "12"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "1/2",
+     "3/4",
+     "1",
+     "1-1/2"
+    ],
+    "must_be_written": true
+   },
+   "head": {
+    "label": "head",
+    "values": [
+     "hex washer head"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 5
+ },
+ "carriage_bolt": {
+  "label": "Carriage bolt",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "1/4-20",
+     "5/16-18"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "1",
+     "2"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 3
+ },
+ "threaded_rod": {
+  "label": "Threaded rod",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M8",
+     "M10",
+     "M12",
+     "M16"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "1"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 4
+ },
+ "wedge_anchor": {
+  "label": "Wedge anchor",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "3/8",
+     "1/2",
+     "5/8"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "3",
+     "4",
+     "5-1/2",
+     "6"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 4
+ },
+ "cotter_pin": {
+  "label": "Cotter pin",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/8",
+     "5/32",
+     "3/16"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "1-1/2",
+     "2",
+     "2-1/2"
+    ],
+    "must_be_written": true
+   },
+   "finish": {
+    "label": "finish or material",
+    "values": [
+     "zinc"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 3
+ },
+ "blind_rivet": {
+  "label": "Blind rivet",
+  "attributes": {
+   "material": {
+    "label": "material",
+    "values": [
+     "aluminum"
+    ],
+    "must_be_written": false
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "3/16"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "compression_elbow": {
+  "label": "Brass compression elbow",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "3/8",
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "compression_tee": {
+  "label": "Brass compression tee",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "compression_union": {
+  "label": "Brass compression union",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "3/8",
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "compression_connector": {
+  "label": "Brass compression connector",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "pipe_nipple": {
+  "label": "Brass pipe nipple",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "3/8",
+     "1/2"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "jic_straight": {
+  "label": "JIC adapter, male straight",
+  "attributes": {
+   "dash": {
+    "label": "dash size",
+    "values": [
+     "6",
+     "8",
+     "10",
+     "12"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "jic_elbow": {
+  "label": "JIC adapter, male 90 degree elbow",
+  "attributes": {
+   "dash": {
+    "label": "dash size",
+    "values": [
+     "6",
+     "8",
+     "10"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "coupler_plug": {
+  "label": "Pneumatic quick coupler plug",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "coupler_socket": {
+  "label": "Pneumatic quick coupler socket",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "3/8",
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "ball_valve": {
+  "label": "Ball valve",
+  "attributes": {
+   "material": {
+    "label": "material",
+    "values": [
+     "brass",
+     "stainless"
+    ],
+    "must_be_written": true
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "1/2",
+     "3/4",
+     "1-1/4"
+    ],
+    "must_be_written": true
+   },
+   "port": {
+    "label": "port",
+    "values": [
+     "full port"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 5
+ },
+ "hose_clamp": {
+  "label": "Worm drive hose clamp",
+  "attributes": {
+   "number": {
+    "label": "number",
+    "values": [
+     "6",
+     "10",
+     "16",
+     "24",
+     "48"
+    ],
+    "must_be_written": true
+   },
+   "material": {
+    "label": "material",
+    "values": [
+     "stainless"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 5
+ },
+ "hose_barb": {
+  "label": "Brass hose barb",
+  "attributes": {
+   "barb": {
+    "label": "hose size",
+    "values": [
+     "1/4",
+     "3/8",
+     "1/2",
+     "5/8"
+    ],
+    "must_be_written": true
+   },
+   "npt": {
+    "label": "thread size",
+    "values": [
+     "1/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "grease_fitting": {
+  "label": "Grease fitting",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "1/4-28",
+     "1/8 NPT"
+    ],
+    "must_be_written": true
+   },
+   "angle": {
+    "label": "angle",
+    "values": [
+     "straight",
+     "45 deg",
+     "90 deg"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "pipe_plug": {
+  "label": "Steel pipe plug",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "3/8",
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "flap_disc": {
+  "label": "Flap disc",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "4-1/2"
+    ],
+    "must_be_written": true
+   },
+   "grit": {
+    "label": "grit",
+    "values": [
+     "40",
+     "60",
+     "120"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "cutoff_wheel": {
+  "label": "Cut-off wheel",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "4-1/2",
+     "5",
+     "6"
+    ],
+    "must_be_written": true
+   },
+   "thickness": {
+    "label": "thickness",
+    "values": [
+     ".045"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 3
+ },
+ "chop_saw_wheel": {
+  "label": "Chop saw cut-off wheel",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "14"
+    ],
+    "must_be_written": true
+   },
+   "thickness": {
+    "label": "thickness",
+    "values": [
+     "1/8"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "grinding_wheel": {
+  "label": "Grinding wheel",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "4-1/2",
+     "7"
+    ],
+    "must_be_written": true
+   },
+   "thickness": {
+    "label": "thickness",
+    "values": [
+     "1/4"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "sanding_belt": {
+  "label": "Sanding belt",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "3",
+     "6"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "21",
+     "48"
+    ],
+    "must_be_written": true
+   },
+   "grit": {
+    "label": "grit",
+    "values": [
+     "60",
+     "120",
+     "80"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 5
+ },
+ "sandpaper_sheet": {
+  "label": "Sandpaper sheet",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "9"
+    ],
+    "must_be_written": false
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "11"
+    ],
+    "must_be_written": false
+   },
+   "grit": {
+    "label": "grit",
+    "values": [
+     "80",
+     "120",
+     "180"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "wire_cup_brush": {
+  "label": "Wire cup brush",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "3",
+     "4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "wire_wheel": {
+  "label": "Wire wheel",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "6"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "surface_disc": {
+  "label": "Surface conditioning disc",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "2"
+    ],
+    "must_be_written": true
+   },
+   "grit": {
+    "label": "grit",
+    "values": [
+     "coarse",
+     "medium"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "duct_tape": {
+  "label": "Duct tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "2"
+    ],
+    "must_be_written": false
+   },
+   "roll_length": {
+    "label": "roll length",
+    "values": [
+     "60"
+    ],
+    "must_be_written": false
+   },
+   "color": {
+    "label": "colour",
+    "values": [
+     "silver",
+     "black"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "masking_tape": {
+  "label": "Masking tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "1-1/2",
+     "2"
+    ],
+    "must_be_written": true
+   },
+   "roll_length": {
+    "label": "roll length",
+    "values": [
+     "60"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "electrical_tape": {
+  "label": "Electrical tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "3/4"
+    ],
+    "must_be_written": false
+   },
+   "color": {
+    "label": "colour",
+    "values": [
+     "black",
+     "red",
+     "blue",
+     "white",
+     "green"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 5
+ },
+ "ptfe_tape": {
+  "label": "PTFE thread seal tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "packing_tape": {
+  "label": "Packing tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "2"
+    ],
+    "must_be_written": false
+   },
+   "roll_length": {
+    "label": "roll length",
+    "values": [
+     "110"
+    ],
+    "must_be_written": false
+   },
+   "color": {
+    "label": "colour",
+    "values": [
+     "clear",
+     "tan"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "foil_tape": {
+  "label": "Aluminum foil tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "2"
+    ],
+    "must_be_written": true
+   },
+   "roll_length": {
+    "label": "roll length",
+    "values": [
+     "50"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "foam_tape": {
+  "label": "Double-sided foam tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "antislip_tape": {
+  "label": "Anti-slip tape",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "2"
+    ],
+    "must_be_written": true
+   },
+   "color": {
+    "label": "colour",
+    "values": [
+     "black"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "nitrile_coated_gloves": {
+  "label": "Nitrile coated work gloves",
+  "attributes": {
+   "glove_size": {
+    "label": "glove size",
+    "values": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "leather_gloves": {
+  "label": "Leather driver gloves",
+  "attributes": {
+   "glove_size": {
+    "label": "glove size",
+    "values": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "cut_gloves": {
+  "label": "Cut-resistant gloves",
+  "attributes": {
+   "cut_level": {
+    "label": "cut level",
+    "values": [
+     "A4"
+    ],
+    "must_be_written": true
+   },
+   "glove_size": {
+    "label": "glove size",
+    "values": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "welding_gloves": {
+  "label": "Welding gloves",
+  "attributes": {
+   "length": {
+    "label": "length",
+    "values": [
+     "14"
+    ],
+    "must_be_written": false
+   },
+   "glove_size": {
+    "label": "glove size",
+    "values": [
+     "L"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "knee_pads": {
+  "label": "Knee pads",
+  "attributes": {},
+  "items": 1
+ },
+ "disposable_gloves": {
+  "label": "Disposable nitrile gloves",
+  "attributes": {
+   "glove_size": {
+    "label": "glove size",
+    "values": [
+     "S",
+     "M",
+     "XL"
+    ],
+    "must_be_written": true
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "100"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 3
+ },
+ "safety_glasses": {
+  "label": "Safety glasses",
+  "attributes": {
+   "lens": {
+    "label": "lens colour",
+    "values": [
+     "clear",
+     "smoke",
+     "amber"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "ear_plugs": {
+  "label": "Ear plugs",
+  "attributes": {
+   "cords": {
+    "label": "corded or uncorded",
+    "values": [
+     "corded",
+     "uncorded"
+    ],
+    "must_be_written": true
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "100",
+     "200"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "dust_mask": {
+  "label": "Dust mask",
+  "attributes": {
+   "grade": {
+    "label": "grade",
+    "values": [
+     "N95"
+    ],
+    "must_be_written": false
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "20"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "hard_hat": {
+  "label": "Hard hat",
+  "attributes": {
+   "color": {
+    "label": "colour",
+    "values": [
+     "white",
+     "orange"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "hivis_vest": {
+  "label": "Hi-vis safety vest",
+  "attributes": {
+   "vest_size": {
+    "label": "vest size",
+    "values": [
+     "L",
+     "XL",
+     "2XL"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "face_shield": {
+  "label": "Face shield",
+  "attributes": {},
+  "items": 1
+ },
+ "hss_drill": {
+  "label": "HSS jobber drill bit",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/8",
+     "3/16",
+     "1/4",
+     "5/16",
+     "3/8",
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 6
+ },
+ "cobalt_drill": {
+  "label": "Cobalt drill bit",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/8",
+     "1/4",
+     "3/8",
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "spiral_tap": {
+  "label": "Spiral point tap",
+  "attributes": {
+   "thread": {
+    "label": "thread size",
+    "values": [
+     "M6",
+     "M8"
+    ],
+    "must_be_written": true
+   },
+   "pitch": {
+    "label": "thread pitch",
+    "values": [
+     "1.0",
+     "1.25"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "end_mill": {
+  "label": "Carbide end mill",
+  "attributes": {
+   "flutes": {
+    "label": "flutes",
+    "values": [
+     "4"
+    ],
+    "must_be_written": false
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "hole_saw": {
+  "label": "Bi-metal hole saw",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1",
+     "2",
+     "2-1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "hacksaw_blade": {
+  "label": "Hacksaw blade",
+  "attributes": {
+   "length": {
+    "label": "length",
+    "values": [
+     "12"
+    ],
+    "must_be_written": false
+   },
+   "tpi": {
+    "label": "teeth per inch",
+    "values": [
+     "18",
+     "24",
+     "32"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "recip_blade": {
+  "label": "Reciprocating saw blade",
+  "attributes": {
+   "length": {
+    "label": "length",
+    "values": [
+     "9"
+    ],
+    "must_be_written": true
+   },
+   "for_material": {
+    "label": "material to cut",
+    "values": [
+     "metal",
+     "wood"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "utility_blades": {
+  "label": "Utility knife blades",
+  "attributes": {
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "100"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "step_drill": {
+  "label": "Step drill bit",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/8 to 1/2",
+     "1/4 to 3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "carbide_burr": {
+  "label": "Carbide burr",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4"
+    ],
+    "must_be_written": true
+   },
+   "shape": {
+    "label": "shape",
+    "values": [
+     "cylinder",
+     "ball",
+     "tree"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "penetrating_oil": {
+  "label": "Penetrating oil",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "12 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "cutting_fluid": {
+  "label": "Cutting fluid",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "1 gal"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "lithium_grease": {
+  "label": "Lithium grease cartridge",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "14 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "moly_grease": {
+  "label": "Moly grease cartridge",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "14 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "brake_cleaner": {
+  "label": "Brake parts cleaner",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "14 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "thread_locker": {
+  "label": "Thread locker",
+  "attributes": {
+   "strength": {
+    "label": "strength",
+    "values": [
+     "blue",
+     "red"
+    ],
+    "must_be_written": true
+   },
+   "volume": {
+    "label": "size",
+    "values": [
+     "50 ml"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "anti_seize": {
+  "label": "Anti-seize compound",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "8 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "silicone_sealant": {
+  "label": "Silicone sealant",
+  "attributes": {
+   "color": {
+    "label": "colour",
+    "values": [
+     "clear",
+     "black",
+     "grey"
+    ],
+    "must_be_written": true
+   },
+   "volume": {
+    "label": "size",
+    "values": [
+     "10 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 3
+ },
+ "contact_cleaner": {
+  "label": "Contact cleaner",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "11 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "way_oil": {
+  "label": "Way oil",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "1 gal"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "hand_cleaner": {
+  "label": "Pumice hand cleaner",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "1 gal"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "marking_paint": {
+  "label": "Marking paint",
+  "attributes": {
+   "color": {
+    "label": "colour",
+    "values": [
+     "white",
+     "yellow"
+    ],
+    "must_be_written": true
+   },
+   "volume": {
+    "label": "size",
+    "values": [
+     "17 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "cold_galv": {
+  "label": "Cold galvanizing spray",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "13 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "epoxy": {
+  "label": "Two-part epoxy",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "50 ml"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "dry_film_lube": {
+  "label": "Dry film lubricant",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "11 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "rust_inhibitor": {
+  "label": "Rust inhibitor",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "12 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "mig_wire": {
+  "label": "MIG wire",
+  "attributes": {
+   "wire_type": {
+    "label": "wire type",
+    "values": [
+     "ER70S-6"
+    ],
+    "must_be_written": false
+   },
+   "wire": {
+    "label": "wire size",
+    "values": [
+     ".030",
+     ".035",
+     ".045"
+    ],
+    "must_be_written": true
+   },
+   "spool": {
+    "label": "spool size",
+    "values": [
+     "33 lb"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 3
+ },
+ "stick_electrode": {
+  "label": "Stick electrode",
+  "attributes": {
+   "electrode": {
+    "label": "electrode type",
+    "values": [
+     "E6011",
+     "E7018"
+    ],
+    "must_be_written": true
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "1/8",
+     "3/32",
+     "5/32"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "tig_rod": {
+  "label": "TIG rod",
+  "attributes": {
+   "rod_type": {
+    "label": "rod type",
+    "values": [
+     "ER70S-2"
+    ],
+    "must_be_written": false
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "1/16",
+     "3/32"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "mig_tip": {
+  "label": "MIG contact tip",
+  "attributes": {
+   "wire": {
+    "label": "wire size",
+    "values": [
+     ".045"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "mig_nozzle": {
+  "label": "MIG nozzle",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "welding_lens": {
+  "label": "Welding lens",
+  "attributes": {
+   "shade": {
+    "label": "shade",
+    "values": [
+     "10"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "chipping_hammer": {
+  "label": "Chipping hammer",
+  "attributes": {},
+  "items": 1
+ },
+ "tip_cleaner": {
+  "label": "Tip cleaner set",
+  "attributes": {},
+  "items": 1
+ },
+ "anti_spatter": {
+  "label": "Anti-spatter spray",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "16 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "cable_tie": {
+  "label": "Cable tie",
+  "attributes": {
+   "length": {
+    "label": "length",
+    "values": [
+     "4",
+     "11",
+     "14"
+    ],
+    "must_be_written": true
+   },
+   "color": {
+    "label": "colour",
+    "values": [
+     "black",
+     "natural"
+    ],
+    "must_be_written": true
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "100"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 4
+ },
+ "ring_terminal": {
+  "label": "Ring terminal",
+  "attributes": {
+   "awg": {
+    "label": "wire size",
+    "values": [
+     "16-14",
+     "12-10"
+    ],
+    "must_be_written": true
+   },
+   "stud": {
+    "label": "stud size",
+    "values": [
+     "#10",
+     "1/4 in"
+    ],
+    "must_be_written": true
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "50"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "wire_connector": {
+  "label": "Wire connector",
+  "attributes": {
+   "color": {
+    "label": "colour",
+    "values": [
+     "yellow"
+    ],
+    "must_be_written": true
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "100"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "heat_shrink": {
+  "label": "Heat shrink tubing",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "1/2"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "4"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "air_hose": {
+  "label": "Rubber air hose",
+  "attributes": {
+   "inner": {
+    "label": "inside diameter",
+    "values": [
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "pvc_tubing": {
+  "label": "PVC clear tubing",
+  "attributes": {
+   "inner": {
+    "label": "inside diameter",
+    "values": [
+     "1/4",
+     "3/8",
+     "1/2",
+     "3/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "pu_tubing": {
+  "label": "Polyurethane tubing",
+  "attributes": {
+   "outer": {
+    "label": "outside diameter",
+    "values": [
+     "1/4",
+     "3/8"
+    ],
+    "must_be_written": true
+   },
+   "color": {
+    "label": "colour",
+    "values": [
+     "blue",
+     "black"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 4
+ },
+ "wire_rope": {
+  "label": "Galvanized wire rope",
+  "attributes": {
+   "size": {
+    "label": "size",
+    "values": [
+     "1/8",
+     "3/16",
+     "1/4"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "proof_chain": {
+  "label": "Proof coil chain",
+  "attributes": {
+   "grade": {
+    "label": "grade",
+    "values": [
+     "30"
+    ],
+    "must_be_written": false
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "3/16",
+     "5/16",
+     "3/8"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "hydraulic_hose": {
+  "label": "Hydraulic hose",
+  "attributes": {
+   "grade": {
+    "label": "grade",
+    "values": [
+     "100R2"
+    ],
+    "must_be_written": true
+   },
+   "size": {
+    "label": "size",
+    "values": [
+     "1/4",
+     "3/8",
+     "1/2"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "ball_bearing": {
+  "label": "Ball bearing",
+  "attributes": {
+   "number": {
+    "label": "number",
+    "values": [
+     "6200",
+     "6201",
+     "6202",
+     "6203",
+     "6204",
+     "6205",
+     "6206",
+     "6208"
+    ],
+    "must_be_written": true
+   },
+   "seal": {
+    "label": "seal",
+    "values": [
+     "2RS"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 8
+ },
+ "v_belt": {
+  "label": "V-belt",
+  "attributes": {
+   "belt": {
+    "label": "belt number",
+    "values": [
+     "A30",
+     "A36",
+     "A48",
+     "A54",
+     "A60"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 5
+ },
+ "pillow_block": {
+  "label": "Pillow block bearing",
+  "attributes": {
+   "number": {
+    "label": "number",
+    "values": [
+     "UCP204",
+     "UCP205"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "roller_chain": {
+  "label": "Roller chain",
+  "attributes": {
+   "chain": {
+    "label": "chain size",
+    "values": [
+     "40",
+     "50"
+    ],
+    "must_be_written": true
+   },
+   "length": {
+    "label": "length",
+    "values": [
+     "10"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 2
+ },
+ "chain_link": {
+  "label": "Roller chain connecting link",
+  "attributes": {
+   "chain": {
+    "label": "chain size",
+    "values": [
+     "40",
+     "50"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "o_ring": {
+  "label": "O-ring",
+  "attributes": {
+   "material": {
+    "label": "material",
+    "values": [
+     "Buna-N"
+    ],
+    "must_be_written": false
+   },
+   "dash": {
+    "label": "dash size",
+    "values": [
+     "214",
+     "222",
+     "325"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 3
+ },
+ "shaft_collar": {
+  "label": "Set screw shaft collar",
+  "attributes": {
+   "bore": {
+    "label": "bore size",
+    "values": [
+     "3/4",
+     "1"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "shop_rags": {
+  "label": "Cotton shop rags",
+  "attributes": {
+   "color": {
+    "label": "colour",
+    "values": [
+     "white",
+     "mixed color"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 2
+ },
+ "floor_sweep": {
+  "label": "Floor sweep compound",
+  "attributes": {},
+  "items": 1
+ },
+ "oil_dry": {
+  "label": "Oil-dry absorbent",
+  "attributes": {
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "40 lb"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "trash_liner": {
+  "label": "Trash liner",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "55 gal"
+    ],
+    "must_be_written": true
+   },
+   "pack": {
+    "label": "pack size",
+    "values": [
+     "100"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "push_broom": {
+  "label": "Push broom",
+  "attributes": {
+   "width": {
+    "label": "width",
+    "values": [
+     "24"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ },
+ "spray_bottle": {
+  "label": "Spray bottle",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "32 oz"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "steel_funnel": {
+  "label": "Steel funnel",
+  "attributes": {
+   "volume": {
+    "label": "size",
+    "values": [
+     "1 qt"
+    ],
+    "must_be_written": false
+   }
+  },
+  "items": 1
+ },
+ "paint_marker": {
+  "label": "Paint marker",
+  "attributes": {
+   "color": {
+    "label": "colour",
+    "values": [
+     "white"
+    ],
+    "must_be_written": true
+   }
+  },
+  "items": 1
+ }
+}

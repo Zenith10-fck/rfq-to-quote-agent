@@ -1,0 +1,471 @@
+{
+  "id": "ex3-022",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Ulla Mikkelsen <ulla@redfern-packaging-systems.example>",
+  "subject": "Stock top-up",
+  "date": "Thu, 20 May 2027 01:34:00 -0500",
+  "buyer_company": "Redfern Packaging",
+  "buyer_person": "Ulla Mikkelsen",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "33 LB SPOOL MIG WRE .045 REQUIRED: 60 OFF",
+      "item_text": "33 LB SPOOL MIG WRE .045",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "OFF",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10228",
+      "unit_price": "70.33",
+      "line_total": "4219.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"wre\" as \"wire\".",
+        "Wire type not written. We stock ER70S-6 only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".045",
+              "ours": ".045 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lb",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire size .045 in, spool size 33 lb. Not written: wire type (this is ER70S-6).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "70.33",
+          "line_total": "4219.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "33 lb spool mig wre .045"
+    },
+    {
+      "n": 2,
+      "source_text": "FOR WOOD RECIP SAW BLDS 9\" REQUIRED: 20 EA - TARGET 1.75 IF POSSIBLE",
+      "item_text": "FOR WOOD RECIP SAW BLDS 9\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20",
+      "uom_text": "EA",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10199",
+      "unit_price": "2.71",
+      "line_total": "54.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"blds\" as \"blade\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10199",
+          "description": "Reciprocating saw blade 9 in wood",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for wood",
+              "ours": "wood",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 9 in, material to cut wood.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.71",
+          "line_total": "54.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "for wood recip saw blds 9\""
+    },
+    {
+      "n": 3,
+      "source_text": "M12X40 HEX. BOLT STAINLESS REQUIRED: A FEW OFF",
+      "item_text": "M12X40 HEX. BOLT STAINLESS",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "A FEW",
+      "uom_text": "OFF",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "\"A FEW\" is not one plain quantity.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10012",
+          "description": "Hex bolt M12 x 40 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.33",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"A FEW\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "m12x40 hex. bolt stainless"
+    },
+    {
+      "n": 4,
+      "source_text": "9\" RECIP. SAW BLADES FOR METAL REQUIRED: 4 PCS (LAST TIME 0.95 FROM YOU)",
+      "item_text": "9\" RECIP. SAW BLADES FOR METAL 0.95",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "PCS",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"0.95\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "0.95"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10198",
+          "description": "Reciprocating saw blade 9 in metal",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "9\"",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "for_material",
+              "label": "material to cut",
+              "written": "for metal",
+              "ours": "metal",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 9 in, material to cut metal.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.83",
+          "line_total": "11.32",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "9\" recip. saw blades for metal 0.95"
+    },
+    {
+      "n": 5,
+      "source_text": "DOUBLE-SIDED FOAM TAPE .75\" REQUIRED: 2 RLS",
+      "item_text": "DOUBLE-SIDED FOAM TAPE .75\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "RLS",
+      "qty": "2",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10148",
+      "unit_price": "6.50",
+      "line_total": "13.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10148",
+          "description": "Double-sided foam tape 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": ".75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3/4 in.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.50",
+          "line_total": "13.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "double-sided foam tape .75\""
+    },
+    {
+      "n": 6,
+      "source_text": "SANDBELTS 6\"X48\" 60 GRIT ANTISTATIC REQUIRED: 30 PCS",
+      "item_text": "SANDBELTS 6\"X48\" 60 GRIT ANTISTATIC",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": "PCS",
+      "qty": "30",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"antistatic\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "antistatic"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10123",
+          "description": "Sanding belt 6 x 48 in 60 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "6\"",
+              "ours": "6 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "48\"",
+              "ours": "48 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "60 grit",
+              "ours": "60 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 6 in, length 48 in, grit 60 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.91",
+          "line_total": "57.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sandbelts 6\"x48\" 60 grit antistatic"
+    },
+    {
+      "n": 7,
+      "source_text": "RP-3177, .030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL REQUIRED: 5 PIECES",
+      "item_text": ".030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL",
+      "context_text": null,
+      "part_no": "RP-3177",
+      "qty_text": "5",
+      "uom_text": "PIECES",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10226",
+      "unit_price": "64.83",
+      "line_total": "324.15",
+      "reasons": [],
+      "sentence": "Number RP-3177 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": "er70s-6",
+              "ours": "ER70S-6",
+              "status": "agree"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": ".030",
+              "ours": ".030 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": "33 lbs",
+              "ours": "33 lb",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: wire type ER70S-6, wire size .030 in, spool size 33 lb.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "64.83",
+          "line_total": "324.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "030 mig wire for welding er70s-6 33 lbs spool |  | RP3177"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "4611.15",
+    "auto": 4,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear sales office,\n\nKindly send your offer for the below mentioned material:\n\n33 LB SPOOL MIG WRE .045\n    REQUIRED: 60 OFF\n\nFOR WOOD RECIP SAW BLDS 9\"\n    REQUIRED: 20 EA - TARGET 1.75 IF POSSIBLE\n\nM12X40 HEX. BOLT STAINLESS\n    REQUIRED: A FEW OFF\n\n9\" RECIP. SAW BLADES FOR METAL\n    REQUIRED: 4 PCS (LAST TIME 0.95 FROM YOU)\n\nDOUBLE-SIDED FOAM TAPE .75\"\n    REQUIRED: 2 RLS\n\nSANDBELTS 6\"X48\" 60 GRIT ANTISTATIC\n    REQUIRED: 30 PCS\n\nRP-3177, .030 MIG WIRE FOR WELDING ER70S-6 33 LBS SPOOL\n    REQUIRED: 5 PIECES\n\nI am on leave from Monday, please copy my colleague in the reply.\n\nAll the best,\nUlla Mikkelsen\nRedfern Packaging\nThis email may contain confidential information."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 28.2,
+    "cost_usd": 0.042997,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

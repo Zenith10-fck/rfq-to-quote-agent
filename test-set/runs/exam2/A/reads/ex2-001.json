@@ -1,0 +1,86 @@
+{
+  "request": {
+    "id": "ex2-001",
+    "sender": "Ignacio Belmonte <ignacio@ironvale-welding-supply.example>",
+    "subject": "Offerte / quotation please",
+    "date": "Mon, 01 Mar 2027 17:20:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Good evening,\n\nTo start with, I would need 6 bx chain, roller. Our welder is after 7 bx chain, roller, size 40 and also 30 nos JIC fitting, -10. To round it off, 6 pkg leather driving gloves, L.\n\nThe kids have the flu, so forgive any mistakes!\n\nYours truly\nIgnacio Belmonte\nIronvale Welding Supply\nPh. 812.555.0184",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "68325eefc5362fb7f370701c5e26780179a8fe6617bd798172d65f878ee45448",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "is_request": true,
+        "buyer_company": "Ironvale Welding Supply",
+        "buyer_person": "Ignacio Belmonte",
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "To start with, I would need 6 bx chain, roller.",
+            "context_text": null,
+            "item_text": "chain, roller",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "bx",
+            "other_text": "To start with, I would need",
+            "plain_words": "roller chain"
+          },
+          {
+            "source_text": "Our welder is after 7 bx chain, roller, size 40 and also 30 nos JIC fitting, -10.",
+            "context_text": null,
+            "item_text": "chain, roller, size 40",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "bx",
+            "other_text": "Our welder is after and also 30 nos JIC fitting, -10.",
+            "plain_words": "roller chain size 40"
+          },
+          {
+            "source_text": "Our welder is after 7 bx chain, roller, size 40 and also 30 nos JIC fitting, -10.",
+            "context_text": null,
+            "item_text": "JIC fitting, -10",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "nos",
+            "other_text": "Our welder is after 7 bx chain, roller, size 40 and also",
+            "plain_words": "JIC fitting -10"
+          },
+          {
+            "source_text": "To round it off, 6 pkg leather driving gloves, L.",
+            "context_text": null,
+            "item_text": "leather driving gloves, L",
+            "part_no": null,
+            "qty_text": "6",
+            "uom_text": "pkg",
+            "other_text": "To round it off,",
+            "plain_words": "leather driving gloves, large"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 23.7,
+        "cost_usd": 0.040843,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

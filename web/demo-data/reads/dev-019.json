@@ -1,0 +1,173 @@
+{
+  "request": {
+    "id": "dev-019",
+    "sender": "Ingrid Falk <ingrid.falk@oakhaven-conveyor.example>",
+    "subject": "tubing and ties",
+    "date": "Thu, 10 Dec 2026 11:27:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi, list attached. We paid less last year, so sharpen your pencil :)\n\nIngrid Falk\nOakhaven Conveyor Co.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "ties+tubing.xlsx, sheet Sheet1",
+        "text": "[Sheet1 row 1]  | Request for prices\n[Sheet1 row 3]  | THING |  |  | AMOUNT\n[Sheet1 row 4]  | kind | size | colour | no. | per\n[Sheet1 row 5]  | cable ties | 4 in | black | 2 | cs\n[Sheet1 row 6]  | cable ties | 11 in | natural | 2 | cs\n[Sheet1 row 8]  | clear hose | 3/4\" |  | 100 | ft\n[Sheet1 row 9]  | polyurethane tubing | 1/4\" OD | blue | 1 | roll\n[Sheet1 row 10]  | polyurethane tubing | 1/4\" OD |  | 50 | ft\n[Sheet1 row 11]  | tubing | 1/4\" |  | 60 | ft\n[Sheet1 row 13]  | needed before Christmas shutdown",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "f95028f72c4863547a2ae5055d4d999f84ad6c9e39da06b5bfa3f5f463579baf",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Oakhaven Conveyor Co.",
+        "buyer_person": "Ingrid Falk",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "needed before Christmas shutdown",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "cable ties | 4 in | black | 2 | cs",
+            "context_text": "kind | size | colour | no. | per",
+            "item_text": "cable ties | 4 in | black",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "cs",
+            "other_text": null,
+            "plain_words": "black 4 inch cable ties",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "cable ties | 11 in | natural | 2 | cs",
+            "context_text": "kind | size | colour | no. | per",
+            "item_text": "cable ties | 11 in | natural",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "cs",
+            "other_text": null,
+            "plain_words": "natural 11 inch cable ties",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inches"
+              }
+            ]
+          },
+          {
+            "source_text": "clear hose | 3/4\" |  | 100 | ft",
+            "context_text": "kind | size | colour | no. | per",
+            "item_text": "clear hose | 3/4\"",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "clear hose 3/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "polyurethane tubing | 1/4\" OD | blue | 1 | roll",
+            "context_text": "kind | size | colour | no. | per",
+            "item_text": "polyurethane tubing | 1/4\" OD | blue",
+            "part_no": null,
+            "qty_text": "1",
+            "uom_text": "roll",
+            "other_text": null,
+            "plain_words": "blue 1/4 inch outside diameter polyurethane tubing",
+            "word_meanings": [
+              {
+                "written": "OD",
+                "meaning": "outside diameter"
+              }
+            ]
+          },
+          {
+            "source_text": "polyurethane tubing | 1/4\" OD |  | 50 | ft",
+            "context_text": "kind | size | colour | no. | per",
+            "item_text": "polyurethane tubing | 1/4\" OD",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "1/4 inch outside diameter polyurethane tubing",
+            "word_meanings": [
+              {
+                "written": "OD",
+                "meaning": "outside diameter"
+              }
+            ]
+          },
+          {
+            "source_text": "tubing | 1/4\" |  | 60 | ft",
+            "context_text": "kind | size | colour | no. | per",
+            "item_text": "tubing | 1/4\"",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "ft",
+            "other_text": null,
+            "plain_words": "1/4 inch tubing",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi, list attached.",
+            "about_items": false
+          },
+          {
+            "text": "We paid less last year, so sharpen your pencil :)",
+            "about_items": false
+          },
+          {
+            "text": "Ingrid Falk",
+            "about_items": false
+          },
+          {
+            "text": "Oakhaven Conveyor Co.",
+            "about_items": false
+          },
+          {
+            "text": "Request for prices",
+            "about_items": false
+          },
+          {
+            "text": "THING |  |  | AMOUNT",
+            "about_items": true
+          },
+          {
+            "text": "kind | size | colour | no. | per",
+            "about_items": true
+          },
+          {
+            "text": "needed before Christmas shutdown",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 48.9,
+        "cost_usd": 0.059985,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

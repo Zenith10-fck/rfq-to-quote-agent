@@ -1,0 +1,163 @@
+{
+  "request": {
+    "id": "ex2-002",
+    "sender": "Esra Yildirim <esra@ironvale-welding-supply.example>",
+    "subject": "Offerte / quotation please",
+    "date": "Mon, 01 Mar 2027 21:06:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Morning all,\n\nDetails are in the file, prices back to me please.\n\nAwaiting your prompt response.\n\nYours truly\nEsra Yildirim\nProcurement executive\nIronvale Welding\nPh. 608.555.0115",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "consumables 40058.xlsx, sheet wants",
+        "text": "[wants row 1] INDENT\n[wants row 2] raised by stores\n[wants row 4]  | Demand\n[wants row 5] Product | Unit | Count\n[wants row 6] Department 1\n[wants row 7] flower seeds | pcs | 2\n[wants row 9] Department 2\n[wants row 10] clamps, hose No.80 | nos | 3\n[wants row 11] size 24 worm drive clamps for hose | dozen | 7\n[wants row 12] washer M8 Zn | pcs | 50\n[wants row 13] compression fitting 1/2\" | piece | 16\n[wants row 14] snow shovels | pcs | 17\n[wants row 15] 1/2\" twist drill | each | 16\n[wants row 16] tees, compression 1/2\" | off | 3\n[wants row 17] No.16 clamps, hose | bx | 8\n[wants row 18] Washers M12 | pieces | 120\n[wants row 19] Tape 2\" | roll | 5\n[wants row 21] end of list",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "cbec5554caca51886c0e87915aaa67f639053e81484930dc0c497f56960bdf9b",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ironvale Welding",
+        "buyer_person": "Esra Yildirim",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "flower seeds | pcs | 2",
+            "context_text": "Department 1",
+            "item_text": "flower seeds",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "flower seeds"
+          },
+          {
+            "source_text": "clamps, hose No.80 | nos | 3",
+            "context_text": "Department 2",
+            "item_text": "clamps, hose No.80",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "hose clamps size No.80"
+          },
+          {
+            "source_text": "size 24 worm drive clamps for hose | dozen | 7",
+            "context_text": "Department 2",
+            "item_text": "size 24 worm drive clamps for hose",
+            "part_no": null,
+            "qty_text": "7",
+            "uom_text": "dozen",
+            "other_text": null,
+            "plain_words": "size 24 worm drive hose clamps"
+          },
+          {
+            "source_text": "washer M8 Zn | pcs | 50",
+            "context_text": "Department 2",
+            "item_text": "washer M8 Zn",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "M8 zinc washer"
+          },
+          {
+            "source_text": "compression fitting 1/2\" | piece | 16",
+            "context_text": "Department 2",
+            "item_text": "compression fitting 1/2\"",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "piece",
+            "other_text": null,
+            "plain_words": "1/2 inch compression fitting"
+          },
+          {
+            "source_text": "snow shovels | pcs | 17",
+            "context_text": "Department 2",
+            "item_text": "snow shovels",
+            "part_no": null,
+            "qty_text": "17",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "snow shovels"
+          },
+          {
+            "source_text": "1/2\" twist drill | each | 16",
+            "context_text": "Department 2",
+            "item_text": "1/2\" twist drill",
+            "part_no": null,
+            "qty_text": "16",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "1/2 inch twist drill"
+          },
+          {
+            "source_text": "tees, compression 1/2\" | off | 3",
+            "context_text": "Department 2",
+            "item_text": "tees, compression 1/2\"",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "off",
+            "other_text": null,
+            "plain_words": "1/2 inch compression tees"
+          },
+          {
+            "source_text": "No.16 clamps, hose | bx | 8",
+            "context_text": "Department 2",
+            "item_text": "No.16 clamps, hose",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bx",
+            "other_text": null,
+            "plain_words": "hose clamps size No.16"
+          },
+          {
+            "source_text": "Washers M12 | pieces | 120",
+            "context_text": "Department 2",
+            "item_text": "Washers M12",
+            "part_no": null,
+            "qty_text": "120",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "M12 washers"
+          },
+          {
+            "source_text": "Tape 2\" | roll | 5",
+            "context_text": "Department 2",
+            "item_text": "Tape 2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "roll",
+            "other_text": null,
+            "plain_words": "2 inch tape"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 26.7,
+        "cost_usd": 0.037239,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

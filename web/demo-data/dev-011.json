@@ -1,0 +1,1743 @@
+{
+  "id": "dev-011",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0002",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "excel",
+  "sender": "Marcus Eldridge <m.eldridge@pinecrest-hydraulics.example>",
+  "subject": "Annual price check",
+  "date": "Tue, 01 Dec 2026 16:20:00 -0500",
+  "buyer_company": "Pinecrest Hydraulics Corp.",
+  "buyer_person": "Marcus Eldridge",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0002",
+    "name": "Pinecrest Hydraulics Corp.",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "NO",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "NO"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 | HEX BOLT M6 X 20 ZINC | 500 | PCS",
+      "item_text": "HEX BOLT M6 X 20 ZINC",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "500",
+      "uom_text": "PCS",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10001",
+      "unit_price": "0.18",
+      "line_total": "90.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10001",
+          "description": "Hex bolt M6 x 20 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "20 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, length 20 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.18",
+          "line_total": "90.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m6 x 20 zinc | fasteners"
+    },
+    {
+      "n": 2,
+      "source_text": "2 | HEX BOLT M6 X 20 STAINLESS | 200 | PCS",
+      "item_text": "HEX BOLT M6 X 20 STAINLESS",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "PCS",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10002",
+      "unit_price": "0.96",
+      "line_total": "192.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10002",
+          "description": "Hex bolt M6 x 20 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "20 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, length 20 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.96",
+          "line_total": "192.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m6 x 20 stainless | fasteners"
+    },
+    {
+      "n": 3,
+      "source_text": "3 | HEX BOLT M6 X 30 ZINC | 1 | CS",
+      "item_text": "HEX BOLT M6 X 30 ZINC",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "CS",
+      "qty": "1",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10003",
+      "unit_price": "0.08",
+      "line_total": "40.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10003",
+          "description": "Hex bolt M6 x 30 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, length 30 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": 500,
+          "unit_price": "0.08",
+          "line_total": "40.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m6 x 30 zinc | fasteners"
+    },
+    {
+      "n": 4,
+      "source_text": "4 | HEX BOLT M6 X 25 ZINC | 200 | PCS",
+      "item_text": "HEX BOLT M6 X 25 ZINC",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "PCS",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 25.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10003",
+          "description": "Hex bolt M6 x 30 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "30 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, finish or material zinc. Different: length (buyer wrote 25, this is 30 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "16.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10001",
+          "description": "Hex bolt M6 x 20 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "20 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, finish or material zinc. Different: length (buyer wrote 25, this is 20 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.18",
+          "line_total": "36.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10004",
+          "description": "Hex bolt M8 x 25 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M8",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "25",
+              "ours": "25 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 25 mm, finish or material zinc. Different: thread size (buyer wrote m6, this is M8).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.68",
+          "line_total": "136.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m6 x 25 zinc | fasteners"
+    },
+    {
+      "n": 5,
+      "source_text": "5 | HEX BOLT M10 X 50 A2 | 100 | PCS",
+      "item_text": "HEX BOLT M10 X 50 A2",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "PCS",
+      "qty": "100",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10010",
+      "unit_price": "0.76",
+      "line_total": "76.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10010",
+          "description": "Hex bolt M10 x 50 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "50",
+              "ours": "50 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "a2",
+              "ours": "stainless A2",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 50 mm, finish or material stainless A2.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.76",
+          "line_total": "76.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m10 x 50 a2 | fasteners"
+    },
+    {
+      "n": 6,
+      "source_text": "6 | HEX BOLT M10 X 30 | 200 | PCS",
+      "item_text": "HEX BOLT M10 X 30",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "PCS",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10007",
+          "description": "Hex bolt M10 x 30 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 30 mm. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.49",
+          "line_total": "98.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10008",
+          "description": "Hex bolt M10 x 30 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 30 mm. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.56",
+          "line_total": "112.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m10 x 30 | fasteners"
+    },
+    {
+      "n": 7,
+      "source_text": "7 | HEX NUT M6 ZINC | 1000 | PCS",
+      "item_text": "HEX NUT M6 ZINC",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "1000",
+      "uom_text": "PCS",
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10015",
+      "unit_price": "0.34",
+      "line_total": "340.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10015",
+          "description": "Hex nut M6 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.34",
+          "line_total": "340.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nut m6 zinc | fasteners"
+    },
+    {
+      "n": 8,
+      "source_text": "8 | NUT M10 ZINC | 400 | PCS",
+      "item_text": "NUT M10 ZINC",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "PCS",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Hex nut and Nylon insert lock nut. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10018",
+          "description": "Hex nut M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.40",
+          "line_total": "160.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10037",
+          "description": "Nylon insert lock nut M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.15",
+          "line_total": "60.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nut m10 zinc | fasteners"
+    },
+    {
+      "n": 9,
+      "source_text": "9 | FLAT WASHER M5 ZINC | 500 | PCS",
+      "item_text": "FLAT WASHER M5 ZINC",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "500",
+      "uom_text": "PCS",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10023",
+      "unit_price": "0.09",
+      "line_total": "45.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10023",
+          "description": "Flat washer M5 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M5",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M5, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "45.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washer m5 zinc | fasteners"
+    },
+    {
+      "n": 10,
+      "source_text": "10 | SPLIT LOCK WASHER M6 | 500 | PCS",
+      "item_text": "SPLIT LOCK WASHER M6",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "500",
+      "uom_text": "PCS",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10033",
+      "unit_price": "0.07",
+      "line_total": "35.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10033",
+          "description": "Split lock washer M6 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M6. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.07",
+          "line_total": "35.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split lock washer m6 | fasteners"
+    },
+    {
+      "n": 11,
+      "source_text": "11 | SPLIT LOCK WASHER M10 STAINLESS | 100 | PCS",
+      "item_text": "SPLIT LOCK WASHER M10 STAINLESS",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "PCS",
+      "qty": "100",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: finish or material stainless.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10035",
+          "description": "Split lock washer M10 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: thread size M10. Different: finish or material (buyer wrote stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.11",
+          "line_total": "11.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m10, this is M12), finish or material (buyer wrote stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "14.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M8",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "stainless",
+              "ours": "zinc",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: thread size (buyer wrote m10, this is M8), finish or material (buyer wrote stainless, this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "9.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "split lock washer m10 stainless | fasteners"
+    },
+    {
+      "n": 12,
+      "source_text": "12 | SOCKET HEAD CAP SCREW M4 X 12 | 200 | PCS",
+      "item_text": "SOCKET HEAD CAP SCREW M4 X 12",
+      "context_text": "FASTENERS",
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "PCS",
+      "qty": "200",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10039",
+      "unit_price": "0.92",
+      "line_total": "184.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock black oxide only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10039",
+          "description": "Socket head cap screw M4 x 12 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m4",
+              "ours": "M4",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "12",
+              "ours": "12 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M4, length 12 mm. Not written: finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.92",
+          "line_total": "184.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "socket head cap screw m4 x 12 | fasteners"
+    },
+    {
+      "n": 13,
+      "source_text": "13 | SANDPAPER 9 X 11 120 GRIT | 1 | PK",
+      "item_text": "SANDPAPER 9 X 11 120 GRIT",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "PK",
+      "qty": "1",
+      "uom": "PK",
+      "decision": "auto",
+      "item_id": "IT-10127",
+      "unit_price": "0.62",
+      "line_total": "31.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10127",
+          "description": "Sandpaper sheet 9 x 11 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "9",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "11",
+              "ours": "11 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "120 grit",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 9 in, length 11 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "PK",
+          "factor": 50,
+          "unit_price": "0.62",
+          "line_total": "31.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sandpaper 9 x 11 120 grit | shop"
+    },
+    {
+      "n": 14,
+      "source_text": "14 | SANDPAPER 9 X 11 80 GRIT | 100 | EA",
+      "item_text": "SANDPAPER 9 X 11 80 GRIT",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "EA",
+      "qty": "100",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10126",
+      "unit_price": "0.68",
+      "line_total": "68.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10126",
+          "description": "Sandpaper sheet 9 x 11 in 80 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "9",
+              "ours": "9 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "11",
+              "ours": "11 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "80 grit",
+              "ours": "80 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 9 in, length 11 in, grit 80 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.68",
+          "line_total": "68.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sandpaper 9 x 11 80 grit | shop"
+    },
+    {
+      "n": 15,
+      "source_text": "15 | SURFACE CONDITIONING DISC 2\" COARSE | 25 | EA",
+      "item_text": "SURFACE CONDITIONING DISC 2\" COARSE",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "25",
+      "uom_text": "EA",
+      "qty": "25",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10132",
+      "unit_price": "1.66",
+      "line_total": "41.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10132",
+          "description": "Surface conditioning disc 2 in coarse",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "coarse",
+              "ours": "coarse",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 2 in, grit coarse.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.66",
+          "line_total": "41.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "surface conditioning disc 2\" coarse | shop"
+    },
+    {
+      "n": 16,
+      "source_text": "16 | ELECTRICAL TAPE BLUE | 10 | RL",
+      "item_text": "ELECTRICAL TAPE BLUE",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "RL",
+      "qty": "10",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10140",
+      "unit_price": "5.98",
+      "line_total": "59.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Width not written. We stock 3/4 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10140",
+          "description": "Electrical tape 3/4 in blue",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "blue",
+              "ours": "blue",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour blue. Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "5.98",
+          "line_total": "59.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "electrical tape blue | shop"
+    },
+    {
+      "n": 17,
+      "source_text": "17 | ANTI-SLIP TAPE 2 IN BLACK | 6 | RL",
+      "item_text": "ANTI-SLIP TAPE 2 IN BLACK",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "RL",
+      "qty": "6",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10149",
+      "unit_price": "6.22",
+      "line_total": "37.32",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10149",
+          "description": "Anti-slip tape 2 in black",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 2 in, colour black.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.22",
+          "line_total": "37.32",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "anti-slip tape 2 in black | shop"
+    },
+    {
+      "n": 18,
+      "source_text": "18 | CUT RESISTANT GLOVES A4 SIZE M | 24 | PR",
+      "item_text": "CUT RESISTANT GLOVES A4 SIZE M",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "24",
+      "uom_text": "PR",
+      "qty": "24",
+      "uom": "PR",
+      "decision": "auto",
+      "item_id": "IT-10157",
+      "unit_price": "6.28",
+      "line_total": "150.72",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10157",
+          "description": "Cut-resistant gloves A4 size M",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cut_level",
+              "label": "cut level",
+              "written": "a4",
+              "ours": "A4",
+              "status": "agree"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "m",
+              "ours": "M",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: cut level A4, glove size M.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "6.28",
+          "line_total": "150.72",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cut resistant gloves a4 size m | shop"
+    },
+    {
+      "n": 19,
+      "source_text": "19 | CUT RESISTANT GLOVES A4 SIZE XL | 1 | CS",
+      "item_text": "CUT RESISTANT GLOVES A4 SIZE XL",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "CS",
+      "qty": "1",
+      "uom": "CS",
+      "decision": "auto",
+      "item_id": "IT-10159",
+      "unit_price": "8.52",
+      "line_total": "613.44",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10159",
+          "description": "Cut-resistant gloves A4 size XL",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cut_level",
+              "label": "cut level",
+              "written": "a4",
+              "ours": "A4",
+              "status": "agree"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "xl",
+              "ours": "XL",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: cut level A4, glove size XL.",
+          "base_uom": "PR",
+          "uom": "CS",
+          "factor": 72,
+          "unit_price": "8.52",
+          "line_total": "613.44",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cut resistant gloves a4 size xl | shop"
+    },
+    {
+      "n": 20,
+      "source_text": "20 | COBALT DRILL BIT 1/8 IN | 12 | EA",
+      "item_text": "COBALT DRILL BIT 1/8 IN",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "12",
+      "uom_text": "EA",
+      "qty": "12",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10183",
+      "unit_price": "14.91",
+      "line_total": "178.92",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10183",
+          "description": "Cobalt drill bit 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.91",
+          "line_total": "178.92",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt drill bit 1/8 in | shop"
+    },
+    {
+      "n": 21,
+      "source_text": "21 | DRILL BIT 1/8 IN | 12 | EA",
+      "item_text": "DRILL BIT 1/8 IN",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "12",
+      "uom_text": "EA",
+      "qty": "12",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10177",
+          "description": "HSS jobber drill bit 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.61",
+          "line_total": "55.32",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10183",
+          "description": "Cobalt drill bit 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/8 in",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.91",
+          "line_total": "178.92",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drill bit 1/8 in | shop"
+    },
+    {
+      "n": 22,
+      "source_text": "22 | PUSH BROOM 24 IN | 4 | EA",
+      "item_text": "PUSH BROOM 24 IN",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "EA",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10297",
+      "unit_price": "6.46",
+      "line_total": "25.84",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10297",
+          "description": "Push broom 24 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "24 in",
+              "ours": "24 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 24 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.46",
+          "line_total": "25.84",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "push broom 24 in | shop"
+    },
+    {
+      "n": 23,
+      "source_text": "23 | TWO PART EPOXY 50 ML | 6 | EA",
+      "item_text": "TWO PART EPOXY 50 ML",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "EA",
+      "qty": "6",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10223",
+      "unit_price": "18.50",
+      "line_total": "111.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10223",
+          "description": "Two-part epoxy 50 ml",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "50 ml",
+              "ours": "50 ml",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 50 ml.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "18.50",
+          "line_total": "111.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "two part epoxy 50 ml | shop"
+    },
+    {
+      "n": 24,
+      "source_text": "24 | ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE | 6 | EA",
+      "item_text": "ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "EA",
+      "qty": "6",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"nickel\" and \"grade\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "nickel",
+        "grade"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10213",
+          "description": "Anti-seize compound 8 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "8 oz",
+              "ours": "8 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 8 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.27",
+          "line_total": "115.62",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "anti-seize compound 8 oz nickel grade | shop"
+    },
+    {
+      "n": 25,
+      "source_text": "25 | EAR PLUGS | 10 | BOX",
+      "item_text": "EAR PLUGS",
+      "context_text": "SHOP",
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "BOX",
+      "qty": "10",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Ear plugs: the corded or uncorded is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "cords"
+      ],
+      "ask_values": {
+        "cords": [
+          "corded",
+          "uncorded"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10168",
+          "description": "Ear plugs corded (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": null,
+              "ours": "corded",
+              "status": "not_written"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: corded or uncorded (this is corded), pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "19.49",
+          "line_total": "194.90",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10169",
+          "description": "Ear plugs uncorded (box of 200)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": null,
+              "ours": "uncorded",
+              "status": "not_written"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "200",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: corded or uncorded (this is uncorded), pack size (this is 200).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "17.89",
+          "line_total": "178.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ear plugs | shop"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "2319.54",
+    "auto": 18,
+    "choose": 3,
+    "ask": 2,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good afternoon,\n\nattached is our yearly list, please fill in your prices or send a quote, whichever is easier for you.\n\nMarcus Eldridge\nPinecrest Hydraulics Corp.\nPhone 419-555-0177 ext 12"
+    },
+    {
+      "kind": "excel",
+      "name": "PRICE CHECK 2027.xlsx, sheet LIST",
+      "page": null,
+      "text": "[LIST row 1] PINECREST HYDRAULICS - PRICE CHECK\n[LIST row 2] Supplier: Northgate\n[LIST row 3] NO. | DESCRIPTION OF GOODS | ANNUAL | UM\n[LIST row 4]  | FASTENERS\n[LIST row 5] 1 | HEX BOLT M6 X 20 ZINC | 500 | PCS\n[LIST row 6] 2 | HEX BOLT M6 X 20 STAINLESS | 200 | PCS\n[LIST row 7] 3 | HEX BOLT M6 X 30 ZINC | 1 | CS\n[LIST row 8] 4 | HEX BOLT M6 X 25 ZINC | 200 | PCS\n[LIST row 9] 5 | HEX BOLT M10 X 50 A2 | 100 | PCS\n[LIST row 10] 6 | HEX BOLT M10 X 30 | 200 | PCS\n[LIST row 11] 7 | HEX NUT M6 ZINC | 1000 | PCS\n[LIST row 12] 8 | NUT M10 ZINC | 400 | PCS\n[LIST row 13] 9 | FLAT WASHER M5 ZINC | 500 | PCS\n[LIST row 14] 10 | SPLIT LOCK WASHER M6 | 500 | PCS\n[LIST row 15] 11 | SPLIT LOCK WASHER M10 STAINLESS | 100 | PCS\n[LIST row 16] 12 | SOCKET HEAD CAP SCREW M4 X 12 | 200 | PCS\n[LIST row 18]  | SHOP\n[LIST row 19] 13 | SANDPAPER 9 X 11 120 GRIT | 1 | PK\n[LIST row 20] 14 | SANDPAPER 9 X 11 80 GRIT | 100 | EA\n[LIST row 21] 15 | SURFACE CONDITIONING DISC 2\" COARSE | 25 | EA\n[LIST row 22] 16 | ELECTRICAL TAPE BLUE | 10 | RL\n[LIST row 23] 17 | ANTI-SLIP TAPE 2 IN BLACK | 6 | RL\n[LIST row 24] 18 | CUT RESISTANT GLOVES A4 SIZE M | 24 | PR\n[LIST row 25] 19 | CUT RESISTANT GLOVES A4 SIZE XL | 1 | CS\n[LIST row 26] 20 | COBALT DRILL BIT 1/8 IN | 12 | EA\n[LIST row 27] 21 | DRILL BIT 1/8 IN | 12 | EA\n[LIST row 28] 22 | PUSH BROOM 24 IN | 4 | EA\n[LIST row 29] 23 | TWO PART EPOXY 50 ML | 6 | EA\n[LIST row 30] 24 | ANTI-SEIZE COMPOUND 8 OZ NICKEL GRADE | 6 | EA\n[LIST row 31] 25 | EAR PLUGS | 10 | BOX"
+    },
+    {
+      "kind": "excel",
+      "name": "PRICE CHECK 2027.xlsx, sheet notes",
+      "page": null,
+      "text": "[notes row 1] prices valid for one year please"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 87.1,
+    "cost_usd": 0.115963,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

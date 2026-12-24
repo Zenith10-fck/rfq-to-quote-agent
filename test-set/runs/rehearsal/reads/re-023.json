@@ -1,0 +1,184 @@
+{
+  "request": {
+    "id": "re-023",
+    "sender": "Rusty Ferrell <rferrell@halvorsen-marine-repair.example>",
+    "subject": "Parts quote please",
+    "date": "Fri, 23 Apr 2027 00:56:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nAttached you will find our request. Please include lead times.\n\nWe take deliveries until 3:30, dock is around back.\n\nThanks!\nRusty Ferrell\nPurchasing\nHalvorsen Marine\nCONFIDENTIAL: intended only for the person named above.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "restock 68661.xlsx, sheet April",
+        "text": "[April row 1] Storeroom reorder\n[April row 2] Week of April 5\n[April row 3] Line | Item # | Item Description | Qty Needed\n[April row 4] 1 |  | SHAFT COLLAR 1\" BORE | 10 PC\n[April row 5] 2 |  | SPACE HEATERS | 9 PCS\n[April row 6] 3 |  | MASKING TAPE ROLLS 1.5\" | 2\n[April row 7] 4 |  | SHAFT COLLAR 0.75\" | 4 DOZEN\n[April row 8] 5 | HM4329 |  | 20 PCS\n[April row 9] 6 |  | CARRIAGE BOLT 5/16-18 X 2\" | 5 PC\n[April row 10] 7 | HM7153 | FLAP DISC 4.5\" 120-GRIT | 6 CASE\n[April row 12] Any questions call the storeroom",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "6885497025a7bb20c17b1c08db499dad4d31d3cc4d2f4e171f9cc443b8bc00f5",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Halvorsen Marine",
+        "buyer_person": "Rusty Ferrell",
+        "reference": null,
+        "reply_by": null,
+        "is_request": true,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 |  | SHAFT COLLAR 1\" BORE | 10 PC",
+            "context_text": null,
+            "item_text": "SHAFT COLLAR 1\" BORE",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "PC",
+            "other_text": "1",
+            "plain_words": "Shaft collar, 1 inch bore",
+            "word_meanings": []
+          },
+          {
+            "source_text": "2 |  | SPACE HEATERS | 9 PCS",
+            "context_text": null,
+            "item_text": "SPACE HEATERS",
+            "part_no": null,
+            "qty_text": "9",
+            "uom_text": "PCS",
+            "other_text": "2",
+            "plain_words": "Space heaters",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3 |  | MASKING TAPE ROLLS 1.5\" | 2",
+            "context_text": null,
+            "item_text": "MASKING TAPE ROLLS 1.5\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": null,
+            "other_text": "3",
+            "plain_words": "Masking tape rolls, 1.5 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4 |  | SHAFT COLLAR 0.75\" | 4 DOZEN",
+            "context_text": null,
+            "item_text": "SHAFT COLLAR 0.75\"",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "DOZEN",
+            "other_text": "4",
+            "plain_words": "Shaft collar, 0.75 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "5 | HM4329 |  | 20 PCS",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "HM4329",
+            "qty_text": "20",
+            "uom_text": "PCS",
+            "other_text": "5",
+            "plain_words": null,
+            "word_meanings": []
+          },
+          {
+            "source_text": "6 |  | CARRIAGE BOLT 5/16-18 X 2\" | 5 PC",
+            "context_text": null,
+            "item_text": "CARRIAGE BOLT 5/16-18 X 2\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "PC",
+            "other_text": "6",
+            "plain_words": "Carriage bolt, 5/16-18 thread, 2 inch length",
+            "word_meanings": []
+          },
+          {
+            "source_text": "7 | HM7153 | FLAP DISC 4.5\" 120-GRIT | 6 CASE",
+            "context_text": null,
+            "item_text": "FLAP DISC 4.5\" 120-GRIT",
+            "part_no": "HM7153",
+            "qty_text": "6",
+            "uom_text": "CASE",
+            "other_text": "7",
+            "plain_words": "Flap disc, 4.5 inch, 120 grit",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "Attached you will find our request.",
+            "about_items": false
+          },
+          {
+            "text": "Please include lead times.",
+            "about_items": false
+          },
+          {
+            "text": "We take deliveries until 3:30, dock is around back.",
+            "about_items": false
+          },
+          {
+            "text": "Thanks!",
+            "about_items": false
+          },
+          {
+            "text": "Rusty Ferrell",
+            "about_items": false
+          },
+          {
+            "text": "Purchasing",
+            "about_items": false
+          },
+          {
+            "text": "Halvorsen Marine",
+            "about_items": false
+          },
+          {
+            "text": "CONFIDENTIAL: intended only for the person named above.",
+            "about_items": false
+          },
+          {
+            "text": "Storeroom reorder",
+            "about_items": false
+          },
+          {
+            "text": "Week of April 5",
+            "about_items": false
+          },
+          {
+            "text": "Line | Item # | Item Description | Qty Needed",
+            "about_items": false
+          },
+          {
+            "text": "Any questions call the storeroom",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 43.6,
+        "cost_usd": 0.077418,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

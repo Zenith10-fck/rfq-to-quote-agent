@@ -1,0 +1,58 @@
+{
+  "id": "ex3-002",
+  "status": "not_a_request",
+  "error": null,
+  "is_request": false,
+  "customer_id": "C0023",
+  "flag_codes": [
+    "not_a_request"
+  ],
+  "format": "email",
+  "sender": "Bongani Khumalo <bkhumalo@fennimore-auto-body-supply.example>",
+  "subject": "Delivery note missing",
+  "date": "Tue, 04 May 2027 17:31:00 -0500",
+  "buyer_company": "Fennimore Auto Body",
+  "buyer_person": "Bongani Khumalo",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0023",
+    "name": "Fennimore Auto Body Supply",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "not_a_request",
+      "quote": null,
+      "sentence": "This email does not ask for a price."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi guys,\n\nthe delivery arrived this morning, all in good order, but there was no delivery note with it. Could you email me a copy for our files?\n\nAll the best,\nBongani Khumalo\nProject Engineer\nFennimore Auto Body\nTel. +1 616 555 0135\nSent from Outlook for Android"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 6.8,
+    "cost_usd": 0.02368,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

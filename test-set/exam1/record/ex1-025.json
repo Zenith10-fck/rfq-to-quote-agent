@@ -1,0 +1,106 @@
+{
+ "id": "ex1-025",
+ "contact": "Lucinda Barr",
+ "company": "Sablewood Cabinet Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "15",
+    "pcs",
+    "pallet jack"
+   ],
+   "families": [],
+   "words": [
+    {
+     "as": "pallet jack",
+     "families": []
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "15",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10188"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "10",
+    "",
+    "comp. tees 3/4"
+   ],
+   "families": [
+    "compression_tee"
+   ],
+   "words": [
+    {
+     "as": "comp. tees",
+     "families": [
+      "compression_tee"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10071"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "2",
+    "dozen",
+    "set screw shaft collars 1"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "set screw shaft collars",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "1",
+     "as": "1"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10291"
+  }
+ ],
+ "drawn_text": null
+}

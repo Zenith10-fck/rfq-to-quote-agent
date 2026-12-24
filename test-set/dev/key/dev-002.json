@@ -1,0 +1,55 @@
+{
+ "id": "dev-002",
+ "format": "email",
+ "customer_id": "C0004",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "40 bearings 6206 sealed",
+   "qty": "40",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10274",
+   "ask_for": [],
+   "case": "same_meaning",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "20 pcs of the 6200-2RS bearing",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10268",
+   "ask_for": [],
+   "case": "two_in_one_sentence",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "bearing 6201, 6 pcs",
+   "qty": "6",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "seal"
+   ],
+   "case": "missing_seal",
+   "why": "open, shielded or sealed is not written"
+  },
+  {
+   "n": 4,
+   "buyer_text": "2 V-belts, size A48",
+   "qty": "2",
+   "uom": null,
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "A48 is no longer active"
+  }
+ ]
+}

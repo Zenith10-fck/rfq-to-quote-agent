@@ -1,0 +1,79 @@
+{
+ "id": "dev-006",
+ "format": "excel",
+ "customer_id": "C0022",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "Packing tape clear 2 in 36 rolls",
+   "qty": "36",
+   "uom": "RL",
+   "decision": "auto",
+   "item_id": "IT-10145",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "Sanding belt 3 x 21, 120 grit 10 ea",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10122",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "Sanding belt 3 x 21 10 ea",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "grit"
+   ],
+   "case": "missing_grit",
+   "why": "the grit is not written"
+  },
+  {
+   "n": 4,
+   "buyer_text": "Sand paper sheets 180 grit 2 packs",
+   "qty": "2",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10128",
+   "ask_for": [],
+   "case": "pack",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "RB6439 Surface cond disc 2 in medium 50 ea",
+   "qty": "50",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10133",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number and the words agree"
+  },
+  {
+   "n": 6,
+   "buyer_text": "Utility knife blades 200 pcs",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "pieces_of_a_pack",
+   "why": "sold per dispenser of 100, the buyer writes pieces"
+  }
+ ]
+}

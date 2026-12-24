@@ -1,0 +1,556 @@
+item_id,family,attribute,value
+IT-10001,hex_bolt,thread,M6
+IT-10001,hex_bolt,length,20
+IT-10001,hex_bolt,finish,zinc
+IT-10002,hex_bolt,thread,M6
+IT-10002,hex_bolt,length,20
+IT-10002,hex_bolt,finish,stainless A2
+IT-10003,hex_bolt,thread,M6
+IT-10003,hex_bolt,length,30
+IT-10003,hex_bolt,finish,zinc
+IT-10004,hex_bolt,thread,M8
+IT-10004,hex_bolt,length,25
+IT-10004,hex_bolt,finish,zinc
+IT-10005,hex_bolt,thread,M8
+IT-10005,hex_bolt,length,25
+IT-10005,hex_bolt,finish,stainless A2
+IT-10006,hex_bolt,thread,M8
+IT-10006,hex_bolt,length,40
+IT-10006,hex_bolt,finish,zinc
+IT-10007,hex_bolt,thread,M10
+IT-10007,hex_bolt,length,30
+IT-10007,hex_bolt,finish,zinc
+IT-10008,hex_bolt,thread,M10
+IT-10008,hex_bolt,length,30
+IT-10008,hex_bolt,finish,stainless A2
+IT-10009,hex_bolt,thread,M10
+IT-10009,hex_bolt,length,50
+IT-10009,hex_bolt,finish,zinc
+IT-10010,hex_bolt,thread,M10
+IT-10010,hex_bolt,length,50
+IT-10010,hex_bolt,finish,stainless A2
+IT-10011,hex_bolt,thread,M12
+IT-10011,hex_bolt,length,40
+IT-10011,hex_bolt,finish,zinc
+IT-10012,hex_bolt,thread,M12
+IT-10012,hex_bolt,length,40
+IT-10012,hex_bolt,finish,stainless A2
+IT-10013,hex_bolt,thread,M12
+IT-10013,hex_bolt,length,60
+IT-10013,hex_bolt,finish,zinc
+IT-10014,hex_nut,thread,M5
+IT-10014,hex_nut,finish,stainless A2
+IT-10015,hex_nut,thread,M6
+IT-10015,hex_nut,finish,zinc
+IT-10016,hex_nut,thread,M6
+IT-10016,hex_nut,finish,stainless A2
+IT-10017,hex_nut,thread,M8
+IT-10017,hex_nut,finish,stainless A2
+IT-10018,hex_nut,thread,M10
+IT-10018,hex_nut,finish,zinc
+IT-10019,hex_nut,thread,M10
+IT-10019,hex_nut,finish,stainless A2
+IT-10020,hex_nut,thread,M12
+IT-10020,hex_nut,finish,zinc
+IT-10021,hex_nut,thread,M16
+IT-10021,hex_nut,finish,zinc
+IT-10022,hex_nut,thread,M16
+IT-10022,hex_nut,finish,stainless A2
+IT-10023,flat_washer,thread,M5
+IT-10023,flat_washer,finish,zinc
+IT-10024,flat_washer,thread,M5
+IT-10024,flat_washer,finish,stainless A2
+IT-10025,flat_washer,thread,M6
+IT-10025,flat_washer,finish,zinc
+IT-10026,flat_washer,thread,M6
+IT-10026,flat_washer,finish,stainless A2
+IT-10027,flat_washer,thread,M8
+IT-10027,flat_washer,finish,zinc
+IT-10028,flat_washer,thread,M8
+IT-10028,flat_washer,finish,stainless A2
+IT-10029,flat_washer,thread,M10
+IT-10029,flat_washer,finish,zinc
+IT-10030,flat_washer,thread,M10
+IT-10030,flat_washer,finish,stainless A2
+IT-10031,flat_washer,thread,M12
+IT-10031,flat_washer,finish,stainless A2
+IT-10032,flat_washer,thread,M16
+IT-10032,flat_washer,finish,stainless A2
+IT-10033,split_lock_washer,thread,M6
+IT-10033,split_lock_washer,finish,zinc
+IT-10034,split_lock_washer,thread,M8
+IT-10034,split_lock_washer,finish,zinc
+IT-10035,split_lock_washer,thread,M10
+IT-10035,split_lock_washer,finish,zinc
+IT-10036,split_lock_washer,thread,M12
+IT-10036,split_lock_washer,finish,zinc
+IT-10037,nylon_lock_nut,thread,M10
+IT-10037,nylon_lock_nut,finish,zinc
+IT-10038,nylon_lock_nut,thread,M12
+IT-10038,nylon_lock_nut,finish,zinc
+IT-10039,socket_cap_screw,thread,M4
+IT-10039,socket_cap_screw,length,12
+IT-10039,socket_cap_screw,finish,black oxide
+IT-10040,socket_cap_screw,thread,M5
+IT-10040,socket_cap_screw,length,16
+IT-10040,socket_cap_screw,finish,black oxide
+IT-10041,socket_cap_screw,thread,M6
+IT-10041,socket_cap_screw,length,30
+IT-10041,socket_cap_screw,finish,black oxide
+IT-10042,socket_cap_screw,thread,M8
+IT-10042,socket_cap_screw,length,25
+IT-10042,socket_cap_screw,finish,black oxide
+IT-10043,socket_cap_screw,thread,M8
+IT-10043,socket_cap_screw,length,35
+IT-10043,socket_cap_screw,finish,black oxide
+IT-10044,socket_cap_screw,thread,M10
+IT-10044,socket_cap_screw,length,40
+IT-10044,socket_cap_screw,finish,black oxide
+IT-10045,socket_cap_screw,thread,M12
+IT-10045,socket_cap_screw,length,50
+IT-10045,socket_cap_screw,finish,black oxide
+IT-10046,self_drilling_screw,number,8
+IT-10046,self_drilling_screw,length,1/2
+IT-10046,self_drilling_screw,head,hex washer head
+IT-10047,self_drilling_screw,number,8
+IT-10047,self_drilling_screw,length,3/4
+IT-10047,self_drilling_screw,head,hex washer head
+IT-10048,self_drilling_screw,number,10
+IT-10048,self_drilling_screw,length,3/4
+IT-10048,self_drilling_screw,head,hex washer head
+IT-10049,self_drilling_screw,number,12
+IT-10049,self_drilling_screw,length,1
+IT-10049,self_drilling_screw,head,hex washer head
+IT-10050,self_drilling_screw,number,12
+IT-10050,self_drilling_screw,length,1-1/2
+IT-10050,self_drilling_screw,head,hex washer head
+IT-10051,carriage_bolt,thread,1/4-20
+IT-10051,carriage_bolt,length,1
+IT-10051,carriage_bolt,finish,zinc
+IT-10052,carriage_bolt,thread,1/4-20
+IT-10052,carriage_bolt,length,2
+IT-10052,carriage_bolt,finish,zinc
+IT-10053,carriage_bolt,thread,5/16-18
+IT-10053,carriage_bolt,length,2
+IT-10053,carriage_bolt,finish,zinc
+IT-10054,threaded_rod,thread,M8
+IT-10054,threaded_rod,length,1
+IT-10054,threaded_rod,finish,zinc
+IT-10055,threaded_rod,thread,M10
+IT-10055,threaded_rod,length,1
+IT-10055,threaded_rod,finish,zinc
+IT-10056,threaded_rod,thread,M12
+IT-10056,threaded_rod,length,1
+IT-10056,threaded_rod,finish,zinc
+IT-10057,threaded_rod,thread,M16
+IT-10057,threaded_rod,length,1
+IT-10057,threaded_rod,finish,zinc
+IT-10058,wedge_anchor,size,3/8
+IT-10058,wedge_anchor,length,3
+IT-10058,wedge_anchor,finish,zinc
+IT-10059,wedge_anchor,size,1/2
+IT-10059,wedge_anchor,length,4
+IT-10059,wedge_anchor,finish,zinc
+IT-10060,wedge_anchor,size,1/2
+IT-10060,wedge_anchor,length,5-1/2
+IT-10060,wedge_anchor,finish,zinc
+IT-10061,wedge_anchor,size,5/8
+IT-10061,wedge_anchor,length,6
+IT-10061,wedge_anchor,finish,zinc
+IT-10062,cotter_pin,size,1/8
+IT-10062,cotter_pin,length,1-1/2
+IT-10062,cotter_pin,finish,zinc
+IT-10063,cotter_pin,size,5/32
+IT-10063,cotter_pin,length,2
+IT-10063,cotter_pin,finish,zinc
+IT-10064,cotter_pin,size,3/16
+IT-10064,cotter_pin,length,2-1/2
+IT-10064,cotter_pin,finish,zinc
+IT-10065,blind_rivet,material,aluminum
+IT-10065,blind_rivet,size,3/16
+IT-10065,blind_rivet,length,1/2
+IT-10066,compression_elbow,size,1/4
+IT-10067,compression_elbow,size,3/8
+IT-10068,compression_elbow,size,1/2
+IT-10069,compression_elbow,size,3/4
+IT-10070,compression_tee,size,1/2
+IT-10071,compression_tee,size,3/4
+IT-10072,compression_union,size,1/4
+IT-10073,compression_union,size,3/8
+IT-10074,compression_union,size,1/2
+IT-10075,compression_connector,size,1/4
+IT-10076,compression_connector,size,1/2
+IT-10077,compression_connector,size,3/4
+IT-10078,pipe_nipple,size,3/8
+IT-10078,pipe_nipple,length,2
+IT-10079,pipe_nipple,size,1/2
+IT-10079,pipe_nipple,length,2
+IT-10080,jic_straight,dash,6
+IT-10081,jic_straight,dash,8
+IT-10082,jic_straight,dash,10
+IT-10083,jic_straight,dash,12
+IT-10084,jic_elbow,dash,6
+IT-10085,jic_elbow,dash,8
+IT-10086,jic_elbow,dash,10
+IT-10087,coupler_plug,size,1/4
+IT-10088,coupler_socket,size,3/8
+IT-10089,coupler_socket,size,1/2
+IT-10090,ball_valve,material,brass
+IT-10090,ball_valve,size,1/2
+IT-10090,ball_valve,port,full port
+IT-10091,ball_valve,material,brass
+IT-10091,ball_valve,size,3/4
+IT-10091,ball_valve,port,full port
+IT-10092,ball_valve,material,brass
+IT-10092,ball_valve,size,1-1/4
+IT-10092,ball_valve,port,full port
+IT-10093,ball_valve,material,stainless
+IT-10093,ball_valve,size,1/2
+IT-10093,ball_valve,port,full port
+IT-10094,ball_valve,material,stainless
+IT-10094,ball_valve,size,1-1/4
+IT-10094,ball_valve,port,full port
+IT-10095,hose_clamp,number,6
+IT-10095,hose_clamp,material,stainless
+IT-10096,hose_clamp,number,10
+IT-10096,hose_clamp,material,stainless
+IT-10097,hose_clamp,number,16
+IT-10097,hose_clamp,material,stainless
+IT-10098,hose_clamp,number,24
+IT-10098,hose_clamp,material,stainless
+IT-10099,hose_clamp,number,48
+IT-10099,hose_clamp,material,stainless
+IT-10100,hose_barb,barb,1/4
+IT-10100,hose_barb,npt,1/4
+IT-10101,hose_barb,barb,3/8
+IT-10101,hose_barb,npt,1/4
+IT-10102,hose_barb,barb,1/2
+IT-10102,hose_barb,npt,1/4
+IT-10103,hose_barb,barb,5/8
+IT-10103,hose_barb,npt,1/4
+IT-10104,grease_fitting,thread,1/4-28
+IT-10104,grease_fitting,angle,straight
+IT-10105,grease_fitting,thread,1/8 NPT
+IT-10105,grease_fitting,angle,straight
+IT-10106,grease_fitting,thread,1/8 NPT
+IT-10106,grease_fitting,angle,45 deg
+IT-10107,grease_fitting,thread,1/8 NPT
+IT-10107,grease_fitting,angle,90 deg
+IT-10108,pipe_plug,size,1/4
+IT-10109,pipe_plug,size,3/8
+IT-10110,pipe_plug,size,1/2
+IT-10111,pipe_plug,size,3/4
+IT-10112,flap_disc,size,4-1/2
+IT-10112,flap_disc,grit,40
+IT-10113,flap_disc,size,4-1/2
+IT-10113,flap_disc,grit,60
+IT-10114,flap_disc,size,4-1/2
+IT-10114,flap_disc,grit,120
+IT-10115,cutoff_wheel,size,4-1/2
+IT-10115,cutoff_wheel,thickness,.045
+IT-10116,cutoff_wheel,size,5
+IT-10116,cutoff_wheel,thickness,.045
+IT-10117,cutoff_wheel,size,6
+IT-10117,cutoff_wheel,thickness,.045
+IT-10118,chop_saw_wheel,size,14
+IT-10118,chop_saw_wheel,thickness,1/8
+IT-10119,grinding_wheel,size,4-1/2
+IT-10119,grinding_wheel,thickness,1/4
+IT-10120,grinding_wheel,size,7
+IT-10120,grinding_wheel,thickness,1/4
+IT-10121,sanding_belt,width,3
+IT-10121,sanding_belt,length,21
+IT-10121,sanding_belt,grit,60
+IT-10122,sanding_belt,width,3
+IT-10122,sanding_belt,length,21
+IT-10122,sanding_belt,grit,120
+IT-10123,sanding_belt,width,6
+IT-10123,sanding_belt,length,48
+IT-10123,sanding_belt,grit,60
+IT-10124,sanding_belt,width,6
+IT-10124,sanding_belt,length,48
+IT-10124,sanding_belt,grit,80
+IT-10125,sanding_belt,width,6
+IT-10125,sanding_belt,length,48
+IT-10125,sanding_belt,grit,120
+IT-10126,sandpaper_sheet,width,9
+IT-10126,sandpaper_sheet,length,11
+IT-10126,sandpaper_sheet,grit,80
+IT-10127,sandpaper_sheet,width,9
+IT-10127,sandpaper_sheet,length,11
+IT-10127,sandpaper_sheet,grit,120
+IT-10128,sandpaper_sheet,width,9
+IT-10128,sandpaper_sheet,length,11
+IT-10128,sandpaper_sheet,grit,180
+IT-10129,wire_cup_brush,size,3
+IT-10130,wire_cup_brush,size,4
+IT-10131,wire_wheel,size,6
+IT-10132,surface_disc,size,2
+IT-10132,surface_disc,grit,coarse
+IT-10133,surface_disc,size,2
+IT-10133,surface_disc,grit,medium
+IT-10134,duct_tape,width,2
+IT-10134,duct_tape,roll_length,60
+IT-10134,duct_tape,color,silver
+IT-10135,duct_tape,width,2
+IT-10135,duct_tape,roll_length,60
+IT-10135,duct_tape,color,black
+IT-10136,masking_tape,width,1-1/2
+IT-10136,masking_tape,roll_length,60
+IT-10137,masking_tape,width,2
+IT-10137,masking_tape,roll_length,60
+IT-10138,electrical_tape,width,3/4
+IT-10138,electrical_tape,color,black
+IT-10139,electrical_tape,width,3/4
+IT-10139,electrical_tape,color,red
+IT-10140,electrical_tape,width,3/4
+IT-10140,electrical_tape,color,blue
+IT-10141,electrical_tape,width,3/4
+IT-10141,electrical_tape,color,white
+IT-10142,electrical_tape,width,3/4
+IT-10142,electrical_tape,color,green
+IT-10143,ptfe_tape,width,1/2
+IT-10144,ptfe_tape,width,3/4
+IT-10145,packing_tape,width,2
+IT-10145,packing_tape,roll_length,110
+IT-10145,packing_tape,color,clear
+IT-10146,packing_tape,width,2
+IT-10146,packing_tape,roll_length,110
+IT-10146,packing_tape,color,tan
+IT-10147,foil_tape,width,2
+IT-10147,foil_tape,roll_length,50
+IT-10148,foam_tape,width,3/4
+IT-10149,antislip_tape,width,2
+IT-10149,antislip_tape,color,black
+IT-10150,nitrile_coated_gloves,glove_size,S
+IT-10151,nitrile_coated_gloves,glove_size,M
+IT-10152,nitrile_coated_gloves,glove_size,L
+IT-10153,nitrile_coated_gloves,glove_size,XL
+IT-10154,leather_gloves,glove_size,M
+IT-10155,leather_gloves,glove_size,L
+IT-10156,leather_gloves,glove_size,XL
+IT-10157,cut_gloves,cut_level,A4
+IT-10157,cut_gloves,glove_size,M
+IT-10158,cut_gloves,cut_level,A4
+IT-10158,cut_gloves,glove_size,L
+IT-10159,cut_gloves,cut_level,A4
+IT-10159,cut_gloves,glove_size,XL
+IT-10160,welding_gloves,length,14
+IT-10160,welding_gloves,glove_size,L
+IT-10161,knee_pads,,
+IT-10162,disposable_gloves,glove_size,S
+IT-10162,disposable_gloves,pack,100
+IT-10163,disposable_gloves,glove_size,M
+IT-10163,disposable_gloves,pack,100
+IT-10164,disposable_gloves,glove_size,XL
+IT-10164,disposable_gloves,pack,100
+IT-10165,safety_glasses,lens,clear
+IT-10166,safety_glasses,lens,smoke
+IT-10167,safety_glasses,lens,amber
+IT-10168,ear_plugs,cords,corded
+IT-10168,ear_plugs,pack,100
+IT-10169,ear_plugs,cords,uncorded
+IT-10169,ear_plugs,pack,200
+IT-10170,dust_mask,grade,N95
+IT-10170,dust_mask,pack,20
+IT-10171,hard_hat,color,white
+IT-10172,hard_hat,color,orange
+IT-10173,hivis_vest,vest_size,L
+IT-10174,hivis_vest,vest_size,XL
+IT-10175,hivis_vest,vest_size,2XL
+IT-10176,face_shield,,
+IT-10177,hss_drill,size,1/8
+IT-10178,hss_drill,size,3/16
+IT-10179,hss_drill,size,1/4
+IT-10180,hss_drill,size,5/16
+IT-10181,hss_drill,size,3/8
+IT-10182,hss_drill,size,1/2
+IT-10183,cobalt_drill,size,1/8
+IT-10184,cobalt_drill,size,1/4
+IT-10185,cobalt_drill,size,3/8
+IT-10186,cobalt_drill,size,1/2
+IT-10187,spiral_tap,thread,M6
+IT-10187,spiral_tap,pitch,1.0
+IT-10188,spiral_tap,thread,M8
+IT-10188,spiral_tap,pitch,1.25
+IT-10189,end_mill,flutes,4
+IT-10189,end_mill,size,1/4
+IT-10190,end_mill,flutes,4
+IT-10190,end_mill,size,1/2
+IT-10191,end_mill,flutes,4
+IT-10191,end_mill,size,3/4
+IT-10192,hole_saw,size,1
+IT-10193,hole_saw,size,2
+IT-10194,hole_saw,size,2-1/2
+IT-10195,hacksaw_blade,length,12
+IT-10195,hacksaw_blade,tpi,18
+IT-10196,hacksaw_blade,length,12
+IT-10196,hacksaw_blade,tpi,24
+IT-10197,hacksaw_blade,length,12
+IT-10197,hacksaw_blade,tpi,32
+IT-10198,recip_blade,length,9
+IT-10198,recip_blade,for_material,metal
+IT-10199,recip_blade,length,9
+IT-10199,recip_blade,for_material,wood
+IT-10200,utility_blades,pack,100
+IT-10201,step_drill,size,1/8 to 1/2
+IT-10202,step_drill,size,1/4 to 3/4
+IT-10203,carbide_burr,size,1/4
+IT-10203,carbide_burr,shape,cylinder
+IT-10204,carbide_burr,size,1/4
+IT-10204,carbide_burr,shape,ball
+IT-10205,carbide_burr,size,1/4
+IT-10205,carbide_burr,shape,tree
+IT-10206,penetrating_oil,volume,12 oz
+IT-10207,cutting_fluid,volume,1 gal
+IT-10208,lithium_grease,volume,14 oz
+IT-10209,moly_grease,volume,14 oz
+IT-10210,brake_cleaner,volume,14 oz
+IT-10211,thread_locker,strength,blue
+IT-10211,thread_locker,volume,50 ml
+IT-10212,thread_locker,strength,red
+IT-10212,thread_locker,volume,50 ml
+IT-10213,anti_seize,volume,8 oz
+IT-10214,silicone_sealant,color,clear
+IT-10214,silicone_sealant,volume,10 oz
+IT-10215,silicone_sealant,color,black
+IT-10215,silicone_sealant,volume,10 oz
+IT-10216,silicone_sealant,color,grey
+IT-10216,silicone_sealant,volume,10 oz
+IT-10217,contact_cleaner,volume,11 oz
+IT-10218,way_oil,volume,1 gal
+IT-10219,hand_cleaner,volume,1 gal
+IT-10220,marking_paint,color,white
+IT-10220,marking_paint,volume,17 oz
+IT-10221,marking_paint,color,yellow
+IT-10221,marking_paint,volume,17 oz
+IT-10222,cold_galv,volume,13 oz
+IT-10223,epoxy,volume,50 ml
+IT-10224,dry_film_lube,volume,11 oz
+IT-10225,rust_inhibitor,volume,12 oz
+IT-10226,mig_wire,wire_type,ER70S-6
+IT-10226,mig_wire,wire,.030
+IT-10226,mig_wire,spool,33 lb
+IT-10227,mig_wire,wire_type,ER70S-6
+IT-10227,mig_wire,wire,.035
+IT-10227,mig_wire,spool,33 lb
+IT-10228,mig_wire,wire_type,ER70S-6
+IT-10228,mig_wire,wire,.045
+IT-10228,mig_wire,spool,33 lb
+IT-10229,stick_electrode,electrode,E6011
+IT-10229,stick_electrode,size,1/8
+IT-10230,stick_electrode,electrode,E7018
+IT-10230,stick_electrode,size,3/32
+IT-10231,stick_electrode,electrode,E7018
+IT-10231,stick_electrode,size,1/8
+IT-10232,stick_electrode,electrode,E7018
+IT-10232,stick_electrode,size,5/32
+IT-10233,tig_rod,rod_type,ER70S-2
+IT-10233,tig_rod,size,1/16
+IT-10234,tig_rod,rod_type,ER70S-2
+IT-10234,tig_rod,size,3/32
+IT-10235,mig_tip,wire,.045
+IT-10236,mig_nozzle,size,1/2
+IT-10237,welding_lens,shade,10
+IT-10238,chipping_hammer,,
+IT-10239,tip_cleaner,,
+IT-10240,anti_spatter,volume,16 oz
+IT-10241,cable_tie,length,4
+IT-10241,cable_tie,color,black
+IT-10241,cable_tie,pack,100
+IT-10242,cable_tie,length,11
+IT-10242,cable_tie,color,black
+IT-10242,cable_tie,pack,100
+IT-10243,cable_tie,length,14
+IT-10243,cable_tie,color,black
+IT-10243,cable_tie,pack,100
+IT-10244,cable_tie,length,14
+IT-10244,cable_tie,color,natural
+IT-10244,cable_tie,pack,100
+IT-10245,ring_terminal,awg,16-14
+IT-10245,ring_terminal,stud,#10
+IT-10245,ring_terminal,pack,50
+IT-10246,ring_terminal,awg,12-10
+IT-10246,ring_terminal,stud,1/4 in
+IT-10246,ring_terminal,pack,50
+IT-10247,wire_connector,color,yellow
+IT-10247,wire_connector,pack,100
+IT-10248,heat_shrink,size,1/4
+IT-10248,heat_shrink,length,4
+IT-10249,heat_shrink,size,1/2
+IT-10249,heat_shrink,length,4
+IT-10250,air_hose,inner,1/2
+IT-10251,pvc_tubing,inner,1/4
+IT-10252,pvc_tubing,inner,3/8
+IT-10253,pvc_tubing,inner,1/2
+IT-10254,pvc_tubing,inner,3/4
+IT-10255,pu_tubing,outer,1/4
+IT-10255,pu_tubing,color,blue
+IT-10256,pu_tubing,outer,1/4
+IT-10256,pu_tubing,color,black
+IT-10257,pu_tubing,outer,3/8
+IT-10257,pu_tubing,color,blue
+IT-10258,pu_tubing,outer,3/8
+IT-10258,pu_tubing,color,black
+IT-10259,wire_rope,size,1/8
+IT-10260,wire_rope,size,3/16
+IT-10261,wire_rope,size,1/4
+IT-10262,proof_chain,grade,30
+IT-10262,proof_chain,size,3/16
+IT-10263,proof_chain,grade,30
+IT-10263,proof_chain,size,5/16
+IT-10264,proof_chain,grade,30
+IT-10264,proof_chain,size,3/8
+IT-10265,hydraulic_hose,grade,100R2
+IT-10265,hydraulic_hose,size,1/4
+IT-10266,hydraulic_hose,grade,100R2
+IT-10266,hydraulic_hose,size,3/8
+IT-10267,hydraulic_hose,grade,100R2
+IT-10267,hydraulic_hose,size,1/2
+IT-10268,ball_bearing,number,6200
+IT-10268,ball_bearing,seal,2RS
+IT-10269,ball_bearing,number,6201
+IT-10269,ball_bearing,seal,2RS
+IT-10270,ball_bearing,number,6202
+IT-10270,ball_bearing,seal,2RS
+IT-10271,ball_bearing,number,6203
+IT-10271,ball_bearing,seal,2RS
+IT-10272,ball_bearing,number,6204
+IT-10272,ball_bearing,seal,2RS
+IT-10273,ball_bearing,number,6205
+IT-10273,ball_bearing,seal,2RS
+IT-10274,ball_bearing,number,6206
+IT-10274,ball_bearing,seal,2RS
+IT-10275,ball_bearing,number,6208
+IT-10275,ball_bearing,seal,2RS
+IT-10276,v_belt,belt,A30
+IT-10277,v_belt,belt,A36
+IT-10278,v_belt,belt,A48
+IT-10279,v_belt,belt,A54
+IT-10280,v_belt,belt,A60
+IT-10281,pillow_block,number,UCP204
+IT-10282,pillow_block,number,UCP205
+IT-10283,roller_chain,chain,40
+IT-10283,roller_chain,length,10
+IT-10284,roller_chain,chain,50
+IT-10284,roller_chain,length,10
+IT-10285,chain_link,chain,40
+IT-10286,chain_link,chain,50
+IT-10287,o_ring,material,Buna-N
+IT-10287,o_ring,dash,214
+IT-10288,o_ring,material,Buna-N
+IT-10288,o_ring,dash,222
+IT-10289,o_ring,material,Buna-N
+IT-10289,o_ring,dash,325
+IT-10290,shaft_collar,bore,3/4
+IT-10291,shaft_collar,bore,1
+IT-10292,shop_rags,color,white
+IT-10293,shop_rags,color,mixed color
+IT-10294,floor_sweep,,
+IT-10295,oil_dry,pack,40 lb
+IT-10296,trash_liner,volume,55 gal
+IT-10296,trash_liner,pack,100
+IT-10297,push_broom,width,24
+IT-10298,spray_bottle,volume,32 oz
+IT-10299,steel_funnel,volume,1 qt
+IT-10300,paint_marker,color,white

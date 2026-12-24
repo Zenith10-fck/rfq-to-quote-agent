@@ -1,0 +1,484 @@
+{
+  "id": "ex2-023",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0010",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Ximena Duarte <xduarte@copperline-electric-contractors.example>",
+  "subject": "Need your rates",
+  "date": "Thu, 18 Mar 2027 10:33:00 -0500",
+  "buyer_company": "Copperline Electric",
+  "buyer_person": "Ximena Duarte",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0010",
+    "name": "Copperline Electric Contractors",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "75 NOS - WASHERS, FLAT M8",
+      "item_text": "WASHERS, FLAT M8",
+      "context_text": "zinc - no substitutes:",
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "NOS",
+      "qty": "75",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"no\" and \"substitutes\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "no",
+        "substitutes"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "9.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washers, flat m8 | zinc - no substitutes:"
+    },
+    {
+      "n": 2,
+      "source_text": "1000 NOS - HEXBOLTS M8*40",
+      "item_text": "HEXBOLTS M8*40",
+      "context_text": "zinc - no substitutes:",
+      "part_no": null,
+      "qty_text": "1000",
+      "uom_text": "NOS",
+      "qty": "1000",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"no\" and \"substitutes\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "no",
+        "substitutes"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.56",
+          "line_total": "560.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hexbolts m8*40 | zinc - no substitutes:"
+    },
+    {
+      "n": 3,
+      "source_text": "250 PIECE - HEXNUTS M16",
+      "item_text": "HEXNUTS M16",
+      "context_text": "zinc - no substitutes:",
+      "part_no": null,
+      "qty_text": "250",
+      "uom_text": "PIECE",
+      "qty": "250",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"no\" and \"substitutes\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "no",
+        "substitutes"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10021",
+          "description": "Hex nut M16 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M16, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "50.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hexnuts m16 | zinc - no substitutes:"
+    },
+    {
+      "n": 4,
+      "source_text": "3 EACH - .75\" CMP TEES",
+      "item_text": ".75\" CMP TEES",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "EACH",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"zinc - no substitutes\". Please check if that changes this line.",
+      "notes": [
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10071",
+          "description": "Brass compression tee 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".75\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.52",
+          "line_total": "22.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "75\" cmp tees"
+    },
+    {
+      "n": 5,
+      "source_text": ".5\"*2\" BRASS PIPE NIPS -- 35",
+      "item_text": ".5\"*2\" BRASS PIPE NIPS",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10079",
+          "description": "Brass pipe nipple 1/2 in x 2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in, length 2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.42",
+          "line_total": "49.70",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10078",
+          "description": "Brass pipe nipple 3/8 in x 2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".5\"",
+              "ours": "3/8 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 2 in. Different: size (buyer wrote .5\", this is 3/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.89",
+          "line_total": "101.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "5\"*2\" brass pipe nips"
+    },
+    {
+      "n": 6,
+      "source_text": "9 DOZEN - HSS BITS 3/16\"",
+      "item_text": "HSS BITS 3/16\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "9",
+      "uom_text": "DOZEN",
+      "qty": "9",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"zinc - no substitutes\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10178",
+          "description": "HSS jobber drill bit 3/16 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/16\"",
+              "ours": "3/16 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/16 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "6.86",
+          "line_total": "740.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hss bits 3/16\""
+    },
+    {
+      "n": 7,
+      "source_text": ".125\" ARC WELDING ELECTRODES E-7018; 5 PIECES",
+      "item_text": ".125\" ARC WELDING ELECTRODES E-7018",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "PIECES",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unit_unclear"
+      ],
+      "sentence": "The request also says \"zinc - no substitutes\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10231",
+          "description": "Stick electrode E7018 1/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "electrode",
+              "label": "electrode type",
+              "written": "e-7018",
+              "ours": "E7018",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".125\"",
+              "ours": "1/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: electrode type E7018, size 1/8 in.",
+          "base_uom": "LB",
+          "uom": "EA",
+          "factor": null,
+          "unit_price": "2.30",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a piece into our unit for this item. We sell it by the pound."
+          ]
+        }
+      ],
+      "memory_key": "125\" arc welding electrodes e-7018"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 5,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "G'day,\n\nzinc - no substitutes:\n=> 75 NOS - WASHERS, FLAT M8\n=> 1000 NOS - HEXBOLTS M8*40\n=> 250 PIECE - HEXNUTS M16\n\nBlock two:\n=> 3 EACH - .75\" CMP TEES\n=> .5\"*2\" BRASS PIPE NIPS -- 35\n=> 9 DOZEN - HSS BITS 3/16\"\n=> .125\" ARC WELDING ELECTRODES E-7018; 5 PIECES\n\nCollection by our own driver is possible.\n\nRespectfully\nXimena Duarte\nProcurement executive\nCopperline Electric"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 29.1,
+    "cost_usd": 0.037147,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

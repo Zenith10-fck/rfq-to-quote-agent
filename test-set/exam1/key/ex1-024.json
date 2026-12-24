@@ -1,0 +1,53 @@
+{
+ "id": "ex1-024",
+ "format": "excel",
+ "customer_id": "C0006",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "4 doz yellow 17oz marking spray paint",
+   "qty": "4",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10221",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "IT-10077 6 cartons comp. connectors 3/4 in",
+   "qty": "6",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10077",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "60 white 17 oz marking paint",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10220",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "5 pcs quick disconnect plugs 1/4 in",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10087",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

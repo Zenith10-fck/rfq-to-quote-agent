@@ -1,0 +1,306 @@
+{
+  "request": {
+    "id": "ex3-006",
+    "sender": "Bruce Tremayne <btremayne@thistledown-organ-builders.example>",
+    "subject": "Stock top-up",
+    "date": "Thu, 06 May 2027 16:39:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi guys,\n\nWe have not dealt with you before. We found your company through a trade directory and would like to open an account.\n\nPhoto from our storeman attached, can you please quote?\n\nI am on leave from Monday, please copy my colleague in the reply.\n\nAll the best,\nBruce Tremayne\nWorkshop Manager\nThistledown Organ Builders\nSent from Outlook for Android",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "list_2706.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "db02011db63a5190c5028f34e03343c95451a948986d71ab37c16873a58473c0",
+    "image_names": [
+      "list_2706.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Thistledown Organ Builders",
+        "buyer_person": "Bruce Tremayne",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "3 dz, M12x50 socket head cap screws",
+            "context_text": null,
+            "item_text": "M12x50 socket head cap screws",
+            "part_no": null,
+            "qty_text": "3 dz",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "3 dozen M12x50 socket head cap screws",
+            "word_meanings": [
+              {
+                "written": "dz",
+                "meaning": "dozen"
+              }
+            ]
+          },
+          {
+            "source_text": "50 ea, M16 nuts, hexagon",
+            "context_text": null,
+            "item_text": "M16 nuts, hexagon",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "50 M16 hexagon nuts",
+            "word_meanings": [
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "M8x1.25 taps with spiral point : 4 nos",
+            "context_text": null,
+            "item_text": "M8x1.25 taps with spiral point",
+            "part_no": null,
+            "qty_text": "4 nos",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "4 M8x1.25 spiral point taps",
+            "word_meanings": [
+              {
+                "written": "nos",
+                "meaning": "numbers"
+              }
+            ]
+          },
+          {
+            "source_text": "8 bx, #40 roller chain 10 ft",
+            "context_text": null,
+            "item_text": "#40 roller chain 10 ft",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bx",
+            "other_text": null,
+            "plain_words": "8 boxes of number 40 roller chain, 10 feet",
+            "word_meanings": [
+              {
+                "written": "bx",
+                "meaning": "boxes"
+              },
+              {
+                "written": "ft",
+                "meaning": "feet"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "We have not dealt with you before.",
+            "about_items": false
+          },
+          {
+            "text": "We found your company through a trade directory and would like to open an account.",
+            "about_items": false
+          },
+          {
+            "text": "Photo from our storeman attached, can you please quote?",
+            "about_items": false
+          },
+          {
+            "text": "I am on leave from Monday, please copy my colleague in the reply.",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Bruce Tremayne",
+            "about_items": false
+          },
+          {
+            "text": "Workshop Manager",
+            "about_items": false
+          },
+          {
+            "text": "Thistledown Organ Builders",
+            "about_items": false
+          },
+          {
+            "text": "Sent from Outlook for Android",
+            "about_items": false
+          },
+          {
+            "text": "Running low:",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 26.2,
+        "cost_usd": 0.042991,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Thistledown Organ Builders",
+        "buyer_person": "Bruce Tremayne",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "legibility": "clear",
+        "instructions_quote": null,
+        "lines": [
+          {
+            "source_text": "3 dz, M12x50 socket head cap screws",
+            "context_text": null,
+            "item_text": "M12x50 socket head cap screws",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "M12x50 socket head cap screws",
+            "word_meanings": [
+              {
+                "written": "dz",
+                "meaning": "dozen"
+              }
+            ]
+          },
+          {
+            "source_text": "50 ea, M16 nuts, hexagon",
+            "context_text": null,
+            "item_text": "M16 nuts, hexagon",
+            "part_no": null,
+            "qty_text": "50",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "M16 hexagon nuts",
+            "word_meanings": [
+              {
+                "written": "ea",
+                "meaning": "each"
+              }
+            ]
+          },
+          {
+            "source_text": "M8x1.25 taps with spiral point : 4 nos",
+            "context_text": null,
+            "item_text": "M8x1.25 taps with spiral point",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "nos",
+            "other_text": null,
+            "plain_words": "M8x1.25 taps with spiral point",
+            "word_meanings": [
+              {
+                "written": "nos",
+                "meaning": "numbers"
+              }
+            ]
+          },
+          {
+            "source_text": "8 bx, #40 roller chain 10 ft",
+            "context_text": null,
+            "item_text": "#40 roller chain 10 ft",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "bx",
+            "other_text": null,
+            "plain_words": "number 40 roller chain 10 feet",
+            "word_meanings": [
+              {
+                "written": "bx",
+                "meaning": "box"
+              },
+              {
+                "written": "ft",
+                "meaning": "feet"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Running low:",
+            "about_items": false
+          },
+          {
+            "text": "Hi guys,",
+            "about_items": false
+          },
+          {
+            "text": "We have not dealt with you before.",
+            "about_items": false
+          },
+          {
+            "text": "We found your company through a trade directory and would like to open an account.",
+            "about_items": false
+          },
+          {
+            "text": "Photo from our storeman attached, can you please quote?",
+            "about_items": false
+          },
+          {
+            "text": "I am on leave from Monday, please copy my colleague in the reply.",
+            "about_items": false
+          },
+          {
+            "text": "All the best,",
+            "about_items": false
+          },
+          {
+            "text": "Bruce Tremayne",
+            "about_items": false
+          },
+          {
+            "text": "Workshop Manager",
+            "about_items": false
+          },
+          {
+            "text": "Thistledown Organ Builders",
+            "about_items": false
+          },
+          {
+            "text": "Sent from Outlook for Android",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 35.4,
+        "cost_usd": 0.054049,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

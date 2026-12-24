@@ -1,0 +1,86 @@
+{
+ "id": "ex1-006",
+ "format": "email",
+ "customer_id": "C0008",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "split pins 0.125\" x 1.5\" 35",
+   "qty": "35",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10062",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "garden rakes 7 pcs",
+   "qty": "7",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "mig welding wire .035\" er70s-6 33 lb spool 5 pc",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10227",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "grease nipples 1/8 npt 45 deg 10 pcs",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10106",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "stick rod 5/32\" e6013 25 lb",
+   "qty": "25",
+   "uom": "LB",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "electrode_not_stocked",
+   "why": "no active item has this electrode"
+  },
+  {
+   "n": 6,
+   "buyer_text": "ring terms 16-14 awg #10 3 packs",
+   "qty": "3",
+   "uom": "PK",
+   "decision": "auto",
+   "item_id": "IT-10245",
+   "ask_for": [],
+   "case": "pack_unit",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "safety helmets white (needed by the 21st) 10",
+   "qty": "10",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10171",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

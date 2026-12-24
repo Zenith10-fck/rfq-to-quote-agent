@@ -1,0 +1,191 @@
+{
+ "id": "ex2-006",
+ "contact": "Kwabena Asante",
+ "company": "Thornbury Steel",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "4 ea. ball-brgs 6202 2Z"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball-brgs",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6202",
+     "as": "6202"
+    },
+    "seal": {
+     "value": "2Z",
+     "as": "2Z"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "ea.",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10270"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "5 carton rust inhibiting spray, ref IT-10619"
+   ],
+   "families": [
+    "rust_inhibitor"
+   ],
+   "words": [
+    {
+     "as": "rust inhibiting spray",
+     "families": [
+      "rust_inhibitor"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": {
+    "kind": "badours",
+    "as": "IT-10619"
+   },
+   "qty_text": "5",
+   "uom_text": "carton",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "ref"
+   ],
+   "context": [],
+   "base": "IT-10225"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "35 each ball-brgs 6205 sealed"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball-brgs",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6205",
+     "as": "6205"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "sealed"
+    }
+   },
+   "number": null,
+   "qty_text": "35",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10273"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "a lot of nos hexnuts M8 s/steel"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hexnuts",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "s/steel"
+    }
+   },
+   "number": null,
+   "qty_text": "a lot of",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10017"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "3 boxes ball bearing 6203 2 rubber seals"
+   ],
+   "families": [
+    "ball_bearing"
+   ],
+   "words": [
+    {
+     "as": "ball bearing",
+     "families": [
+      "ball_bearing"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "6203",
+     "as": "6203"
+    },
+    "seal": {
+     "value": "2RS",
+     "as": "2 rubber seals"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10271"
+  }
+ ],
+ "drawn_text": null
+}

@@ -1,0 +1,118 @@
+{
+  "request": {
+    "id": "dev-015",
+    "sender": "Sam Doyle <sam.doyle@oakhaven-conveyor.example>",
+    "subject": "plumbing bits",
+    "date": "Fri, 04 Dec 2026 07:58:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "hi, quick one for the boiler room\n\n400 flat washr M6 stainless\n10 compresion elbow 3/8\n10 compression fitting 3/8\n10pcs compression union 1/4 - needed before the 18th\n\ncheers\nSam Doyle\nCinderford Foundry Co.",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "fabdcf80f7c3043e46b78857bad1adbf8b39888380881be45049e0bb9200c62f",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Cinderford Foundry Co.",
+        "buyer_person": "Sam Doyle",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "400 flat washr M6 stainless",
+            "context_text": null,
+            "item_text": "flat washr M6 stainless",
+            "part_no": null,
+            "qty_text": "400",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "flat washer M6 stainless",
+            "word_meanings": [
+              {
+                "written": "washr",
+                "meaning": "washer"
+              }
+            ]
+          },
+          {
+            "source_text": "10 compresion elbow 3/8",
+            "context_text": null,
+            "item_text": "compresion elbow 3/8",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "compression elbow 3/8",
+            "word_meanings": [
+              {
+                "written": "compresion",
+                "meaning": "compression"
+              }
+            ]
+          },
+          {
+            "source_text": "10 compression fitting 3/8",
+            "context_text": null,
+            "item_text": "compression fitting 3/8",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "compression fitting 3/8",
+            "word_meanings": []
+          },
+          {
+            "source_text": "10pcs compression union 1/4 - needed before the 18th",
+            "context_text": null,
+            "item_text": "compression union 1/4",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "pcs",
+            "other_text": "needed before the 18th",
+            "plain_words": "compression union 1/4",
+            "word_meanings": []
+          }
+        ],
+        "reference": null,
+        "remarks": [
+          {
+            "text": "hi, quick one for the boiler room",
+            "about_items": false
+          },
+          {
+            "text": "cheers",
+            "about_items": false
+          },
+          {
+            "text": "Sam Doyle",
+            "about_items": false
+          },
+          {
+            "text": "Cinderford Foundry Co.",
+            "about_items": false
+          }
+        ],
+        "reply_by": "before the 18th"
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 21.6,
+        "cost_usd": 0.027683,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "re-015",
+ "contact": "Becky Holloman",
+ "company": "Sablewood Cabinet Co.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "STEP BIT 1/4 TO 3/4",
+    "QUANTITY: 20"
+   ],
+   "families": [
+    "step_drill"
+   ],
+   "words": [
+    {
+     "as": "STEP BIT",
+     "families": [
+      "step_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4 to 3/4",
+     "as": "1/4 TO 3/4"
+    }
+   },
+   "number": null,
+   "qty_text": "20",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "QUANTITY"
+   ],
+   "context": [],
+   "base": "IT-10202"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "M8X25 HEX HEAD CAP SCREWS ZINC PLTD",
+    "QUANTITY: 3 DZ"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX HEAD CAP SCREWS",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC PLTD"
+    }
+   },
+   "number": null,
+   "qty_text": "3",
+   "uom_text": "DZ",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X",
+    "QUANTITY"
+   ],
+   "context": [],
+   "base": "IT-10004"
+  }
+ ],
+ "drawn_text": null
+}

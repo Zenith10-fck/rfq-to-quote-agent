@@ -1,0 +1,336 @@
+{
+  "id": "ex2-012",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0006",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Eamon Gallagher <egallagher@redfern-packaging-systems.example>",
+  "subject": "Offerte / quotation please",
+  "date": "Wed, 10 Mar 2027 02:06:00 -0500",
+  "buyer_company": "Redfern Packaging Systems LLC",
+  "buyer_person": "Eamon Gallagher",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0006",
+    "name": "Redfern Packaging Systems LLC",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "A LOT OF ROLL - FOAM TAPE, DOUBLE SIDED 3/4\" (FOR MACHINE 4)",
+      "item_text": "FOAM TAPE, DOUBLE SIDED 3/4\" (FOR MACHINE 4)",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "A LOT OF",
+      "uom_text": "ROLL",
+      "qty": null,
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word",
+        "quantity_unclear"
+      ],
+      "sentence": "We could not check \"machine\" and \"4\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "machine",
+        "4"
+      ],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10148",
+          "description": "Double-sided foam tape 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 3/4 in.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.50",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"A LOT OF\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "foam tape, double sided 3/4\" (for machine 4)"
+    },
+    {
+      "n": 2,
+      "source_text": "2 DZ - SEALANT, SILICONE CLEAR 10 OZ.",
+      "item_text": "SEALANT, SILICONE CLEAR 10 OZ.",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "DZ",
+      "qty": "2",
+      "uom": "DZ",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"We never went ahead with the request quoted at the bottom, that project was cancelled\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10214",
+          "description": "Silicone sealant clear 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "clear",
+              "ours": "clear",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10 oz.",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour clear, size 10 oz.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "24.49",
+          "line_total": "587.76",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "sealant, silicone clear 10 oz"
+    },
+    {
+      "n": 3,
+      "source_text": "BLACK COLOUR 10-OZ SEALANT, SILICONE -- 15 EACH",
+      "item_text": "BLACK COLOUR 10-OZ SEALANT, SILICONE",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "EACH",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"We never went ahead with the request quoted at the bottom, that project was cancelled\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10215",
+          "description": "Silicone sealant black 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "black",
+              "ours": "black",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10-oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour black, size 10 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.67",
+          "line_total": "265.05",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "black colour 10-oz sealant, silicone"
+    },
+    {
+      "n": 4,
+      "source_text": "72-7314: GRAY 10-OZ SEALANT, SILICONE -- 15 EA.",
+      "item_text": "GRAY 10-OZ SEALANT, SILICONE",
+      "context_text": null,
+      "part_no": "72-7314",
+      "qty_text": "15",
+      "uom_text": "EA.",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"We never went ahead with the request quoted at the bottom, that project was cancelled\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10216",
+          "description": "Silicone sealant grey 10 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "color",
+              "label": "colour",
+              "written": "gray",
+              "ours": "grey",
+              "status": "agree"
+            },
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": "10-oz",
+              "ours": "10 oz",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: colour grey, size 10 oz.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "21.34",
+          "line_total": "320.10",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "gray 10-oz sealant, silicone |  | 727314"
+    },
+    {
+      "n": 5,
+      "source_text": "PART NO. RP-4963 -- 300 OFF",
+      "item_text": "part no",
+      "context_text": null,
+      "part_no": "RP-4963",
+      "qty_text": "300",
+      "uom_text": "OFF",
+      "qty": "300",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"no\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "no"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10028",
+          "description": "Flat washer M8 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "M8",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is M8), finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "48.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "part no |  | RP4963"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 4,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "G'day,\n\nWe never went ahead with the request quoted at the bottom, that project was cancelled. Current needs are:\n\n+ A LOT OF ROLL - FOAM TAPE, DOUBLE SIDED 3/4\" (FOR MACHINE 4)\n+ 2 DZ - SEALANT, SILICONE CLEAR 10 OZ.\n+ BLACK COLOUR 10-OZ SEALANT, SILICONE -- 15 EACH\n+ 72-7314: GRAY 10-OZ SEALANT, SILICONE -- 15 EA.\n+ PART NO. RP-4963 -- 300 OFF\n\nThe kids have the flu, so forgive any mistakes!\n\nWith thanks\nEamon Gallagher\nRedfern Packaging Systems LLC\nPh. 616.555.0177\nThis message is meant for the addressee only. If you got it by mistake, please delete it.\n\n> ________________________________\n> From: Eamon Gallagher\n> Sent: Fri, 25 Dec 2026 02:06:00 -0500\n> Dear colleagues, would you kindly offer:\n> BARBED HOSE FITTINGS 1/2\" X 1/4NPT -- 9 PACK\n> 12-10 GA STUD 1/4\" RING CRIMP TERMINALS; 3 CARTONS"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 30.7,
+    "cost_usd": 0.053564,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

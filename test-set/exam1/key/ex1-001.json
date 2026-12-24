@@ -1,0 +1,53 @@
+{
+ "id": "ex1-001",
+ "format": "email",
+ "customer_id": "C0024",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "200 ft galvanzed wire rope 3/16\"",
+   "qty": "200",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10260",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "100 feet tubing 3/8\"",
+   "qty": "100",
+   "uom": "FT",
+   "decision": "choose",
+   "item_id": "IT-10258",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "600 each hexagon nuts M12 ZP (78-9635)",
+   "qty": "600",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  },
+  {
+   "n": 4,
+   "buyer_text": "150 feet clear hose 1/2\" ID (72-2550)",
+   "qty": "150",
+   "uom": "FT",
+   "decision": "auto",
+   "item_id": "IT-10253",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  }
+ ]
+}

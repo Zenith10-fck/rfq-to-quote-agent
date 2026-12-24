@@ -1,0 +1,86 @@
+{
+ "id": "re-023",
+ "format": "excel",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "SHAFT COLLAR 1\" BORE 10 PC",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10291",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "SPACE HEATERS 9 PCS",
+   "qty": "9",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "MASKING TAPE ROLLS 1.5\" 2",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10136",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "SHAFT COLLAR 0.75\" 4 DOZEN",
+   "qty": "4",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10290",
+   "ask_for": [],
+   "case": "dozen",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "HM4329 20 PCS",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10052",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "CARRIAGE BOLT 5/16-18 X 2\" 5 PC",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10053",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 7,
+   "buyer_text": "HM7153 FLAP DISC 4.5\" 120-GRIT 6 CASE",
+   "qty": "6",
+   "uom": "CS",
+   "decision": "auto",
+   "item_id": "IT-10114",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  }
+ ]
+}

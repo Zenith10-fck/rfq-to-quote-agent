@@ -1,0 +1,560 @@
+{
+  "id": "ex3-013",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": null,
+  "flag_codes": [
+    "new_customer"
+  ],
+  "format": "pdf",
+  "sender": "Oskar Bergstrand <oskar@old-quay-shipwrights.example>",
+  "subject": "Enquiry 27/0611",
+  "date": "Tue, 11 May 2027 18:08:00 -0500",
+  "buyer_company": "Old Quay Shipwrights",
+  "buyer_person": "Oskar Bergstrand",
+  "reference": "ENQ91354",
+  "reply_by": null,
+  "customer": {
+    "customer_id": null,
+    "name": null,
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "new_customer",
+      "quote": "Old Quay Shipwrights",
+      "sentence": "This sender is not in the customer list. Standard prices are used."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 5 roll ptfe tpe 1/2\"",
+      "item_text": "ptfe tpe 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "roll",
+      "qty": "5",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10143",
+      "unit_price": "8.36",
+      "line_total": "41.80",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10143",
+          "description": "PTFE thread seal tape 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: width 1/2 in.",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "8.36",
+          "line_total": "41.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ptfe tpe 1/2\""
+    },
+    {
+      "n": 2,
+      "source_text": "2 7 roll IT-10144",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "IT-10144",
+      "qty_text": "7",
+      "uom_text": "roll",
+      "qty": "7",
+      "uom": "RL",
+      "decision": "auto",
+      "item_id": "IT-10144",
+      "unit_price": "3.45",
+      "line_total": "24.15",
+      "reasons": [],
+      "sentence": "Number IT-10144 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10144",
+          "description": "PTFE thread seal tape 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "3.45",
+          "line_total": "24.15",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | IT10144"
+    },
+    {
+      "n": 3,
+      "source_text": "3 200 ft galvanized wire rope 1/4",
+      "item_text": "galvanized wire rope 1/4",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": "ft",
+      "qty": "200",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10261",
+      "unit_price": "2.65",
+      "line_total": "530.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10261",
+          "description": "Wire rope galvanized 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "2.65",
+          "line_total": "530.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "galvanized wire rope 1/4"
+    },
+    {
+      "n": 4,
+      "source_text": "4 75 ft wire rope, galv 3/8",
+      "item_text": "wire rope, galv 3/8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "75",
+      "uom_text": "ft",
+      "qty": "75",
+      "uom": "FT",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size 3/8.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10261",
+          "description": "Wire rope galvanized 1/4 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "1/4 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/8, this is 1/4 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "2.65",
+          "line_total": "198.75",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10260",
+          "description": "Wire rope galvanized 3/16 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/16 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/8, this is 3/16 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "0.84",
+          "line_total": "63.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10259",
+          "description": "Wire rope galvanized 1/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "1/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Different: size (buyer wrote 3/8, this is 1/8 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.37",
+          "line_total": "252.75",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wire rope, galv 3/8"
+    },
+    {
+      "n": 5,
+      "source_text": "5 120 pcs hex hd bolt M16 x 60 zinc plated",
+      "item_text": "hex hd bolt M16 x 60 zinc plated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "120",
+      "uom_text": "pcs",
+      "qty": "120",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: thread size m16.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10013",
+          "description": "Hex bolt M12 x 60 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "60 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 60 mm, finish or material zinc. Different: thread size (buyer wrote m16, this is M12).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.71",
+          "line_total": "85.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10009",
+          "description": "Hex bolt M10 x 50 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M10",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "50 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m16, this is M10), length (buyer wrote 60, this is 50 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.16",
+          "line_total": "19.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "60",
+              "ours": "40 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: thread size (buyer wrote m16, this is M12), length (buyer wrote 60, this is 40 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.80",
+          "line_total": "96.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex hd bolt m16 x 60 zinc plated"
+    },
+    {
+      "n": 6,
+      "source_text": "6 30 BZP bolts, carriage type 1/4-20 x 2\"",
+      "item_text": "BZP bolts, carriage type 1/4-20 x 2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10052",
+      "unit_price": "0.50",
+      "line_total": "15.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10052",
+          "description": "Carriage bolt 1/4-20 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2\"",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bzp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 2 in, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.50",
+          "line_total": "15.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bzp bolts, carriage type 1/4-20 x 2\""
+    },
+    {
+      "n": 7,
+      "source_text": "7 5 dz bolts, hexagon head M12 x 40 bright zinc plated",
+      "item_text": "bolts, hexagon head M12 x 40 bright zinc plated",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "dz",
+      "qty": "5",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10011",
+      "unit_price": "0.80",
+      "line_total": "48.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "bright zinc plated",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "0.80",
+          "line_total": "48.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "bolts, hexagon head m12 x 40 bright zinc plated"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "658.95",
+    "auto": 5,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 2
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hallo,\n\nWe have not dealt with you before. We found your company through a trade directory and would like to open an account.\n\nPlease find our enquiry attached. We look forward to your quotation.\n\nWas good to meet your driver last time.\n\nAll the best,\nOskar Bergstrand\nYard Manager\nOld Quay Shipwrights\nSent from Outlook for Android"
+    },
+    {
+      "kind": "pdf",
+      "name": "SR_91354.pdf",
+      "page": 1,
+      "text": "Old Quay Shipwrights  Stores Requisition\nTel. +1 814 555 0152\nEnquiry no.: ENQ91354\nDate: 11/05/2027\nKindly quote in US dollars, delivered to our address.\nPos.  Qty required  Unit  Item\n1  5  roll  ptfe tpe 1/2\"\n2  7  roll  IT-10144\n3  200  ft  galvanized wire rope 1/4\n4  75  ft  wire rope, galv 3/8\n5  120  pcs  hex hd bolt M16 x 60 zinc plated\n6  30  BZP bolts, carriage type 1/4-20 x 2\"\n7  5  dz  bolts, hexagon head M12 x 40 bright zinc plated\nPlease quote our enquiry number in all correspondence.\nPrices to be held for 90 days."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 58.5,
+    "cost_usd": 0.111284,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

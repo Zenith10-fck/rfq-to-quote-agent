@@ -1,0 +1,99 @@
+{
+ "id": "re-022",
+ "format": "email",
+ "customer_id": "C0018",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "4boxes nitrile gloves disposable",
+   "qty": "4",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "glove_size"
+   ],
+   "case": "missing_glove_size",
+   "why": "what decides the item is not written: glove_size"
+  },
+  {
+   "n": 2,
+   "buyer_text": "20pcs jic male 90 elbow # 10",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10086",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "3pcs barb ftgs 5/8x1/4 npt",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10103",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "60pieces v drive belts a42",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "belt_not_stocked",
+   "why": "no active item has this belt"
+  },
+  {
+   "n": 5,
+   "buyer_text": "(19 pcs) desk calendars",
+   "qty": "19",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 6,
+   "buyer_text": "part # IT-10102, 3 (quoted 2.40 by another house)",
+   "qty": "3",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10102",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "part # TP-7889, 600",
+   "qty": "600",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10011",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "120 zinc plated hex bolts m12x60",
+   "qty": "120",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10013",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

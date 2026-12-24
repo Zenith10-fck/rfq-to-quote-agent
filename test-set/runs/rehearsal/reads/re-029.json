@@ -1,0 +1,198 @@
+{
+  "request": {
+    "id": "re-029",
+    "sender": "Darlene Hobbs <darlene@larkspur-food-machinery.example>",
+    "subject": "need pricing today if possible",
+    "date": "Wed, 28 Apr 2027 09:55:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hello,\n\nI need a price on each of these for our PO system:\n\nQty Needed  Unit      Material Description\n------------------------------------------\n8         box       wire twist connectors\n3                   anti-spat. spray\n15        ea        0.25\" carbide brrs tree\n30        each      0.25\" carbide burr ball\n4         each      .25\" carbide die grinder burrs cylinder\n40        lbs       stick rods 3/32\" E7014\n10        lb        .125\" stick electrod 7018\n2         pieces    utility marking paint white 17oz\n10-12     lbs       weld rods 3/32\" 7018\n\nI will cut a PO as soon as I have your numbers.\n\nThank you,\nDarlene Hobbs\nLarkspur Machinery\n419-555-0137 cell",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e2ba7c5559e5db730c9a6dc46a03701748812e475d685a160a1d1cbc15987e5f",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Larkspur Machinery",
+        "buyer_person": "Darlene Hobbs",
+        "is_request": true,
+        "reference": null,
+        "reply_by": "need pricing today if possible",
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "8         box       wire twist connectors",
+            "context_text": null,
+            "item_text": "wire twist connectors",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "box",
+            "other_text": null,
+            "plain_words": "wire twist connectors",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3                   anti-spat. spray",
+            "context_text": null,
+            "item_text": "anti-spat. spray",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "anti-spatter spray",
+            "word_meanings": [
+              {
+                "written": "anti-spat.",
+                "meaning": "anti-spatter"
+              }
+            ]
+          },
+          {
+            "source_text": "15        ea        0.25\" carbide brrs tree",
+            "context_text": null,
+            "item_text": "0.25\" carbide brrs tree",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "0.25 inch carbide burrs tree",
+            "word_meanings": [
+              {
+                "written": "brrs",
+                "meaning": "burrs"
+              }
+            ]
+          },
+          {
+            "source_text": "30        each      0.25\" carbide burr ball",
+            "context_text": null,
+            "item_text": "0.25\" carbide burr ball",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "0.25 inch carbide burr ball",
+            "word_meanings": []
+          },
+          {
+            "source_text": "4         each      .25\" carbide die grinder burrs cylinder",
+            "context_text": null,
+            "item_text": ".25\" carbide die grinder burrs cylinder",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "each",
+            "other_text": null,
+            "plain_words": "0.25 inch carbide die grinder burrs cylinder",
+            "word_meanings": []
+          },
+          {
+            "source_text": "40        lbs       stick rods 3/32\" E7014",
+            "context_text": null,
+            "item_text": "stick rods 3/32\" E7014",
+            "part_no": null,
+            "qty_text": "40",
+            "uom_text": "lbs",
+            "other_text": null,
+            "plain_words": "stick welding rods 3/32 inch E7014",
+            "word_meanings": []
+          },
+          {
+            "source_text": "10        lb        .125\" stick electrod 7018",
+            "context_text": null,
+            "item_text": ".125\" stick electrod 7018",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "lb",
+            "other_text": null,
+            "plain_words": "0.125 inch stick electrode 7018",
+            "word_meanings": [
+              {
+                "written": "electrod",
+                "meaning": "electrode"
+              }
+            ]
+          },
+          {
+            "source_text": "2         pieces    utility marking paint white 17oz",
+            "context_text": null,
+            "item_text": "utility marking paint white 17oz",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pieces",
+            "other_text": null,
+            "plain_words": "utility marking paint white 17oz",
+            "word_meanings": []
+          },
+          {
+            "source_text": "10-12     lbs       weld rods 3/32\" 7018",
+            "context_text": null,
+            "item_text": "weld rods 3/32\" 7018",
+            "part_no": null,
+            "qty_text": "10-12",
+            "uom_text": "lbs",
+            "other_text": null,
+            "plain_words": "weld rods 3/32 inch 7018",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "need pricing today if possible",
+            "about_items": false
+          },
+          {
+            "text": "Hello,",
+            "about_items": false
+          },
+          {
+            "text": "I need a price on each of these for our PO system:",
+            "about_items": false
+          },
+          {
+            "text": "Qty Needed  Unit      Material Description",
+            "about_items": true
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you,",
+            "about_items": false
+          },
+          {
+            "text": "Darlene Hobbs",
+            "about_items": false
+          },
+          {
+            "text": "Larkspur Machinery",
+            "about_items": false
+          },
+          {
+            "text": "419-555-0137 cell",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 51.0,
+        "cost_usd": 0.06301,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

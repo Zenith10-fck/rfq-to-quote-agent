@@ -1,0 +1,433 @@
+{
+  "id": "ex1-012",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0023",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Rosalind Abbey <rabbey@fennimore-auto-body-supply.example>",
+  "subject": "Pricing request",
+  "date": "Tue, 12 Jan 2027 14:18:00 -0500",
+  "buyer_company": "Fennimore Auto Body Supply",
+  "buyer_person": "Rosalind Abbey",
+  "reference": "96876/27",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0023",
+    "name": "Fennimore Auto Body Supply",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 87-1630 compression unions, 1/2 in 10 ea",
+      "item_text": "87-1630 compression unions, 1/2 in",
+      "context_text": "Part numbers are ours unless noted.",
+      "part_no": "87-1630",
+      "qty_text": "10",
+      "uom_text": "ea",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number 87-1630 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number 87-1630 is not on file. Matched by the words.",
+        "Material not written. Ours is brass."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10074",
+          "description": "Brass compression union 1/2 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2 in",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.28",
+          "line_total": "72.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "87-1630 compression unions, 1/2 in | part numbers are ours unless noted. | 871630"
+    },
+    {
+      "n": 2,
+      "source_text": "2 vee belts, A54, cogged 35",
+      "item_text": "vee belts, A54, cogged",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": null,
+      "qty": "35",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unknown_word"
+      ],
+      "sentence": "We could not check \"cogged\" against the catalogue.",
+      "notes": [],
+      "unknown_words": [
+        "cogged"
+      ],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10279",
+          "description": "V-belt A54",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "belt",
+              "label": "belt number",
+              "written": "a54",
+              "ours": "A54",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: belt number A54.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.47",
+          "line_total": "226.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "vee belts, a54, cogged"
+    },
+    {
+      "n": 3,
+      "source_text": "3 double sided foam tape 4 rl",
+      "item_text": "double sided foam tape",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "rl",
+      "qty": "4",
+      "uom": "RL",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Double-sided foam tape: the width is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "width"
+      ],
+      "ask_values": {
+        "width": [
+          "3/4 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10148",
+          "description": "Double-sided foam tape 3/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "width",
+              "label": "width",
+              "written": null,
+              "ours": "3/4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: width (this is 3/4 in).",
+          "base_uom": "RL",
+          "uom": "RL",
+          "factor": 1,
+          "unit_price": "6.70",
+          "line_total": "26.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "double sided foam tape"
+    },
+    {
+      "n": 4,
+      "source_text": "4 IT-10331 carriage bolts, 1/4-20 x 1 in 20 pcs",
+      "item_text": "IT-10331 carriage bolts, 1/4-20 x 1 in",
+      "context_text": "Part numbers are ours unless noted.",
+      "part_no": "IT-10331",
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number IT-10331 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number IT-10331 is not on file. Matched by the words.",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10051",
+          "description": "Carriage bolt 1/4-20 x 1 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 in",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 1 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.63",
+          "line_total": "12.60",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "it-10331 carriage bolts, 1/4-20 x 1 in | part numbers are ours unless noted. | IT10331"
+    },
+    {
+      "n": 5,
+      "source_text": "5 carriage bolts, 1/4-20 x 2 in 15 pc",
+      "item_text": "carriage bolts, 1/4-20 x 2 in",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "15",
+      "uom_text": "pc",
+      "qty": "15",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10052",
+      "unit_price": "0.50",
+      "line_total": "7.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10052",
+          "description": "Carriage bolt 1/4-20 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "2 in",
+              "ours": "2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 2 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.50",
+          "line_total": "7.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carriage bolts, 1/4-20 x 2 in"
+    },
+    {
+      "n": 6,
+      "source_text": "6 wire cup brushes 20 or 30 pcs",
+      "item_text": "wire cup brushes",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "20 or 30",
+      "uom_text": "pcs",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute",
+        "quantity_unclear"
+      ],
+      "sentence": "Wire cup brush: the size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "size",
+        "quantity"
+      ],
+      "ask_values": {
+        "size": [
+          "3 in",
+          "4 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10129",
+          "description": "Wire cup brush 3 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "3 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 3 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "14.36",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"20 or 30\" is not one plain quantity."
+          ]
+        },
+        {
+          "item_id": "IT-10130",
+          "description": "Wire cup brush 4 in knotted",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "4 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 4 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "15.84",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"20 or 30\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "wire cup brushes"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "7.50",
+    "auto": 1,
+    "choose": 3,
+    "ask": 2,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Good day,\n\nRequirement attached. Kindly quote.\n\nHoping for a quick turnaround on this one.\n\nRegards,\nRosalind Abbey\nFennimore Auto Body Supply\n(812) 555-0139"
+    },
+    {
+      "kind": "pdf",
+      "name": "Req_96876.pdf",
+      "page": 1,
+      "text": "Fennimore Auto Body Supply  BILL OF MATERIALS\n(812) 555-0139\nFile: 96876/27\nDate: 01/12/2027\nRow  Goods  No. of  Measure\n1  87-1630 compression unions, 1/2 in  10  ea\n2  vee belts, A54, cogged  35\n3  double sided foam tape  4  rl\n4  IT-10331 carriage bolts, 1/4-20 x 1 in  20  pcs\n5  carriage bolts, 1/4-20 x 2 in  15  pc\n6  wire cup brushes  20 or 30  pcs\nPart numbers are ours unless noted.\nPartial deliveries are accepted."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 26.8,
+    "cost_usd": 0.047515,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

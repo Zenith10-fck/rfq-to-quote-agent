@@ -1,0 +1,189 @@
+{
+ "id": "ex3-011",
+ "contact": "Johan Pretorius",
+ "company": "Brightwater Tool & Die LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "5 pcs brass h/barbs 5/8\"X1/4 NPT"
+   ],
+   "families": [
+    "hose_barb"
+   ],
+   "words": [
+    {
+     "as": "brass h/barbs",
+     "families": [
+      "hose_barb"
+     ]
+    }
+   ],
+   "attrs": {
+    "barb": {
+     "value": "5/8",
+     "as": "5/8\""
+    },
+    "npt": {
+     "value": "1/4",
+     "as": "1/4 NPT"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10103"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "20 lbs floor sweep compound"
+   ],
+   "families": [
+    "floor_sweep"
+   ],
+   "words": [
+    {
+     "as": "floor sweep compound",
+     "families": [
+      "floor_sweep"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "20",
+   "uom_text": "lbs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10294"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "4 pack of brass hose barbs 1/2\"X1/4\" NPT"
+   ],
+   "families": [
+    "hose_barb"
+   ],
+   "words": [
+    {
+     "as": "brass hose barbs",
+     "families": [
+      "hose_barb"
+     ]
+    }
+   ],
+   "attrs": {
+    "barb": {
+     "value": "1/2",
+     "as": "1/2\""
+    },
+    "npt": {
+     "value": "1/4",
+     "as": "1/4\" NPT"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "pack",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of",
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10102"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "15-20 rls tape rolls for masking 2\""
+   ],
+   "families": [
+    "masking_tape"
+   ],
+   "words": [
+    {
+     "as": "tape rolls for masking",
+     "families": [
+      "masking_tape"
+     ]
+    }
+   ],
+   "attrs": {
+    "width": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "15-20",
+   "uom_text": "rls",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10137"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "6 dozen of zerk grease nipples 1/8 NPT strgt"
+   ],
+   "families": [
+    "grease_fitting"
+   ],
+   "words": [
+    {
+     "as": "zerk grease nipples",
+     "families": [
+      "grease_fitting"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "1/8 NPT",
+     "as": "1/8 NPT"
+    },
+    "angle": {
+     "value": "straight",
+     "as": "strgt"
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "dozen",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "of"
+   ],
+   "context": [],
+   "base": "IT-10105"
+  }
+ ],
+ "drawn_text": null
+}

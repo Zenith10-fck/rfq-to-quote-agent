@@ -1,0 +1,277 @@
+{
+ "id": "ex1-011",
+ "contact": "Beatriz Alcott",
+ "company": "Brightwater Tool & Die LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "IT-10056 threaded rods M16x1 m",
+    "16",
+    "each"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "threaded rods",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "length": {
+     "value": "1",
+     "as": "1 m"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10056"
+   },
+   "qty_text": "16",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10057"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "M12x1 meter threaded rods",
+    "60",
+    "pieces"
+   ],
+   "families": [
+    "threaded_rod"
+   ],
+   "words": [
+    {
+     "as": "threaded rods",
+     "families": [
+      "threaded_rod"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "1",
+     "as": "1 meter"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10056"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "100R2 hydr hose .75\"",
+    "150",
+    "ft"
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "hydr hose",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "grade": {
+     "value": "100R2",
+     "as": "100R2"
+    },
+    "size": {
+     "value": "3/4",
+     "as": ".75\""
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "ft",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10267"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "nitrile dipped work gloves",
+    "6",
+    "pr"
+   ],
+   "families": [
+    "nitrile_coated_gloves"
+   ],
+   "words": [
+    {
+     "as": "nitrile dipped work gloves",
+     "families": [
+      "nitrile_coated_gloves"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "6",
+   "uom_text": "pr",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10152"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "hydraulic hose .375\" R2",
+    "300",
+    "feet"
+   ],
+   "families": [
+    "hydraulic_hose"
+   ],
+   "words": [
+    {
+     "as": "hydraulic hose",
+     "families": [
+      "hydraulic_hose"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": ".375\""
+    },
+    "grade": {
+     "value": "100R2",
+     "as": "R2"
+    }
+   },
+   "number": null,
+   "qty_text": "300",
+   "uom_text": "feet",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10266"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "zn HHCS M8",
+    "2,000",
+    "pcs"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HHCS",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "finish": {
+     "value": "zinc",
+     "as": "zn"
+    },
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "2,000",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10004"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "M8 SHCS",
+    "150",
+    "pcs"
+   ],
+   "families": [
+    "socket_cap_screw"
+   ],
+   "words": [
+    {
+     "as": "SHCS",
+     "families": [
+      "socket_cap_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10043"
+  }
+ ],
+ "drawn_text": null
+}

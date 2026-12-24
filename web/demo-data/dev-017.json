@@ -1,0 +1,515 @@
+{
+  "id": "dev-017",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0012",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "\"D. Castellano\" <dcastellano77@mailbox.example>",
+  "subject": "safety stuff for the crew",
+  "date": "Tue, 08 Dec 2026 18:21:00 -0600",
+  "buyer_company": "Granite Peak",
+  "buyer_person": "Dana Castellano",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0012",
+    "name": "Granite Peak Mining Services",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "ear plugs, corded, 5 boxes",
+      "item_text": "ear plugs, corded",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "boxes",
+      "qty": "5",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10168",
+      "unit_price": "19.49",
+      "line_total": "97.45",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10168",
+          "description": "Ear plugs corded (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cords",
+              "label": "corded or uncorded",
+              "written": "corded",
+              "ours": "corded",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: corded or uncorded corded. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "19.49",
+          "line_total": "97.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "ear plugs, corded"
+    },
+    {
+      "n": 2,
+      "source_text": "disposable nitrile gloves medium, 3 boxes",
+      "item_text": "disposable nitrile gloves medium",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "boxes",
+      "qty": "3",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10163",
+      "unit_price": "9.03",
+      "line_total": "27.09",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10163",
+          "description": "Disposable nitrile gloves size M (box of 100)",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "medium",
+              "ours": "M",
+              "status": "agree"
+            },
+            {
+              "attribute": "pack",
+              "label": "pack size",
+              "written": null,
+              "ours": "100",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: glove size M. Not written: pack size (this is 100).",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 1,
+          "unit_price": "9.03",
+          "line_total": "27.09",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "disposable nitrile gloves medium"
+    },
+    {
+      "n": 3,
+      "source_text": "nitrile coated work gloves, small, 2 dozen",
+      "item_text": "nitrile coated work gloves, small",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "dozen",
+      "qty": "2",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10150",
+      "unit_price": "2.42",
+      "line_total": "58.08",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10150",
+          "description": "Nitrile coated work gloves size S",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "small",
+              "ours": "S",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size S.",
+          "base_uom": "PR",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "2.42",
+          "line_total": "58.08",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nitrile coated work gloves, small"
+    },
+    {
+      "n": 4,
+      "source_text": "gloves large, 24 pairs",
+      "item_text": "gloves large",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "24",
+      "uom_text": "pairs",
+      "qty": "24",
+      "uom": "PR",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 4 kinds of product: Cut-resistant gloves, Leather driver gloves, Nitrile coated work gloves and Welding gloves.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "Nitrile coated work gloves",
+          "Leather driver gloves",
+          "Cut-resistant gloves",
+          "Welding gloves"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.52",
+          "line_total": "60.48",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10155",
+          "description": "Leather driver gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L.",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "12.75",
+          "line_total": "306.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10158",
+          "description": "Cut-resistant gloves A4 size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "cut_level",
+              "label": "cut level",
+              "written": null,
+              "ours": "A4",
+              "status": "not_written"
+            },
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": "large",
+              "ours": "L",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: glove size L. Not written: cut level (this is A4).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "7.88",
+          "line_total": "189.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "gloves large"
+    },
+    {
+      "n": 5,
+      "source_text": "24 safety glasses",
+      "item_text": "safety glasses",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "24",
+      "uom_text": null,
+      "qty": "24",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Safety glasses: the lens colour is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "lens"
+      ],
+      "ask_values": {
+        "lens": [
+          "clear",
+          "smoke",
+          "amber"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10165",
+          "description": "Safety glasses clear lens",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "lens",
+              "label": "lens colour",
+              "written": null,
+              "ours": "clear",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: lens colour (this is clear).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.99",
+          "line_total": "47.76",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10166",
+          "description": "Safety glasses smoke lens",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "lens",
+              "label": "lens colour",
+              "written": null,
+              "ours": "smoke",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: lens colour (this is smoke).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.18",
+          "line_total": "52.32",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10167",
+          "description": "Safety glasses amber lens",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "lens",
+              "label": "lens colour",
+              "written": null,
+              "ours": "amber",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: lens colour (this is amber).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.69",
+          "line_total": "64.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "safety glasses"
+    },
+    {
+      "n": 6,
+      "source_text": "6 fall arrest lanyards",
+      "item_text": "fall arrest lanyards",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": null,
+      "qty": "6",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We do not stock this product.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10173",
+          "description": "Hi-vis safety vest size L",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": null,
+              "ours": "L",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: vest size (this is L).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.85",
+          "line_total": "41.10",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10174",
+          "description": "Hi-vis safety vest size XL",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": null,
+              "ours": "XL",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: vest size (this is XL).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.21",
+          "line_total": "49.26",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10175",
+          "description": "Hi-vis safety vest size 2XL",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "vest_size",
+              "label": "vest size",
+              "written": null,
+              "ours": "2XL",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: vest size (this is 2XL).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "5.52",
+          "line_total": "33.12",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "fall arrest lanyards"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "182.62",
+    "auto": 3,
+    "choose": 0,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello, writing from home because our mail is down.\n\nWe need for the new crew:\n* ear plugs, corded, 5 boxes\n* disposable nitrile gloves medium, 3 boxes\n* nitrile coated work gloves, small, 2 dozen\n* gloves large, 24 pairs\n* 24 safety glasses\n* 6 fall arrest lanyards\n\nThey start on Monday so a fast answer would help a lot.\n\nDana Castellano\nGranite Peak"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 20.0,
+    "cost_usd": 0.027957,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

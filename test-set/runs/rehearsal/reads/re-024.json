@@ -1,0 +1,187 @@
+{
+  "request": {
+    "id": "re-024",
+    "sender": "Wade Tillotson <wade@redfern-packaging-systems.example>",
+    "subject": "Quote for PM work",
+    "date": "Fri, 23 Apr 2027 09:25:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi y'all,\n\nCan I get pricing and availability on the list here:\n\n15 pcs drill bit 3/8 in\n8 pcs LED light bulbs\nmkg paint 17 oz., 3 ea\n30 pc marking pt yllw 17 oz\n8 cotter pin 3/16 in x 2-1/2 in\n35 pc brass ball vlvs. 3/4 in, your # 15-6082 - can you beat 0.55?\n\nI will cut a PO as soon as I have your numbers.\n\nAppreciate it,\nWade Tillotson\nMaintenance Supervisor\nRedfern Packaging\n269-555-0139 cell",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "e748b44eb69a5f1b0a3d415cd79e59850f486cb1952b622f1ed143335b75764e",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging",
+        "buyer_person": "Wade Tillotson",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "15 pcs drill bit 3/8 in",
+            "context_text": null,
+            "item_text": "drill bit 3/8 in",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "drill bit 3/8 inch",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "8 pcs LED light bulbs",
+            "context_text": null,
+            "item_text": "LED light bulbs",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "LED light bulbs",
+            "word_meanings": []
+          },
+          {
+            "source_text": "mkg paint 17 oz., 3 ea",
+            "context_text": null,
+            "item_text": "mkg paint 17 oz.",
+            "part_no": null,
+            "qty_text": "3",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "marking paint 17 ounce",
+            "word_meanings": [
+              {
+                "written": "mkg",
+                "meaning": "marking"
+              },
+              {
+                "written": "oz.",
+                "meaning": "ounce"
+              }
+            ]
+          },
+          {
+            "source_text": "30 pc marking pt yllw 17 oz",
+            "context_text": null,
+            "item_text": "marking pt yllw 17 oz",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pc",
+            "other_text": null,
+            "plain_words": "marking paint yellow 17 ounce",
+            "word_meanings": [
+              {
+                "written": "pt",
+                "meaning": "paint"
+              },
+              {
+                "written": "yllw",
+                "meaning": "yellow"
+              },
+              {
+                "written": "oz",
+                "meaning": "ounce"
+              }
+            ]
+          },
+          {
+            "source_text": "8 cotter pin 3/16 in x 2-1/2 in",
+            "context_text": null,
+            "item_text": "cotter pin 3/16 in x 2-1/2 in",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "cotter pin 3/16 inch x 2-1/2 inch",
+            "word_meanings": [
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          },
+          {
+            "source_text": "35 pc brass ball vlvs. 3/4 in, your # 15-6082 - can you beat 0.55?",
+            "context_text": null,
+            "item_text": "brass ball vlvs. 3/4 in",
+            "part_no": "15-6082",
+            "qty_text": "35",
+            "uom_text": "pc",
+            "other_text": "your # - can you beat 0.55?",
+            "plain_words": "brass ball valves 3/4 inch",
+            "word_meanings": [
+              {
+                "written": "vlvs.",
+                "meaning": "valves"
+              },
+              {
+                "written": "in",
+                "meaning": "inch"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi y'all,",
+            "about_items": false
+          },
+          {
+            "text": "Can I get pricing and availability on the list here:",
+            "about_items": false
+          },
+          {
+            "text": "I will cut a PO as soon as I have your numbers.",
+            "about_items": false
+          },
+          {
+            "text": "Appreciate it,",
+            "about_items": false
+          },
+          {
+            "text": "Wade Tillotson",
+            "about_items": false
+          },
+          {
+            "text": "Maintenance Supervisor",
+            "about_items": false
+          },
+          {
+            "text": "Redfern Packaging",
+            "about_items": false
+          },
+          {
+            "text": "269-555-0139 cell",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 35.2,
+        "cost_usd": 0.04566,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

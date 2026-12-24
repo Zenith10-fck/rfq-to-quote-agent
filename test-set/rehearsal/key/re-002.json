@@ -1,0 +1,55 @@
+{
+ "id": "re-002",
+ "format": "email",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "customer_unclear"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "(60 ea) IT-10069 / brass compression elbow 3/4-inch",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10069",
+   "ask_for": [],
+   "case": "our_number",
+   "why": "our item number, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "2,000pc washer M8 zn plated (last invoice said 1.35)",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10034",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "(10 each) flap dcs 4 1/2-inch 60 grit",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10113",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "(4 pcs) 4 1/2-inch flap disc 40-grit",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10112",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

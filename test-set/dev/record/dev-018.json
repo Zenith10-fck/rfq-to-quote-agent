@@ -1,0 +1,230 @@
+{
+ "id": "dev-018",
+ "contact": "Bill Sorensen",
+ "company": "Tallgrass Equipment Rental Inc.",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "BLIND RIVET ALUMINUM 3/16 X 1/2 IN",
+    "1",
+    "BX"
+   ],
+   "families": [
+    "blind_rivet"
+   ],
+   "words": [
+    {
+     "as": "BLIND RIVET",
+     "families": [
+      "blind_rivet"
+     ]
+    }
+   ],
+   "attrs": {
+    "material": {
+     "value": "aluminum",
+     "as": "ALUMINUM"
+    },
+    "size": {
+     "value": "3/16",
+     "as": "3/16"
+    },
+    "length": {
+     "value": "1/2",
+     "as": "1/2 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "BX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10065"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "SELF DRILLING SCREW #8 X 3/4 IN",
+    "2",
+    "BX"
+   ],
+   "families": [
+    "self_drilling_screw"
+   ],
+   "words": [
+    {
+     "as": "SELF DRILLING SCREW",
+     "families": [
+      "self_drilling_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "8",
+     "as": "#8"
+    },
+    "length": {
+     "value": "3/4",
+     "as": "3/4 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "BX",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10047"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "SELF DRILLING SCREW #8 X 1 IN",
+    "500",
+    "EA"
+   ],
+   "families": [
+    "self_drilling_screw"
+   ],
+   "words": [
+    {
+     "as": "SELF DRILLING SCREW",
+     "families": [
+      "self_drilling_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "8",
+     "as": "#8"
+    },
+    "length": {
+     "value": "1",
+     "as": "1 IN"
+    }
+   },
+   "number": null,
+   "qty_text": "500",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10047"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "HEX BOLT M10X30 ZINC CLASS 8.8",
+    "200",
+    "EA"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "200",
+   "uom_text": "EA",
+   "pack": null,
+   "unknown": [
+    "CLASS 8.8"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X"
+   ],
+   "context": [],
+   "base": "IT-10007"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "HEX BOLT M6X20 ZINC",
+    "4",
+    "BX OF 50"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "HEX BOLT",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M6",
+     "as": "M6"
+    },
+    "length": {
+     "value": "20",
+     "as": "20"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "ZINC"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "BX",
+   "pack": "50",
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "X",
+    "OF"
+   ],
+   "context": [],
+   "base": "IT-10001"
+  }
+ ],
+ "drawn_text": null
+}

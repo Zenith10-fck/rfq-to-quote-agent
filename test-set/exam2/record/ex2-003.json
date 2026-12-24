@@ -1,0 +1,248 @@
+{
+ "id": "ex2-003",
+ "contact": "Agnieszka Wrobel",
+ "company": "Fennimore Auto Body Supply",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "hi-vis waistcoats sz 2xl",
+    "qty: 60 nos"
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "hi-vis waistcoats",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "2XL",
+     "as": "sz 2xl"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10175"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "extra large hi vis waistcoats",
+    "qty: 5 dz"
+   ],
+   "families": [
+    "hivis_vest"
+   ],
+   "words": [
+    {
+     "as": "hi vis waistcoats",
+     "families": [
+      "hivis_vest"
+     ]
+    }
+   ],
+   "attrs": {
+    "vest_size": {
+     "value": "XL",
+     "as": "extra large"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10174"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "s/drilling screws no 12 x 1in",
+    "qty: 250 pieces"
+   ],
+   "families": [
+    "self_drilling_screw"
+   ],
+   "words": [
+    {
+     "as": "s/drilling screws",
+     "families": [
+      "self_drilling_screw"
+     ]
+    }
+   ],
+   "attrs": {
+    "number": {
+     "value": "12",
+     "as": "no 12"
+    },
+    "length": {
+     "value": "1",
+     "as": "1in"
+    }
+   },
+   "number": null,
+   "qty_text": "250",
+   "uom_text": "pieces",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10049"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "wdg anchors 1/2in x 5 1/2in eta approved",
+    "qty: 5 nos"
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wdg anchors",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/2",
+     "as": "1/2in"
+    },
+    "length": {
+     "value": "5-1/2",
+     "as": "5 1/2in"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [
+    "eta approved"
+   ],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10060"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "split cotters 5/32in x 2in",
+    "qty: 4 piece"
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "split cotters",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "5/32",
+     "as": "5/32in"
+    },
+    "length": {
+     "value": "2",
+     "as": "2in"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "piece",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10063"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "pins, cotter 3/16in x 2 1/2in",
+    "qty: 5 off"
+   ],
+   "families": [
+    "cotter_pin"
+   ],
+   "words": [
+    {
+     "as": "pins, cotter",
+     "families": [
+      "cotter_pin"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/16",
+     "as": "3/16in"
+    },
+    "length": {
+     "value": "2-1/2",
+     "as": "2 1/2in"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "off",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x",
+    "qty"
+   ],
+   "context": [],
+   "base": "IT-10064"
+  }
+ ],
+ "drawn_text": null
+}

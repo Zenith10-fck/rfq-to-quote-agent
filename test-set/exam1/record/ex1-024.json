@@ -1,0 +1,165 @@
+{
+ "id": "ex1-024",
+ "contact": "Ivan Sobol",
+ "company": "Redfern Packaging Systems LLC",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "",
+    "4",
+    "doz",
+    "yellow 17oz marking spray paint"
+   ],
+   "families": [
+    "marking_paint"
+   ],
+   "words": [
+    {
+     "as": "marking spray paint",
+     "families": [
+      "marking_paint"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "yellow",
+     "as": "yellow"
+    },
+    "volume": {
+     "value": "17 oz",
+     "as": "17oz"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": "doz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10221"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "IT-10077",
+    "6",
+    "cartons",
+    "comp. connectors 3/4 in"
+   ],
+   "families": [
+    "compression_connector"
+   ],
+   "words": [
+    {
+     "as": "comp. connectors",
+     "families": [
+      "compression_connector"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4 in"
+    }
+   },
+   "number": {
+    "kind": "ours",
+    "as": "IT-10077"
+   },
+   "qty_text": "6",
+   "uom_text": "cartons",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10077"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "",
+    "60",
+    "",
+    "white 17 oz marking paint"
+   ],
+   "families": [
+    "marking_paint"
+   ],
+   "words": [
+    {
+     "as": "marking paint",
+     "families": [
+      "marking_paint"
+     ]
+    }
+   ],
+   "attrs": {
+    "color": {
+     "value": "white",
+     "as": "white"
+    },
+    "volume": {
+     "value": "17 oz",
+     "as": "17 oz"
+    }
+   },
+   "number": null,
+   "qty_text": "60",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10220"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "",
+    "5",
+    "pcs",
+    "quick disconnect plugs 1/4 in"
+   ],
+   "families": [
+    "coupler_plug"
+   ],
+   "words": [
+    {
+     "as": "quick disconnect plugs",
+     "families": [
+      "coupler_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4 in"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10087"
+  }
+ ],
+ "drawn_text": null
+}

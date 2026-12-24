@@ -1,0 +1,86 @@
+{
+ "id": "ex3-014",
+ "format": "email",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "drills 3/8\" ... 5 off (we were quoted 4.10 elsewhere)",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "large nitrile coated work gloves : 10 pr",
+   "qty": "10",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10152",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "2 pcs, item no. 58-6820 - job no. 60721",
+   "qty": "2",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10180",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "air couplers 1/2\" : 3 off",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10089",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "nitrile coated work gloves size xl ... 30 pairs",
+   "qty": "30",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10153",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "hss drill bits 3/16\" ... 20 pcs (we were quoted 4.10 elsewhere)",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10178",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "nuts, hexagon m12 zn plated ... 2000 off",
+   "qty": "2000",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "discontinued",
+   "why": "this item is no longer active"
+  }
+ ]
+}

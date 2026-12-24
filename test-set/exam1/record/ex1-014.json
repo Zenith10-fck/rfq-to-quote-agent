@@ -1,0 +1,186 @@
+{
+ "id": "ex1-014",
+ "contact": "Gideon Marsh-Lowe",
+ "company": "Redfern Packaging",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "hex head bolts, M12x40",
+    "1,500"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex head bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "1,500",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "What we forgot to print on it: it is all stainless steel."
+   ],
+   "base": "IT-10012"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "flat wash., M8",
+    "600 nos"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat wash.",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "600",
+   "uom_text": "nos",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "What we forgot to print on it: it is all stainless steel."
+   ],
+   "base": "IT-10028"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "flat washers, M12",
+    "150"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat washers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M12",
+     "as": "M12"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "150",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [
+    "What we forgot to print on it: it is all stainless steel."
+   ],
+   "base": "IT-10031"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "hex head bolts, M8x25",
+    "120 pc"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex head bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "25",
+     "as": "25"
+    },
+    "finish": {
+     "value": "stainless A2",
+     "as": "stainless steel",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [
+    "What we forgot to print on it: it is all stainless steel."
+   ],
+   "base": "IT-10005"
+  }
+ ],
+ "drawn_text": null
+}

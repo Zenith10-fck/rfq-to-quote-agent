@@ -1,0 +1,55 @@
+{
+ "id": "re-009",
+ "format": "photo",
+ "customer_id": "C0011",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "10 pieces brass compression union, 1/2 in",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10074",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "self-drilling tek screws, no. 12, 75 ea",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "length"
+   ],
+   "case": "missing_length",
+   "why": "what decides the item is not written: length"
+  },
+  {
+   "n": 3,
+   "buyer_text": "tek scrws, no. 12 x 1 in, 75 each",
+   "qty": "75",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10049",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "hex cap bolts, m8 x 40mm, zinc plated, 1500 each",
+   "qty": "1500",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10006",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "ex2-018",
+ "format": "pdf",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "quick coupler .5\" off 3",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10089",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "stepped drill bits 1/4 thru 3/4 piece 3",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10202",
+   "ask_for": [],
+   "case": "near_twin",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "HM6665 60",
+   "qty": "60",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10172",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "airline coupler sockets 0.375\" nos 5",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10088",
+   "ask_for": [],
+   "case": "inch_decimal",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "stepped drill bits nos between 10 and 20",
+   "qty": null,
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "quantity",
+    "size"
+   ],
+   "case": "missing_several",
+   "why": "what decides the item is not written: quantity, size"
+  }
+ ]
+}

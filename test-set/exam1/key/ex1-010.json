@@ -1,0 +1,68 @@
+{
+ "id": "ex1-010",
+ "format": "pdf",
+ "customer_id": "C0015",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "wedge anchors, 1/2\" 5 pc",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "length"
+   ],
+   "case": "missing_length",
+   "why": "what decides the item is not written: length"
+  },
+  {
+   "n": 2,
+   "buyer_text": "chop saw cut-off wheels, 14\" 3 ea",
+   "qty": "3",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10118",
+   "ask_for": [],
+   "case": "fixed_left_out",
+   "why": "what is not written is the same for every item we stock"
+  },
+  {
+   "n": 3,
+   "buyer_text": "first aid kits 7 pcs",
+   "qty": "7",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "not_sold",
+   "why": "we do not sell this kind of product"
+  },
+  {
+   "n": 4,
+   "buyer_text": "washers, m8, zinc 400 pcs",
+   "qty": "400",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10034",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 5,
+   "buyer_text": "split lock washers, m12, zp 6 boxes of 10",
+   "qty": "6",
+   "uom": "BX",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "unit"
+   ],
+   "case": "unit_pack_size",
+   "why": "the amount cannot be turned into the unit we sell"
+  }
+ ]
+}

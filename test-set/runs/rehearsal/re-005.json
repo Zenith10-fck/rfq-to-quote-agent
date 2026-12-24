@@ -1,0 +1,664 @@
+{
+  "id": "re-005",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "excel",
+  "sender": "Yolanda Trevino <yolanda.trevino@halvorsen-marine-repair.example>",
+  "subject": "Quote needed - line down",
+  "date": "Thu, 08 Apr 2027 13:45:00 -0500",
+  "buyer_company": "Halvorsen Marine",
+  "buyer_person": "Yolanda Trevino",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "12\" 32 TPI hacksaw blade | 35 pc",
+      "item_text": "12\" 32 TPI hacksaw blade",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "35",
+      "uom_text": "pc",
+      "qty": "35",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "discontinued"
+      ],
+      "sentence": "Hacksaw blade 12 in 32 TPI fits, but we no longer sell it.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10195",
+          "description": "Hacksaw blade 12 in 18 TPI",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "12\"",
+              "ours": "12 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "tpi",
+              "label": "teeth per inch",
+              "written": "32 tpi",
+              "ours": "18 TPI",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: length 12 in. Different: teeth per inch (buyer wrote 32 tpi, this is 18 TPI).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.58",
+          "line_total": "55.30",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "12\" 32 tpi hacksaw blade"
+    },
+    {
+      "n": 2,
+      "source_text": "pipe plug 1/2\" | 4 boxes of 50",
+      "item_text": "pipe plug 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "4",
+      "uom_text": "boxes of 50",
+      "qty": "4",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "unit_unclear"
+      ],
+      "sentence": "The request says box of 50, ours is a box of 25.",
+      "notes": [
+        "Material not written. Ours is steel."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10110",
+          "description": "Steel pipe plug 1/2 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/2 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": null,
+          "unit_price": "1.39",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "The request says box of 50, ours is a box of 25."
+          ]
+        }
+      ],
+      "memory_key": "pipe plug 1/2\""
+    },
+    {
+      "n": 3,
+      "source_text": "pipe plug 3/4\" | 3 boxes",
+      "item_text": "pipe plug 3/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "boxes",
+      "qty": "3",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10111",
+      "unit_price": "0.93",
+      "line_total": "139.50",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Material not written. Ours is steel."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10111",
+          "description": "Steel pipe plug 3/4 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/4\"",
+              "ours": "3/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/4 in.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 50,
+          "unit_price": "0.93",
+          "line_total": "139.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pipe plug 3/4\""
+    },
+    {
+      "n": 4,
+      "source_text": "#10 stud ring type wire terminals | 7 cs",
+      "item_text": "#10 stud ring type wire terminals",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "cs",
+      "qty": "7",
+      "uom": "CS",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words can mean 2 kinds of product: MIG wire and Galvanized wire rope.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "type"
+      ],
+      "ask_values": {
+        "type": [
+          "MIG wire",
+          "Galvanized wire rope"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10226",
+          "description": "MIG wire ER70S-6 .030 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".030 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: wire type (this is ER70S-6), wire size (this is .030 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": null,
+          "unit_price": "69.51",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a case into our unit for this item. We sell it by the piece."
+          ]
+        },
+        {
+          "item_id": "IT-10227",
+          "description": "MIG wire ER70S-6 .035 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".035 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: wire type (this is ER70S-6), wire size (this is .035 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": null,
+          "unit_price": "74.09",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a case into our unit for this item. We sell it by the piece."
+          ]
+        },
+        {
+          "item_id": "IT-10228",
+          "description": "MIG wire ER70S-6 .045 in 33 lb spool",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "wire_type",
+              "label": "wire type",
+              "written": null,
+              "ours": "ER70S-6",
+              "status": "not_written"
+            },
+            {
+              "attribute": "wire",
+              "label": "wire size",
+              "written": null,
+              "ours": ".045 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "spool",
+              "label": "spool size",
+              "written": null,
+              "ours": "33 lb",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: wire type (this is ER70S-6), wire size (this is .045 in), spool size (this is 33 lb).",
+          "base_uom": "EA",
+          "uom": "CS",
+          "factor": null,
+          "unit_price": "75.40",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "We cannot change a case into our unit for this item. We sell it by the piece."
+          ]
+        }
+      ],
+      "memory_key": "#10 stud ring type wire terminals"
+    },
+    {
+      "n": 5,
+      "source_text": "HM4329 | | 3 pc",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "HM4329",
+      "qty_text": "3",
+      "uom_text": "pc",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10052",
+      "unit_price": "0.52",
+      "line_total": "1.56",
+      "reasons": [],
+      "sentence": "Number HM4329 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10052",
+          "description": "Carriage bolt 1/4-20 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": null,
+              "ours": "1/4-20",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: thread size (this is 1/4-20), length (this is 2 in), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.52",
+          "line_total": "1.56",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | HM4329"
+    },
+    {
+      "n": 6,
+      "source_text": "HM7153 | flap disc 4 1/2\" 120-grit | 10 pieces",
+      "item_text": "flap disc 4 1/2\" 120-grit",
+      "context_text": null,
+      "part_no": "HM7153",
+      "qty_text": "10",
+      "uom_text": "pieces",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10114",
+      "unit_price": "4.15",
+      "line_total": "41.50",
+      "reasons": [],
+      "sentence": "Number HM7153 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10114",
+          "description": "Flap disc 4-1/2 in 120 grit",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "4 1/2\"",
+              "ours": "4-1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "grit",
+              "label": "grit",
+              "written": "120-grit",
+              "ours": "120 grit",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 4-1/2 in, grit 120 grit.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.15",
+          "line_total": "41.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flap disc 4 1/2\" 120-grit |  | HM7153"
+    },
+    {
+      "n": 7,
+      "source_text": "60-5968 | carriage type bolts 1/4-20 x 1\" | 4 pieces",
+      "item_text": "carriage type bolts 1/4-20 x 1\"",
+      "context_text": null,
+      "part_no": "60-5968",
+      "qty_text": "4",
+      "uom_text": "pieces",
+      "qty": "4",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 60-5968 is Carriage bolt 1/4-20 x 2 in zinc, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10052",
+          "description": "Carriage bolt 1/4-20 x 2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1\"",
+              "ours": "2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20. Different: length (buyer wrote 1\", this is 2 in). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.52",
+          "line_total": "2.08",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10051",
+          "description": "Carriage bolt 1/4-20 x 1 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "1/4-20",
+              "ours": "1/4-20",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1\"",
+              "ours": "1 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size 1/4-20, length 1 in. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.66",
+          "line_total": "2.64",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "carriage type bolts 1/4-20 x 1\" |  | 605968"
+    },
+    {
+      "n": 8,
+      "source_text": "JIC adapters -10 | 3 pcs",
+      "item_text": "JIC adapters -10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "pcs",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: JIC adapter, male 90 degree elbow and JIC adapter, male straight. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10082",
+          "description": "JIC hydraulic adapter male straight -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "12.65",
+          "line_total": "37.95",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10086",
+          "description": "JIC hydraulic adapter male 90 deg elbow -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "-10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "2.91",
+          "line_total": "8.73",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "jic adapters -10"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "182.56",
+    "auto": 3,
+    "choose": 2,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi y'all,\n\nList is attached, please quote when you get a chance.\n\nI will cut a PO as soon as I have your numbers.\n\nAppreciate it,\nYolanda Trevino\nParts Manager\nHalvorsen Marine\nOffice hours Monday to Friday 7 to 4."
+    },
+    {
+      "kind": "excel",
+      "name": "storeroom_2943.xlsx, sheet Sheet1",
+      "page": null,
+      "text": "[Sheet1 row 1] Storeroom reorder\n[Sheet1 row 2] Week of April 5\n[Sheet1 row 3] Line | Part # | Item Description | Quantity\n[Sheet1 row 4] 1 |  | 12\" 32 TPI hacksaw blade | 35 pc\n[Sheet1 row 5] 2 |  | pipe plug 1/2\" | 4 boxes of 50\n[Sheet1 row 6] 3 |  | pipe plug 3/4\" | 3 boxes\n[Sheet1 row 7] 4 |  | #10 stud ring type wire terminals | 7 cs\n[Sheet1 row 8] 5 | HM4329 |  | 3 pc\n[Sheet1 row 9] 6 | HM7153 | flap disc 4 1/2\" 120-grit | 10 pieces\n[Sheet1 row 10] 7 | 60-5968 | carriage type bolts 1/4-20 x 1\" | 4 pieces\n[Sheet1 row 11] 8 |  | JIC adapters -10 | 3 pcs\n[Sheet1 row 13] Any questions call the storeroom"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 38.7,
+    "cost_usd": 0.050932,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "ex3-004",
+ "format": "email",
+ "customer_id": "C0014",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "47-5851, wire cup brs. 4\", pls 20 nos",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10130",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "w. cup brushes 3\", pls 20 nos - target 1.75 if possible",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10129",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "hex. bolt m8 x 25 stainl. steel (no. HM1501), pls 75",
+   "qty": "75",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10005",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "m8 x 25 hex hd bolt bright zinc plated ... 75",
+   "qty": "75",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10004",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "compression fittings 1/2\", pls 10 pcs",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "ask",
+   "item_id": null,
+   "ask_for": [
+    "type"
+   ],
+   "case": "missing_type",
+   "why": "more than three items fit, the kind is not written"
+  },
+  {
+   "n": 6,
+   "buyer_text": "leather driver gloves size l thermal lined, pls 48 pairs",
+   "qty": "48",
+   "uom": "PR",
+   "decision": "choose",
+   "item_id": "IT-10155",
+   "ask_for": [],
+   "case": "unknown_word",
+   "why": "one word is about something the catalogue does not record"
+  },
+  {
+   "n": 7,
+   "buyer_text": "compn elbows 3/4\", pls 2 - target 1.75 if possible",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10069",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

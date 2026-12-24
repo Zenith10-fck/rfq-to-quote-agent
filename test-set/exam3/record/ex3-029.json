@@ -1,0 +1,117 @@
+{
+ "id": "ex3-029",
+ "contact": "Deepak Kulkarni",
+ "company": "Quillfeather Printing Works",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "tee compression fitting, 3/4 inch : 5"
+   ],
+   "families": [
+    "compression_tee"
+   ],
+   "words": [
+    {
+     "as": "tee compression fitting",
+     "families": [
+      "compression_tee"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/4",
+     "as": "3/4 inch"
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10071"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "ball valv., 1-1/4 inch, brass full port : 4"
+   ],
+   "families": [
+    "ball_valve"
+   ],
+   "words": [
+    {
+     "as": "ball valv.",
+     "families": [
+      "ball_valve"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1-1/4",
+     "as": "1-1/4 inch"
+    },
+    "material": {
+     "value": "brass",
+     "as": "brass"
+    },
+    "port": {
+     "value": "full port",
+     "as": "full port"
+    }
+   },
+   "number": null,
+   "qty_text": "4",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10092"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "30 pcs, shaft collr, 3/4 inch"
+   ],
+   "families": [
+    "shaft_collar"
+   ],
+   "words": [
+    {
+     "as": "shaft collr",
+     "families": [
+      "shaft_collar"
+     ]
+    }
+   ],
+   "attrs": {
+    "bore": {
+     "value": "3/4",
+     "as": "3/4 inch"
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10290"
+  }
+ ],
+ "drawn_text": null
+}

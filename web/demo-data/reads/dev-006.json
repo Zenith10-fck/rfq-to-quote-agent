@@ -1,0 +1,158 @@
+{
+  "request": {
+    "id": "dev-006",
+    "sender": "Priya Nair <p.nair@ravenglass-bottling.example>",
+    "subject": "Maintenance store refill",
+    "date": "Fri, 20 Nov 2026 11:15:00 -0600",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Hi,\n\nplease see the sheet for what we need this month. Prices without freight are fine.\n\nPriya Nair\nRavenglass Bottling Co.",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "store_refill_nov.xlsx, sheet Nov",
+        "text": "[Nov row 1] Ravenglass Bottling Co.\n[Nov row 2] Maintenance store, monthly refill\n[Nov row 4] Our code | What we need | How many | U/M\n[Nov row 5]  | Packing tape clear 2 in | 36 | rolls\n[Nov row 6]  | Sanding belt 3 x 21, 120 grit | 10 | ea\n[Nov row 7]  | Sanding belt 3 x 21 | 10 | ea\n[Nov row 9]  | Sand paper sheets 180 grit | 2 | packs\n[Nov row 10] RB6439 | Surface cond disc 2 in medium | 50 | ea\n[Nov row 11]  | Utility knife blades | 200 | pcs",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "af26f7a7504c1ddad51f4c2356b5a06ce1052231544f743dc3fceb4ea7644a73",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Ravenglass Bottling Co.",
+        "buyer_person": "Priya Nair",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "  | Packing tape clear 2 in | 36 | rolls",
+            "context_text": null,
+            "item_text": "Packing tape clear 2 in",
+            "part_no": null,
+            "qty_text": "36",
+            "uom_text": "rolls",
+            "other_text": null,
+            "plain_words": "Packing tape, clear, 2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "  | Sanding belt 3 x 21, 120 grit | 10 | ea",
+            "context_text": null,
+            "item_text": "Sanding belt 3 x 21, 120 grit",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Sanding belt, 3 x 21, 120 grit",
+            "word_meanings": []
+          },
+          {
+            "source_text": "  | Sanding belt 3 x 21 | 10 | ea",
+            "context_text": null,
+            "item_text": "Sanding belt 3 x 21",
+            "part_no": null,
+            "qty_text": "10",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Sanding belt, 3 x 21",
+            "word_meanings": []
+          },
+          {
+            "source_text": "  | Sand paper sheets 180 grit | 2 | packs",
+            "context_text": null,
+            "item_text": "Sand paper sheets 180 grit",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "packs",
+            "other_text": null,
+            "plain_words": "Sand paper sheets, 180 grit",
+            "word_meanings": []
+          },
+          {
+            "source_text": " RB6439 | Surface cond disc 2 in medium | 50 | ea",
+            "context_text": null,
+            "item_text": "Surface cond disc 2 in medium",
+            "part_no": "RB6439",
+            "qty_text": "50",
+            "uom_text": "ea",
+            "other_text": null,
+            "plain_words": "Surface conditioning disc, 2 inch, medium",
+            "word_meanings": [
+              {
+                "written": "cond",
+                "meaning": "conditioning"
+              }
+            ]
+          },
+          {
+            "source_text": "  | Utility knife blades | 200 | pcs",
+            "context_text": null,
+            "item_text": "Utility knife blades",
+            "part_no": null,
+            "qty_text": "200",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "Utility knife blades",
+            "word_meanings": []
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Hi,",
+            "about_items": false
+          },
+          {
+            "text": "please see the sheet for what we need this month.",
+            "about_items": false
+          },
+          {
+            "text": "Prices without freight are fine.",
+            "about_items": false
+          },
+          {
+            "text": "Priya Nair",
+            "about_items": false
+          },
+          {
+            "text": "Ravenglass Bottling Co.",
+            "about_items": false
+          },
+          {
+            "text": "Ravenglass Bottling Co.",
+            "about_items": false
+          },
+          {
+            "text": "Maintenance store, monthly refill",
+            "about_items": false
+          },
+          {
+            "text": "Our code | What we need | How many | U/M",
+            "about_items": false
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 49.7,
+        "cost_usd": 0.058447,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

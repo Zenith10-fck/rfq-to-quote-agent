@@ -1,0 +1,93 @@
+{
+  "request": {
+    "id": "ex1-024",
+    "sender": "Ivan Sobol <isobol@redfern-packaging-systems.example>",
+    "subject": "Requirement list",
+    "date": "Wed, 20 Jan 2027 09:15:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "To whom it may concern,\n\nYou will find the list enclosed, let me know what it costs.\n\nBest,\nIvan Sobol\nRedfern Packaging Systems LLC\n(269) 555-0190",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "needs38663.xlsx, sheet Tabelle1",
+        "text": "[Tabelle1 row 1] Material needed\n[Tabelle1 row 3] Seq | Reference | Volume | Per | Text\n[Tabelle1 row 4] 1 |  | 4 | doz | yellow 17oz marking spray paint\n[Tabelle1 row 5] 2 | IT-10077 | 6 | cartons | comp. connectors 3/4 in\n[Tabelle1 row 6] 3 |  | 60 |  | white 17 oz marking paint\n[Tabelle1 row 7] 4 |  | 5 | pcs | quick disconnect plugs 1/4 in",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "82b44fc3e31bee2c5d4de3d86f5bcaf6a7556c602cdfade81bfd16790bcfda92",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging Systems LLC",
+        "buyer_person": "Ivan Sobol",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 |  | 4 | doz | yellow 17oz marking spray paint",
+            "context_text": "Seq | Reference | Volume | Per | Text",
+            "item_text": "yellow 17oz marking spray paint",
+            "part_no": null,
+            "qty_text": "4",
+            "uom_text": "doz",
+            "other_text": "1",
+            "plain_words": "yellow 17 oz marking spray paint"
+          },
+          {
+            "source_text": "2 | IT-10077 | 6 | cartons | comp. connectors 3/4 in",
+            "context_text": "Seq | Reference | Volume | Per | Text",
+            "item_text": "comp. connectors 3/4 in",
+            "part_no": "IT-10077",
+            "qty_text": "6",
+            "uom_text": "cartons",
+            "other_text": "2",
+            "plain_words": "comp. connectors 3/4 in"
+          },
+          {
+            "source_text": "3 |  | 60 |  | white 17 oz marking paint",
+            "context_text": "Seq | Reference | Volume | Per | Text",
+            "item_text": "white 17 oz marking paint",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": "3",
+            "plain_words": "white 17 oz marking paint"
+          },
+          {
+            "source_text": "4 |  | 5 | pcs | quick disconnect plugs 1/4 in",
+            "context_text": "Seq | Reference | Volume | Per | Text",
+            "item_text": "quick disconnect plugs 1/4 in",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "pcs",
+            "other_text": "4",
+            "plain_words": "quick disconnect plugs 1/4 in"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 15.2,
+        "cost_usd": 0.022811,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

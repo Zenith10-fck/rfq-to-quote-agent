@@ -1,0 +1,178 @@
+{
+  "request": {
+    "id": "ex1-023",
+    "sender": "Fiona Drexler <fiona.drexler@fennimore-auto-body-supply.example>",
+    "subject": "quote pls",
+    "date": "Wed, 20 Jan 2027 03:36:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Dear sales team,\n\nSnapped this in the workshop, can you work out a price?\n\nFreight to our dock, usual terms.\n\nRegards,\nFiona Drexler\nFennimore Auto Body Supply\n(269) 555-0188",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "image",
+        "name": "photo 2891.jpg",
+        "text": "",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "8040e6da848329a2f28fc0ed22a352b1c790e658e718409490d2ced301348c04",
+    "image_names": [
+      "photo 2891.jpg"
+    ]
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body Supply",
+        "buyer_person": "Fiona Drexler",
+        "reference": null,
+        "reply_by": null,
+        "is_request": true,
+        "instructions_quote": null,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "carbide rotary burrs .25\" ball shape, qty 60",
+            "context_text": "Order this wk",
+            "item_text": "carbide rotary burrs .25\" ball shape",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": "qty",
+            "plain_words": "carbide rotary burrs, 0.25 inch, ball shape"
+          },
+          {
+            "source_text": "mask. tape 2\", qty 2 pkg",
+            "context_text": "Order this wk",
+            "item_text": "mask. tape 2\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pkg",
+            "other_text": "qty",
+            "plain_words": "masking tape, 2 inch"
+          },
+          {
+            "source_text": "3 IT-10136",
+            "context_text": "Order this wk",
+            "item_text": "",
+            "part_no": "IT-10136",
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": null
+          },
+          {
+            "source_text": "5 dz cylinder carbide burrs .25\"",
+            "context_text": "Order this wk",
+            "item_text": "cylinder carbide burrs .25\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "cylinder carbide burrs, 0.25 inch"
+          },
+          {
+            "source_text": "30 pcs hss drill bits 9/16\"",
+            "context_text": "Order this wk",
+            "item_text": "hss drill bits 9/16\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "HSS drill bits, 9/16 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 39.9,
+        "cost_usd": 0.070817,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    },
+    {
+      "output": {
+        "buyer_company": "Fennimore Auto Body Supply",
+        "buyer_person": "Fiona Drexler",
+        "is_request": true,
+        "reference": null,
+        "reply_by": null,
+        "instructions_quote": null,
+        "legibility": "partly_unclear",
+        "lines": [
+          {
+            "source_text": "carbide rotary burrs .25\" ball shape, qty 60",
+            "context_text": null,
+            "item_text": "carbide rotary burrs .25\" ball shape",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Carbide rotary burrs, 0.25 inch, ball shape"
+          },
+          {
+            "source_text": "mask. tape 2\", qty 2 pkg",
+            "context_text": null,
+            "item_text": "mask. tape 2\"",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pkg",
+            "other_text": null,
+            "plain_words": "Masking tape, 2 inch"
+          },
+          {
+            "source_text": "3 1T-10136",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "1T-10136",
+            "qty_text": "3",
+            "uom_text": null,
+            "other_text": null,
+            "plain_words": "Item part number 1T-10136"
+          },
+          {
+            "source_text": "5 dz cylinder carbide burrs .25\"",
+            "context_text": null,
+            "item_text": "cylinder carbide burrs .25\"",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "dz",
+            "other_text": null,
+            "plain_words": "Cylinder carbide burrs, 0.25 inch"
+          },
+          {
+            "source_text": "30 pcs hss drill bits 9/16\"",
+            "context_text": null,
+            "item_text": "hss drill bits 9/16\"",
+            "part_no": null,
+            "qty_text": "30",
+            "uom_text": "pcs",
+            "other_text": null,
+            "plain_words": "HSS drill bits, 9/16 inch"
+          }
+        ]
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 33.4,
+        "cost_usd": 0.073159,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "dev-001",
+ "format": "email",
+ "customer_id": "C0003",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "100 pcs hex blt m6x20 SS",
+   "qty": "100",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10002",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "200 pcs M10 washers zinc",
+   "qty": "200",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10029",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "M10 zinc fits a flat washer and a split lock washer"
+  },
+  {
+   "n": 3,
+   "buyer_text": "gloves cut lvl A4, large, 12 pair",
+   "qty": "12",
+   "uom": "PR",
+   "decision": "auto",
+   "item_id": "IT-10158",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "25 ea DF8648",
+   "qty": "25",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10287",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "hex nuts M6, stainless, 300 (last time we paid 0.11)",
+   "qty": "300",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10016",
+   "ask_for": [],
+   "case": "no_unit",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

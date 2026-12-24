@@ -1,0 +1,708 @@
+{
+  "id": "ex1-011",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0016",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Beatriz Alcott <beatriz@brightwater-tool-die.example>",
+  "subject": "quote pls",
+  "date": "Tue, 12 Jan 2027 03:42:00 -0500",
+  "buyer_company": "Brightwater Tool & Die LLC",
+  "buyer_person": "Beatriz Alcott",
+  "reference": "78330/27",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0016",
+    "name": "Brightwater Tool & Die LLC",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "1 IT-10056 threaded rods M16x1 m 16 each",
+      "item_text": "threaded rods M16x1 m",
+      "context_text": null,
+      "part_no": "IT-10056",
+      "qty_text": "16",
+      "uom_text": "each",
+      "qty": "16",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number IT-10056 is Threaded rod M12 x 1 m zinc, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10056",
+          "description": "Threaded rod M12 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M12",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: length 1 m. Different: thread size (buyer wrote m16, this is M12). Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.97",
+          "line_total": "127.52",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10057",
+          "description": "Threaded rod M16 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m16",
+              "ours": "M16",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M16, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "8.22",
+          "line_total": "131.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "threaded rods m16x1 m |  | IT10056"
+    },
+    {
+      "n": 2,
+      "source_text": "2 M12x1 meter threaded rods 60 pieces",
+      "item_text": "M12x1 meter threaded rods",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "60",
+      "uom_text": "pieces",
+      "qty": "60",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10056",
+      "unit_price": "7.97",
+      "line_total": "478.20",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10056",
+          "description": "Threaded rod M12 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 meter",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.97",
+          "line_total": "478.20",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m12x1 meter threaded rods"
+    },
+    {
+      "n": 3,
+      "source_text": "3 100R2 hydr hose .75\" 150 ft",
+      "item_text": "100R2 hydr hose .75\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "ft",
+      "qty": "150",
+      "uom": "FT",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: size .75\".",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10267",
+          "description": "Hydraulic hose 100R2 1/2 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".75\"",
+              "ours": "1/2 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote .75\", this is 1/2 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.74",
+          "line_total": "711.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10266",
+          "description": "Hydraulic hose 100R2 3/8 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".75\"",
+              "ours": "3/8 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote .75\", this is 3/8 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.22",
+          "line_total": "483.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10265",
+          "description": "Hydraulic hose 100R2 1/4 in",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "100r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".75\"",
+              "ours": "1/4 in",
+              "status": "disagree"
+            }
+          ],
+          "sentence": "Same: grade 100R2. Different: size (buyer wrote .75\", this is 1/4 in).",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.04",
+          "line_total": "606.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "100r2 hydr hose .75\""
+    },
+    {
+      "n": 4,
+      "source_text": "4 nitrile dipped work gloves 6 pr",
+      "item_text": "nitrile dipped work gloves",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "pr",
+      "qty": "6",
+      "uom": "PR",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Nitrile coated work gloves: the glove size is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "glove_size"
+      ],
+      "ask_values": {
+        "glove_size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10150",
+          "description": "Nitrile coated work gloves size S",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "S",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is S).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.33",
+          "line_total": "13.98",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10151",
+          "description": "Nitrile coated work gloves size M",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "M",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is M).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.93",
+          "line_total": "17.58",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10152",
+          "description": "Nitrile coated work gloves size L",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "glove_size",
+              "label": "glove size",
+              "written": null,
+              "ours": "L",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: glove size (this is L).",
+          "base_uom": "PR",
+          "uom": "PR",
+          "factor": 1,
+          "unit_price": "2.42",
+          "line_total": "14.52",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nitrile dipped work gloves"
+    },
+    {
+      "n": 5,
+      "source_text": "5 hydraulic hose .375\" R2 300 feet",
+      "item_text": "hydraulic hose .375\" R2",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "300",
+      "uom_text": "feet",
+      "qty": "300",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10266",
+      "unit_price": "3.22",
+      "line_total": "966.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10266",
+          "description": "Hydraulic hose 100R2 3/8 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "grade",
+              "label": "grade",
+              "written": "r2",
+              "ours": "100R2",
+              "status": "agree"
+            },
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": ".375\"",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: grade 100R2, size 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "3.22",
+          "line_total": "966.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hydraulic hose .375\" r2"
+    },
+    {
+      "n": 6,
+      "source_text": "6 zn HHCS M8 2,000 pcs",
+      "item_text": "zn HHCS M8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2,000",
+      "uom_text": "pcs",
+      "qty": "2000",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "25 mm",
+          "40 mm"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10004",
+          "description": "Hex bolt M8 x 25 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "25 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc. Not written: length (this is 25 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.65",
+          "line_total": "1300.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10006",
+          "description": "Hex bolt M8 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "40 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zn",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc. Not written: length (this is 40 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.56",
+          "line_total": "1120.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "zn hhcs m8"
+    },
+    {
+      "n": 7,
+      "source_text": "7 M8 SHCS 150 pcs",
+      "item_text": "M8 SHCS",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "150",
+      "uom_text": "pcs",
+      "qty": "150",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Socket head cap screw: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "25 mm",
+          "35 mm"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10042",
+          "description": "Socket head cap screw M8 x 25 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "25 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: length (this is 25 mm), finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.84",
+          "line_total": "126.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10043",
+          "description": "Socket head cap screw M8 x 35 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "35 mm",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "black oxide",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: length (this is 35 mm), finish or material (this is black oxide).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.49",
+          "line_total": "73.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "m8 shcs"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "1444.20",
+    "auto": 2,
+    "choose": 1,
+    "ask": 3,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Dear sales team,\n\nFile attached, same procedure as last year.\n\nFreight to our dock, usual terms.\n\nRgds,\nBeatriz Alcott\nBrightwater Tool & Die LLC"
+    },
+    {
+      "kind": "pdf",
+      "name": "enquiry_78330.pdf",
+      "page": 1,
+      "text": "Brightwater Tool & Die LLC  BILL OF MATERIALS\n(815) 555-0191\nFile: 78330/27\nDate: 01/12/2027\nPos  Article  Order qty  Measure\n1  IT-10056 threaded rods M16x1 m  16  each\n2  M12x1 meter threaded rods  60  pieces\n3  100R2 hydr hose .75\"  150  ft\n4  nitrile dipped work gloves  6  pr\n5  hydraulic hose .375\" R2  300  feet\n6  zn HHCS M8  2,000  pcs\n7  M8 SHCS  150  pcs\nOffers by e-mail only.\nPartial deliveries are accepted."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 40.3,
+    "cost_usd": 0.061155,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

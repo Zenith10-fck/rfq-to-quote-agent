@@ -1,0 +1,53 @@
+{
+ "id": "ex2-013",
+ "format": "pdf",
+ "customer_id": "C0019",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "COMPR. UNIONS 1/2\" EA. 8",
+   "qty": "8",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10074",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 2,
+   "buyer_text": "GREASE PIECE 60",
+   "qty": "60",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10209",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 3,
+   "buyer_text": "HOSE CLIPS SIZE 80 NOS 16",
+   "qty": "16",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "number_not_stocked",
+   "why": "no active item has this number"
+  },
+  {
+   "n": 4,
+   "buyer_text": "HSS JOBBERS 3/8\" 5",
+   "qty": "5",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10181",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

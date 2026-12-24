@@ -1,0 +1,396 @@
+{
+  "id": "ex1-010",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0015",
+  "flag_codes": [],
+  "format": "pdf",
+  "sender": "Thandi Moyo <thandi.moyo@westmark-plastics.example>",
+  "subject": "Items for the workshop",
+  "date": "Mon, 11 Jan 2027 17:19:00 -0500",
+  "buyer_company": "Westmark Plastics Inc.",
+  "buyer_person": "Thandi Moyo",
+  "reference": "67399/27",
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0015",
+    "name": "Westmark Plastics Inc.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "wedge anchors, 1/2\" 5 pc",
+      "item_text": "wedge anchors, 1/2\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "5",
+      "uom_text": "pc",
+      "qty": "5",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Wedge anchor: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "4 in",
+          "5-1/2 in"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "4 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Not written: length (this is 4 in), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.19",
+          "line_total": "5.95",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/2\"",
+              "ours": "1/2 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "5-1/2 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 1/2 in. Not written: length (this is 5-1/2 in), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.89",
+          "line_total": "9.45",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchors, 1/2\""
+    },
+    {
+      "n": 2,
+      "source_text": "chop saw cut-off wheels, 14\" 3 ea",
+      "item_text": "chop saw cut-off wheels, 14\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "3",
+      "uom_text": "ea",
+      "qty": "3",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [
+        "Thickness not written. We stock 1/8 in only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10118",
+          "description": "Cut-off wheel 14 x 1/8 in chop saw",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "14\"",
+              "ours": "14 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "thickness",
+              "label": "thickness",
+              "written": null,
+              "ours": "1/8 in",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: size 14 in. Not written: thickness (this is 1/8 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "6.22",
+          "line_total": "18.66",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "chop saw cut-off wheels, 14\""
+    },
+    {
+      "n": 3,
+      "source_text": "first aid kits 7 pcs",
+      "item_text": "first aid kits",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "7",
+      "uom_text": "pcs",
+      "qty": "7",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "We could not find a product of ours in these words.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [],
+      "memory_key": "first aid kits"
+    },
+    {
+      "n": 4,
+      "source_text": "washers, m8, zinc 400 pcs",
+      "item_text": "washers, m8, zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "400",
+      "uom_text": "pcs",
+      "qty": "400",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Flat washer and Split lock washer. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10027",
+          "description": "Flat washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.12",
+          "line_total": "48.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M8, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": "36.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "washers, m8, zinc"
+    },
+    {
+      "n": 5,
+      "source_text": "split lock washers, m12, zp 6 boxes of 10",
+      "item_text": "split lock washers, m12, zp",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": "boxes of 10",
+      "qty": "6",
+      "uom": "BX",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "reading_unclear",
+        "unit_unclear"
+      ],
+      "sentence": "The request also says \"This enquiry is not an order\". Please check if that changes this line.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "unit"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": null,
+          "unit_price": "0.13",
+          "line_total": null,
+          "problems": [
+            "unit"
+          ],
+          "price_messages": [
+            "The request says box of 10, ours is a box of 100."
+          ]
+        }
+      ],
+      "memory_key": "split lock washers, m12, zp"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 2,
+    "ask": 2,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi all,\n\nYou will find the list enclosed, let me know what it costs.\n\nIf anything is unclear just call me.\n\nThx,\nThandi Moyo\nWestmark Plastics Inc."
+    },
+    {
+      "kind": "pdf",
+      "name": "enquiry_67399.pdf",
+      "page": 1,
+      "text": "Westmark Plastics Inc.  BILL OF MATERIALS\n(269) 555-0144\nFile: 67399/27\nDate: 01/11/2027\nMaterial  No. of  Measure\nwedge anchors, 1/2\"  5  pc\nchop saw cut-off wheels, 14\"  3  ea\nfirst aid kits  7  pcs\nwashers, m8, zinc  400  pcs\nsplit lock washers, m12, zp  6  boxes of\n10\nPartial deliveries are accepted.\nThis enquiry is not an order."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 9.9,
+    "cost_usd": 0.027613,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

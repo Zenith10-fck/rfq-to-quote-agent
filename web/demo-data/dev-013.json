@@ -1,0 +1,58 @@
+{
+  "id": "dev-013",
+  "status": "not_a_request",
+  "error": null,
+  "is_request": false,
+  "customer_id": "C0013",
+  "flag_codes": [
+    "not_a_request"
+  ],
+  "format": "email",
+  "sender": "Bluestem Accounts <accounts@bluestem-agri-parts.example>",
+  "subject": "Copy of invoice",
+  "date": "Thu, 03 Dec 2026 10:10:00 -0600",
+  "buyer_company": "Bluestem Agri Parts Inc.",
+  "buyer_person": "Joyce Abernathy",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0013",
+    "name": "Bluestem Agri Parts Inc.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "not_a_request",
+      "quote": null,
+      "sentence": "This email does not ask for a price."
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "0.00",
+    "auto": 0,
+    "choose": 0,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hello,\n\ncould you send us a copy of the invoice for our October delivery? We cannot find it and the auditor is asking.\n\nMany thanks,\nJoyce Abernathy\nAccounts, Bluestem Agri Parts Inc."
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 6.7,
+    "cost_usd": 0.008919,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

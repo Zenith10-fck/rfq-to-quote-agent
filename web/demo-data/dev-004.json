@@ -1,0 +1,284 @@
+{
+  "id": "dev-004",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0013",
+  "flag_codes": [],
+  "format": "photo",
+  "sender": "Hank Bowers <hank@bluestem-agri-parts.example>",
+  "subject": "list from the shop",
+  "date": "Wed, 18 Nov 2026 07:31:00 -0600",
+  "buyer_company": "Bluestem Agri",
+  "buyer_person": "Hank Bowers",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0013",
+    "name": "Bluestem Agri Parts Inc.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "2 boxes hex bolts M10 x 30 zinc",
+      "item_text": "hex bolts M10 x 30 zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "boxes",
+      "qty": "2",
+      "uom": "BX",
+      "decision": "auto",
+      "item_id": "IT-10007",
+      "unit_price": "0.47",
+      "line_total": "94.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10007",
+          "description": "Hex bolt M10 x 30 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, length 30 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "BX",
+          "factor": 100,
+          "unit_price": "0.47",
+          "line_total": "94.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolts m10 x 30 zinc"
+    },
+    {
+      "n": 2,
+      "source_text": "1 dz cobalt drill bits 1/4\"",
+      "item_text": "cobalt drill bits 1/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1",
+      "uom_text": "dz",
+      "qty": "1",
+      "uom": "DZ",
+      "decision": "auto",
+      "item_id": "IT-10184",
+      "unit_price": "7.98",
+      "line_total": "95.76",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10184",
+          "description": "Cobalt drill bit 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "EA",
+          "uom": "DZ",
+          "factor": 12,
+          "unit_price": "7.98",
+          "line_total": "95.76",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "cobalt drill bits 1/4\""
+    },
+    {
+      "n": 3,
+      "source_text": "steel pipe plug 3/8 - 10 pcs",
+      "item_text": "steel pipe plug 3/8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10109",
+      "unit_price": "1.49",
+      "line_total": "14.90",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10109",
+          "description": "Steel pipe plug 3/8 in NPT",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.49",
+          "line_total": "14.90",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "steel pipe plug 3/8"
+    },
+    {
+      "n": 4,
+      "source_text": "6 drill bits 1/4\"",
+      "item_text": "drill bits 1/4\"",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "6",
+      "uom_text": null,
+      "qty": "6",
+      "uom": null,
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Cobalt drill bit and HSS jobber drill bit. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10179",
+          "description": "HSS jobber drill bit 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.08",
+          "line_total": "24.48",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10184",
+          "description": "Cobalt drill bit 1/4 in",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "1/4\"",
+              "ours": "1/4 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 1/4 in.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "7.98",
+          "line_total": "47.88",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "drill bits 1/4\""
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "204.66",
+    "auto": 3,
+    "choose": 1,
+    "ask": 0,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Picture of my list is attached. Sorry about the handwriting!\n\nHank\nBluestem Agri"
+    },
+    {
+      "kind": "image",
+      "name": "IMG_2291.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 39.1,
+    "cost_usd": 0.067005,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

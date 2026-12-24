@@ -1,0 +1,420 @@
+{
+  "id": "dev-012",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0005",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "photo",
+  "sender": "Gus Lindqvist <gus.l@kessler-machine-works-east.example>",
+  "subject": "whiteboard list",
+  "date": "Wed, 02 Dec 2026 12:02:00 -0500",
+  "buyer_company": "KMW East",
+  "buyer_person": "Gus Lindqvist",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0005",
+    "name": "Kessler Machine Works East",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "Hex bolts in zinc",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "Hex bolts in zinc"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "100 hex bolt M6x30",
+      "item_text": "hex bolt M6x30",
+      "context_text": "Hex bolts in zinc.",
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": null,
+      "qty": "100",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10003",
+      "unit_price": "0.08",
+      "line_total": "8.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10003",
+          "description": "Hex bolt M6 x 30 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "30",
+              "ours": "30 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M6, length 30 mm, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.08",
+          "line_total": "8.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex bolt m6x30 | hex bolts in zinc."
+    },
+    {
+      "n": 2,
+      "source_text": "50 SHCS M5x16 black",
+      "item_text": "SHCS M5x16 black",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": null,
+      "qty": "50",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10040",
+      "unit_price": "0.20",
+      "line_total": "10.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10040",
+          "description": "Socket head cap screw M5 x 16 black oxide",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M5",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "16",
+              "ours": "16 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black",
+              "ours": "black oxide",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M5, length 16 mm, finish or material black oxide.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "10.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "shcs m5x16 black"
+    },
+    {
+      "n": 3,
+      "source_text": "50 SHCS M5x20 black",
+      "item_text": "SHCS M5x20 black",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "50",
+      "uom_text": null,
+      "qty": "50",
+      "uom": null,
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 20.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10040",
+          "description": "Socket head cap screw M5 x 16 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M5",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "16 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black",
+              "ours": "black oxide",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M5, finish or material black oxide. Different: length (buyer wrote 20, this is 16 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.20",
+          "line_total": "10.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10041",
+          "description": "Socket head cap screw M6 x 30 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M6",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "30 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black",
+              "ours": "black oxide",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material black oxide. Different: thread size (buyer wrote m5, this is M6), length (buyer wrote 20, this is 30 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.22",
+          "line_total": "11.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10042",
+          "description": "Socket head cap screw M8 x 25 black oxide",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m5",
+              "ours": "M8",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "20",
+              "ours": "25 mm",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "black",
+              "ours": "black oxide",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material black oxide. Different: thread size (buyer wrote m5, this is M8), length (buyer wrote 20, this is 25 mm).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.87",
+          "line_total": "43.50",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "shcs m5x20 black"
+    },
+    {
+      "n": 4,
+      "source_text": "200 hex nut M6",
+      "item_text": "hex nut M6",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "200",
+      "uom_text": null,
+      "qty": "200",
+      "uom": null,
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex nut: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10015",
+          "description": "Hex nut M6 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M6. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.34",
+          "line_total": "68.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10016",
+          "description": "Hex nut M6 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m6",
+              "ours": "M6",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M6. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.23",
+          "line_total": "46.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex nut m6"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "18.00",
+    "auto": 2,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Took a photo of the board in the assembly area, please price what is on it. Hex bolts in zinc.\n\nGus Lindqvist\nKMW East"
+    },
+    {
+      "kind": "image",
+      "name": "photo_board.jpg",
+      "page": null,
+      "text": ""
+    }
+  ],
+  "read_meta": {
+    "calls": 2,
+    "seconds": 41.3,
+    "cost_usd": 0.06177,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

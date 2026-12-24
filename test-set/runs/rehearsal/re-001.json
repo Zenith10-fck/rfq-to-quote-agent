@@ -1,0 +1,344 @@
+{
+  "id": "re-001",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0014",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Lorraine Pickett <lorraine@homemail.example>",
+  "subject": "Quote for PM work",
+  "date": "Mon, 05 Apr 2027 15:54:00 -0500",
+  "buyer_company": "Halvorsen Marine",
+  "buyer_person": "Lorraine Pickett",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0014",
+    "name": "Halvorsen Marine Repair LLC",
+    "price_list": "PL-B",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "a bunch of pcs split lock washer M8",
+      "item_text": "split lock washer M8",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "a bunch of",
+      "uom_text": "pcs",
+      "qty": null,
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "quantity_unclear"
+      ],
+      "sentence": "\"a bunch of\" is not one plain quantity.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [
+        "quantity"
+      ],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10034",
+          "description": "Split lock washer M8 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.09",
+          "line_total": null,
+          "problems": [
+            "quantity"
+          ],
+          "price_messages": [
+            "\"a bunch of\" is not one plain quantity."
+          ]
+        }
+      ],
+      "memory_key": "split lock washer m8"
+    },
+    {
+      "n": 2,
+      "source_text": "10 HM6820 / hacksaw replacement blades 12\" 18-TPI",
+      "item_text": "hacksaw replacement blades 12\" 18-TPI",
+      "context_text": null,
+      "part_no": "HM6820",
+      "qty_text": "10",
+      "uom_text": null,
+      "qty": "10",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10195",
+      "unit_price": "1.58",
+      "line_total": "15.80",
+      "reasons": [],
+      "sentence": "Number HM6820 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10195",
+          "description": "Hacksaw blade 12 in 18 TPI",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "12\"",
+              "ours": "12 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "tpi",
+              "label": "teeth per inch",
+              "written": "18-tpi",
+              "ours": "18 TPI",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 12 in, teeth per inch 18 TPI.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.58",
+          "line_total": "15.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hacksaw replacement blades 12\" 18-tpi |  | HM6820"
+    },
+    {
+      "n": 3,
+      "source_text": "(250) ZP splt lock washers M12",
+      "item_text": "ZP splt lock washers M12",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "(250)",
+      "uom_text": null,
+      "qty": "250",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10036",
+      "unit_price": "0.14",
+      "line_total": "35.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [
+        "Read \"splt\" as \"split\"."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10036",
+          "description": "Split lock washer M12 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zp",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M12, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "35.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "zp splt lock washers m12"
+    },
+    {
+      "n": 4,
+      "source_text": "grease cartridges - 2 pc",
+      "item_text": "grease cartridges",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "2",
+      "uom_text": "pc",
+      "qty": "2",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "several_products"
+      ],
+      "sentence": "The words fit 2 items: Lithium grease cartridge and Moly grease cartridge. Please choose.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10208",
+          "description": "Lithium grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.27",
+          "line_total": "38.54",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10209",
+          "description": "Moly grease cartridge 14 oz",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "volume",
+              "label": "size",
+              "written": null,
+              "ours": "14 oz",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 14 oz).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "19.34",
+          "line_total": "38.68",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "grease cartridges"
+    },
+    {
+      "n": 5,
+      "source_text": "89-7413 / pillow block bearing UCP205, 3",
+      "item_text": "pillow block bearing UCP205",
+      "context_text": null,
+      "part_no": "89-7413",
+      "qty_text": "3",
+      "uom_text": null,
+      "qty": "3",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10282",
+      "unit_price": "17.89",
+      "line_total": "53.67",
+      "reasons": [],
+      "sentence": "Number 89-7413 is on file and nothing else written disagrees.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10282",
+          "description": "Pillow block bearing UCP205",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "number",
+              "label": "number",
+              "written": "ucp205",
+              "ours": "UCP205",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: number UCP205.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "17.89",
+          "line_total": "53.67",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "pillow block bearing ucp205 |  | 897413"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "104.47",
+    "auto": 3,
+    "choose": 1,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Howdy,\n\nUsing my personal email today, our server is down for maintenance.\n\nPlease work up a quote for the shop on these:\n\n* a bunch of pcs split lock washer M8\n* 10 HM6820 / hacksaw replacement blades 12\" 18-TPI\n* (250) ZP splt lock washers M12\n* grease cartridges - 2 pc\n* 89-7413 / pillow block bearing UCP205, 3\n\nWill call is fine too, one of us is in town every Thursday.\n\nTalk soon,\nLorraine Pickett\nParts Manager\nHalvorsen Marine\n330-555-0189 cell"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 27.6,
+    "cost_usd": 0.042738,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "id": "dev-007",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0007",
+  "flag_codes": [
+    "remark_to_read"
+  ],
+  "format": "email",
+  "sender": "Walt Jennings <walt.jennings@oakhaven-conveyor.example>",
+  "subject": "FW: items for line 3",
+  "date": "Mon, 23 Nov 2026 13:48:00 -0500",
+  "buyer_company": "Oakhaven",
+  "buyer_person": "Walt Jennings",
+  "reference": null,
+  "reply_by": "11 December",
+  "customer": {
+    "customer_id": "C0007",
+    "name": "Oakhaven Conveyor Co.",
+    "price_list": "PL-A",
+    "possible": []
+  },
+  "flags": [
+    {
+      "code": "remark_to_read",
+      "quote": "Copied this out of our system, some numbers may be from your old book",
+      "sentence": "The request has text we could not place. It changed nothing in the lines. Please read it.",
+      "quotes": [
+        "Copied this out of our system, some numbers may be from your old book"
+      ]
+    }
+  ],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "76-8649 nylock nut M10 500 ea",
+      "item_text": "nylock nut M10",
+      "context_text": null,
+      "part_no": "76-8649",
+      "qty_text": "500",
+      "uom_text": "ea",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10037",
+      "unit_price": "0.14",
+      "line_total": "70.00",
+      "reasons": [],
+      "sentence": "Number 76-8649 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10037",
+          "description": "Nylon insert lock nut M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M10. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.14",
+          "line_total": "70.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "nylock nut m10 |  | 768649"
+    },
+    {
+      "n": 2,
+      "source_text": "89-2061 flat washer M10 zinc 500 ea",
+      "item_text": "flat washer M10 zinc",
+      "context_text": null,
+      "part_no": "89-2061",
+      "qty_text": "500",
+      "uom_text": "ea",
+      "qty": "500",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_conflict"
+      ],
+      "sentence": "Number 89-2061 is Split lock washer M10 zinc, but the other words do not fit it. Please check which one is right.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10035",
+          "description": "Split lock washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.11",
+          "line_total": "55.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10029",
+          "description": "Flat washer M10 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.17",
+          "line_total": "85.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "flat washer m10 zinc |  | 892061"
+    },
+    {
+      "n": 3,
+      "source_text": "IT-10058 40 pcs",
+      "item_text": "",
+      "context_text": null,
+      "part_no": "IT-10058",
+      "qty_text": "40",
+      "uom_text": "pcs",
+      "qty": "40",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10058",
+      "unit_price": "1.86",
+      "line_total": "74.40",
+      "reasons": [],
+      "sentence": "Number IT-10058 is on file and nothing else written disagrees.",
+      "notes": [
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10058",
+          "description": "Wedge anchor 3/8 x 3 in zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": null,
+              "ours": "3/8 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "3 in",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Not written: size (this is 3/8 in), length (this is 3 in), finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.86",
+          "line_total": "74.40",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": " |  | IT10058"
+    },
+    {
+      "n": 4,
+      "source_text": "52-1188 threaded rod M8 x 1 m 20 pcs",
+      "item_text": "threaded rod M8 x 1 m",
+      "context_text": null,
+      "part_no": "52-1188",
+      "qty_text": "20",
+      "uom_text": "pcs",
+      "qty": "20",
+      "uom": "EA",
+      "decision": "choose",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "number_unknown"
+      ],
+      "sentence": "Number 52-1188 is not on file. The words fit one item. Please check.",
+      "notes": [
+        "Number 52-1188 is not on file. Matched by the words.",
+        "Finish or material not written. We stock zinc only."
+      ],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10054",
+          "description": "Threaded rod M8 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m8",
+              "ours": "M8",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "1 m",
+              "ours": "1 m",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M8, length 1 m. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "4.95",
+          "line_total": "99.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "threaded rod m8 x 1 m |  | 521188"
+    },
+    {
+      "n": 5,
+      "source_text": "threaded rod M10 zinc 10 pcs",
+      "item_text": "threaded rod M10 zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "10",
+      "uom_text": "pcs",
+      "qty": "10",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Threaded rod: the length is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "length"
+      ],
+      "ask_values": {
+        "length": [
+          "1 m"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10055",
+          "description": "Threaded rod M10 x 1 m zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m10",
+              "ours": "M10",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": null,
+              "ours": "1 m",
+              "status": "not_written"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: thread size M10, finish or material zinc. Not written: length (this is 1 m).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "3.58",
+          "line_total": "35.80",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "threaded rod m10 zinc"
+    },
+    {
+      "n": 6,
+      "source_text": "wedge anchor 3/8 x 4 in zinc 40 pcs",
+      "item_text": "wedge anchor 3/8 x 4 in zinc",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "40",
+      "uom_text": "pcs",
+      "qty": "40",
+      "uom": "EA",
+      "decision": "not_found",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "not_in_catalogue"
+      ],
+      "sentence": "Nothing in the catalogue fits every written detail. Not stocked: length 4 in.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10058",
+          "description": "Wedge anchor 3/8 x 3 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "3/8 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4 in",
+              "ours": "3 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: size 3/8 in, finish or material zinc. Different: length (buyer wrote 4 in, this is 3 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.86",
+          "line_total": "74.40",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10059",
+          "description": "Wedge anchor 1/2 x 4 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4 in",
+              "ours": "4 in",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: length 4 in, finish or material zinc. Different: size (buyer wrote 3/8, this is 1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.23",
+          "line_total": "49.20",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10060",
+          "description": "Wedge anchor 1/2 x 5-1/2 in zinc",
+          "active": true,
+          "not_the_same": true,
+          "comparison": [
+            {
+              "attribute": "size",
+              "label": "size",
+              "written": "3/8",
+              "ours": "1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "4 in",
+              "ours": "5-1/2 in",
+              "status": "disagree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": "zinc",
+              "ours": "zinc",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: finish or material zinc. Different: size (buyer wrote 3/8, this is 1/2 in), length (buyer wrote 4 in, this is 5-1/2 in).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "1.95",
+          "line_total": "78.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "wedge anchor 3/8 x 4 in zinc"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "144.40",
+    "auto": 2,
+    "choose": 2,
+    "ask": 1,
+    "not_found": 1
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Walt here from Oakhaven. Copied this out of our system, some numbers may be from your old book.\n\nNumber      Item                                Qty\n----------  ----------------------------------  ----------\n76-8649     nylock nut M10                      500 ea\n89-2061     flat washer M10 zinc                500 ea\nIT-10058                                        40 pcs\n52-1188     threaded rod M8 x 1 m               20 pcs\n            threaded rod M10 zinc               10 pcs\n            wedge anchor 3/8 x 4 in zinc        40 pcs\n\nNeed it by 11 December if you can.\n\nWalt Jennings"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 59.9,
+    "cost_usd": 0.101555,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

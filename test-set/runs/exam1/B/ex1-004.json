@@ -1,0 +1,252 @@
+{
+  "id": "ex1-004",
+  "status": "needs_person",
+  "error": null,
+  "is_request": true,
+  "customer_id": "C0011",
+  "flag_codes": [],
+  "format": "email",
+  "sender": "Delia Fontaine <dfontaine@larkspur-food-machinery.example>",
+  "subject": "Items for the workshop",
+  "date": "Wed, 06 Jan 2027 11:56:00 -0500",
+  "buyer_company": "Larkspur Food Machinery Ltd.",
+  "buyer_person": "Delia Fontaine",
+  "reference": null,
+  "reply_by": null,
+  "customer": {
+    "customer_id": "C0011",
+    "name": "Larkspur Food Machinery Ltd.",
+    "price_list": "PL-C",
+    "possible": []
+  },
+  "flags": [],
+  "problems": [],
+  "notes": [],
+  "lines": [
+    {
+      "n": 1,
+      "source_text": "male straight JIC adapters dash 10, qty 30",
+      "item_text": "male straight JIC adapters dash 10",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "30",
+      "uom_text": null,
+      "qty": "30",
+      "uom": "EA",
+      "decision": "auto",
+      "item_id": "IT-10082",
+      "unit_price": "11.80",
+      "line_total": "354.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10082",
+          "description": "JIC hydraulic adapter male straight -10",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "dash",
+              "label": "dash size",
+              "written": "dash 10",
+              "ours": "10",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: dash size 10.",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "11.80",
+          "line_total": "354.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "male straight jic adapters dash 10"
+    },
+    {
+      "n": 2,
+      "source_text": "100ft clear hose 3/8 in ID",
+      "item_text": "clear hose 3/8 in ID",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "100",
+      "uom_text": "ft",
+      "qty": "100",
+      "uom": "FT",
+      "decision": "auto",
+      "item_id": "IT-10252",
+      "unit_price": "4.39",
+      "line_total": "439.00",
+      "reasons": [],
+      "sentence": "Everything the buyer wrote agrees with this item, and no other item fits.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [],
+      "ask_values": {},
+      "options": [
+        {
+          "item_id": "IT-10252",
+          "description": "PVC clear tubing 3/8 in ID",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "inner",
+              "label": "inside diameter",
+              "written": "3/8 in id",
+              "ours": "3/8 in",
+              "status": "agree"
+            }
+          ],
+          "sentence": "Same: inside diameter 3/8 in.",
+          "base_uom": "FT",
+          "uom": "FT",
+          "factor": 1,
+          "unit_price": "4.39",
+          "line_total": "439.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "clear hose 3/8 in id"
+    },
+    {
+      "n": 3,
+      "source_text": "1500ea hex cap screws M12 x 40mm",
+      "item_text": "hex cap screws M12 x 40mm",
+      "context_text": null,
+      "part_no": null,
+      "qty_text": "1500",
+      "uom_text": "ea",
+      "qty": "1500",
+      "uom": "EA",
+      "decision": "ask",
+      "item_id": null,
+      "unit_price": null,
+      "line_total": null,
+      "reasons": [
+        "missing_attribute"
+      ],
+      "sentence": "Hex bolt: the finish or material is not written.",
+      "notes": [],
+      "unknown_words": [],
+      "ask_for": [
+        "finish"
+      ],
+      "ask_values": {
+        "finish": [
+          "zinc",
+          "stainless A2"
+        ]
+      },
+      "options": [
+        {
+          "item_id": "IT-10011",
+          "description": "Hex bolt M12 x 40 zinc",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40mm",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "zinc",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm. Not written: finish or material (this is zinc).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.78",
+          "line_total": "1170.00",
+          "problems": [],
+          "price_messages": []
+        },
+        {
+          "item_id": "IT-10012",
+          "description": "Hex bolt M12 x 40 stainless A2",
+          "active": true,
+          "not_the_same": false,
+          "comparison": [
+            {
+              "attribute": "thread",
+              "label": "thread size",
+              "written": "m12",
+              "ours": "M12",
+              "status": "agree"
+            },
+            {
+              "attribute": "length",
+              "label": "length",
+              "written": "40mm",
+              "ours": "40 mm",
+              "status": "agree"
+            },
+            {
+              "attribute": "finish",
+              "label": "finish or material",
+              "written": null,
+              "ours": "stainless A2",
+              "status": "not_written"
+            }
+          ],
+          "sentence": "Same: thread size M12, length 40 mm. Not written: finish or material (this is stainless A2).",
+          "base_uom": "EA",
+          "uom": "EA",
+          "factor": 1,
+          "unit_price": "0.33",
+          "line_total": "495.00",
+          "problems": [],
+          "price_messages": []
+        }
+      ],
+      "memory_key": "hex cap screws m12 x 40mm"
+    }
+  ],
+  "totals": {
+    "currency": "USD",
+    "auto_total": "793.00",
+    "auto": 2,
+    "choose": 0,
+    "ask": 1,
+    "not_found": 0
+  },
+  "sources": [
+    {
+      "kind": "body",
+      "name": "email",
+      "page": null,
+      "text": "Hi all,\n\nI was asked to collect prices for this:\n\n  male straight JIC adapters dash 10, qty 30\n  100ft clear hose 3/8 in ID\n  1500ea hex cap screws M12 x 40mm\n\nLead time would be good to know too.\n\nSincerely,\nDelia Fontaine\nLarkspur Food Machinery Ltd.\n(608) 555-0172"
+    }
+  ],
+  "read_meta": {
+    "calls": 1,
+    "seconds": 20.9,
+    "cost_usd": 0.025205,
+    "models": [
+      "claude-sonnet-5"
+    ]
+  }
+}

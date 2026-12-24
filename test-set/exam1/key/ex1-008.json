@@ -1,0 +1,110 @@
+{
+ "id": "ex1-008",
+ "format": "pdf",
+ "customer_id": null,
+ "is_request": true,
+ "flags": [
+  "new_customer"
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "compression fittings 3/4\" 4 nos",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10077",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  },
+  {
+   "n": 2,
+   "buyer_text": "comp. conectors 1/2\" 5 ea",
+   "qty": "5",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10076",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "silicone caulk brown 10oz 10 ea",
+   "qty": "10",
+   "uom": "EA",
+   "decision": "not_found",
+   "item_id": null,
+   "ask_for": [],
+   "case": "color_not_stocked",
+   "why": "no active item has this color"
+  },
+  {
+   "n": 4,
+   "buyer_text": "61-4253 1,000",
+   "qty": "1000",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10038",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 5,
+   "buyer_text": "molybdenum grease cartridges 14 oz 5",
+   "qty": "5",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10209",
+   "ask_for": [],
+   "case": "short_form",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 6,
+   "buyer_text": "16-4887 step drills 1/8 to 1/2 in 7 dz",
+   "qty": "7",
+   "uom": "DZ",
+   "decision": "auto",
+   "item_id": "IT-10201",
+   "ask_for": [],
+   "case": "old_number",
+   "why": "old item number, one active item"
+  },
+  {
+   "n": 7,
+   "buyer_text": "electrcal tape white 2",
+   "qty": "2",
+   "uom": null,
+   "decision": "auto",
+   "item_id": "IT-10141",
+   "ask_for": [],
+   "case": "typo",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 8,
+   "buyer_text": "contact cleaner 11 oz 4 pc",
+   "qty": "4",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10217",
+   "ask_for": [],
+   "case": "plain",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 9,
+   "buyer_text": "grease cartridges 15 pcs",
+   "qty": "15",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10208",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "the words fit more than one kind of product"
+  }
+ ]
+}

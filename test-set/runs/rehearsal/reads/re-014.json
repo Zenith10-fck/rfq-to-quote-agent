@@ -1,0 +1,200 @@
+{
+  "request": {
+    "id": "re-014",
+    "sender": "Kyle Brandvold <kyle@redfern-packaging-systems.example>",
+    "subject": "Quote needed - line down",
+    "date": "Thu, 15 Apr 2027 16:50:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "Afternoon,\n\nAttached is what we need for the next PM cycle.\n\nWe take deliveries until 3:30, dock is around back.\n\nThank you,\nKyle Brandvold\nPlant Engineer\nRedfern Packaging Systems LLC\n419-555-0186 cell",
+        "other_order": "",
+        "page": null
+      },
+      {
+        "kind": "excel",
+        "name": "storeroom_11359.xlsx, sheet MRO list",
+        "text": "[MRO list row 1] MRO QUOTE REQUEST\n[MRO list row 2] Prepared by the storeroom\n[MRO list row 4] No | Quantity | Unit | Item Description\n[MRO list row 5] 1 | 5 | each | hss jobber length drill bits 5/16\" 135 degree point\n[MRO list row 6] 2 | 60 | pcs | compression fittings 3/4\"\n[MRO list row 7] 3 | 20 | pieces | 1/2\" hss drl bits\n[MRO list row 8] 4 | 100 | feet | galvanized wire rope cable 3/16\"\n[MRO list row 9] 5 | 8 | pc | drill bits 1/2\"\n[MRO list row 10] 6 | 2 | dozen | 1/4\" qc plugs, air\n[MRO list row 12] 7 | 2 | pc | 6\" x 48\" sand. belts 100 grit",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "687c47ce6c697a50a31dc5e2f70f770bcd4178fbc29c3f62be2193a0a97ab8c8",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging Systems LLC",
+        "buyer_person": "Kyle Brandvold",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "1 | 5 | each | hss jobber length drill bits 5/16\" 135 degree point",
+            "context_text": null,
+            "item_text": "hss jobber length drill bits 5/16\" 135 degree point",
+            "part_no": null,
+            "qty_text": "5",
+            "uom_text": "each",
+            "other_text": "1",
+            "plain_words": "high speed steel jobber length drill bits 5/16 inch 135 degree point",
+            "word_meanings": [
+              {
+                "written": "hss",
+                "meaning": "high speed steel"
+              }
+            ]
+          },
+          {
+            "source_text": "2 | 60 | pcs | compression fittings 3/4\"",
+            "context_text": null,
+            "item_text": "compression fittings 3/4\"",
+            "part_no": null,
+            "qty_text": "60",
+            "uom_text": "pcs",
+            "other_text": "2",
+            "plain_words": "compression fittings 3/4 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "3 | 20 | pieces | 1/2\" hss drl bits",
+            "context_text": null,
+            "item_text": "1/2\" hss drl bits",
+            "part_no": null,
+            "qty_text": "20",
+            "uom_text": "pieces",
+            "other_text": "3",
+            "plain_words": "1/2 inch high speed steel drill bits",
+            "word_meanings": [
+              {
+                "written": "hss",
+                "meaning": "high speed steel"
+              },
+              {
+                "written": "drl",
+                "meaning": "drill"
+              }
+            ]
+          },
+          {
+            "source_text": "4 | 100 | feet | galvanized wire rope cable 3/16\"",
+            "context_text": null,
+            "item_text": "galvanized wire rope cable 3/16\"",
+            "part_no": null,
+            "qty_text": "100",
+            "uom_text": "feet",
+            "other_text": "4",
+            "plain_words": "galvanized wire rope cable 3/16 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "5 | 8 | pc | drill bits 1/2\"",
+            "context_text": null,
+            "item_text": "drill bits 1/2\"",
+            "part_no": null,
+            "qty_text": "8",
+            "uom_text": "pc",
+            "other_text": "5",
+            "plain_words": "drill bits 1/2 inch",
+            "word_meanings": []
+          },
+          {
+            "source_text": "6 | 2 | dozen | 1/4\" qc plugs, air",
+            "context_text": null,
+            "item_text": "1/4\" qc plugs, air",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "dozen",
+            "other_text": "6",
+            "plain_words": "1/4 inch quick connect plugs, air",
+            "word_meanings": [
+              {
+                "written": "qc",
+                "meaning": "quick connect"
+              }
+            ]
+          },
+          {
+            "source_text": "7 | 2 | pc | 6\" x 48\" sand. belts 100 grit",
+            "context_text": null,
+            "item_text": "6\" x 48\" sand. belts 100 grit",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "pc",
+            "other_text": "7",
+            "plain_words": "6 inch x 48 inch sanding belts 100 grit",
+            "word_meanings": [
+              {
+                "written": "sand.",
+                "meaning": "sanding"
+              }
+            ]
+          }
+        ],
+        "remarks": [
+          {
+            "text": "MRO QUOTE REQUEST",
+            "about_items": false
+          },
+          {
+            "text": "Prepared by the storeroom",
+            "about_items": false
+          },
+          {
+            "text": "No | Quantity | Unit | Item Description",
+            "about_items": true
+          },
+          {
+            "text": "Afternoon,",
+            "about_items": false
+          },
+          {
+            "text": "Attached is what we need for the next PM cycle.",
+            "about_items": false
+          },
+          {
+            "text": "We take deliveries until 3:30, dock is around back.",
+            "about_items": false
+          },
+          {
+            "text": "Thank you,",
+            "about_items": false
+          },
+          {
+            "text": "Kyle Brandvold",
+            "about_items": false
+          },
+          {
+            "text": "Plant Engineer",
+            "about_items": false
+          },
+          {
+            "text": "Redfern Packaging Systems LLC",
+            "about_items": false
+          },
+          {
+            "text": "419-555-0186 cell",
+            "about_items": false
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 29.0,
+        "cost_usd": 0.042642,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

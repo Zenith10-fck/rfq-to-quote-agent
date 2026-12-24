@@ -1,0 +1,53 @@
+{
+ "id": "dev-010",
+ "format": "email",
+ "customer_id": "C0003",
+ "is_request": true,
+ "flags": [],
+ "lines": [
+  {
+   "n": 1,
+   "buyer_text": "500 pcs M10 washers zinc",
+   "qty": "500",
+   "uom": "EA",
+   "decision": "choose",
+   "item_id": "IT-10029",
+   "ask_for": [],
+   "case": "several_products",
+   "why": "M10 zinc fits a flat washer and a split lock washer"
+  },
+  {
+   "n": 2,
+   "buyer_text": "250 pcs hex bolts M10x50 zinc plated",
+   "qty": "250",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10009",
+   "ask_for": [],
+   "case": "same_meaning",
+   "why": "all attributes written, one active item"
+  },
+  {
+   "n": 3,
+   "buyer_text": "20 pcs DF1867",
+   "qty": "20",
+   "uom": "EA",
+   "decision": "auto",
+   "item_id": "IT-10055",
+   "ask_for": [],
+   "case": "own_number",
+   "why": "the customer's own number points to one active item"
+  },
+  {
+   "n": 4,
+   "buyer_text": "2 bx safety glasses clear",
+   "qty": "2",
+   "uom": "BX",
+   "decision": "auto",
+   "item_id": "IT-10165",
+   "ask_for": [],
+   "case": "box",
+   "why": "all attributes written, one active item"
+  }
+ ]
+}

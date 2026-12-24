@@ -1,0 +1,161 @@
+{
+ "id": "dev-004",
+ "contact": "Hank Bowers",
+ "company": "Bluestem Agri",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "2 boxes hex bolts M10 x 30 zinc"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex bolts",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M10",
+     "as": "M10"
+    },
+    "length": {
+     "value": "30",
+     "as": "30"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc"
+    }
+   },
+   "number": null,
+   "qty_text": "2",
+   "uom_text": "boxes",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10007"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "1 dz cobalt drill bits 1/4\""
+   ],
+   "families": [
+    "cobalt_drill"
+   ],
+   "words": [
+    {
+     "as": "cobalt drill bits",
+     "families": [
+      "cobalt_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "1",
+   "uom_text": "dz",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10184"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "steel pipe plug 3/8 - 10 pcs"
+   ],
+   "families": [
+    "pipe_plug"
+   ],
+   "words": [
+    {
+     "as": "steel pipe plug",
+     "families": [
+      "pipe_plug"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8"
+    }
+   },
+   "number": null,
+   "qty_text": "10",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10109"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "6 drill bits 1/4\""
+   ],
+   "families": [
+    "cobalt_drill",
+    "hss_drill"
+   ],
+   "words": [
+    {
+     "as": "drill bits",
+     "families": [
+      "cobalt_drill",
+      "hss_drill"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "1/4",
+     "as": "1/4\""
+    }
+   },
+   "number": null,
+   "qty_text": "6",
+   "uom_text": null,
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10179"
+  }
+ ],
+ "drawn_text": [
+  "Parts to order",
+  "2 boxes hex bolts M10 x 30 zinc",
+  "1 dz cobalt drill bits 1/4\"",
+  "steel pipe plug 3/8 - 10 pcs",
+  "6 drill bits 1/4\"",
+  "thanks - Hank"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "request": {
+    "id": "ex2-012",
+    "sender": "Eamon Gallagher <egallagher@redfern-packaging-systems.example>",
+    "subject": "Offerte / quotation please",
+    "date": "Wed, 10 Mar 2027 02:06:00 -0500",
+    "sources": [
+      {
+        "kind": "body",
+        "name": "email",
+        "text": "G'day,\n\nWe never went ahead with the request quoted at the bottom, that project was cancelled. Current needs are:\n\n+ A LOT OF ROLL - FOAM TAPE, DOUBLE SIDED 3/4\" (FOR MACHINE 4)\n+ 2 DZ - SEALANT, SILICONE CLEAR 10 OZ.\n+ BLACK COLOUR 10-OZ SEALANT, SILICONE -- 15 EACH\n+ 72-7314: GRAY 10-OZ SEALANT, SILICONE -- 15 EA.\n+ PART NO. RP-4963 -- 300 OFF\n\nThe kids have the flu, so forgive any mistakes!\n\nWith thanks\nEamon Gallagher\nRedfern Packaging Systems LLC\nPh. 616.555.0177\nThis message is meant for the addressee only. If you got it by mistake, please delete it.\n\n> ________________________________\n> From: Eamon Gallagher\n> Sent: Fri, 25 Dec 2026 02:06:00 -0500\n> Dear colleagues, would you kindly offer:\n> BARBED HOSE FITTINGS 1/2\" X 1/4NPT -- 9 PACK\n> 12-10 GA STUD 1/4\" RING CRIMP TERMINALS; 3 CARTONS",
+        "other_order": "",
+        "page": null
+      }
+    ],
+    "hidden_text": [],
+    "problems": [],
+    "sha256": "95f5b27c4998bfa3bc57b02c7ec9c33c9404582b3cce698531cfdc7c5bd871d6",
+    "image_names": []
+  },
+  "reads": [
+    {
+      "output": {
+        "buyer_company": "Redfern Packaging Systems LLC",
+        "buyer_person": "Eamon Gallagher",
+        "instructions_quote": null,
+        "is_request": true,
+        "legibility": "clear",
+        "lines": [
+          {
+            "source_text": "A LOT OF ROLL - FOAM TAPE, DOUBLE SIDED 3/4\" (FOR MACHINE 4)",
+            "context_text": null,
+            "item_text": "FOAM TAPE, DOUBLE SIDED 3/4\" (FOR MACHINE 4)",
+            "part_no": null,
+            "qty_text": "A LOT OF",
+            "uom_text": "ROLL",
+            "other_text": null,
+            "plain_words": "foam tape, double sided, 3/4 inch, for machine 4"
+          },
+          {
+            "source_text": "2 DZ - SEALANT, SILICONE CLEAR 10 OZ.",
+            "context_text": null,
+            "item_text": "SEALANT, SILICONE CLEAR 10 OZ.",
+            "part_no": null,
+            "qty_text": "2",
+            "uom_text": "DZ",
+            "other_text": null,
+            "plain_words": "silicone sealant, clear, 10 oz"
+          },
+          {
+            "source_text": "BLACK COLOUR 10-OZ SEALANT, SILICONE -- 15 EACH",
+            "context_text": null,
+            "item_text": "BLACK COLOUR 10-OZ SEALANT, SILICONE",
+            "part_no": null,
+            "qty_text": "15",
+            "uom_text": "EACH",
+            "other_text": null,
+            "plain_words": "silicone sealant, black, 10 oz"
+          },
+          {
+            "source_text": "72-7314: GRAY 10-OZ SEALANT, SILICONE -- 15 EA.",
+            "context_text": null,
+            "item_text": "GRAY 10-OZ SEALANT, SILICONE",
+            "part_no": "72-7314",
+            "qty_text": "15",
+            "uom_text": "EA.",
+            "other_text": null,
+            "plain_words": "silicone sealant, gray, 10 oz"
+          },
+          {
+            "source_text": "PART NO. RP-4963 -- 300 OFF",
+            "context_text": null,
+            "item_text": "",
+            "part_no": "RP-4963",
+            "qty_text": "300",
+            "uom_text": "OFF",
+            "other_text": null,
+            "plain_words": "item RP-4963"
+          }
+        ],
+        "reference": null,
+        "reply_by": null
+      },
+      "meta": {
+        "ok": true,
+        "error": null,
+        "seconds": 30.7,
+        "cost_usd": 0.053564,
+        "model": [
+          "claude-sonnet-5"
+        ],
+        "attempts": 1
+      }
+    }
+  ]
+}

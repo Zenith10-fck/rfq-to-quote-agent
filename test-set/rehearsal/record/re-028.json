@@ -1,0 +1,342 @@
+{
+ "id": "re-028",
+ "contact": "Lamar Gaines",
+ "company": "Redfern Packaging",
+ "instructions": null,
+ "old_items": [],
+ "lines": [
+  {
+   "n": 1,
+   "cells": [
+    "need 600 pcs M16 hex nut"
+   ],
+   "families": [
+    "hex_nut"
+   ],
+   "words": [
+    {
+     "as": "hex nut",
+     "families": [
+      "hex_nut"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M16",
+     "as": "M16"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "600",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need"
+   ],
+   "context": [
+    "zinc for all of these:"
+   ],
+   "base": "IT-10021"
+  },
+  {
+   "n": 2,
+   "cells": [
+    "need 120 ea flat round washers M8"
+   ],
+   "families": [
+    "flat_washer"
+   ],
+   "words": [
+    {
+     "as": "flat round washers",
+     "families": [
+      "flat_washer"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need"
+   ],
+   "context": [
+    "zinc for all of these:"
+   ],
+   "base": "IT-10027"
+  },
+  {
+   "n": 3,
+   "cells": [
+    "need 120 each M8 x 40 hex hd cap scrs"
+   ],
+   "families": [
+    "hex_bolt"
+   ],
+   "words": [
+    {
+     "as": "hex hd cap scrs",
+     "families": [
+      "hex_bolt"
+     ]
+    }
+   ],
+   "attrs": {
+    "thread": {
+     "value": "M8",
+     "as": "M8"
+    },
+    "length": {
+     "value": "40",
+     "as": "40"
+    },
+    "finish": {
+     "value": "zinc",
+     "as": "zinc",
+     "context": true
+    }
+   },
+   "number": null,
+   "qty_text": "120",
+   "uom_text": "each",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need",
+    "x"
+   ],
+   "context": [
+    "zinc for all of these:"
+   ],
+   "base": "IT-10006"
+  },
+  {
+   "n": 4,
+   "cells": [
+    "(30 pcs) zn plated wedge ancs 5/8\" x 6\""
+   ],
+   "families": [
+    "wedge_anchor"
+   ],
+   "words": [
+    {
+     "as": "wedge ancs",
+     "families": [
+      "wedge_anchor"
+     ]
+    }
+   ],
+   "attrs": {
+    "finish": {
+     "value": "zinc",
+     "as": "zn plated"
+    },
+    "size": {
+     "value": "5/8",
+     "as": "5/8\""
+    },
+    "length": {
+     "value": "6",
+     "as": "6\""
+    }
+   },
+   "number": null,
+   "qty_text": "30",
+   "uom_text": "pcs",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10061"
+  },
+  {
+   "n": 5,
+   "cells": [
+    "aluminum foil sealing tape, 8 roll"
+   ],
+   "families": [
+    "foil_tape"
+   ],
+   "words": [
+    {
+     "as": "aluminum foil sealing tape",
+     "families": [
+      "foil_tape"
+     ]
+    }
+   ],
+   "attrs": {},
+   "number": null,
+   "qty_text": "8",
+   "uom_text": "roll",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [],
+   "context": [],
+   "base": "IT-10147"
+  },
+  {
+   "n": 6,
+   "cells": [
+    "need 20 cans p/n RP-4325"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "RP-4325"
+   },
+   "qty_text": "20",
+   "uom_text": "cans",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need",
+    "p",
+    "n"
+   ],
+   "context": [],
+   "base": "IT-10217"
+  },
+  {
+   "n": 7,
+   "cells": [
+    "need 5 ea 33 pound spool MIG wire spools .035\""
+   ],
+   "families": [
+    "mig_wire"
+   ],
+   "words": [
+    {
+     "as": "MIG wire spools",
+     "families": [
+      "mig_wire"
+     ]
+    }
+   ],
+   "attrs": {
+    "spool": {
+     "value": "33 lb",
+     "as": "33 pound spool"
+    },
+    "wire": {
+     "value": ".035",
+     "as": ".035\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "ea",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need"
+   ],
+   "context": [],
+   "base": "IT-10227"
+  },
+  {
+   "n": 8,
+   "cells": [
+    "need 5 box brass threaded pipe nipples 3/8\" x 2\""
+   ],
+   "families": [
+    "pipe_nipple"
+   ],
+   "words": [
+    {
+     "as": "brass threaded pipe nipples",
+     "families": [
+      "pipe_nipple"
+     ]
+    }
+   ],
+   "attrs": {
+    "size": {
+     "value": "3/8",
+     "as": "3/8\""
+    },
+    "length": {
+     "value": "2",
+     "as": "2\""
+    }
+   },
+   "number": null,
+   "qty_text": "5",
+   "uom_text": "box",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need",
+    "x"
+   ],
+   "context": [],
+   "base": "IT-10078"
+  },
+  {
+   "n": 9,
+   "cells": [
+    "need 15 pc part # RP-3177"
+   ],
+   "families": [],
+   "words": [],
+   "attrs": {},
+   "number": {
+    "kind": "own",
+    "as": "RP-3177"
+   },
+   "qty_text": "15",
+   "uom_text": "pc",
+   "pack": null,
+   "unknown": [],
+   "notes": [],
+   "typos": [],
+   "other": [
+    "need",
+    "part"
+   ],
+   "context": [],
+   "base": "IT-10226"
+  }
+ ],
+ "drawn_text": null
+}
